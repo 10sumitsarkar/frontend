@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Account</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+    </head>
+
+    <body>
+
+        <div class="sidebar-area d-none d-md-block">
+            <div class="collapse-btn">
+                <img src="assets/images/icons/aside-bar.svg" width="24" height="24" class="img-fluid aside-bar" alt="Bar">
+            </div>
+            <div class="header-part">
+                <img src="assets/images/logo.svg" width="198" height="38" class="img-fluid logo" alt="Logo">
+                <img src="assets/images/icons/small-logo.svg" width="24" class="img-fluid small-logo" height="38" alt="Logo">
+
+                <div class="profile-img">
+                    <img src="assets/images/icons/profile-img.svg" width="50" height="50" alt="Profile">
+                    <p class="name">John Doe</p>
+                </div>
+            </div>
+
+            <div class="links-area">
+                <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="32" height="32" class="img-fluid" alt="My Funding"> <span>My Fundings</span></a>
+                <a href="account.html" class="each-link active"><img src="assets/images/icons/account-icon.svg" width="32" height="32" class="img-fluid" alt="Account"> <span>Account</span></a>
+            </div>
+
+            <a href="index.html" class="logout-btn"> <img src="assets/images/icons/logout-icon.svg" width="32" height="32" class="img-fluid" alt="Logout"> <span>Logout</span></a>
+        </div>
+
+        <div class="main-content-area">
+            <div class="page-bg d-none d-md-block">
+                <img src="assets/images/blue-bg.png" class="img-fluid page-blue-bg" alt="BG">
+            </div>
+            <!-- Navbar Start -->
+            <nav class="nav-bar custom-container">
+                <img src="assets/images/white-logo.svg" class="img-fluid mob-nav-logo" alt="Logo">
+
+                <div class="nav-profile">
+                    <div>
+                        <img src="assets/images/icons/nav-pro-icon.svg" alt="Profile">
+                    </div>
+                    <img src="assets/images/icons/nav-chev.svg" alt="Chev">
+
+                    <div class="nav-dropdown">
+                        <div class="inner-div">
+                            <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="20" height="20" class="img-fluid" alt="My Funding"> My Fundings</a>
+                            <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Account</a>
+                            <a href="index.html" class="each-link"><img src="assets/images/icons/nav-logout.svg" width="20" height="20" class="img-fluid" alt="Account"> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- Navbar End -->
+
+            <!-- Mob Footer Nav Start-->
+            <footer class="mob-footer-nav d-md-none">
+                <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="26" height="26" class="img-fluid" alt="My Funding"> My Fundings</a>
+                <a href="account.html" class="each-link active"><img src="assets/images/icons/account-icon.svg" width="26" height="26" class="img-fluid" alt="Account"> Account</a>
+            </footer>
+            <!-- Mob Footer Nav End-->
+
+
+            <div class="content-area-box">
+                <div class="common-heading">
+                    <h1 class="fs-mob-24">My Profile </h1>
+                    <button class="back-btn" onclick="history.back()"> <img src="assets/images/icons/back-icon.svg" alt="Back"> Back</button>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="fName">First Name</label>
+                            <input type="text" id="fName" placeholder="First Name" value="John" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="lName">Last Name</label>
+                            <input type="text" id="lName" placeholder="Last Name" value="Doe" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="businessName">Business Name</label>
+                            <input type="text" id="businessName" placeholder="Business Name" value="DAN’S PIZZA TEST" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="businessAddress">Business Address</label>
+                            <input type="text" id="businessAddress" placeholder="Business Address" value="DAN’S PIZZA TEST" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="email">Email Address</label>
+                            <input type="text" id="email" placeholder="Email Address" value="johndoe@gmail.com" readonly>
+                            <button class="inp-edit-btn"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="phoneNumber">Phone Number</label>
+                            <input type="text" id="phoneNumber" placeholder="Phone Number" value="(884) 086-0841" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="each-profile-inp">
+                            <label for="dob">Date of Birth</label>
+                            <input type="text" id="dob" placeholder="Date of Birth" value="1975-06-01" readonly>
+                            <button class="inp-edit-btn d-none"><img src="assets/images/icons/edit-icon.svg" alt="Edit"></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="help-fixed-btn">
+            <img src="assets/images/icons/que-mark.svg" alt="Question Mark">
+            <div class="nav-dropdown">
+                <div class="inner-div">
+                    <div class="head">
+                        <p>Ask a Question</p>
+                    </div>
+                    <a href="tel:(855) 386-3464" class="each-link"><img src="assets/images/icons/call-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> (855) 386-3464</a>
+                    <a href="mailto:info@funderial.com" class="each-link"><img src="assets/images/icons/mail-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <script>
+            (function () {
+                const asideCollapseBtn = document.querySelector(".collapse-btn");
+
+                asideCollapseBtn.addEventListener("click", () => {
+                    document.body.classList.toggle('aside-collapsed')
+                })
+            })();
+        </script>
+
+        <script>
+            document.querySelectorAll(".each-profile-inp").forEach((wrapper) => {
+                const input = wrapper.querySelector("input");
+                const button = wrapper.querySelector(".inp-edit-btn");
+                const icon = button.querySelector("img");
+
+                button.addEventListener("click", (e) => {
+                    e.preventDefault();
+
+                    if (input.hasAttribute("readonly")) {
+                        // Make editable
+                        input.removeAttribute("readonly");
+                        input.focus();
+                        icon.src = "assets/images/icons/tick-icon.svg";
+                        icon.alt = "Save";
+                    } else {
+                        // Make read-only again
+                        input.setAttribute("readonly", true);
+                        icon.src = "assets/images/icons/edit-icon.svg";
+                        icon.alt = "Edit";
+                    }
+                });
+            });
+
+        </script>
+    </body>
+</html>

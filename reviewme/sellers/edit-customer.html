@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,400&display=swap"
+        rel="stylesheet">
+    <title>Edit Customer</title>
+</head>
+
+<body>
+    <!-- Navbar Area Start -->
+    <nav class="navbar-main">
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="add-customer.html">
+                <div>
+                    <img src="../images/logo/logo-white.svg" alt="Logo">
+                </div>
+            </a>
+            <div class="nav-share-pro-div">
+                
+                <div class="nav-pro-btn-div">
+                    <div class="user-icon-div"><img src="../images/icons/nav-user.svg" alt="User" class="img-fluid">
+                    </div>
+                    <div class="user-name-div">Daniel Eaker </div>
+
+                    <div class="nav-pro-dropdown">
+                        <div class="nav-pro-dropdown-top">
+                            <div class="nav-pro-dropdown-img-name">
+                                <div class="profile-img-div"><img src="../images/icons/user-large.png" alt="user"
+                                        class="img-fluid"></div>
+                                <div>
+                                    <p class="profile-name">Daniel Eaker</p>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="nav-pro-dropdown-list">
+                            <li><a href="my-account.html"><img src="../images/icons/profile-drop-user.svg" alt="User">My
+                                    Account</a></li>
+                           
+                            <li><a href="index.html"><img src="../images/icons/profile-drop-logout.svg" alt="Logout">Log
+                                    Out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Area Start -->
+
+    <!-- Middle Section Start -->
+    <section class="dashboard-main-section">
+        <div class="container">
+            <div class="row d-flex justify-content-between">
+                <div class="col-md-12 col-lg-2 tab-column-div">
+                    <div class="left-tabs-main-div">
+                        <a href="add-customer.html">
+                            <div class="">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_583_296)">
+                                        <path
+                                            d="M22.85 21.4C24.7728 21.4 26.6169 22.1638 27.9765 23.5235C29.3362 24.8831 30.1 26.7272 30.1 28.65V30.1C30.1 30.8691 29.7945 31.6068 29.2506 32.1506C28.7068 32.6945 27.9691 33 27.2 33H6.9C6.13087 33 5.39325 32.6945 4.84939 32.1506C4.30553 31.6068 4 30.8691 4 30.1V28.65C4 26.7272 4.76384 24.8831 6.12348 23.5235C7.48311 22.1638 9.32718 21.4 11.25 21.4H22.85ZM28.65 12.7C29.0346 12.7 29.4034 12.8528 29.6753 13.1247C29.9472 13.3966 30.1 13.7654 30.1 14.15V15.6H31.55C31.9346 15.6 32.3034 15.7528 32.5753 16.0247C32.8472 16.2966 33 16.6654 33 17.05C33 17.4346 32.8472 17.8034 32.5753 18.0753C32.3034 18.3472 31.9346 18.5 31.55 18.5H30.1V19.95C30.1 20.3346 29.9472 20.7034 29.6753 20.9753C29.4034 21.2472 29.0346 21.4 28.65 21.4C28.2654 21.4 27.8966 21.2472 27.6247 20.9753C27.3528 20.7034 27.2 20.3346 27.2 19.95V18.5H25.75C25.3654 18.5 24.9966 18.3472 24.7247 18.0753C24.4528 17.8034 24.3 17.4346 24.3 17.05C24.3 16.6654 24.4528 16.2966 24.7247 16.0247C24.9966 15.7528 25.3654 15.6 25.75 15.6H27.2V14.15C27.2 13.7654 27.3528 13.3966 27.6247 13.1247C27.8966 12.8528 28.2654 12.7 28.65 12.7ZM17.05 4C18.9728 4 20.8169 4.76384 22.1765 6.12348C23.5362 7.48311 24.3 9.32718 24.3 11.25C24.3 13.1728 23.5362 15.0169 22.1765 16.3765C20.8169 17.7362 18.9728 18.5 17.05 18.5C15.1272 18.5 13.2831 17.7362 11.9235 16.3765C10.5638 15.0169 9.8 13.1728 9.8 11.25C9.8 9.32718 10.5638 7.48311 11.9235 6.12348C13.2831 4.76384 15.1272 4 17.05 4Z"
+                                            fill="#089875" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_583_296">
+                                            <rect width="36" height="36" fill="#089875" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                <p>Add Customer</p>
+                            </div>
+                        </a>
+                        <a href="customer-list.html">
+                            <div>
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <g id="material-symbols:patient-list-rounded">
+                                        <path id="Vector"
+                                            d="M23.8684 21.0526C22.5307 21.0526 21.3936 20.5844 20.4572 19.648C19.5208 18.7116 19.0526 17.5746 19.0526 16.2368C19.0526 14.8991 19.5208 13.7621 20.4572 12.8257C21.3936 11.8893 22.5307 11.4211 23.8684 11.4211C25.2061 11.4211 26.3432 11.8893 27.2796 12.8257C28.216 13.7621 28.6842 14.8991 28.6842 16.2368C28.6842 17.5746 28.216 18.7116 27.2796 19.648C26.3432 20.5844 25.2061 21.0526 23.8684 21.0526ZM15.8421 30.6842C15.3873 30.6842 15.0058 30.5301 14.6976 30.2219C14.3893 29.9137 14.2358 29.5327 14.2368 29.0789C14.2368 29.0789 14.2368 28.1961 14.2368 27.6342C14.2368 27.0724 14.3706 26.5373 14.6382 26.0289C14.9057 25.5206 15.2803 25.1193 15.7618 24.825C16.9658 24.1026 18.2436 23.5611 19.5952 23.2005C20.9468 22.8398 22.3712 22.659 23.8684 22.6579C25.3667 22.6579 26.7916 22.8388 28.1432 23.2005C29.4949 23.5622 30.7721 24.1037 31.975 24.825C32.4566 25.1193 32.8311 25.5206 33.0987 26.0289C33.3662 26.5373 33.5 27.0724 33.5 27.6342V29.0789C33.5 29.5338 33.3459 29.9153 33.0377 30.2235C32.7295 30.5317 32.3485 30.6853 31.8947 30.6842H15.8421ZM14.2368 21.0526H4.60527C4.15044 21.0526 3.76893 20.8985 3.46072 20.5903C3.15251 20.2821 2.99894 19.9011 3.00001 19.4474C3.00001 18.9925 3.15411 18.611 3.46232 18.3028C3.77053 17.9946 4.15151 17.841 4.60527 17.8421H14.2368C14.6917 17.8421 15.0732 17.9962 15.3814 18.3044C15.6896 18.6126 15.8432 18.9936 15.8421 19.4474C15.8421 19.9022 15.688 20.2837 15.3798 20.5919C15.0716 20.9001 14.6906 21.0537 14.2368 21.0526ZM20.6579 8.21053H4.60527C4.15044 8.21053 3.76893 8.05643 3.46072 7.74822C3.15251 7.44001 2.99894 7.05902 3.00001 6.60527C3.00001 6.15044 3.15411 5.76893 3.46232 5.46072C3.77053 5.15251 4.15151 4.99894 4.60527 5.00001H20.6579C21.1127 5.00001 21.4942 5.15411 21.8025 5.46232C22.1107 5.77053 22.2642 6.15151 22.2632 6.60527C22.2632 7.06009 22.1091 7.44161 21.8008 7.74982C21.4926 8.05803 21.1117 8.2116 20.6579 8.21053ZM16.0026 14.6316H4.60527C4.15044 14.6316 3.76893 14.4775 3.46072 14.1693C3.15251 13.8611 2.99894 13.4801 3.00001 13.0263C3.00001 12.5715 3.15411 12.19 3.46232 11.8818C3.77053 11.5736 4.15151 11.42 4.60527 11.4211H17.4474C17.0728 11.8759 16.7716 12.3708 16.5436 12.9059C16.3157 13.441 16.1353 14.0162 16.0026 14.6316Z"
+                                            fill="#089875" />
+                                    </g>
+                                </svg>
+
+                                <p>Customer List</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-12 col-lg-10">
+                    <div class="dashboard-middle-area-div customer-dashboard-area">
+                        <div class="dashboard-heading-div">
+                            EDIT CUSTOMER
+                        </div>
+
+                        <div class="container-fluid mt-3 mb-5">
+                            <div class="row">
+                                <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+                                    <form action="javascript:void(0)">
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="name">Business Name</label>
+                                            <input type="text" id="name" placeholder="Enter your business name"
+                                                value=" Hotel Blue Heaven" required>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="tagline">Tagline</label>
+                                            <input type="text" id="tagline" placeholder="Enter your tagline"
+                                                value="A Haven of Luxury and Hospitality" required>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="bio">Bio</label>
+                                            <textarea name="" id="bio" placeholder="Enter your bio"
+                                                required>Luxury, service, and bliss await at Hotel Blue Heaven. Give us a chance to serve you. </textarea>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="email">Business Email Address</label>
+                                            <input type="email" id="email" placeholder="Enter your email address"
+                                                value="hotelblue@gmail.com" required>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="phone">Business Phone Number</label>
+                                            <input type="text" id="phone" placeholder="Enter your phone number"
+                                                value="+649124536577" required>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="businessCategory">Business Category</label>
+                                            <select name="" id="businessCategory" placeholder="Select Category">
+                                                <option value="Select Category" class="d-none">Select Category</option>
+                                                <option value="Hotel & Resturant" selected>Hotel & Resturant</option>
+                                                <option value="Automotive">Automotive</option>
+                                                <option value="Business Support & Supplies">Business Support & Supplies
+                                                </option>
+                                                <!-- <option value="Computers & Electronics">Computers & Electronics</option>
+                                                <option value="Construction & Contractors">Construction & Contractors</option>
+                                                <option value="Education">Education</option>
+                                                <option value="Entertainment">Entertainment</option>
+                                                <option value="Food & Dining">Food & Dining</option>
+                                                <option value="Home & Garden">Home & Garden</option> -->
+                                            </select>
+                                        </div>
+                                        <div class="dashboard-middle-each-inputs">
+                                            <label for="address">Business Address</label>
+                                            <input type="text" id="address" placeholder="Enter your address"
+                                                value="173 Park Road" required>
+                                        </div>
+                                        <div class="dashboard-double-input">
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="city">City</label>
+                                                <input type="text" id="city" placeholder="Enter your city"
+                                                    value="Johnsonville" required>
+                                            </div>
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="state">State</label>
+                                                <select name="" id="state" placeholder="Select State">
+                                                    <option value="Select State" class="d-none">Select State</option>
+                                                    <option value="Hotel & Resturant" selected>Wellington</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="dashboard-double-input">
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="zipCode">Pin Code</label>
+                                                <input type="text" id="zipCode" placeholder="Enter your pin code"
+                                                    value="11004" required>
+                                            </div>
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="country">Country</label>
+                                                <select name="" id="country" placeholder="Select Country">
+                                                    <option value="Select Country" class="d-none">Select Country
+                                                    </option>
+                                                    <option value="Albania" selected>New Zealand</option>
+                                                    <option value="Algeria">Algeria</option>
+                                                    <option value="American Samoa">American Samoa</option>
+                                                    <option value="Andorra">Andorra</option>
+                                                    <option value="Angola">Angola</option>
+                                                    <option value="Anguilla">Anguilla</option>
+                                                    <option value="Antartica">Antarctica</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <label for="addMetaInfo" class="add-meta-info-label">
+                                            <input type="checkbox" id="addMetaInfo" hidden>
+                                            <label for="addMetaInfo"><img src="../images/icons/chexkbox-tick.svg" alt=""></label>
+                                            Edit Meta Information
+                                        </label>
+                                        <div class="collapsed-div">
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="metaTitle">Meta Title</label>
+                                                <input type="text" id="metaTitle" placeholder="Enter meta title"
+                                                    value="The growing fast & food hotel industry - Checkout My Profile"
+                                                    required>
+                                            </div>
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="metaDescription">Meta Description</label>
+                                                <textarea name="" id="metaDescription"
+                                                    placeholder="Enter meta description"
+                                                    required>Checkout my links to know more </textarea>
+                                            </div>
+
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="metaTitle">Meta Keyword <span>(Seperate each keyword by
+                                                        comma)</span></label>
+                                                <input type="text" id="metaTitle" placeholder="Enter your meta title"
+                                                    value="fastfood , Hotel with restraurent" required>
+                                            </div>
+
+                                            <div class="dashboard-middle-each-inputs">
+                                                <label for="ogImgInp">Og Image</label>
+                                                <div class="og-image-upload">
+                                                    <input type="text" id="srcValueInput" readonly>
+                                                    <input accept="image/*" type='file' id="ogImgInp" hidden>
+                                                    <label for="ogImgInp"><img src="../images/icons/image-upload.svg"
+                                                            alt="Upload Image" class="img-fluid">Upload</label>
+                                                </div>
+                                            </div>
+
+                                            <div class="og-preview-img">
+                                                <img src="../images/fortune-pandiyan-hotel.jpg" alt="Hotel"
+                                                    class="img-fluid" id="ogPreview">
+                                            </div>
+                                        </div>
+
+                                        <div class="assign-qr-code-div">
+                                           <p class="head">Assign QR Code </p>
+                                           <a href="#" class="camera-btn"><img src="../images/icons/scane-camera.svg" alt="Scan">Scan by Camera</a>
+                                           <p class="or-text">OR</p>
+                                           <label for="qrCodeNum">Enter QR Code Number</label>
+                                           <input type="text" placeholder="154FBKD45154" value="154FBKD45154">
+                                        </div>
+
+                                        <div class="qr-code-assigned">
+                                          <img src="../images/icons/star-tick.svg" alt="Tick">
+                                          <p>QR code assigned successfully!</p>
+                                        </div>
+
+                                        <a type="submit" href="javascript:void(0)" class="dashboard-middle-submit-btn">
+                                            Update Customer</a>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Middle Section End -->
+
+    <!-- Footer Div -->
+    <footer class="footer-main">© 2023 ReviewMe. All Rights Reserved.</footer>
+    <!-- Footer Div -->
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/jquery.min.js"></script>
+
+    <script>
+    
+
+        // Og image Preview Start
+        ogImgInp.onchange = evt => {
+            const [file] = ogImgInp.files
+            if (file) {
+                var filename = ogPreview.src.replace(/^.*[\\\/]/, '');
+                var srcName = srcValueInput.value = filename;
+                ogPreview.src = URL.createObjectURL(file)
+
+                if (srcName == '') {
+                    document.getElementById('srcValueInput').style.borderColor = '#abababc7'
+                }
+                else {
+                    document.getElementById('srcValueInput').parentElement.style.borderColor = '#10B78E'
+                }
+            }
+
+            ogPreview.src;
+        }
+        // Og image Preview End
+    </script>
+</body>
+
+</html>

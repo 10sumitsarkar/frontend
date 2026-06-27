@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/new-css.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font and font awesome CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>GIG - Confirm & Payment</title>
+</head>
+
+<body>
+    <!-- -------------------------
+            Nav Area Start
+     ------------------------- -->
+    <header class="navHeader">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo/logo.png" alt="logo">
+                    <span class="navlnerht"></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"  aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="fa-solid fa-bars text-white"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Orders</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Specifications</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Billing</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="d-flex align-items-center justify-content-center">
+                            <!-- Profile dropdown start -->
+                            <div class="navUserDrpdwn">
+                                <a class="nav-link usriconNav" aria-current="page" href="#"> <img src="images/icons/nav-user-icon.svg" alt="">&nbsp;&nbsp;Mike Roser<i class="fa-solid fa-caret-down text-white ms-2"></i></a>
+                                <div class="navUsrDrpLnk">
+                                    <div class="mobusrproscrl">
+                                        <a href="javascript:void(0)">My Profile</a>
+                                        <a href="javascript:void(0)">Change Password</a>
+                                        <a href="javascript:void(0)">Log Out</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Profile dropdown end -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- -------------------------
+        Create order section Start
+     ------------------------- -->
+    <section>
+        <div class="crtodrcntnr">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+                        <div class="crtordrhdng">
+                            <h3 class="montserrat-font bold-fw">Create Order</h3>
+                            <p>Enjoy your first 1 retouch image for free</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------
+  Create order section end
+-------------------------- -->
+
+    <!-- -------------------------
+  Create order Tabs 
+-------------------------- -->
+
+    <section class="mt-4 pb-5">
+        <div class="container">
+            <div class="row gx-3 sticky-row">
+                <div class="col-md-4 mb-2">
+                    <a href="upload-images.html" class="nav-link create-order-tab active">
+                        <span>1</span>
+                        <label>Upload Images</label>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <a href="specifications.html" class="nav-link create-order-tab active">
+                        <span>2</span>
+                        <label>Specifications</label>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <a href="confirm-and-payment.html" class="nav-link create-order-tab active">
+                        <span>3</span>
+                        <label>Confirm & Payment</label>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center pt-4 mt-2 pb-2">
+                <h4 class="fs-24 medium-fw">Review & Payment for Order #2022031120</h4>
+                <p>By making payment, you agree to all <a href="javascript:void(0)" class="AncorLinks text-decoration-none">Terms and Conditions</a></p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="nav flex-column nav-pills create-tab-pills me-3 w-100" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                        <a class="nav-link active d-flex flex-column align-items-center" id="uploadImages-tab" data-bs-toggle="pill" data-bs-target="#uploadImages" type="button" role="tab" aria-controls="uploadImages" aria-selected="true">
+                            <label class="medium-fw">Uploaded Images</label>
+                        </a>
+                        <a class="nav-link d-flex flex-column align-items-center" id="technicalSpecifications-tab" data-bs-toggle="pill" data-bs-target="#technicalSpecifications" type="button" role="tab" aria-controls="technicalSpecifications" aria-selected="false">
+                            <label class="medium-fw">Technical Specifications</label>
+                        </a>
+                        <a class="nav-link d-flex flex-column align-items-center" id="commentDiv-tab" data-bs-toggle="pill" data-bs-target="#commentDiv" type="button" role="tab" aria-controls="commentDiv" aria-selected="false">
+                            <label class="medium-fw">Comments</label>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="tab-content py-4 py-lg-0 py-md-0">
+                        <div class="orderNameDiv">
+                            <p class="order-name-para" id="orderName">Order Name: <span id="orderNumber">2022031120</span>&nbsp;
+                                <input type="text" class="form-control custom-input" id="orderNameInput" hidden onblur="changeOrderName(this)">
+                                <img src="images/icons/pencil.svg" class="img-fluid cursor-pointer" id="orderNameEditIcon" alt="Edit Order Name" onclick="editOrderName(this);">
+                            </p>
+                        </div>
+                        <!--  -->
+                        <div class="tab-pane fade show active h-100" id="uploadImages" role="tabpanel" aria-labelledby="uploadImages-tab">
+                            <div class="pymntImguploadArea">
+                                <div>
+                                    <div class="pymntUpldImgPara">
+                                        <p class="medium-fw fs-20"><span class="green-clr">Uploaded Image(s) - </span> <b class="ImgCount">6</b> File(s)</p>
+                                    </div>
+                                    <div class="crtodrimgdiv pt-2">
+                                        <div class="p-relative"><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                        <div class="p-relative"><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                        <div class="p-relative"><img src="images/others-image/human-img3.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                        <div class="p-relative"><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                        <div class="p-relative"><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                        <div class="p-relative"><img src="images/others-image/human-img2.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                    </div>
+                                </div>
+                                <div class="AddMoreImgInput pt-4">
+                                    <a href="upload-images.html" class="btn cursor-pointer fileinput-button"><img src="images/icons/plus-icon.svg" class="pb-1" alt="">&nbsp;&nbsp; ADD MORE
+                                        IMAGES
+                                        <!-- <input type="file" name="files[]" id="files" multiple accept="image/jpeg, image/png, image/gif,"> -->
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+                        <div class="tab-pane fade h-100" id="technicalSpecifications" role="tabpanel" aria-labelledby="technicalSpecifications-tab">
+                            <div class="pymntImguploadArea">
+                                <div>
+                                    <div class="techSpcfcnHeadDiv">
+                                        <div>
+                                            <p class="mb-2">Technical Specifications</p>
+                                        </div>
+                                        <div>
+                                            <p class="mb-2">$1 per image x 5 = <span>$5.00</span> </p>
+                                        </div>
+                                    </div>
+                                    <div class="pt-4">
+                                        <p class="medium-fw fs-18">Amazon Marketplace</p>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12 col-lg-6 col-md-6">
+                                            <div class="tchspcfctnDthd1 pb-1">
+                                                <p>General</p>
+                                            </div>
+                                            <div class="tchspcfctnDtl2 py-2">
+                                                <p>Format: <span> jpg</span> </p>
+                                                <p>Margins: <span> 5%, 5%, 5%, 5%</span> </p>
+                                                <p>Color Profile: <span> As it is</span> </p>
+                                                <p>DP: <span> I72dpi</span> </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-lg-6 col-md-6">
+                                            <div class="tchspcfctnDthd2 pb-1">
+                                                <p>Extras</p>
+                                            </div>
+                                            <div class="tchspcfctnDtl2 py-2">
+                                                <p><span> Nil</span> </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="AddMoreImgInput pt-4">
+                                    <a href="specifications.html"><label class="cursor-pointer"><img src="images/icons/black-pencil.svg" class="pb-1" alt="">&nbsp;&nbsp;CHANGE TECHNICAL SPECIFICATION</label></a>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!--  -->
+                        <div class="tab-pane fade h-100" id="commentDiv" role="tabpanel"
+                            aria-labelledby="commentDiv-tab">
+                            <div class="pymntImguploadArea">
+                                <div>
+                                    <div class="techSpcfcnHeadDiv">
+                                        <div>
+                                            <p class="mb-1">Comments</p>
+                                        </div>
+                                    </div>
+                                    <form action="javascript:void(0)">
+                                        <div class="pymntCmntFormDiv">
+                                            <label for="comment">Please write down your comments (if any)</label>
+                                            <textarea name="message" id="comment" rows="4" class="form-control">Please take care of the blurness on the images.</textarea>
+                                            <div class="pymntCmntSbmtBtn pt-4">
+                                                <button class="btn">Submit</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+                        <div class="my-5">
+                            <div class="pyplDbtParaDiv text-center">
+                                <p>Total: <span> $5.00</span></p>
+                                <p>(Your free sample is included in the total.)</p>
+                            </div>
+                            <div class="pyplDbtBtnParaDiv mt-4 text-center">
+                                <p class="mb-2">Choose the desired method to proceed for the payment</p>
+                            </div>
+                            <div class="row pymntPaypalCrdtBtnDiv">
+                                <div class="col-12 col-lg-6 col-md-6 "><a href="javascript:void(0)"><button class="btn form-control"><img src="images/icons/paypal-icon.png" alt="Paypal"></button></a></div>
+                                <div class="col-12 col-lg-6 col-md-6 "><a href="javascript:void(0)"><button class="btn form-control creditCardBtn" data-bs-toggle="collapse" href="#cardCollapse" role="button" aria-expanded="false" aria-controls="cardCollapse"><img src="images/icons/debit-credit-icon.png" alt="Credit Card"></button></a></div>
+                            </div>
+
+                            <div class="collapse mt-3" id="cardCollapse">
+                                <div class="card card-body">
+                                    <div class="py-2">
+                                    <h6 class="text-center">Card Details</h6>
+                                        <div class="row pb-3">
+                                            <div class="col-md-6 offset-md-3">
+                                                <div class="form-group mb-3">
+                                                    <input type="text" class="form-control custom-input" placeholder="Card Number">
+                                                </div>
+
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-3">
+                                                            <input type="text" class="form-control custom-input" placeholder="Expires (MM/YY)">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-3">
+                                                            <input type="text" class="form-control custom-input" placeholder="CVV">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <h6 class="text-center">Billing Address</h6>
+                                        <div class="row pt-2">
+                                            <div class="col-md-6 offset-md-3">
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-3">
+                                                            <input type="text" class="form-control custom-input" placeholder="First Name">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-3">
+                                                            <input type="text" class="form-control custom-input" placeholder="Last Name">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="form-group mb-3">
+                                                    <input type="text" class="form-control custom-input" placeholder="Address Line 1">
+                                                </div>
+
+                                                <div class="form-group mb-3">
+                                                    <input type="text" class="form-control custom-input" placeholder="Address Line 1">
+                                                </div>
+
+                                                <div class="row">
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-3">
+                                                            <input type="text" class="form-control custom-input" placeholder="Town">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-3">
+                                                            <select name="" id="" class="form-select custom-select">
+                                                                <option value="">India</option>
+                                                                <option value="">Australia</option>
+                                                                <option value="">USA</option>
+                                                                <option value="">France</option>
+                                                                <option value="">Russia</option>
+                                                                <option value="">Kenya</option>
+                                                                <option value="">Sri Lanka</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-3">
+                                                            <input type="number" class="form-control custom-input" placeholder="Postcode">
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+
+                                                <div class="form-group mb-3">
+                                                    <input type="number" class="form-control custom-input" placeholder="Mobile Number">
+                                                </div>
+                                                <div class="form-group mb-3">
+                                                    <input type="email" class="form-control custom-input" placeholder="Email">
+                                                </div>
+
+                                                <div class="form-check custom-form-check mb-3">
+                                                    <input class="form-check-input" type="checkbox" value="" id="check1" checked>
+                                                    <label class="form-check-label" for="check1">Deliver to Billing Address</label>
+                                                </div>
+
+                                                <button class="btn buy-now-btn">Buy Now</button>
+                                                 
+                                                <p class="fs-14 mt-2">You acknowledge the <a href="https://www.paypal.com/GB/webapps/mpp/ua/privacywax-full?locale.x=en_GB" target="_blank">terms</a> of the service PayPal provides to the seller and agree to the <a href="https://www.paypal.com/GB/webapps/mpp/ua/privacy-full?locale.x=en_GB" target="_blank">Privacy Statement</a>. No PayPal account required.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                              </div>
+
+                            <div class="GoBckBtn d-flex justify-content-center my-5">
+                                <a href="specifications.html"><button class="btn form-control"><img src="images/icons/left-chevrolate.svg" alt="">&nbsp;&nbsp;&nbsp;Go Back</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- -------------------------
+  Create order Tabs End
+-------------------------- -->
+
+<!-- -----------------------------
+ Footer Area Start
+------------------------------ -->
+    <footer>
+        <div class="ftrDiv">
+            <p>Copyright 2019 GIG. All rights reserved</p>
+        </div>
+    </footer>
+<!-- -----------------------------
+ Footer Area End
+------------------------------ -->
+
+<!-- ---------------------
+    js code start here
+---------------------- -->
+    <!-- <script src="../js/company-pro-multi-select2.js"></script> -->
+    <!-- <script src="../js/custom.js"></script> -->
+    <script>
+        // $(function(){
+            function editOrderName(elem){
+                $(elem).hide();
+                $("#orderNameInput").removeAttr("hidden").show().val($("#orderNumber").text()).focus().addClass("d-inline-block").css("width", "auto");
+                $("#orderNumber").hide();
+                $("#orderNameEditIcon").hide();
+            }
+            function changeOrderName(elem){
+                $("#orderNumber").text($("#orderNameInput").val()).show();
+                $("#orderNameEditIcon").show();
+                $(elem).hide().removeClass("d-inline-block");
+                
+            }
+        // })
+        
+    </script>
+</body>
+</html>

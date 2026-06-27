@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Application Details</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+
+    </head>
+
+    <body>
+
+        <!-- Navbar area start -->
+        <nav class="navbar">
+            <div class="container-fluid custom-container">
+                <a href="index.html">
+                    <img src="assets/icons/logo-light.svg" width="180" height="35" class="img-fluid logo-light" alt="Logo" />
+                    <img src="assets/icons/logo-dark.svg" width="180" height="35" class="img-fluid logo-dark" alt="Logo" />
+
+                </a>
+
+                <button class="mode-toogle-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M32.6642 22.8162C31.7651 28.2762 26.8826 32.4546 21 32.4546C14.4808 32.4546 9.1875 27.3217 9.1875 21.0001C9.1875 15.2957 13.4964 10.5612 19.1271 9.68934C19.7374 9.59516 20.3621 9.54552 21 9.54552C27.5192 9.54552 32.8125 14.6784 32.8125 21.0001C32.8125 21.6186 32.7613 22.2244 32.6642 22.8162ZM15.7854 13.6653C13.3862 15.2741 11.8125 17.9608 11.8125 21.0001C11.8125 25.9166 15.9298 29.9091 21 29.9091C24.1343 29.9091 26.9036 28.3844 28.5613 26.0592C27.4404 26.4906 26.2172 26.7273 24.9375 26.7273C19.5051 26.7273 15.0938 22.4497 15.0938 17.1819C15.0938 15.941 15.3379 14.7561 15.7854 13.6653ZM19.6875 4.45461C19.6875 3.75207 20.2755 3.18188 21 3.18188C21.7245 3.18188 22.3125 3.75207 22.3125 4.45461V7.00007C22.3125 7.70261 21.7245 8.27279 21 8.27279C20.2755 8.27279 19.6875 7.70261 19.6875 7.00007V4.45461ZM32.1366 8.40134C32.6498 7.9037 33.4806 7.9037 33.9924 8.40134C34.5056 8.8977 34.5056 9.70334 33.9924 10.201L32.1366 12.0006C31.6247 12.497 30.7926 12.497 30.2807 12.0006C29.7688 11.5042 29.7688 10.6973 30.2807 10.201L32.1366 8.40134ZM38.0625 19.7273C38.787 19.7273 39.375 20.2975 39.375 21.0001C39.375 21.7026 38.787 22.2728 38.0625 22.2728H35.4375C34.713 22.2728 34.125 21.7026 34.125 21.0001C34.125 20.2975 34.713 19.7273 35.4375 19.7273H38.0625ZM33.9924 31.7992C34.5056 32.2968 34.5056 33.1024 33.9924 33.5988C33.4806 34.0964 32.6498 34.0964 32.1366 33.5988L30.2807 31.7992C29.7688 31.3028 29.7688 30.4959 30.2807 29.9995C30.7926 29.5031 31.6247 29.5031 32.1366 29.9995L33.9924 31.7992ZM22.3125 37.5455C22.3125 38.2481 21.7245 38.8182 21 38.8182C20.2755 38.8182 19.6875 38.2481 19.6875 37.5455V35.0001C19.6875 34.2975 20.2755 33.7273 21 33.7273C21.7245 33.7273 22.3125 34.2975 22.3125 35.0001V37.5455ZM9.86344 33.5988C9.35025 34.0964 8.51944 34.0964 8.00756 33.5988C7.49437 33.1024 7.49437 32.2968 8.00756 31.7992L9.86344 29.9995C10.3753 29.5031 11.2074 29.5031 11.7193 29.9995C12.2312 30.4959 12.2312 31.3028 11.7193 31.7992L9.86344 33.5988ZM3.9375 22.2728C3.213 22.2728 2.625 21.7026 2.625 21.0001C2.625 20.2975 3.213 19.7273 3.9375 19.7273H6.5625C7.287 19.7273 7.875 20.2975 7.875 21.0001C7.875 21.7026 7.287 22.2728 6.5625 22.2728H3.9375ZM8.00756 10.201C7.49437 9.70334 7.49437 8.8977 8.00756 8.40134C8.51944 7.9037 9.35025 7.9037 9.86344 8.40134L11.7193 10.201C12.2312 10.6973 12.2312 11.5042 11.7193 12.0006C11.2074 12.497 10.3753 12.497 9.86344 12.0006L8.00756 10.201Z" fill="#151618" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- navbar area end -->
+
+        <!-- Left Aside area start  -->
+        <aside class="left-aside d-none d-md-block">
+            <a href="index.html" class="aside-logo-part">
+                <img src="assets/icons/logo-light.svg" width="180" height="35" class="img-fluid logo-light" alt="Logo" />
+                <img src="assets/icons/logo-dark.svg" width="180" height="35" class="img-fluid logo-dark" alt="Logo" />
+            </a>
+
+            <div class="inner-part">
+                <div class="menu-items">
+                    <a href="index.html" class="funding-button active">
+                        <img src="assets/icons/button-funding-icon.svg" alt="My Fundings">
+                        My Fundings
+                    </a>
+                    <a href="my-profile.html" class="account-button">
+                        <img src="assets/icons/button-account-icon.svg" alt="My Account">
+                        My Account
+                    </a>
+                    <a href="funding-for.html" class="new-application-button">
+                        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="30" height="30" rx="15" fill="#B2C5FF" />
+                            <path d="M13.96 15.8333H8.75168C8.45654 15.8333 8.20932 15.7333 8.01001 15.5333C7.8107 15.3333 7.7107 15.0861 7.71001 14.7917C7.70932 14.4972 7.80932 14.25 8.01001 14.05C8.2107 13.85 8.45793 13.75 8.75168 13.75H13.96V8.54167C13.96 8.24653 14.06 7.99931 14.26 7.8C14.46 7.6007 14.7072 7.5007 15.0017 7.5C15.2961 7.49931 15.5437 7.59931 15.7444 7.8C15.9451 8.0007 16.0447 8.24792 16.0433 8.54167V13.75H21.2517C21.5468 13.75 21.7944 13.85 21.9944 14.05C22.1944 14.25 22.294 14.4972 22.2933 14.7917C22.2926 15.0861 22.1926 15.3337 21.9933 15.5344C21.794 15.7351 21.5468 15.8347 21.2517 15.8333H16.0433V21.0417C16.0433 21.3368 15.9433 21.5844 15.7433 21.7844C15.5433 21.9844 15.2961 22.084 15.0017 22.0833C14.7072 22.0826 14.46 21.9826 14.26 21.7833C14.06 21.584 13.96 21.3368 13.96 21.0417V15.8333Z" fill="#433A25" />
+                        </svg>
+                        New Application
+                    </a>
+                </div>
+
+                <div class="footer-item">
+                    <button class="logout-btn">
+                        <img src="assets/icons/logout-icon.svg" alt="Logout">
+                        Logout
+                    </button>
+                </div>
+
+            </div>
+        </aside>
+        <!-- Left Aside area end  -->
+
+        <!-- Mobile bottom nav start -->
+        <div class="mob-bottom-nav d-md-none">
+            <button class="funding-button" onclick="history.back()">
+                <img src="assets/icons/white-back-btn.svg" alt="Back">
+                Back
+            </button>
+            <a href="funding-details.html" class="account-button gap-0">
+                Continue
+                <img src="assets/icons/btn-chev-blk.svg" alt="Continue">
+            </a>
+        </div>
+        <!-- Mobile buttom nav end -->
+
+        <!-- Main content area start -->
+        <div class="main-content">
+            <div class="inner-div">
+                <!-- Different Content -->
+                <div class="application-details z-1 position-relative pb-4">
+                    <div class="common-head">
+                        <label class="head-label">Line of Credit</label>
+                        <h1 class="head fs-mob-26">Application Details</h1>
+                        <div class="head-seperator"></div>
+                        <p class="sub-head">Review and update your information before continuing</p>
+                    </div>
+
+                    <div class="accordion custom-accordion mt-4" id="businessAccordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                                    Business Information
+                                </button>
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#businessAccordion">
+
+                                <div class="accordion-body">
+                                    <a href="#" class="application-edit-btn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M8.66667 2C8.83659 2.00019 9.00002 2.06525 9.12358 2.1819C9.24714 2.29855 9.32149 2.45797 9.33145 2.6276C9.34141 2.79722 9.28622 2.96425 9.17716 3.09455C9.0681 3.22486 8.9134 3.3086 8.74467 3.32867L8.66667 3.33333H3.33333V12.6667H12.6667V7.33333C12.6669 7.16341 12.7319 6.99998 12.8486 6.87642C12.9652 6.75286 13.1246 6.67851 13.2943 6.66855C13.4639 6.65859 13.6309 6.71378 13.7612 6.82284C13.8915 6.9319 13.9753 7.0866 13.9953 7.25533L14 7.33333V12.6667C14.0001 13.0031 13.8731 13.327 13.6443 13.5737C13.4156 13.8204 13.1021 13.9714 12.7667 13.9967L12.6667 14H3.33333C2.99695 14.0001 2.67296 13.8731 2.4263 13.6443C2.17965 13.4156 2.02856 13.1021 2.00333 12.7667L2 12.6667V3.33333C1.99989 2.99695 2.12694 2.67296 2.35566 2.4263C2.58439 2.17965 2.8979 2.02856 3.23333 2.00333L3.33333 2H8.66667ZM12.8287 2.22867C12.9486 2.1091 13.1096 2.03968 13.2789 2.03451C13.4482 2.02934 13.6131 2.08881 13.7402 2.20083C13.8672 2.31285 13.9469 2.46903 13.9629 2.63765C13.979 2.80626 13.9303 2.97467 13.8267 3.10867L13.7713 3.172L7.17133 9.77133C7.05136 9.8909 6.89038 9.96032 6.72108 9.96549C6.55178 9.97066 6.38686 9.91119 6.25981 9.79917C6.13277 9.68715 6.05313 9.53097 6.03707 9.36235C6.02101 9.19374 6.06973 9.02533 6.17333 8.89133L6.22867 8.82867L12.8287 2.22867Z" fill="#1C6899" />
+                                        </svg>
+                                        Edit
+                                    </a>
+                                    <div class="row gy-3 pe-5 pe-xl-0">
+                                        <div class="col-md-6">
+                                            <label class="label">Legal Business Name</label>
+                                            <p class="data">Nexus Innovations</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">DBA</label>
+                                            <p class="data">Dans Pizza</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Physical Address</label>
+                                            <p class="data">2227 Gladys Ave, Rosewood, 91770</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Phone</label>
+                                            <p class="data">(345) 958-4599</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Fax</label>
+                                            <p class="data">(345) 958-4599</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Business Start Date</label>
+                                            <p class="data">1 July 2023</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Length of Ownership</label>
+                                            <p class="data">1</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Website</label>
+                                            <p class="data">http://www.nexusinnovations.com</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Type of Entity</label>
+                                            <p class="data">1</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Business Email Address</label>
+                                            <p class="data">businbess@nexusinnovations.com</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Product Service Sold</label>
+                                            <p class="data">Equipment</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Gross Annual Sales</label>
+                                            <p class="data">$250,000</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Industry Description/SIC</label>
+                                            <p class="data">Computer Software & IT Services</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="accordion custom-accordion mt-2" id="owner1Accordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true">
+                                    Personal Information
+                                </button>
+                            </h2>
+
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#owner1Accordion">
+
+                                <div class="accordion-body">
+                                    <p class="owner-info-head">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="21" viewBox="0 0 18 21" fill="none">
+                                            <path d="M8.75018 8C9.81105 8 10.8285 7.57857 11.5786 6.82843C12.3288 6.07828 12.7502 5.06087 12.7502 4C12.7502 2.93913 12.3288 1.92172 11.5786 1.17157C10.8285 0.421427 9.81105 0 8.75018 0C7.68932 0 6.6719 0.421427 5.92175 1.17157C5.17161 1.92172 4.75018 2.93913 4.75018 4C4.75018 5.06087 5.17161 6.07828 5.92175 6.82843C6.6719 7.57857 7.68932 8 8.75018 8ZM4.75018 10.25C3.74002 10.2502 2.76506 10.6211 2.01024 11.2924C1.25542 11.9638 0.773246 12.8888 0.655182 13.892L0.00518204 19.412C-0.018157 19.6096 0.0379505 19.8084 0.161162 19.9646C0.284373 20.1208 0.464596 20.2217 0.662182 20.245C0.859768 20.2683 1.05853 20.2122 1.21475 20.089C1.37097 19.9658 1.47184 19.7856 1.49518 19.588L2.14518 14.068C2.2043 13.5587 2.41157 13.0779 2.74131 12.6852C3.07105 12.2926 3.50875 12.0053 4.00018 11.859V16.052C4.00018 16.951 4.00018 17.7 4.08018 18.294C4.16418 18.922 4.35018 19.489 4.80618 19.944C5.26118 20.4 5.82818 20.586 6.45618 20.67C7.05018 20.75 7.80018 20.75 8.69818 20.75H8.80218C9.70118 20.75 10.4502 20.75 11.0452 20.67C11.6722 20.586 12.2392 20.4 12.6952 19.944C13.1512 19.488 13.3352 18.922 13.4202 18.294C13.5002 17.7 13.5002 16.951 13.5002 16.052V11.859C13.9917 12.0051 14.4295 12.2921 14.7594 12.6846C15.0893 13.0771 15.2968 13.5577 15.3562 14.067L16.0062 19.587C16.0147 19.6871 16.0433 19.7845 16.0903 19.8734C16.1372 19.9622 16.2015 20.0407 16.2794 20.1043C16.3573 20.1678 16.4471 20.215 16.5436 20.2431C16.6401 20.2712 16.7412 20.2797 16.841 20.2679C16.9408 20.2562 17.0372 20.2246 17.1246 20.1748C17.2119 20.1251 17.2883 20.0583 17.3493 19.9785C17.4104 19.8987 17.4547 19.8074 17.4798 19.7101C17.5048 19.6127 17.5101 19.5114 17.4952 19.412L16.8452 13.892C16.7271 12.8888 16.2449 11.9638 15.4901 11.2924C14.7353 10.6211 13.7603 10.2502 12.7502 10.25H4.75018Z" fill="black" />
+                                        </svg>
+                                        <span>Owner Info<span class="d-none d-sm-inline">rmation</span> 1</span>
+                                    </p>
+                                    <a href="#" class="application-edit-btn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M8.66667 2C8.83659 2.00019 9.00002 2.06525 9.12358 2.1819C9.24714 2.29855 9.32149 2.45797 9.33145 2.6276C9.34141 2.79722 9.28622 2.96425 9.17716 3.09455C9.0681 3.22486 8.9134 3.3086 8.74467 3.32867L8.66667 3.33333H3.33333V12.6667H12.6667V7.33333C12.6669 7.16341 12.7319 6.99998 12.8486 6.87642C12.9652 6.75286 13.1246 6.67851 13.2943 6.66855C13.4639 6.65859 13.6309 6.71378 13.7612 6.82284C13.8915 6.9319 13.9753 7.0866 13.9953 7.25533L14 7.33333V12.6667C14.0001 13.0031 13.8731 13.327 13.6443 13.5737C13.4156 13.8204 13.1021 13.9714 12.7667 13.9967L12.6667 14H3.33333C2.99695 14.0001 2.67296 13.8731 2.4263 13.6443C2.17965 13.4156 2.02856 13.1021 2.00333 12.7667L2 12.6667V3.33333C1.99989 2.99695 2.12694 2.67296 2.35566 2.4263C2.58439 2.17965 2.8979 2.02856 3.23333 2.00333L3.33333 2H8.66667ZM12.8287 2.22867C12.9486 2.1091 13.1096 2.03968 13.2789 2.03451C13.4482 2.02934 13.6131 2.08881 13.7402 2.20083C13.8672 2.31285 13.9469 2.46903 13.9629 2.63765C13.979 2.80626 13.9303 2.97467 13.8267 3.10867L13.7713 3.172L7.17133 9.77133C7.05136 9.8909 6.89038 9.96032 6.72108 9.96549C6.55178 9.97066 6.38686 9.91119 6.25981 9.79917C6.13277 9.68715 6.05313 9.53097 6.03707 9.36235C6.02101 9.19374 6.06973 9.02533 6.17333 8.89133L6.22867 8.82867L12.8287 2.22867Z" fill="#1C6899" />
+                                        </svg>
+                                        Edit
+                                    </a>
+                                    <div class="row gy-3 pe-5 pe-xl-0">
+                                        <div class="col-md-6">
+                                            <label class="label">Owner Name</label>
+                                            <p class="data">Phat Huynh</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Title</label>
+                                            <p class="data">MR.</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Ownership (%)*</label>
+                                            <p class="data">75</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Home Address</label>
+                                            <p class="data">2227 Gladys Ave, Rosewood, 91770</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">SSN</label>
+                                            <p class="data">555-11-0000</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Date of Birth</label>
+                                            <p class="data">13 April 1996</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Home Phone</label>
+                                            <p class="data">(345) 958-4599</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Cell Phone</label>
+                                            <p class="data">(343) 888-4098</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">I am a</label>
+                                            <p class="data">US Citizen</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Email (Personal)</label>
+                                            <p class="data">phathuynh@yahoo.com</p>
+                                        </div>
+                                    </div>
+
+                                    <p class="owner-info-head mt-5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="21" viewBox="0 0 18 21" fill="none">
+                                            <path d="M8.75018 8C9.81105 8 10.8285 7.57857 11.5786 6.82843C12.3288 6.07828 12.7502 5.06087 12.7502 4C12.7502 2.93913 12.3288 1.92172 11.5786 1.17157C10.8285 0.421427 9.81105 0 8.75018 0C7.68932 0 6.6719 0.421427 5.92175 1.17157C5.17161 1.92172 4.75018 2.93913 4.75018 4C4.75018 5.06087 5.17161 6.07828 5.92175 6.82843C6.6719 7.57857 7.68932 8 8.75018 8ZM4.75018 10.25C3.74002 10.2502 2.76506 10.6211 2.01024 11.2924C1.25542 11.9638 0.773246 12.8888 0.655182 13.892L0.00518204 19.412C-0.018157 19.6096 0.0379505 19.8084 0.161162 19.9646C0.284373 20.1208 0.464596 20.2217 0.662182 20.245C0.859768 20.2683 1.05853 20.2122 1.21475 20.089C1.37097 19.9658 1.47184 19.7856 1.49518 19.588L2.14518 14.068C2.2043 13.5587 2.41157 13.0779 2.74131 12.6852C3.07105 12.2926 3.50875 12.0053 4.00018 11.859V16.052C4.00018 16.951 4.00018 17.7 4.08018 18.294C4.16418 18.922 4.35018 19.489 4.80618 19.944C5.26118 20.4 5.82818 20.586 6.45618 20.67C7.05018 20.75 7.80018 20.75 8.69818 20.75H8.80218C9.70118 20.75 10.4502 20.75 11.0452 20.67C11.6722 20.586 12.2392 20.4 12.6952 19.944C13.1512 19.488 13.3352 18.922 13.4202 18.294C13.5002 17.7 13.5002 16.951 13.5002 16.052V11.859C13.9917 12.0051 14.4295 12.2921 14.7594 12.6846C15.0893 13.0771 15.2968 13.5577 15.3562 14.067L16.0062 19.587C16.0147 19.6871 16.0433 19.7845 16.0903 19.8734C16.1372 19.9622 16.2015 20.0407 16.2794 20.1043C16.3573 20.1678 16.4471 20.215 16.5436 20.2431C16.6401 20.2712 16.7412 20.2797 16.841 20.2679C16.9408 20.2562 17.0372 20.2246 17.1246 20.1748C17.2119 20.1251 17.2883 20.0583 17.3493 19.9785C17.4104 19.8987 17.4547 19.8074 17.4798 19.7101C17.5048 19.6127 17.5101 19.5114 17.4952 19.412L16.8452 13.892C16.7271 12.8888 16.2449 11.9638 15.4901 11.2924C14.7353 10.6211 13.7603 10.2502 12.7502 10.25H4.75018Z" fill="black" />
+                                        </svg>
+                                        <span>Owner Info<span class="d-none d-sm-inline">rmation</span> 2</span>
+                                    </p>
+
+                                    <div class="row gy-3 pe-5 pe-xl-0">
+                                        <div class="col-md-6">
+                                            <label class="label">Owner Name</label>
+                                            <p class="data">Michael Anderson</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Title</label>
+                                            <p class="data">CEO</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Ownership (%)*</label>
+                                            <p class="data">25</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Home Address</label>
+                                            <p class="data">1482 Maplewood Drive, Austin, TX 78704</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">SSN</label>
+                                            <p class="data">472-83-6195</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Date of Birth</label>
+                                            <p class="data">22 September 1988</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Home Phone</label>
+                                            <p class="data">(512) 394-7821</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Cell Phone</label>
+                                            <p class="data">(737) 210-5648</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">I am a</label>
+                                            <p class="data">Permanent Resident</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Email (Personal)</label>
+                                            <p class="data">m.anderson88@gmail.com</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="accordion custom-accordion mt-2" id="owner2Accordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true">
+                                    Balance Information
+                                </button>
+                            </h2>
+
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#owner2Accordion">
+
+                                <div class="accordion-body">
+                                    <a href="#" class="application-edit-btn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M8.66667 2C8.83659 2.00019 9.00002 2.06525 9.12358 2.1819C9.24714 2.29855 9.32149 2.45797 9.33145 2.6276C9.34141 2.79722 9.28622 2.96425 9.17716 3.09455C9.0681 3.22486 8.9134 3.3086 8.74467 3.32867L8.66667 3.33333H3.33333V12.6667H12.6667V7.33333C12.6669 7.16341 12.7319 6.99998 12.8486 6.87642C12.9652 6.75286 13.1246 6.67851 13.2943 6.66855C13.4639 6.65859 13.6309 6.71378 13.7612 6.82284C13.8915 6.9319 13.9753 7.0866 13.9953 7.25533L14 7.33333V12.6667C14.0001 13.0031 13.8731 13.327 13.6443 13.5737C13.4156 13.8204 13.1021 13.9714 12.7667 13.9967L12.6667 14H3.33333C2.99695 14.0001 2.67296 13.8731 2.4263 13.6443C2.17965 13.4156 2.02856 13.1021 2.00333 12.7667L2 12.6667V3.33333C1.99989 2.99695 2.12694 2.67296 2.35566 2.4263C2.58439 2.17965 2.8979 2.02856 3.23333 2.00333L3.33333 2H8.66667ZM12.8287 2.22867C12.9486 2.1091 13.1096 2.03968 13.2789 2.03451C13.4482 2.02934 13.6131 2.08881 13.7402 2.20083C13.8672 2.31285 13.9469 2.46903 13.9629 2.63765C13.979 2.80626 13.9303 2.97467 13.8267 3.10867L13.7713 3.172L7.17133 9.77133C7.05136 9.8909 6.89038 9.96032 6.72108 9.96549C6.55178 9.97066 6.38686 9.91119 6.25981 9.79917C6.13277 9.68715 6.05313 9.53097 6.03707 9.36235C6.02101 9.19374 6.06973 9.02533 6.17333 8.89133L6.22867 8.82867L12.8287 2.22867Z" fill="#1C6899" />
+                                        </svg>
+                                        Edit
+                                    </a>
+                                    <div class="row gy-3 pe-5 pe-xl-0">
+                                        <div class="col-md-6">
+                                            <label class="label">Do you have outstanding loans or advances?</label>
+                                            <p class="data">Yes</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Current Funding Company*</label>
+                                            <p class="data">XYZ Funding Company</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Current Balance</label>
+                                            <p class="data">$10,000</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Landlord / Mortage Bank*</label>
+                                            <p class="data">Mortage Bank</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Contact</label>
+                                            <p class="data">(512) 394-7821</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Do you own business property?</label>
+                                            <p class="data">Own Outright</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="label">Monthly Rent or Mortgage/label>
+                                                <p class="data">$1000</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="back-and-view-btn-div mt-5 d-none d-md-flex">
+                        <button class="back-btn" onclick="history.back()">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M3.33336 8.33371L2.7442 8.92288L2.15503 8.33371L2.7442 7.74455L3.33336 8.33371ZM17.5 15.0004C17.5 15.2214 17.4122 15.4334 17.256 15.5896C17.0997 15.7459 16.8877 15.8337 16.6667 15.8337C16.4457 15.8337 16.2337 15.7459 16.0774 15.5896C15.9212 15.4334 15.8334 15.2214 15.8334 15.0004H17.5ZM6.91086 13.0895L2.7442 8.92288L3.92253 7.74455L8.0892 11.9112L6.91086 13.0895ZM2.7442 7.74455L6.91086 3.57788L8.0892 4.75621L3.92253 8.92288L2.7442 7.74455ZM3.33336 7.50038H11.6667V9.16705H3.33336V7.50038ZM17.5 13.3337V15.0004H15.8334V13.3337H17.5ZM11.6667 7.50038C13.2138 7.50038 14.6975 8.11496 15.7915 9.20892C16.8854 10.3029 17.5 11.7866 17.5 13.3337H15.8334C15.8334 12.2286 15.3944 11.1688 14.613 10.3874C13.8316 9.60603 12.7718 9.16705 11.6667 9.16705V7.50038Z" fill="#656565" />
+                            </svg>
+                            Back
+                        </button>
+
+                        <a href="funding-details.html" class="application-btn">
+                            Continue
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M6.21743 4L10.9013 8.68405C10.9953 8.77807 11.0699 8.88969 11.1207 9.01253C11.1716 9.13537 11.1978 9.26703 11.1978 9.4C11.1978 9.53296 11.1716 9.66463 11.1207 9.78747C11.0699 9.91031 10.9953 10.0219 10.9013 10.1159L6.21721 14.8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Mobile representative details -->
+                <div class="mobile-representative-details d-block d-lg-none">
+                    <div class="head-part">
+                        <img src="assets/icons/representaive-logo.svg" width="42" height="42" class="img-fluid" alt="Logo">
+                        <div>
+                            <p class="type">Funding Representative</p>
+                            <p class="name">Danny Eaker</p>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <a href="mailto:dan@funderial.com" class="email-div">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="10" viewBox="0 0 18 14" fill="none">
+                                    <path d="M15.75 0H2.25C1.65346 0.000631681 1.08153 0.235493 0.659715 0.653051C0.237896 1.07061 0.000638126 1.63676 0 2.22727V11.7727C0.000638126 12.3632 0.237896 12.9294 0.659715 13.3469C1.08153 13.7645 1.65346 13.9994 2.25 14H15.75C16.3465 13.9994 16.9185 13.7645 17.3403 13.3469C17.7621 12.9294 17.9994 12.3632 18 11.7727V2.22727C17.9994 1.63676 17.7621 1.07061 17.3403 0.653051C16.9185 0.235493 16.3465 0.000631681 15.75 0ZM15.1803 3.68415L9.39455 8.13869C9.28173 8.22551 9.1429 8.27265 9 8.27265C8.8571 8.27265 8.71827 8.22551 8.60545 8.13869L2.81973 3.68415C2.75176 3.63333 2.69466 3.56965 2.65176 3.4968C2.60886 3.42395 2.58102 3.34339 2.56984 3.2598C2.55867 3.1762 2.56439 3.09125 2.58667 3.00986C2.60895 2.92847 2.64735 2.85228 2.69964 2.78571C2.75192 2.71915 2.81705 2.66353 2.89124 2.62209C2.96543 2.58066 3.0472 2.55423 3.13179 2.54434C3.21639 2.53446 3.30212 2.54132 3.38402 2.56452C3.46591 2.58772 3.54233 2.6268 3.60884 2.67949L9 6.83017L14.3912 2.67949C14.526 2.57871 14.6954 2.53451 14.8629 2.55645C15.0304 2.57839 15.1824 2.66469 15.2861 2.79671C15.3898 2.92872 15.4368 3.09583 15.417 3.2619C15.3972 3.42798 15.3122 3.57966 15.1803 3.68415Z" fill="#0037DC" />
+                                </svg>
+                            </div>
+                            dan@funderial.com
+                        </a>
+                        <div class="seperator"></div>
+                        <a href="tel:(646) 747-7320" class="phone-div">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 18 18" fill="none">
+                                    <path d="M16.2364 12.2748L13.6912 11.9842C13.392 11.949 13.0886 11.9822 12.804 12.0811C12.5194 12.18 12.2609 12.3422 12.0479 12.5553L10.2042 14.3991C7.35988 12.9521 5.0479 10.6401 3.60092 7.79573L5.45465 5.94199C5.88552 5.51112 6.09594 4.90991 6.0258 4.29868L5.73522 1.77358C5.67862 1.28468 5.4441 0.833708 5.07635 0.506618C4.70861 0.179528 4.23336 -0.000801689 3.7412 2.67936e-06H2.00771C0.875436 2.67936e-06 -0.0664603 0.941903 0.00368089 2.07419C0.53475 10.6315 7.37853 17.4652 15.9257 17.9963C17.058 18.0665 17.9999 17.1246 17.9999 15.9923V14.2588C18.0099 13.2467 17.2484 12.395 16.2364 12.2748Z" fill="#06B632" />
+                                </svg>
+                            </div>
+                            (646) 747-7320
+                        </a>
+                    </div>
+                </div>
+                <!-- Footer -->
+                <footer class="footer d-none d-md-block">
+                    © 2010-2026 Funderial®, LLC. ALL RIGHTS RESERVED
+                </footer>
+            </div>
+            <div class="mobile-secure-text d-block d-md-none">
+                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                <p class="head">Secure Client Portal</p>
+                <p class="para">Your information is encrypted and securely stored.</p>
+            </div>
+        </div>
+        <!-- Main content area end -->
+
+        <!-- Right Aside area start  -->
+        <aside class="right-aside d-none d-lg-block">
+            <div class="right-scroll-div">
+                <div class="head-part text-center">
+                    <p class="head">Funding Support</p>
+                    <div class="seperator-design">
+                        <div class="circle"></div>
+                    </div>
+
+                    <img src="assets/icons/representaive-logo.svg" class="img-fluid mt-3" alt="Logo">
+                    <p class="name">Danny Eaker</p>
+                    <p class="type">Funding Representative</p>
+                </div>
+
+                <div class="contact-details">
+                    <a href="mailto:dan@funderial.com" class="email-div">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="14" viewBox="0 0 18 14" fill="none">
+                                <path d="M15.75 0H2.25C1.65346 0.000631681 1.08153 0.235493 0.659715 0.653051C0.237896 1.07061 0.000638126 1.63676 0 2.22727V11.7727C0.000638126 12.3632 0.237896 12.9294 0.659715 13.3469C1.08153 13.7645 1.65346 13.9994 2.25 14H15.75C16.3465 13.9994 16.9185 13.7645 17.3403 13.3469C17.7621 12.9294 17.9994 12.3632 18 11.7727V2.22727C17.9994 1.63676 17.7621 1.07061 17.3403 0.653051C16.9185 0.235493 16.3465 0.000631681 15.75 0ZM15.1803 3.68415L9.39455 8.13869C9.28173 8.22551 9.1429 8.27265 9 8.27265C8.8571 8.27265 8.71827 8.22551 8.60545 8.13869L2.81973 3.68415C2.75176 3.63333 2.69466 3.56965 2.65176 3.4968C2.60886 3.42395 2.58102 3.34339 2.56984 3.2598C2.55867 3.1762 2.56439 3.09125 2.58667 3.00986C2.60895 2.92847 2.64735 2.85228 2.69964 2.78571C2.75192 2.71915 2.81705 2.66353 2.89124 2.62209C2.96543 2.58066 3.0472 2.55423 3.13179 2.54434C3.21639 2.53446 3.30212 2.54132 3.38402 2.56452C3.46591 2.58772 3.54233 2.6268 3.60884 2.67949L9 6.83017L14.3912 2.67949C14.526 2.57871 14.6954 2.53451 14.8629 2.55645C15.0304 2.57839 15.1824 2.66469 15.2861 2.79671C15.3898 2.92872 15.4368 3.09583 15.417 3.2619C15.3972 3.42798 15.3122 3.57966 15.1803 3.68415Z" fill="#0037DC" />
+                            </svg>
+                        </div>
+                        dan@funderial.com
+                    </a>
+                    <div class="seperator"></div>
+                    <a href="tel:(646) 747-7320" class="phone-div">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M16.2364 12.2748L13.6912 11.9842C13.392 11.949 13.0886 11.9822 12.804 12.0811C12.5194 12.18 12.2609 12.3422 12.0479 12.5553L10.2042 14.3991C7.35988 12.9521 5.0479 10.6401 3.60092 7.79573L5.45465 5.94199C5.88552 5.51112 6.09594 4.90991 6.0258 4.29868L5.73522 1.77358C5.67862 1.28468 5.4441 0.833708 5.07635 0.506618C4.70861 0.179528 4.23336 -0.000801689 3.7412 2.67936e-06H2.00771C0.875436 2.67936e-06 -0.0664603 0.941903 0.00368089 2.07419C0.53475 10.6315 7.37853 17.4652 15.9257 17.9963C17.058 18.0665 17.9999 17.1246 17.9999 15.9923V14.2588C18.0099 13.2467 17.2484 12.395 16.2364 12.2748Z" fill="#06B632" />
+                            </svg>
+                        </div>
+                        (646) 747-7320
+                    </a>
+                </div>
+            </div>
+
+            <div class="desktop-secure-text d-none d-md-block">
+                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                <p class="head">Secure Client Portal</p>
+                <p class="para">Your information is encrypted and securely stored.</p>
+            </div>
+
+        </aside>
+        <!-- Right Aside area end  -->
+
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/mode.js"></script>
+
+        <script>
+            const swiper = new Swiper(".mySwiper", {
+                slidesPerView: 1.1,     // mobile peek
+                spaceBetween: 15,
+                loop: false,             // infinite
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                breakpoints: {
+                    576: {
+                        slidesPerView: 2.1,
+                    },
+                    768: {
+                        slidesPerView: 1.1,
+                    },
+                    1200: {
+                        slidesPerView: 2.1,
+                    },
+                    1400: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+        </script>
+    </body>
+</html>

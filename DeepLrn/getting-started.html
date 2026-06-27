@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font CDN -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>DeepLrn - Home</title>
+</head>
+
+<body>
+    <section class="otherPages-nav-sec main-section-common">
+        <!-- ---------------------
+    navbar start
+---------------------- -->
+        <nav class="navbar-area position-relative">
+            <div class="container-fluid HomePaddingDiv">
+                <div class="d-flex justify-content-between align-items-center">
+                    <svg class="cursor-pointer" width="32" height="18" viewBox="0 0 32 21" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" data-bs-toggle="offcanvas" href="#offcanvasExample"
+                        role="button" aria-controls="offcanvasExample">
+                        <line y1="1.5" x2="32" y2="1.5" stroke="black" stroke-width="3" />
+                        <line y1="10.5" x2="32" y2="10.5" stroke="black" stroke-width="3" />
+                        <line y1="19.5" x2="32" y2="19.5" stroke="black" stroke-width="3" />
+                    </svg>
+                    <!--  -->
+                    <a href="index.html"> <img src="images/logos/logo1.svg" width="190" height="auto" alt="logo"
+                            class="img-fluid navLogoImg"></a>
+
+                    <!--  -->
+                       <div class="dropdown loged-user-navDrpdwn">
+                        <a class="dropdown-toggle" id="dropdownMenuButton" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <img src="images/icons/loges-user.png" width="30" height="30" alt="user logo">
+                        </a>
+                        <ul class="dropdown-menu navDrpdwnList" aria-labelledby="dropdownMenuButton">
+                            <li><a class="dropdown-item" href="learning.html"><img src="images/icons/setting-icon.svg"
+                                        width="24" height="24" alt="">&nbsp;&nbsp;Leaning</a></li>
+                            <li><a class="dropdown-item" href="profile-details.html"><img
+                                        src="images/icons/profile-icon.svg" width="24" height="24" alt="">&nbsp;
+                                    Profile</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="images/icons/logout-icon.svg" width="24"
+                                        height="24" alt="">&nbsp;&nbsp;Logout</a></li>
+                        </ul>
+                    </div>
+                    <!--  -->
+                </div>
+            </div>
+        </nav>
+        <!-- ---------------------
+    navbar end
+---------------------- -->
+    </section>
+
+
+    <!-- ---------------------
+        Auth Form Area Start
+    ---------------------- -->
+    <section>
+        <div class="container  geetingStartDynamicDiv mt-5 pt-5">
+
+            <form action="learning.html">
+                <!--  -->
+                <div class="gettingStart-top-div gettingStart1 ">
+                    <div class="gettingStartDiv">
+                        <div class="gettingStart-arrow prevArrow displayVisNone" attrs="1"><img
+                                src="images/icons/left-arrow.png" alt="arrow"></div>
+                        <div class="w-100 mx-md-2">
+                            <p class="bold-font gettingStartHead">Getting Started</p>
+
+                            <div class="gettingStart-main-div">
+
+                                <div class="w-100">
+                                    <p class="bold-font">We’re going to begin the set up process to configure the AI
+                                        just for you. </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gettingStart-arrow nextArrow d-none d-md-block" attr="1"><img
+                                src="images/icons/right-arrow.png" alt="arrow"></div>
+                        <!-- mobile button -->
+                        <div class="d-flex d-md-none justify-content-center mt-1">
+                            <div class="gettingStart-arrow nextArrow" attr="1"><img src="images/icons/right-arrow.png"
+                                    width="65" alt="arrow">
+                            </div>
+                        </div>
+                        <!-- mobile button -->
+                    </div>
+                </div>
+                <!--  -->
+                <div class="gettingStart-top-div gettingStart2">
+                    <div class="gettingStartDiv">
+                        <div class="gettingStart-arrow prevArrow d-none d-md-block" attrs="2"><img
+                                src="images/icons/left-arrow.png" alt="arrow"></div>
+                        <div class="w-100 mx-md-2">
+                            <p class="bold-font gettingStartHead">Just a few replies from you</p>
+
+                            <div class="gettingStart-main-div">
+                                <div>
+                                    <p class="bold-font">What would you like to be called?</p>
+                                    <input type="text" placeholder="Type here...">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gettingStart-arrow nextArrow d-none d-md-block" attr="2"><img
+                                src="images/icons/right-arrow.png" alt="arrow"></div>
+                        <!-- mobile button -->
+                        <div class="d-flex d-md-none justify-content-center mt-1">
+                            <div class="gettingStart-arrow prevArrow" attrs="2"><img src="images/icons/left-arrow.png"
+                                    width="65" alt="arrow"></div>
+                            <div class="gettingStart-arrow nextArrow" attr="2"><img src="images/icons/right-arrow.png"
+                                    width="65" alt="arrow">
+                            </div>
+                        </div>
+                        <!-- mobile button -->
+                    </div>
+                </div>
+                <!--  -->
+                <div class="gettingStart-top-div gettingStart3">
+                    <div class="gettingStartDiv">
+                        <div class="gettingStart-arrow prevArrow d-none d-md-block" attrs="3"><img
+                                src="images/icons/left-arrow.png" alt="arrow"></div>
+                        <div class="w-100 mx-md-2">
+                            <p class="bold-font gettingStartHead">You are just about to start</p>
+
+                            <div class="gettingStart-main-div">
+
+                                <div>
+                                    <p class="bold-font">What will you call your teacher?</p>
+                                    <input type="text" placeholder="Type here...">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gettingStart-arrow nextArrow d-none d-md-block" attr="3"><img
+                                src="images/icons/right-arrow.png" alt="arrow"></div>
+                        <!-- mobile button -->
+                        <div class="d-flex d-md-none justify-content-center mt-1">
+                            <div class="gettingStart-arrow prevArrow " attrs="3"><img src="images/icons/left-arrow.png"
+                                    width="65" alt="arrow"></div>
+                            <div class="gettingStart-arrow nextArrow" attr="3"><img src="images/icons/right-arrow.png"
+                                    width="65" alt="arrow">
+                            </div>
+                        </div>
+                        <!-- mobile button -->
+                    </div>
+                </div>
+                <!--  -->
+                <div class="gettingStart-top-div gettingStart4">
+                    <div class="gettingStartDiv">
+                        <div class="gettingStart-arrow prevArrow d-none d-md-block" attrs="4"><img
+                                src="images/icons/left-arrow.png" alt="arrow"></div>
+                        <div class="w-100 mx-md-2">
+                            <p class="bold-font gettingStartHead">Now the last one</p>
+
+                            <div class="gettingStart-main-div">
+
+                                <div>
+                                    <p class="bold-font">What subject do you like the most?</p>
+                                    <input type="text" placeholder="Type here...">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gettingStart-arrow nextArrow d-none d-md-block invisible"><img
+                                src="images/icons/right-arrow.png" alt="arrow"></div>
+                        <!-- mobile button -->
+                        <div class="d-flex d-md-none justify-content-center mt-1">
+                            <div class="gettingStart-arrow prevArrow" attrs="4"><img src="images/icons/left-arrow.png"
+                                    width="65" alt="arrow"></div>
+                        </div>
+                        <!-- mobile button -->
+                    </div>
+                    <div class="gettingStart-button-div">
+                        <button type="submit" class="btn med-font">Complete the Set-Up</button>
+                    </div>
+                </div>
+
+
+        </div>
+        <!--  -->
+        </form>
+
+
+        </div>
+    </section>
+
+    <!-- ---------------------
+        Auth Form Area end
+    ---------------------- -->
+<!--  -->
+<div class="offcanvas offcanvas-start offcanvas-navbar tabindex="-1" id="offcanvasExample"
+aria-labelledby="offcanvasExampleLabel">
+<div class="offcanvas-header d-flex justify-content-end">
+    <img class="ms-auto navBar-close-btn cursor-pointer" width="35" height="35" src="images/charm_cross.svg"
+        alt="cross button" data-bs-dismiss="offcanvas" aria-label="Close">
+</div>
+<div class="offcanvas-body p-0 position-relative">
+    <div class="nav-menu-div">
+        <div>
+            <div>
+                <a href="index.html">
+                    <p>Home</p>
+                </a>
+                <div class="nav-menu-underaLine"><span></span></div>
+            </div>
+            <div>
+                <a href="about-us.html">
+                    <p>About DeepLrn</p>
+                </a>
+                <div class="nav-menu-underaLine"><span></span></div>
+            </div>
+            <div>
+                <a href="help.html">
+                    <p>Help</p>
+                </a>
+                <div class="nav-menu-underaLine"><span></span></div>
+            </div>
+            <div>
+                <a href="privacy-policy.html">
+                    <p>Privacy Policy</p>
+                </a>
+                <div class="nav-menu-underaLine"><span></span></div>
+            </div>
+
+            <div>
+                <a href="term-and-condition.html">
+                    <p>Terms & Conditions</p>
+                </a>
+                <div class="nav-menu-underaLine"><span></span></div>
+            </div>
+        </div>
+    </div>
+   
+</div>
+<div class="text-center ofcanvasBtmLogoDiv">
+    <img src="images/logos/logo1.svg" width="130" alt="">
+</div>
+</div>
+<!--  -->
+    <!-- ---------------------
+         js code start here
+    ---------------------- -->
+    <script src="js/script.js"></script>
+    <script>
+      
+
+        // password field
+        $(".password-eyes-img").click(function () {
+            var input = ($('.password-filed-div input'));
+            if (input.attr("type") == "password") {
+                input.attr("type", "text");
+                $('.password-filed-div img').attr("src", "images/icons/close-eye.png");
+            } else {
+                input.attr("type", "password");
+                $('.password-filed-div img').attr("src", "images/icons/open-eye.png");
+            }
+        });
+        // password field
+
+        // next and previour button
+        $('.nextArrow').click(function () {
+            var attrVal = $(this).attr('attr');
+            var incremented = Number(attrVal) + 1;
+            $('.gettingStart-top-div').hide();
+            var sum = $('.gettingStart' + incremented).show();
+
+        })
+        $('.prevArrow').click(function () {
+            var attrVals = $(this).attr('attrs');
+            var decrement = Number(attrVals) - 1;
+            $('.gettingStart-top-div').hide();
+            var sum = $('.gettingStart' + decrement).show();
+        })
+         // next and previour button
+    </script>
+    <!-- ---------------------
+    js code end here
+     ---------------------- -->
+
+</body>
+
+</html>

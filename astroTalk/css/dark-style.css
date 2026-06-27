@@ -1,0 +1,1916 @@
+@charset "UTF-8";
+.dark-mode-active {
+  background: #1f1f1f;
+}
+.dark-mode-active .heading-common {
+  color: #fff;
+}
+.dark-mode-active .heading-common span {
+  background: rgba(247, 148, 50, 0.7);
+}
+.dark-mode-active .back-button-ancor {
+  color: #F79432;
+}
+.dark-mode-active .back-button-ancor .back-button-main-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .back-button-ancor .back-button-main-div div {
+  background: #F79432;
+}
+.dark-mode-active .back-button-ancor .back-button-main-div:hover div {
+  background: #FFE2C6;
+}
+.dark-mode-active .back-button-ancor .back-button-main-div span {
+  color: #F79432;
+}
+.dark-mode-active .auth-main-section {
+  background: #1f1f1f;
+}
+.dark-mode-active .auth-main-section .auth-image-side .dark-login-image {
+  display: block !important;
+}
+.dark-mode-active .auth-main-section .auth-image-side .light-login-image {
+  display: none;
+}
+.dark-mode-active .auth-main-section .auth-form-side h1 {
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side p {
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div label {
+  color: #F1F1F1;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div label .num-edit {
+  color: #F79432;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div input {
+  border-bottom: 0.0625rem solid #D5D5D5;
+  background: transparent;
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .phoneStaus {
+  color: rgb(220, 20, 60);
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .intl-tel-input.allow-dropdown .flag-container .selected-flag {
+  background: none !important;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .intl-tel-input.allow-dropdown .flag-container .selected-flag .selected-dial-code {
+  color: #F1F1F1;
+}
+.dark-mode-active .auth-main-section .auth-form-side button.btn {
+  width: 20.625rem;
+  height: 2.8125rem;
+  box-shadow: none;
+  outline: none;
+  color: #fff;
+  font-size: 500;
+  font-weight: 1rem;
+  border-radius: 0.3125rem;
+  background: #F79432;
+  border: 0.0625rem solid #F79432;
+}
+.dark-mode-active .auth-main-section .auth-form-side button.btn:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-form-bottom-para {
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-form-bottom-para a {
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .all-inputs-div input {
+  border-bottom: 0.0625rem solid #D5D5D5;
+  color: #fff;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .all-inputs-div input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .all-inputs-div input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .all-inputs-div input:focus {
+  border-bottom: 0.0625rem solid #F79432;
+}
+.dark-mode-active .auth-main-section .auth-form-side .auth-Form-input-div .all-inputs-div input:valid {
+  border-bottom: 0.0625rem solid #F79432;
+}
+.dark-mode-active .auth-main-section .auth-form-side .resendOtpLink {
+  color: #F79432;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .noty {
+  background: #F6AE67;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown {
+  background: #3C3C3C;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown a {
+  border-bottom: 0.0625rem solid #333333;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown a .noty-heading {
+  color: #fff;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown a .noty-desc {
+  color: #F1F1F1;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown a .noty-date {
+  color: #fff;
+}
+.dark-mode-active .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div:hover .nav-noty-dropdown {
+  opacity: 1;
+  visibility: visible;
+  top: 2.3rem;
+  transition: all 0.25s;
+}
+.dark-mode-active .navbar-main-section {
+  background-color: #242424;
+  border-bottom: 0.0625rem solid #333333;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div {
+  border: 0.0625rem solid #333333;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div input {
+  color: #fff;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div a {
+  background: #3C3C3C;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div a:hover {
+  background: #f5d5b8;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-search-div:has(> input:focus) {
+  border: 0.0625rem solid #F79432;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul {
+  list-style-type: none;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link {
+  color: #fff;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link::after {
+  position: absolute;
+  content: "";
+  background: #F79432;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link:hover::after {
+  position: absolute;
+  content: "";
+  background: #F79432;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link.active::after {
+  position: absolute;
+  content: "";
+  background: #F79432;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link a {
+  color: #fff;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link a:hover {
+  color: #F79432;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div ul .nav-link .nav-store-btn {
+  border: 1px solid #F79432;
+  color: #F79432;
+  bottom: none !important;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .mobile-bar-button-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-store-dropdown {
+  background: #3C3C3C;
+}
+.dark-mode-active .navbar-main-section nav .container .nav-search-list-div .nav-store-dropdown a {
+  border-bottom: 0.0625rem solid #333333;
+  color: #000000;
+}
+.dark-mode-active .nav-offcanvas {
+  background: #3C3C3C;
+}
+.dark-mode-active .nav-offcanvas .offcanvas-header .btn-close {
+  color: #fff !important;
+  background: transparent url("../images/icons/white-close-btn.svg") center/1em auto no-repeat;
+}
+.dark-mode-active .nav-offcanvas .offcanvas-nav-image-div {
+  border: 2px solid #F79432;
+}
+.dark-mode-active .nav-offcanvas .offcanvas-nav-user-name {
+  color: #fff;
+}
+.dark-mode-active .nav-offcanvas .offcanvas-nav-user-phone {
+  color: #fff;
+}
+.dark-mode-active .nav-offcanvas .each-links-div {
+  border-bottom: 0.0625rem solid #F1F1F1;
+}
+.dark-mode-active .nav-offcanvas .each-links-div span {
+  color: #fff;
+}
+.dark-mode-active .nav-offcanvas .each-links-div:hover svg path {
+  fill: #F79432;
+}
+.dark-mode-active .nav-offcanvas .each-links-div:hover span {
+  color: #F79432;
+}
+.dark-mode-active .nav-offcanvas .each-links-div .mob-nav-store-dropdown a {
+  border-bottom: 0.0625rem solid #F1F1F1;
+  color: #fff;
+}
+.dark-mode-active .nav-offcanvas .each-links-div .mob-nav-store-dropdown a:last-child {
+  border: none;
+}
+.dark-mode-active .nav-offcanvas .mob-canvas-contact-div div {
+  background: #F79432;
+}
+.dark-mode-active .nav-offcanvas .mob-canvas-contact-div span {
+  color: #fff;
+}
+.dark-mode-active .home-hero-main-section {
+  background: none;
+}
+.dark-mode-active .home-hero-main-section .home-hero-bg-img {
+  display: none;
+}
+.dark-mode-active .home-hero-main-section .dark-home-hero-bg-img {
+  display: block !important;
+}
+.dark-mode-active .home-hero-main-section .home-hero-left h1 {
+  color: #fff;
+}
+.dark-mode-active .home-hero-main-section .home-hero-left p {
+  color: #fff;
+}
+.dark-mode-active .home-hero-main-section .home-hero-left a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .home-hero-main-section .home-hero-left a:hover {
+  background: none;
+  color: #F79432;
+}
+.dark-mode-active .home-hero-main-section .home-hero-left a:hover svg path {
+  fill: #F79432;
+}
+.dark-mode-active .home-hero-main-section .home-hero-right .light-hero-img {
+  display: none;
+}
+.dark-mode-active .home-hero-main-section .home-hero-right .dark-hero-img {
+  display: block !important;
+}
+.dark-mode-active .how-to-work-main-section .head-top-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .how-to-work-main-section .process-wrap {
+  width: 100%;
+  margin: 100px auto 0 auto;
+}
+.dark-mode-active .how-to-work-main-section .how-work-each-col {
+  width: 25%;
+  position: relative;
+}
+.dark-mode-active .how-to-work-main-section .process-main .how-work-each-col .connected-line {
+  display: block;
+  position: absolute;
+  width: calc(100% - 85px);
+  top: 0;
+  left: calc(-50% + 2rem);
+  right: 0;
+  transition: 0.4s;
+}
+.dark-mode-active .how-to-work-main-section .process-main .how-work-each-col .connected-line2 {
+  display: block;
+  position: absolute;
+  width: calc(100% - 85px);
+  bottom: 3.2rem;
+  left: calc(-50% + 2rem);
+  right: 0;
+  transition: 0.4s;
+}
+.dark-mode-active .how-to-work-main-section .process-step-cont {
+  text-align: center;
+}
+.dark-mode-active .how-to-work-main-section .process-step-cont div svg path {
+  fill: #1f1f1f;
+}
+.dark-mode-active .how-to-work-main-section .process-label {
+  color: #fff;
+}
+.dark-mode-active .how-to-work-main-section .process-step-cont div {
+  background: #F79432;
+}
+.dark-mode-active .header-with-button-div a {
+  border: 1px solid #F79432;
+  color: #F79432;
+}
+.dark-mode-active .header-with-button-div a:hover {
+  background: #3C3C3C;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-stars {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-image-dot-div {
+  border: 2px dashed #F79432;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div h5 {
+  color: #fff;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .language {
+  color: #F1F1F1;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-exp-price p {
+  color: #F79432;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-exp-price p:first-child {
+  background: #1f1f1f;
+  color: #F79432;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-exp-price p:last-child {
+  background: #1f1f1f;
+  color: #00961A;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div h6 {
+  color: #F1F1F1;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-waiting-notice p {
+  background: #1f1f1f;
+  color: #FF1500;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a {
+  color: #fff;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a svg path {
+  fill: #fff;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a:first-child {
+  background: #242424;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a:first-child:hover {
+  background: #000000;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a:last-child {
+  background: #242424;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a:last-child:hover {
+  background: #000000;
+}
+.dark-mode-active .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+.dark-mode-active .live-astro-main-section .head-top-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div {
+  background: linear-gradient(136.49deg, #FC7D00 0.98%, #FFA469 100%);
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-share-btn {
+  background: #242424;
+  color: #fff;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-share-btn svg path {
+  fill: #fff;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-image-dot-div {
+  border: 2px dashed #F79432;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-image-dot-div .live-status-div {
+  color: #EB4335;
+  background: #242424;
+  color: #EB4335;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div h5 {
+  color: #1f1f1f;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .language {
+  color: #1f1f1f;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-join-now a {
+  background: #C26100;
+  color: #fff;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-join-now a::after {
+  content: "";
+  position: absolute;
+  background: #242424;
+}
+.dark-mode-active .live-astro-main-section .live-astro-div .live-astro-each-main-div .live-astro-join-now a:hover {
+  color: #C26100;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div {
+  background: linear-gradient(93.22deg, #DE6E00 0%, #F79432 47.4%, #DE6E00 100%);
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-para {
+  color: #1f1f1f;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-text-para {
+  color: #1f1f1f;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-line {
+  background: #1f1f1f;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-circle1 {
+  background: #1f1f1f;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-circle2 {
+  background: #1f1f1f;
+}
+.dark-mode-active .call-to-action-main-section .call-to-action-main-div .call-to-action-large-line {
+  background: #1f1f1f;
+}
+.dark-mode-active .testimonial-main-section .head-top-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .testimonial-main-section .testimonial-each-div {
+  background: #FBBC05;
+}
+.dark-mode-active .testimonial-main-section .testimonial-design {
+  border: 0.125rem solid #F79432;
+}
+.dark-mode-active .testimonial-main-section .testimonial-user-details .testimonial-image-div {
+  border: 3px solid #000000;
+}
+.dark-mode-active .testimonial-main-section .testimonial-user-details .testimonial-details-div p:first-child {
+  color: #000000;
+}
+.dark-mode-active .testimonial-main-section .testimonial-user-details .testimonial-details-div p:last-child {
+  color: #333333;
+}
+.dark-mode-active .testimonial-main-section .testimonial-comments-para {
+  color: #000000;
+}
+.dark-mode-active .testimonial-main-section .testimonial-carousel-btn button.btn {
+  border: 2px solid #F79432;
+}
+.dark-mode-active .testimonial-main-section .testimonial-carousel-btn button.btn:hover {
+  opacity: 1;
+}
+.dark-mode-active .footer-main {
+  border-top: 1px solid #333333;
+  background: #242424;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-each-links-div p {
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-each-links-div ul li {
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-each-links-div ul li a {
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-each-links-div ul li a:hover {
+  color: #F79432;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li a {
+  background: #1f1f1f;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(1) a {
+  border: 2px solid #3B5998;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(2) a {
+  border: 2px solid #1DA1F2;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(3) a {
+  border: 2px solid #C32AA3;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(4) a {
+  border: 2px solid #00E676;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(1):hover a {
+  background: #3B5998;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(2):hover a {
+  background: #1DA1F2;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(3):hover a {
+  background: #C32AA3;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(4):hover a {
+  background: #00E676;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(1):hover a svg path {
+  fill: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(2):hover a svg path {
+  fill: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(3):hover a svg path {
+  fill: #fff;
+}
+.dark-mode-active .footer-main .footer-links-main-div .footer-social-list li:nth-child(4):hover a svg path {
+  fill: #fff;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div {
+  background: rgba(175, 175, 175, 0.062745098);
+  mix-blend-mode: normal;
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form {
+  background: #F79432;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form input {
+  background: transparent;
+  color: #fff;
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form input::-moz-placeholder {
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form input::placeholder {
+  color: #fff;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form a {
+  background: #242424;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form a::before {
+  content: "";
+  position: absolute;
+  width: 1rem;
+  height: 2.5rem;
+  background: #F79432;
+  left: -1rem;
+  transition: all 0.45s;
+  opacity: 0.5;
+}
+.dark-mode-active .footer-main .footer-newslater-main-div .footer-newslater-signup-form a:hover::before {
+  left: 7.8125rem;
+}
+.dark-mode-active .footer-main .footer-bottom-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .recharge-modal-main-div .recharge-modal-close-btn {
+  background: #F79432;
+  border: 5px solid #3C3C3C;
+  z-index: 1;
+}
+.dark-mode-active .recharge-modal-main-div .recharge-modal-body {
+  background: #3C3C3C;
+}
+.dark-mode-active .recharge-modal-main-div .recharge-modal-body .recharge-modal-para1 {
+  color: #fff;
+}
+.dark-mode-active .recharge-modal-main-div .recharge-modal-body .recharge-modal-para2 {
+  color: #F1F1F1;
+}
+.dark-mode-active .offline-modal-main-div .offline-modal-img {
+  background: #F79432;
+  border: 1px solid #F79432;
+}
+.dark-mode-active .offline-modal-main-div .modal-content {
+  background: #3C3C3C;
+}
+.dark-mode-active .offline-modal-main-div .modal-content .offline-modal-close-btn {
+  background: #F79432;
+  border: 5px solid #3C3C3C;
+  z-index: 1;
+}
+.dark-mode-active .offline-modal-main-div .modal-content .offline-modal-body {
+  background: #3C3C3C;
+}
+.dark-mode-active .offline-modal-main-div .modal-content .offline-modal-body .offline-modal-para1 {
+  color: #fff;
+}
+.dark-mode-active .offline-modal-main-div .modal-content .offline-modal-body .offline-modal-para2 {
+  color: #F1F1F1;
+}
+.dark-mode-active .chat-modal-main-div .chat-modal-close-btn {
+  background: #F79432;
+  border: 5px solid #3C3C3C;
+  z-index: 1;
+}
+.dark-mode-active .chat-modal-main-div .chat-modal-body {
+  background: #3C3C3C;
+}
+.dark-mode-active .chat-modal-main-div .chat-modal-body .chat-modal-para1 {
+  color: #fff;
+}
+.dark-mode-active .chat-modal-main-div .chat-modal-body .chat-modal-para2 {
+  color: #F1F1F1;
+}
+.dark-mode-active .share-modal-main-div .share-modal-close-btn {
+  background: #F79432;
+  border: 5px solid #3C3C3C;
+  z-index: 1;
+}
+.dark-mode-active .share-modal-main-div .share-modal-body {
+  background: #3C3C3C;
+}
+.dark-mode-active .share-modal-main-div .share-modal-body .share-modal-para1 {
+  color: #fff;
+}
+.dark-mode-active .share-modal-main-div .share-modal-body .share-modal-para2 {
+  color: #F1F1F1;
+}
+.dark-mode-active .share-modal-main-div .share-link-input {
+  background: #555555;
+  border: 1px dashed #F79432;
+}
+.dark-mode-active .share-modal-main-div .share-link-input input {
+  background: transparent;
+  color: #F1F1F1;
+  font-weight: 500;
+}
+.dark-mode-active .upcoming-astro-main-section .head-top-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .upcoming-astro-main-section .upcoming-astro-waiting-notice p {
+  background: #1f1f1f;
+  color: #F79432;
+}
+.dark-mode-active .upcoming-astro-main-section .upcomming-astro-call-message a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .upcoming-astro-main-section .upcomming-astro-call-message a.notified {
+  color: transparent;
+}
+.dark-mode-active .upcoming-astro-main-section .upcomming-astro-call-message a.notified::before {
+  position: absolute;
+  content: "✔Notified";
+  color: #fff;
+}
+.dark-mode-active .upcoming-astro-main-section .upcomming-astro-call-message a.notified:hover::before {
+  color: #F79432;
+}
+.dark-mode-active .ads-main-section .ads-right-div .ads-right-img {
+  -o-object-fit: 100%;
+     object-fit: 100%;
+  float: right;
+  height: 100%;
+  display: none;
+}
+.dark-mode-active .ads-main-section .ads-right-div .dark-ads-right-img {
+  display: block !important;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-image-div .pro-img-div {
+  border: 2px solid #F79432;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-image-div label {
+  background: #1f1f1f;
+  border: 2px solid #F79432;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-name {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-phone {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a {
+  color: #fff;
+  border-bottom: 1px solid #333333;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a .profile-balance-showing {
+  background: #B3315F;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a svg rect {
+  stroke: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a svg path {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a svg circle {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a.active {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a.active svg path {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a.active svg rect {
+  stroke: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a.active svg circle {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a:hover {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a:hover svg path {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a:hover svg rect {
+  stroke: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-links-main-div a:hover svg circle {
+  fill: #fff;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div .profile-social-inner-div a {
+  background: #1f1f1f;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div .profile-social-inner-div a:nth-child(1) {
+  border: 1px solid #34A853;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div .profile-social-inner-div a:nth-child(2) {
+  border: 1px solid #4285F4;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div .profile-social-inner-div a:nth-child(3) {
+  border: 1px solid #B3315F;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div .profile-social-inner-div a:nth-child(4) {
+  border: 1px solid #EB4335;
+}
+.dark-mode-active .profile-main-section .profile-left-main-div .profile-left-inner-div .profile-social-main-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .profile-right-main-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .profile-main-section .profile-right-main-div h1 {
+  color: #FF7F00;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field label {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field input {
+  border: 1px solid #cccccc;
+  background: #242424;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field input:focus {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field input::-moz-placeholder {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #838181;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field input::placeholder {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #838181;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field .my-profile-gender-input label {
+  background: #242424;
+  border: 1px solid #F79432 !important;
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field .my-profile-gender-input input:checked + label {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field .my-pro-submit-btn {
+  width: 16.5625rem;
+  height: 3.4375rem;
+  box-shadow: none;
+  outline: none;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 500;
+  border-radius: 3.125rem;
+  background: #F79432;
+  border: 1px solid #F79432;
+}
+.dark-mode-active .profile-main-section .my-profile-form-field .my-pro-submit-btn:hover {
+  background: #242424;
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div h3 {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div label {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-input {
+  background: transparent;
+  border: 1px dashed #F79432;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-input input {
+  background: transparent;
+  color: #cccccc;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-input input::-moz-placeholder {
+  color: #D5D5D5;
+  font-weight: 500;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-input input::placeholder {
+  color: #D5D5D5;
+  font-weight: 500;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-or-txt {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-social-inner-div a {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-social-inner-div a:nth-child(1) {
+  border: 2px solid #60D669;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-social-inner-div a:nth-child(2) {
+  border: 2px solid #0091FF;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-social-inner-div a:nth-child(3) {
+  border: 2px solid #EA4335;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-inner-div .refer-earn-social-inner-div a:nth-child(4) {
+  border: 2px solid #D34082;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-how-word-div p {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-how-word-div .refer-how-work-list .refer-each-list div {
+  background: #242424;
+  border: 1px dashed #F79432;
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .refer-earn-main-div .refer-earn-how-word-div .refer-how-work-list .refer-each-list p {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .wallet-balance-div {
+  background: #1f1f1f;
+}
+.dark-mode-active .profile-main-section .wallet-balance-div p:first-child {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .wallet-balance-div p:last-child {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .wallet-heading {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-pricing-heading {
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing {
+  background: #242424;
+  border: 1px solid #FBBC05;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing .wallet-recomended-div {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing.recomended {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing .wallet-price {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing .wallet-offer {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing a {
+  border: 1px solid #F79432;
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-each-pricing a:hover {
+  border: 1px solid #F79432;
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .wallet-pricing-div .wallet-recharge-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .no-order-history-main-div {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .no-order-history-main-div p {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .transaction-date-filter .trans-month-div a {
+  border: 1px solid #F79432;
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .transaction-date-filter .trans-month-div a:hover {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .transaction-date-filter .transaction-filter {
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .transaction-date-filter .transaction-filter span {
+  background: #F79432;
+  border: 1px solid #F79432;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .transaction-date-heding {
+  background: #555555;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .each-transaction-details {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div div .astro-name {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div div .astro-call-timing {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div div .astro-payment-method {
+  background: #3C3C3C;
+}
+.dark-mode-active .profile-main-section .transaction-main-div .each-transaction-details .transaction-amount {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-icon-div {
+  background: #242424;
+  border: 2px solid #F79432;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-icon-div .dark-changes {
+  fill: #242424;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-head-para {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-imoji-div label svg path {
+  fill: rgba(255, 212, 169, 0.5);
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-imoji-div label p {
+  color: rgba(255, 212, 169, 0.5);
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-imoji-div label input:checked ~ p {
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-imoji-div label input:checked ~ svg path {
+  fill: #F79432;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-text-area-div textarea {
+  background: #242424;
+  border: 1px solid #cccccc;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-text-area-div textarea::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-inner-div .send-feedback-text-area-div textarea::placeholder {
+  color: #838181;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-successfull {
+  background: #1f1f1f;
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .send-feedback-main-div .send-feedback-successfull svg path {
+  fill: #00E676;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-head {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-sub-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .customer-support-icon.phone {
+  background: #41479B;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .customer-support-icon.email {
+  background: #EB4335;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .customer-support-icon.whatsapp {
+  background: #34A853;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .customer-support-icon.custom {
+  background: #D34082;
+  margin-bottom: 5px;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-type-para {
+  color: #fff;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-time-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-detail-para.phone {
+  color: #41479B;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-detail-para.email {
+  color: #EB4335;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-detail-para.whatsapp {
+  color: #34A853;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .customer-support-each-div .support-detail-para.custom {
+  color: #F79432;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .no-customer-div {
+  background: #242424;
+}
+.dark-mode-active .profile-main-section .customer-support-main-div .no-customer-div p {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-heading {
+  color: #FF7F00;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div a {
+  background: #242424;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div {
+  border: 1px solid #cccccc;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-main-heading-div {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div label {
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div .payment-card-number input {
+  background: #242424;
+  border: 1px solid #cccccc;
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div .payment-card-number input::-moz-placeholder {
+  font-weight: 400;
+  font-size: 18px;
+  color: #D5D5D5;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div .payment-card-number input::placeholder {
+  font-weight: 400;
+  font-size: 18px;
+  color: #D5D5D5;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-card-no-main-div .payment-card-number input:focus {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .payment-form-label {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .payment-form-label-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .expiry-date-inputs {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .expiry-date-inputs input {
+  background: transparent;
+  border: 1px solid #cccccc;
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .expiry-date-inputs input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .expiry-date-inputs input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .expiry-date-inputs input:focus {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .cvv-number-inputs input {
+  background: transparent;
+  width: 100%;
+  height: 36px;
+  border: 1px solid #cccccc;
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .cvv-number-inputs input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .cvv-number-inputs input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .payment-form-remainig-details .cvv-number-inputs input:focus {
+  border: 1px solid #F79432 !important;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .paynow-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  background: #F79432;
+  border: 1px solid #F79432;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 20px;
+  color: #FFFFFF;
+  text-decoration: none;
+  margin-top: 35px;
+}
+.dark-mode-active .payment-main-section .payment-left-div .payment-left-inner-div .payment-form-div .paynow-btn:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .payment-main-section .payment-right-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-amount-for .for {
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-amount-for .price {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-amount-for.total-price {
+  background: #555555;
+  border-radius: 5px;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-para {
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input {
+  background: #242424;
+  border: 1px solid #F79432;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input input {
+  background: transparent;
+  color: #F1F1F1;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input input::-moz-placeholder {
+  color: #838181;
+  font-weight: 500;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input input::placeholder {
+  color: #838181;
+  font-weight: 500;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input button {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .payment-main-section .payment-right-div .payment-offer-benifit-input button:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .store-main-section .store-category-each-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .store-main-section .store-category-each-div .store-each-detail-div h2 {
+  color: #fff;
+}
+.dark-mode-active .store-main-section .store-category-each-div .store-each-detail-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .store-main-section .store-category-each-div .store-each-detail-div a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .store-main-section .store-category-each-div .store-each-detail-div a:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .store-main-section .store-category-each-div .store-each-detail-div a:hover svg path {
+  fill: #F79432;
+}
+.dark-mode-active .store-main-section .store-right-part-more-item {
+  border: 1px solid #cccccc;
+  background: #3C3C3C;
+}
+.dark-mode-active .store-main-section .store-right-part-more-item p {
+  color: #F79432;
+  background: #3C3C3C;
+  border-bottom: 1px solid #cccccc;
+}
+.dark-mode-active .store-main-section .store-right-part-more-item ul li::before {
+  content: url("../images/icons/more-item-hand.svg");
+}
+.dark-mode-active .store-main-section .store-right-part-more-item ul li:hover::before {
+  content: url("../images/icons/more-item-hand-hover.svg");
+}
+.dark-mode-active .store-main-section .store-right-part-more-item ul li a {
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div h2 {
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div a:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .product-detail-main-section .product-image-details-div .product-details-div a:hover svg path {
+  fill: #F79432;
+}
+.dark-mode-active .product-detail-main-section .product-full-details h3 {
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .product-full-details p {
+  color: #F1F1F1;
+}
+.dark-mode-active .product-detail-main-section .product-full-details a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .product-full-details a:hover {
+  background: transparent;
+  color: #F79432;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div h4 {
+  color: #F79432;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item {
+  border-bottom: 1px solid #333333;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item .accordion-button:not(.collapsed) {
+  background: #333333;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item h2 {
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item h2 button {
+  color: #fff;
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item h2 button:not(.collapsed)::after {
+  content: "";
+  background-image: url("../images/icons/top-question-arrow.svg");
+  transform: rotate(-90deg);
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item h2 button::after {
+  content: "";
+  background-image: url("../images/icons/top-question-arrow.svg");
+}
+.dark-mode-active .product-detail-main-section .top-question-main-div .accordion .accordion-item .accordion-body {
+  color: #F1F1F1;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-exp-para {
+  background: #242424;
+  color: #F79432;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-consult-fee {
+  background: #242424;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-consult-fee .actual-fee {
+  font-size: 18px;
+  text-decoration-line: line-through;
+  color: #FF1500;
+  font-weight: 600;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-consult-fee .discounted-fee {
+  font-weight: 600;
+  font-size: 18px;
+  color: #F1F1F1;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-select a {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #FFFFFF;
+}
+.dark-mode-active .choose-expert-main-section .choose-expert-select a:hover {
+  background: none;
+  color: #F79432;
+}
+.dark-mode-active .free-main-section .more-tools-each-div {
+  background: #3C3C3C;
+  border: 1px solid transparent;
+}
+.dark-mode-active .free-main-section .more-tools-each-div:hover {
+  border: 1px solid #F79432;
+  box-shadow: 0px 0px 23px rgba(0, 0, 0, 0);
+}
+.dark-mode-active .free-main-section .more-tools-each-div .more-tools-img-div {
+  border: 2px solid #F79432;
+}
+.dark-mode-active .free-main-section .more-tools-each-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .blog-main-section .each-blog-main-div {
+  background: #3C3C3C;
+  border: 1px solid transparent;
+}
+.dark-mode-active .blog-main-section .each-blog-main-div:hover {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .blog-main-section .blog-card-content h3 {
+  color: #F79432;
+}
+.dark-mode-active .blog-main-section .blog-card-content label {
+  color: #F1F1F1;
+}
+.dark-mode-active .blog-main-section .blog-card-content p {
+  color: #fff;
+}
+.dark-mode-active .blog-main-section .blog-card-bottom-div {
+  background: #333333;
+}
+.dark-mode-active .blog-main-section .blog-card-bottom-div div {
+  color: #fff;
+}
+.dark-mode-active .get-janam-kundli-maindiv .get-your-kundli-head {
+  color: #fff;
+}
+.dark-mode-active .get-janam-kundli-maindiv .get-your-kundli-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div {
+  background: #3C3C3C;
+  border: 1px solid #cccccc;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div label {
+  color: #F1F1F1;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div input {
+  border: 1px solid #cccccc;
+  background: #242424;
+  color: #F1F1F1;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div input:focus {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div input::-moz-placeholder {
+  color: #838181;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div input::placeholder {
+  color: #838181;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div input:valid {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div .free-kundli-gender-input label {
+  border: 1px solid #F79432 !important;
+  color: #F79432;
+  background: #242424;
+}
+.dark-mode-active .get-janam-kundli-maindiv .free-kundli-form-main-div .free-kundli-gender-input input:checked + label {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li .male-female {
+  background: #1f1f1f;
+  border: 2px solid #A0A0A0;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li .stepPara {
+  color: #A0A0A0;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li .needStatement {
+  color: #D13852;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li.active .male-female {
+  border: 2px solid #F79432;
+  color: #F79432;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li.active .stepPara {
+  color: #F79432;
+}
+.dark-mode-active .get-janam-kundli-maindiv .progresShowingBar li.active .male-female svg path {
+  fill: #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div {
+  border: 1px solid #cccccc;
+  border-radius: 50px;
+  /*when hovering an item:*/
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div input {
+  color: #F1F1F1;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div a {
+  background: #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div .autocomplete-items {
+  filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.15));
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div .autocomplete-items div {
+  background-color: #3C3C3C;
+  border: 1px solid #333333;
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div .autocomplete-items div:hover {
+  background-color: #242424;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div .autocomplete-items div:last-child {
+  border-bottom: 1px solid transparent;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-search-div .pamchang-input-btn-div:has(> input:focus) {
+  border: 0.0625rem solid #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a {
+  border: 1px solid #fff;
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a span {
+  color: #F1F1F1;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a:hover {
+  border-color: #F79432;
+  color: #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a:hover span {
+  color: #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg {
+  background: #3C3C3C;
+  border: 1px solid #cccccc;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-common-head {
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card {
+  background: #242424;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card:hover {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card p {
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-each-main-card p {
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-tables .row {
+  background: #242424;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-tables .row div {
+  color: #fff;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-tables .row div .panchang-table-th {
+  color: #F79432;
+}
+.dark-mode-active .panchang-content-main-div .panchang-content-bg .panchang-tables .row:hover {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .theme-converter #night-button {
+  background-color: #1f1f1f;
+}
+.dark-mode-active .theme-converter .sun-svg {
+  display: inline-block !important;
+}
+.dark-mode-active .theme-converter .moon-svg {
+  display: none;
+}
+.dark-mode-active .all-pravacy-pages-main-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .all-pravacy-pages-main-div h3 {
+  color: #fff;
+}
+.dark-mode-active .all-pravacy-pages-main-div ul li {
+  color: #F1F1F1;
+}
+.dark-mode-active .all-pravacy-pages-main-div ul li span.mini-bold {
+  font-weight: 500;
+}
+.dark-mode-active .who-we-are-main-section p {
+  font-weight: 400;
+  font-size: 18px;
+  color: #F1F1F1;
+}
+.dark-mode-active .pagination-buttons-main-div div {
+  background: transparent;
+  border: 1px solid #cccccc;
+  color: #fff;
+}
+.dark-mode-active .pagination-buttons-main-div div.arrow-btn {
+  background: #3C3C3C;
+}
+.dark-mode-active .pagination-buttons-main-div div.arrow-btn:hover {
+  background: #F79432;
+}
+.dark-mode-active .pagination-buttons-main-div div:hover {
+  border: 1px solid #F79432;
+  color: #F79432;
+}
+.dark-mode-active .pagination-buttons-main-div div.active {
+  border: 1px solid #F79432;
+  color: #F79432;
+}
+.dark-mode-active .blog-details-main-div h1 {
+  color: #fff;
+}
+.dark-mode-active .blog-details-main-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .blog-details-main-div h3 {
+  color: #fff;
+}
+.dark-mode-active .blog-details-main-div .blog-all-details-main-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .blog-details-main-div .blog-all-details-main-div .blog-details-inner-div-1 div {
+  color: #F1F1F1;
+}
+.dark-mode-active .blog-details-main-div .blog-all-details-main-div .blog-details-inner-div-2 div {
+  color: #F1F1F1;
+}
+.dark-mode-active .error-page-main-section .light-mode-error-img {
+  display: none;
+}
+.dark-mode-active .error-page-main-section .dark-mode-error-img {
+  display: block !important;
+}
+.dark-mode-active .error-page-main-section .error-page-heading {
+  color: #fff;
+}
+.dark-mode-active .error-page-main-section .error-page-para {
+  color: #cccccc;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div {
+  border: 1px solid #cccccc;
+  border-radius: 50px;
+  /*when hovering an item:*/
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div input {
+  color: #F1F1F1;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div a {
+  background: #F79432;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div .autocomplete-items {
+  filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.15));
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div .autocomplete-items div {
+  background-color: #3C3C3C;
+  border: 1px solid #333333;
+  color: #fff;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div .autocomplete-items div:hover {
+  background-color: #242424;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div .autocomplete-items div:last-child {
+  border-bottom: 1px solid transparent;
+}
+.dark-mode-active .calender-main-section .calender-search-div .calender-input-btn-div:has(> input:focus) {
+  border: 0.0625rem solid #F79432;
+}
+.dark-mode-active .calender-main-section .calender-details .calender-year {
+  color: #fff;
+}
+.dark-mode-active .calender-main-section .calender-details .row {
+  background: #3C3C3C;
+  border: 1px solid #3C3C3C;
+}
+.dark-mode-active .calender-main-section .calender-details .row div:first-child {
+  color: #F79432;
+}
+.dark-mode-active .calender-main-section .calender-details .row div {
+  color: #fff;
+}
+.dark-mode-active .calender-main-section .calender-details .row:hover {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .calender-main-section .calender-details .row.calender-table-head {
+  background: #F79432;
+  border: 1px solid #F79432;
+}
+.dark-mode-active .calender-main-section .calender-details .row.calender-table-head div {
+  color: #FFFFFF;
+}
+.dark-mode-active .zodiac-sign-main-section .zodiac-sign-heading {
+  color: #fff;
+}
+.dark-mode-active .zodiac-sign-main-section a {
+  text-decoration: none;
+}
+.dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div div {
+  background: #3C3C3C;
+}
+.dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div h6 {
+  color: #F1F1F1;
+}
+.dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div:hover div {
+  background: #FFDEAA;
+}
+.dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div:hover h6, .dark-mode-active .zodiac-sign-main-section a .zodiac-each-main-div:hover p {
+  color: #F79432;
+}
+.dark-mode-active .choose-horoscope-main-section h1 {
+  color: #fff;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-top-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div {
+  border: 1px solid #838181;
+  background: #3C3C3C;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div .choose-horoscope-inner-img {
+  background: #242424;
+  border: 2px solid #F79432;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div div h3 {
+  color: #fff;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div div p {
+  color: #F1F1F1;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li {
+  background: #555555;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li:hover {
+  background: #999999;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li:hover a {
+  color: #000000;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li a {
+  color: #fff;
+}
+.dark-mode-active .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li:first-child {
+  margin: 0;
+}
+.dark-mode-active .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select {
+  border: 1px solid #cccccc;
+  background: none;
+  color: #fff;
+  background-image: url("../images/icons/nav-dropdown-arrow.svg");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 15px) 50%;
+}
+.dark-mode-active .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select option {
+  background: #3C3C3C;
+  outline: none;
+}
+.dark-mode-active .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select:hover {
+  border-color: #F79432;
+}
+.dark-mode-active .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select:focus {
+  border-color: #F79432;
+  outline: none;
+}
+.dark-mode-active .horoscope-details-main-section .horoscope-details-heading {
+  color: #F79432;
+}
+.dark-mode-active .horoscope-details-main-section div .horoscope-details-category-head {
+  color: #fff;
+}
+.dark-mode-active .horoscope-details-main-section div hr.love {
+  border-top: 2px solid #ff5959;
+}
+.dark-mode-active .horoscope-details-main-section div hr.health {
+  border-top: 2px solid #35a4ff;
+}
+.dark-mode-active .horoscope-details-main-section div hr.career {
+  border-top: 2px solid #ffa629;
+}
+.dark-mode-active .horoscope-details-main-section div hr.emotion {
+  border-top: 2px solid #ffd950;
+}
+.dark-mode-active .horoscope-details-main-section div hr.travel {
+  border-bottom: 2px solid #34fb7d;
+  padding: 0;
+  margin: 0;
+}
+.dark-mode-active .horoscope-details-main-section div .horoscope-details-category-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .horoscope-details-main-section .lucky-tip-items-head {
+  color: #fff;
+}
+.dark-mode-active .horoscope-details-main-section .tip-and-lucky-items-each-div {
+  border: 2px solid #F79432;
+}
+.dark-mode-active .horoscope-details-main-section .tip-and-lucky-items-each-div .head {
+  color: #F79432;
+}
+.dark-mode-active .horoscope-details-main-section .tip-and-lucky-items-each-div .para {
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-tabs-main-div {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-tabs-main-div div {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #F79432;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-tabs-main-div div.active {
+  background: #F79432;
+  border: 1px solid #F79432;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .both-detail-table .row {
+  background: #3C3C3C;
+  border: 1px solid transparent;
+}
+.dark-mode-active .kundli-basic-main-section .both-detail-table .row div {
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .both-detail-table .row div .panchang-table-th {
+  color: #F79432;
+}
+.dark-mode-active .kundli-basic-main-section .both-detail-table .row:hover {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd {
+  border: 1px solid #838181;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd td,
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd th {
+  border-bottom: 1px solid #838181;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd th {
+  background: #F79432;
+  border-bottom: 1px solid #838181;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd tr:hover {
+  background-color: rgba(213, 191, 144, 0.2);
+}
+.dark-mode-active .kundli-basic-main-section .kundli-planet-div .table-rwd tr td:nth-child(2n) {
+  background-color: rgba(213, 191, 144, 0.1);
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div h3 {
+  color: #F79432;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div h3 span {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd {
+  border: 1px solid #838181;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd td,
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd th {
+  border-bottom: 1px solid #838181;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd th {
+  background: #F79432;
+  border-bottom: 1px solid #838181;
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd tr:hover {
+  background-color: rgba(213, 191, 144, 0.2);
+}
+.dark-mode-active .kundli-basic-main-section .kundli-dasha-div .table-rwd tr td:nth-child(2n) {
+  background-color: rgba(213, 191, 144, 0.1);
+}
+.dark-mode-active .kundli-basic-main-section .each-divisional-chart {
+  background: #3C3C3C;
+  border: 1px solid #838181;
+}
+.dark-mode-active .kundli-basic-main-section .each-divisional-chart h3 {
+  color: #fff;
+}
+.dark-mode-active .kundli-basic-main-section .each-divisional-chart svg g rect {
+  fill: #FFDEAA;
+}
+.dark-mode-active .kundli-basic-main-section .free-roport-tab p {
+  color: #F1F1F1;
+}
+.dark-mode-active .banner-ads-main-section .paddle {
+  background: #1f1f1f;
+  border: none;
+}
+.dark-mode-active .banner-ads-main-section .left-paddle svg path {
+  fill: #F79432;
+}
+.dark-mode-active .banner-ads-main-section .right-paddle svg path {
+  fill: #F79432;
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 {
+  background: linear-gradient(90deg, #EB4335 0%, #ECBC8D 100%);
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 .first-time-offer-para {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 .banner-ads-heading {
+  color: #fff;
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 .banner-ads-price-para {
+  color: #fff;
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 a {
+  background: #FF1400;
+  border: 1px solid #FF1400;
+  color: #fff;
+}
+.dark-mode-active .banner-ads-main-section .banner-ads-main-div .ads-no1 a:hover {
+  border: 1px solid #FF1400;
+  background: #fff;
+  color: #FF1400;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-image-div .astro-details-img-div {
+  border: 1px solid #F79432;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-image-div .astro-details-stars {
+  background: #F79432;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-name {
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-lang {
+  color: #F1F1F1;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-exp {
+  background: #242424;
+  color: #F79432;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a {
+  font-size: 1rem;
+  color: #333333;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a svg path {
+  fill: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a:first-child {
+  background: #242424;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a:first-child:hover {
+  background: #000000;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a:last-child {
+  background: #242424;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-call-message a:last-child:hover {
+  background: #000000;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-follow {
+  border: 1px solid #fff;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-follow svg path {
+  fill: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-follow:hover {
+  background: #ff5892;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-left-main-div .astro-details-left-inner-div .astro-details-follow:hover svg path {
+  fill: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div {
+  background: #3C3C3C;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-right-head {
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-about-para {
+  color: #F1F1F1;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-consult-fee {
+  background: #242424;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-consult-fee .actual-fee {
+  color: #FF1500;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-consult-fee .discounted-fee {
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-minuts {
+  background: #242424;
+  color: #108925;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-skills p {
+  background: #242424;
+  color: #fff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .astro-details-about-para.text-ellipsis {
+  color: #F1F1F1;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .read-ellipsis-more-btn {
+  color: #a7adff;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .read-ellipsis-more-btn.see-less-class {
+  color: transparent;
+}
+.dark-mode-active .astro-details-main-section .astro-details-right-main-div .read-ellipsis-more-btn.see-less-class::before {
+  content: "See Less";
+  position: absolute;
+  color: #a7adff;
+  font-weight: 500;
+  font-size: 16px;
+  left: 0;
+}/*# sourceMappingURL=dark-style.css.map */

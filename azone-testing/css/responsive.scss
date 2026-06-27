@@ -1,0 +1,375 @@
+@import "variables";
+
+@media (max-width: 1200px) {
+    .auth-modal-main-div {
+        .modal-dialog {
+            max-width: 90%;
+        }
+    }
+    .cta2-main-section {
+        margin-block: 25px 35px;
+        p.left-para-1 {
+            color: #1f1f1f;
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 60px;
+            margin-bottom: 10px;
+        }
+        p.left-para-2 {
+            color: #1f1f1f;
+            font-size: 18px;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .live-free-trial-btns {
+            .free-trial-btn {
+                width: 100%;
+            }
+
+            .live-demo-btn {
+                width: 100%;
+            }
+        }
+    }
+}
+@media (max-width: 991.99px) {
+    footer {
+        .footer-logo {
+            display: block;
+            margin-inline: auto;
+        }
+        .footer-large-para {
+            text-align: center;
+            max-width: 100%;
+        }
+        .social-div {
+            display: block;
+            p {
+                text-align: center;
+            }
+            ul {
+                justify-content: center;
+                margin-top: 1rem;
+            }
+        }
+        .each-link-div {
+            margin-top: 3rem;
+            p {
+                text-align: center;
+            }
+            ul {
+                li {
+                    a {
+                        width: fit-content;
+                        margin-inline: auto;
+                    }
+                }
+
+                & li:first-child {
+                    margin-top: 0;
+                }
+            }
+        }
+    }
+    .auth-modal-main-div {
+        .main-row {
+            .col2 {
+                .login-forget-btn-div {
+                    display: block;
+
+                    .forgot-btn {
+                        display: block;
+                        margin-inline: auto;
+                    }
+                }
+            }
+        }
+    }
+    .counter-main-section {
+        padding-block: 35px;
+
+        .each-counter-div {
+            display: block;
+            margin-top: 45px;
+
+            .left-div {
+                div {
+                    margin-inline: auto;
+                }
+            }
+            .right-div {
+                text-align: center;
+                margin-top: 1rem;
+            }
+        }
+    }
+
+    .dashboard-left-main-section {
+        left: -300px;
+
+        .collapse-btn {
+            transform: rotate(180deg);
+            right: -35px;
+        }
+
+        &.hide {
+            left: 0;
+            .collapse-btn {
+                right: -16px;
+                transform: rotate(0);
+            }
+        }
+    }
+    .dashboard-right-main-section {
+        margin-left: 0;
+    }
+}
+@media (max-width: 767.99px) {
+    .main-hero-section {
+        margin-bottom: 35px;
+
+        .heading {
+            font-size: 54px;
+        }
+    }
+    .common-heading-div {
+        margin-top: 15px;
+        position: relative;
+        p.heading-para {
+            margin-left: 0;
+            left: 50%;
+            transform: translateX(-50%);
+
+            &::before {
+                content: none;
+            }
+        }
+
+        h2.heading {
+            font-size: 42px;
+            text-align: center;
+        }
+    }
+    .common-sub-heading-para {
+        text-align: center;
+    }
+    .our-solution-main-section,
+    .tool-points-main-section {
+        padding-block: 35px;
+
+        .each-solution-card-div {
+            flex-direction: column;
+
+            .left-part {
+                div {
+                    margin-inline: auto;
+                }
+            }
+            .right-part {
+                h3 {
+                    text-align: center;
+                }
+
+                p {
+                    text-align: center;
+                }
+            }
+        }
+    }
+    .analytic-data-main-section {
+        padding-block: 35px;
+        .each-analyzing-points-div {
+            flex-direction: column;
+            .left-part {
+                div {
+                    margin-inline: auto;
+                }
+            }
+            .right-part {
+                h3 {
+                    text-align: center;
+                }
+
+                p {
+                    text-align: center;
+                }
+            }
+        }
+    }
+    .our-features-main-section {
+        padding-block: 35px;
+        .each-features-card-div {
+            .left-part {
+                div {
+                    margin-inline: auto;
+                }
+            }
+            .right-part {
+                h3 {
+                    text-align: center;
+                }
+
+                p {
+                    text-align: center;
+                }
+            }
+        }
+    }
+    .testimonial-main-section {
+        padding-block: 35px;
+        text-align: center;
+        .testimonial-head-div {
+            padding: 32px 15px 100px 15px;
+            background: linear-gradient(135deg, #1998e7 0%, #c555b9 100%);
+
+            h2 {
+                font-size: 42px;
+            }
+        }
+    }
+    .cta-main-section {
+        margin-block: 25px 35px;
+
+        .cta-heading {
+            font-size: 42px;
+        }
+    }
+
+    .auth-modal-main-div {
+        .main-row {
+            display: block;
+
+            .col1 {
+                width: 100%;
+                background-color: transparent;
+                padding: 45px 30px 0 30px;
+                h3.auth-heading {
+                    color: #212121;
+                    font-size: 32px;
+                    text-align: center;
+                }
+                p.auth-para {
+                    color: #000000;
+                    text-align: center;
+                    margin: 0;
+                }
+                img {
+                    display: none;
+                }
+            }
+            .col2 {
+                width: 100%;
+                padding: 30px 30px 45px 30px;
+                .login-forget-btn-div {
+                    display: block;
+
+                    .forgot-btn {
+                        display: block;
+                        margin-inline: auto;
+                    }
+                }
+
+                .text-para {
+                    margin-top: 30px;
+                }
+            }
+        }
+    }
+    .aboutus-desc-main-section p.aboutus-para {
+        text-align: center;
+    }
+    .cta2-main-section {
+        text-align: center;
+    }
+    .faq-main-section {
+        padding-block: 35px;
+    }
+
+    .testimonial-page-mai-section {
+        padding-block: 35px;
+        .slider {
+            .owl-nav {
+                .owl-prev {
+                    left: unset;
+                }
+                .owl-next {
+                    right: unset;
+                }
+            }
+        }
+    }
+}
+@media (min-width: 768px) {
+    .common-heading-div {
+        p.heading-para.centered {
+            left: 50%;
+            transform: translateX(calc(-50% - 60px));
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .main-hero-section {
+        .design1 {
+            opacity: 0.5;
+        }
+        .design2 {
+            opacity: 0.5;
+        }
+        .heading {
+            font-size: 54px;
+            padding-top: 150px;
+        }
+
+        .trial-schedule-btn-div {
+            flex-direction: column;
+            .trial-btn {
+                width: 100%;
+            }
+            .schedule-btn {
+                width: 100%;
+            }
+        }
+    }
+    .auth-modal-main-div {
+        .modal-dialog {
+            max-width: unset;
+        }
+    }
+
+    .pricing-section {
+        margin-top: -550px;
+    }
+    .dashboard-navbar-main {
+        padding-inline: 15px;
+    }
+    .dashboard-left-main-section {
+        .dashboard-sidebar-all-links-div {
+            background-color: #fff;
+            margin-top: 0;
+            padding-top: 0;
+            height: 100%;
+            .mobile-sidebar-logo {
+                padding-block: 0.5rem;
+                position: sticky;
+                top: 0;
+                background-color: #fff;
+                border-bottom: 1px solid #d0cde1;
+            }
+        }
+    }
+    .dashboard-right-main-section {
+        padding-inline: 15px;
+    }
+}
+@media (max-width: 468px) {
+    .dashboard-navbar-main {
+        .mobile-nav-icons-and-bars {
+            gap: 20px;
+            .mobile-nav-icons {
+                gap: 20px;
+            }
+        }
+    }
+}

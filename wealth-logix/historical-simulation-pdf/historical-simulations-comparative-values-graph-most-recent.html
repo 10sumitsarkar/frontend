@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WealthLogix PDF HTML</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/light-blue.css">
+    <link rel="stylesheet" href="css/dark-blue.css">
+    <link rel="stylesheet" href="css/dark-green.css">
+    <style>
+        #downloadButton {
+            padding: 10px;
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        .over-img-text-div {
+            position: absolute;
+            right: 6vw;
+            top: 650px;
+            text-align: right;
+        }
+
+        .over-img-text-div h1 {
+            color: #fff;
+            font-size: 100px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .over-img-text-div h1 span {
+            display: block;
+        }
+
+        .over-img-text-div .imgPara1 {
+            color: #fff;
+            font-size: 36px;
+            text-transform: uppercase;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .over-img-text-div .imgPara2 {
+            color: #fff;
+            font-size: 36px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .common-para {
+            margin-top: 80px;
+        }
+
+        .common-para p {
+            color: #fff;
+            font-size: 26px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            margin-block: 10px;
+        }
+        .cover-logo {
+            position: absolute;
+            left: 15vw;
+            bottom: 150px;
+            max-width: 648px;
+            height: auto;
+        }
+        .inner-logo {
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            max-width: 250px;
+            height: auto;
+        }
+        .cover-page-blue, .cover-logo-blue{
+            display: none;
+        }
+
+        .over-img-text-div h1 span {
+            color: #26AB8B;
+        }
+
+        .over-img-text-div .imgPara1 span {
+            color: #26AB8B;
+        }
+
+        .light-blue .over-img-text-div h1 span {
+            color: #23669e;
+        }
+
+        .light-blue .over-img-text-div .imgPara1 span {
+            color: #23669e;
+        }
+        .light-blue .cover-page-green, .light-blue .cover-logo-green{
+            display: none;
+        }
+        .light-blue .cover-page-blue, .light-blue .cover-logo-blue{
+            display: block;
+        }
+        .important-disclosures-page{
+            margin-left: 185px;
+            margin-bottom: 100px;
+            border-left: 8px solid #126751;
+            border-bottom: 8px solid #126751;
+            position: relative;        
+        }
+        .important-disclosures-page .inner{
+            padding: 225px 150px 250px 100px;
+        }
+        .important-disclosures-page h1{
+            color: #126751;
+            font-size: 78px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .important-disclosures-page h3{
+            color: #126751;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding-top: 10px;
+        }
+        .important-disclosures-page p{
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+        .light-blue .important-disclosures-page{
+            border-left: 8px solid #23669e;
+            border-bottom: 8px solid #23669e;
+        }
+        .light-blue .important-disclosures-page h1{
+            color: #23669e;
+        }
+        .light-blue .important-disclosures-page h3{
+            color: #23669e;
+        }
+    </style>
+    <!-- <script src="https://unpkg.com/jspdf@2.4.0/dist/jspdf.umd.min.js"></script>
+    <script src="https://unpkg.com/html2pdf.js"></script> -->
+</head>
+
+<body class="light-green presentationModeCommon">
+    <!-- <button id="downloadButton">Download as PDF</button> -->
+    <section class="main-section widthClass mainsectionjs1 lftComulativeHistoricalTab1 sectionCommonJs1 active">
+        <div class="inner-section reportbuilderRightInner" id="fsdfasdf">
+            <main class="ms-sm-autopx-md-4 report-builder-right-area comparative-sections">
+                <div class="right-area-inner p-relative">
+                    <div class="right-area-wrapper pt-0">
+                        <div class="tab-wrapper-2">
+                            <!-- Comparative Values - Graph - Most Recent -->
+                            <div class="report-client-list-div hst_comparative_values">
+                                <div class="ComparativeTableMainDiv rightDivTop12 active">
+                                    <div class="d-flex justify-content-between px-3 py-2 bb-grey">
+                                        <div class="d-flex align-items-center">
+                                            <label for="rightCheckBox12" class="rghtTopHeadcommon">Comparative Values <span class="ms-3 equalThingTabTxt" id="hs_cmp_value_description_text">For the Most Recent 30-year rolling time period, how do the comparative vehicles stack up to the TSA?</span></label>
+                                        </div>
+                                    </div>
+                                    <div class="comparativeLessDiv collapseDiv12" style="display: block;">
+                                        <div class="d-flex justify-content-center mt-2">
+                                            <div class="nav SwtchBtnRprtBldr nav-pills" role="tablist"
+                                                aria-orientation="vertical">
+                                                <div data-bs-toggle="pill" data-bs-target="#v-pills-compTable"
+                                                    type="button" role="tab" aria-controls="v-pills-compTable"
+                                                    aria-selected="true">
+                                                    Table
+                                                </div>
+                                                <div class="active" data-bs-toggle="pill"
+                                                    data-bs-target="#v-pills-compGraph" type="button" role="tab"
+                                                    aria-controls="v-pills-compGraph" aria-selected="false">Graph</div>
+                                            </div>
+                                        </div>
+                                        <div class="commonCollapse comparativeLessDiv3 position-relative">
+                                            <div class="tab-content">
+                                                <div class="tab-pane fade show active" id="v-pills-compTable"
+                                                    role="tabpanel" aria-labelledby="pills-home-tab">
+                                                    <div class="d-flex justify-content-center mt-2">
+                                                        <div class="nav mltplSwtchDiv nav-pills">
+                                                            <div class="active" id="v-pills-mostRecent-tab"
+                                                                data-bs-toggle="pill"
+                                                                data-bs-target="#v-pills-mostRecent" type="button"
+                                                                role="tab" aria-controls="v-pills-mostRecent"
+                                                                aria-selected="true">
+                                                                Most Recent
+                                                            </div>
+                                                            <div id="v-pills-worst-tab" data-bs-toggle="pill"
+                                                                data-bs-target="#v-pills-worst" type="button" role="tab"
+                                                                aria-controls="v-pills-worst" aria-selected="true">
+                                                                Worst
+                                                            </div>
+                                                            <div id="v-pills-median-tab" data-bs-toggle="pill"
+                                                                data-bs-target="#v-pills-median" type="button"
+                                                                role="tab" aria-controls="v-pills-median"
+                                                                aria-selected="true">
+                                                                Median
+                                                            </div>
+                                                            <div id="v-pills-best-tab" data-bs-toggle="pill"
+                                                                data-bs-target="#v-pills-best" type="button" role="tab"
+                                                                aria-controls="v-pills-best" aria-selected="true">
+                                                                Best
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3" id="comparativeValuesFluidTab1">
+                                                        <div class="container-fluid">
+                                                            <div class="d-flex justify-content-between flex-gap-12">
+                                                                <div class="flex-1">
+                                                                    <div class="tab-content h-100">
+                                                                        <div class="tab-pane fade h-100 show active"
+                                                                            id="card-mostRecent" role="tabpanel"
+                                                                            aria-labelledby="card-mostRecent-tab">
+                                                                            <div
+                                                                                class="distributionCard1 equalDistCard1 position-relative w-100">
+                                                                                <div class="d-flex justify-content-between align-items-center">
+                                                                                    <div>
+                                                                                        <p class="allCardHeadPara">Longevity</p>
+                                                                                    </div>
+                                                                                </div>
+                                                                                <p class="cardRadioSwtchpara1">TSA - Most Recent</p>
+                                                                                <div
+                                                                                    class="d-flex justify-content-between mt-1">
+                                                                                    <div
+                                                                                        class="compGraphtopPara bgChangerComGraph1">
+                                                                                        <p>Longevity</p>
+                                                                                        <p class="cardRadioSwtchpara1">
+                                                                                            28 Years</p>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="compGraphtopPara bgChangerComGraph1">
+                                                                                        <p class="text-end">Cumulative Income</p>
+                                                                                        <p class="text-end">$676,848</p>
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphSmallBdr compGraphSmallBdrClr1 pt-1 mb-two">
+                                                                                    <p></p>
+                                                                                </div>
+                                                                                <div class="d-flex">
+                                                                                    <div class="compGraphtopParaTwo">
+                                                                                        <p>Rate of Return</p>
+                                                                                        <p>8.00%</p>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="compGraphtopParaTwo cardParLeftMar">
+                                                                                        <p>IRR</p>
+                                                                                        <p>8.26%</p>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex-1">
+                                                                    <div
+                                                                        class="distributionCard1 equalDistCard2 position-relative w-100">
+                                                                        <div
+                                                                            class="d-flex justify-content-between align-items-center">
+                                                                            <div>
+                                                                                <p class="allCardHeadPara">Longevity</p>
+                                                                            </div>
+
+                                                                        </div>
+                                                                        <p class="cardRadioSwtchpara2">Brokerage Account - Most Recent</p>
+                                                                        <div>
+                                                                            <div class="d-flex justify-content-between mt-1">
+                                                                                <div class="compGraphtopPara bgChangerComGraph2">
+                                                                                    <p>Longevity</p>
+                                                                                    <p>28 Years</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopPara bgChangerComGraph2">
+                                                                                    <p class="text-end">Cumulative Income</p>
+                                                                                    <p class="text-end">$676,848</p>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div
+                                                                                class="compGraphSmallBdr compGraphSmallBdrClr2 pt-1 mb-two">
+                                                                                <p></p>
+                                                                            </div>
+                                                                            <div class="d-flex">
+                                                                                <div class="compGraphtopParaTwo">
+                                                                                    <p>Rate of Return</p>
+                                                                                    <p>9.48%</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopParaTwo cardParLeftMar">
+                                                                                    <p>IRR</p>
+                                                                                    <p>2.28%</p>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex-1">
+                                                                    <div
+                                                                        class="distributionCard1 equalDistCard3 position-relative w-100">
+                                                                        <div
+                                                                            class="d-flex justify-content-between align-items-center">
+                                                                            <div>
+                                                                                <p class="allCardHeadPara">Longevity</p>
+                                                                            </div>
+
+                                                                        </div>
+                                                                        <p class="cardRadioSwtchpara3">401K/IRA - Most Recent</p>
+                                                                        <div>
+                                                                            <div
+                                                                                class="d-flex justify-content-between mt-1">
+                                                                                <div class="compGraphtopPara bgChangerComGraph3">
+                                                                                    <p>Longevity</p>
+                                                                                    <p>28 Years</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopPara bgChangerComGraph3">
+                                                                                    <p class="text-end">Cumulative Income</p>
+                                                                                    <p class="text-end">$676,848</p>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div
+                                                                                class="compGraphSmallBdr compGraphSmallBdrClr3 pt-1 mb-two">
+                                                                                <p></p>
+                                                                            </div>
+                                                                            <div class="d-flex">
+                                                                                <div class="compGraphtopParaTwo">
+                                                                                    <p>Rate of Return</p>
+                                                                                    <p>9.48%</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopParaTwo cardParLeftMar">
+                                                                                    <p>IRR</p>
+                                                                                    <p>2.28%</p>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex-1">
+                                                                    <div
+                                                                        class="distributionCard1 equalDistCard4 position-relative w-100">
+                                                                        <div
+                                                                            class="d-flex justify-content-between align-items-center">
+                                                                            <div>
+                                                                                <p class="allCardHeadPara">Longevity</p>
+                                                                            </div>
+
+                                                                        </div>
+                                                                        <p class="cardRadioSwtchpara4">Annuity - Most Recent</p>
+                                                                        <div>
+                                                                            <div class="d-flex justify-content-between mt-1">
+                                                                                <div class="compGraphtopPara bgChangerComGraph4">
+                                                                                    <p>Longevity</p>
+                                                                                    <p>28 Years</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopPara bgChangerComGraph4">
+                                                                                    <p class="text-end">Cumulative Income</p>
+                                                                                    <p class="text-end">$676,848</p>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div
+                                                                                class="compGraphSmallBdr compGraphSmallBdrClr4 pt-1 mb-two">
+                                                                                <p></p>
+                                                                            </div>
+                                                                            <div class="d-flex">
+                                                                                <div class="compGraphtopParaTwo">
+                                                                                    <p>Rate of Return</p>
+                                                                                    <p>9.48%</p>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="compGraphtopParaTwo cardParLeftMar">
+                                                                                    <p>IRR</p>
+                                                                                    <p>2.28%</p>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="container-fluid pb-2">
+                                                            <div class="graph-container-div graph-area"
+                                                                id="comparativeGraphArea2">
+                                                                <div class="comparative-graph-container w-100 pt-md-3">
+                                                                    <canvas id="comparativeValueTab1" width="1400" height="600"></canvas>
+                                                                </div>
+                                                                <div class="progressBarEachBtm comparative">
+                                                                    <div
+                                                                        class="bar-container contribution-radio d-flex justify-content-between align-items-center">
+                                                                        <div class="progressBarBtnDiv">
+                                                                            <p>Annual Contribution</p>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div
+                                                                        class="bar-container distribution-radio d-flex justify-content-between align-items-center">
+                                                                        <div class="progressBarBtnDiv">
+                                                                            <p>Annual Distribution</p>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom-disclosure pt-0 px-3" id="disclosure7" data-dc="7">
+                                        <div class="container-fluid">
+                                            <div class="disclosure-div">
+                                                <div class="disclosure-header-div d-flex align-items-center justify-content-between">
+                                                    <h4 class="disclosure-heading">Disclosure</h4>
+                                                </div>
+                                                <div class="disclosure-text-wrapper">
+                                                    <div class="disclosure-textarea" contenteditable="true">
+                                                        Index(es) Simulated: S&amp;P 500 100% <br />
+                                                        This chart references data drawn from simulations of a Theoretical Synthetic Asset (TSA) that does not exist and cannot be purchased in the real world. It is not a real world insurance policy. It is not an official
+                                                        illustration. You may not assume the data presented here relating to the TSA infers or expresses any guarantee of how a real world insurance policy would perform. Comparisons made to the official carrier illustration(s),
+                                                        which use hypothetical assumptions that are not guaranteed, are designed to be educational and instructive as to how the TSA as a proxy for the insurance policy(ies) compared <b>may have</b> performed through different
+                                                        historical periods. The data uses the raw returns of the index(es) identified above, and simulates the potential returns that the TSA as a proxy for the insurance policy(ies) <b>may have</b> achieved if the current cap
+                                                        rates, participation rates, floors, fees, and borrowing costs were in place during the historical periods tested. Cap rates, participation rates, and policy fees can and do change. We analyzed <b>793 30</b>-year periods
+                                                        of the index. In the case where a time period portrayed is greater than 30 years, the data was looped for purposes of the simulation. This simulation of the TSA took the actual current monthly fees of the insurance
+                                                        policy(ies) and increased them by 15% to add stress. All distributions assume the use of an index/participating loan. We assumed a 5% borrowing rate in the simulation of the TSA. Presented here are the most recent,
+                                                        worst, median, and best 30-year periods with respect to the insurance policy’s intended allocation in the index strategy(ies). However, these results are not the results of an actual insurance policy, but those of the
+                                                        TSA, which does not exist in the real world. It is entirely possible that the real world experience of the actual policy could be even worse than the worst 30-year period analyzed, just as it is entirely possible that
+                                                        the real world policy could perform better than the best 30-year period analyzed.
+                                                    </div>
+                                                </div>
+                                                <div class="disclosure-footer">
+                                                    <div class="row">
+                                                        <div class="col-md-6">
+                                                            <h6 class="bold-one">Fees assumed:</h6>
+                                                            <div>
+                                                                <p>
+                                                                    <span>Brokerage Account: <b>1.5%</b> per annum;</span><span>401K/IRA: <b>1.5%</b> per annum; </span><span>Annuity: <b>2.3%</b> per annum; </span>
+                                                                    <span>LIRP: actual current costs of insurance, as per the carrier illustration</span>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <h6 class="bold-one">Taxes assumed:</h6>
+                                                            <p>
+                                                                <b>37%</b>
+                                                                <!--v-if--><!--v-if-->
+                                                            </p>
+                                                        </div>
+                                                        <!--v-if-->
+                                                    </div>
+                                                    <p>
+                                                        <span>Taxes assumed: <b>Per schedule</b></span>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>                 
+                                    </div>
+                                </div>
+                            </div>
+                                                        
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+    <script src="js/chart.min.js"></script>
+      <script>
+        // Cpmparative value graph
+        const comparativeValueTab1 = {
+            type: "line",
+            data: {
+                  labels: [ 1, "", "", "", 5, "", "", "", "", 10, "", "", "", "", 15, "", "", "", "", 20, "", "", "", "", 25, "", "", ""
+                  ],
+                  datasets: [
+                    {
+                      borderColor: "#0E6651",
+                      pointBackgroundColor: "#0E6651",
+                      borderWidth: 4,
+                      pointBorderWidth: 1,
+                      radius: 0,
+                      data: [ 305596, 310757, 397642, 410218, 400913, 398316, 399566, 298857, 204352, 115018, 100696, 86283, 80001, 137554, 150212, 131612, 237233, 371704, 352306, 533075, 743673, 979884, 949412, 1185355, 1451375, 1418327, 1720918, 2063797
+                      ],
+                      TooltipLabelStyle: {
+                        backgroundColor: "white",
+                        borderColor: "white"
+                      }
+                    },
+                    {
+                      borderColor: "#1660A4",
+                      pointBackgroundColor: "#1660A4",
+                      borderWidth: 4,
+                      pointBorderWidth: 1,
+                      radius: 0,
+                      data: [ 343352, 568579, 988745, 1103710, 1282742, 1450312, 1581021, 1374433, 1153122, 849096, 1021884, 1066769, 1053678, 1147669, 1141599, 674577, 785981, 841804, 801398, 863729, 1066600, 1139322, 1086464, 1126941, 1220766, 1101376, 1289101, 1376210
+                      ]
+                    },
+                    {
+                      borderColor: "#763CA3",
+                      pointBackgroundColor: "#763CA3",
+                      borderWidth: 4,
+                      pointBorderWidth: 1,
+                      radius: 0,
+                      data: [ 351710, 419096, 659414, 784413, 979633, 1191857, 1375871, 1199589, 1009215, 745379, 896359, 936352, 925904, 1009158, 1005255, 596856, 694316, 743306, 707953, 762740, 941355, 1006469, 961450, 1011612, 1161690, 1052484, 1305415, 1469001
+                      ]
+                    },
+                    {
+                      borderColor: "#9D2B2B",
+                      pointBackgroundColor: "#9D2B2B",
+                      borderWidth: 4,
+                      pointBorderWidth: 1,
+                      radius: 0,
+                      data: [ 341561, 409228, 583050, 653439, 749695, 849969, 929344, 813198, 694109, 543960, 594409, 591201, 565411, 576450, 552471, 327735, 361269, 366993, 330999, 335504, 373654, 364664, 326324, 315059, 316989, 265578, 284005, 277698
+                      ]
+                    },
+                    {
+                      barPercentage: 0,
+                      barThickness: 12,
+                      backgroundColor: "rgba(14, 103, 82, .4)",
+                      pointBackgroundColor: "rgba(14, 103, 82, 1)",
+                      pointBorderWidth: 1,
+                      radius: 0,
+                      type: "bar",
+                      data: [ 331946, 78206, 78206, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                      borderRadius: 2,
+                      yAxisID: "B",
+                      hoverBorderWidth: 2,
+                      hoverBorderColor: "rgba(14, 103, 82, .85)"
+                    },
+                    {
+                      barPercentage: 0,
+                      barThickness: 12,
+                      backgroundColor: "rgba(131, 159, 175, .7)",
+                      pointBackgroundColor: "rgba(131, 159, 175, 1)",
+                      pointBorderWidth: 1,
+                      radius: 2,
+                      type: "bar",
+                      data: [ 0, 0, 0, 0, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635, 29635],
+                      borderRadius: 2,
+                      yAxisID: "B",
+                      hoverBorderWidth: 2,
+                      hoverBorderColor: "rgba(131, 159, 175, 1)"
+                    }
+                  ]
+                },
+            options: {
+                maintainAspectRatio: false,
+                interaction: {
+                    intersect: false,
+                    mode: "nearest",
+                },
+                font: {
+                    size: 16,
+                    color: "#000",
+                },
+                responsive: false,
+                plugins: {
+                    comparativeValues2: {
+                        containerID: "comparativeValuesFluidTab1",
+                    },
+                    legend: {
+                        display: false,
+                    },
+                    tooltip: {
+                        callbacks: {
+                            labelPointStyle: function (context) {
+                                return {
+                                    pointStyle: "triangle",
+                                    rotation: 0,
+                                };
+                            },
+                        },
+                    },
+                },
+                scales: {
+                    x: {
+                        grid: {
+                            display: false,
+                            drawBorder: false,
+                            color: "transparent",
+                        },
+                        min: 1,
+                        ticks: {
+                            align: "start",
+                            font: {
+                                size: 12,
+                                family: "Inter",
+                                weight: "500",
+                            },
+                        },
+                    },
+                    y: {
+                        grid: {
+                            borderColor: "#E9E9E9",
+                            drawBorder: false,
+                        },
+                        min: 0,
+                        max: 3000000,
+                        // stacked: true,
+                        ticks: {
+                            padding: 8,
+                            // stepSize: 125000,
+                            callback: function (value, index, ticks) {
+                                value = value.toString();
+                                value = value.split(/(?=(?:...)*$)/);
+                                value = value.join(",");
+                                return "$" + value;
+                            },
+                            font: {
+                                size: 11,
+                                family: "Inter",
+                                weight: "500",
+                            },
+                        },
+                    },
+                    B: {
+                        type: "linear",
+                        display: true,
+                        position: "right",
+
+                        // grid line settings
+                        grid: {
+                            drawOnChartArea: false, // only want the grid lines for one axis to show up
+                            borderColor: "#E9E9E9",
+                            drawBorder: false,
+                            // tickLength: 5
+                        },
+                        min: 0,
+                        max: 700000,
+                        ticks: {
+                            align: "start",
+                            padding: 8,
+                            callback: function (value, index, ticks) {
+                                value = value.toString();
+                                value = value.split(/(?=(?:...)*$)/);
+                                value = value.join(",");
+                                return "$" + value;
+                            },
+                            font: {
+                                size: 11,
+                                family: "Inter",
+                                weight: "500",
+                            },
+                        },
+                    },
+                },
+            },
+        };
+
+        window.comparativeValueTab1 = new Chart(
+            document.getElementById("comparativeValueTab1"),
+            comparativeValueTab1
+        );
+    </script>
+</body>
+</html>

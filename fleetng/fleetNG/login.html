@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleet NG</title>
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- google font and font awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarpanch:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sarpanch:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="overflow-x-hidden">
+    <!-- ---------------------
+    Middle Area Start
+---------------------- -->
+    <section class="overflow-x-hidden">
+        <div class="row">
+            <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2 col-xl-6 offset-xl-3 text-center p-4">
+                <div>
+                    <div>
+                        <div>
+                            <div><img src="images/icons/truck-blue.png" alt=""></div>
+                        </div>
+                        <div class="d-flex justify-content-center align-item-center">
+                            <div class="login_full_input w-100">
+                                <div class="login_para text-center ">
+                                    <p>Login</p>
+                                </div>
+                             <form>
+                                <label class="text-left login_label" for="username">Username</label>
+                                <div class="login_input_field">
+                                    <div>
+                                        <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8.83035 7.5285C10.7634 7.5285 12.3304 5.96149 12.3304 4.0285C12.3304 2.09551 10.7634 0.528503 8.83035 0.528503C6.89736 0.528503 5.33035 2.09551 5.33035 4.0285C5.33035 5.96149 6.89736 7.5285 8.83035 7.5285Z" fill="#A8A8A8" />
+                                            <path d="M0.991043 15.9953C0.991043 12.1293 4.3909 8.9953 8.58482 8.9953C12.7788 8.9953 16.1786 12.1293 16.1786 15.9953H0.991043Z" fill="#A8A8A8" />
+                                        </svg>
+                                    </div>
+                                    <input type="text" class="form-control" placeholder="Enter username" id="txtPassportNumber" onkeyup="EnableDisable(this)">
+                                </div>
+                                <div class="login_btn"><a href="login-otp.html"><button class="btn form-control" id="btnSubmit">Continue</button></a></div>
+                             </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------
+    Middle Area Start
+---------------------- -->
+
+    <!-- ---------------------
+    Script Area Start
+---------------------- -->
+    <script type="text/javascript">
+        function EnableDisable(txtPassportNumber) {
+            //Reference the Button.
+            var btnSubmit = document.getElementById("btnSubmit");
+            //Verify the TextBox value.
+            if (txtPassportNumber.value.trim() != "") {
+                //Enable the TextBox when TextBox has value.
+                btnSubmit.disabled = false;
+            } else {
+                //Disable the TextBox when TextBox is empty.
+                btnSubmit.disabled = true;
+            }
+        };
+    </script>
+    <!-- ---------------------
+    Script Area End
+---------------------- -->
+</body>
+
+</html>

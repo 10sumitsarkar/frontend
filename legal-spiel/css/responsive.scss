@@ -1,0 +1,184 @@
+@import "variables";
+
+@media (max-width: 1200px) {
+    .signup-cta-main-section {
+        .row {
+            display: flex;
+            align-items: center;
+        }
+        .signup-cta-img {
+            position: unset;
+            border-radius: 15px;
+        }
+    }
+    .slide-showing-label {
+        .dash {
+            display: none !important;
+        }
+        .total-card-in-current {
+            display: none !important;
+        }
+    }
+}
+@media (min-width: 991.99px) {
+    .right-padding {
+        padding-right: 60px;
+    }
+}
+@media (min-width: 768px) {
+    .video-modal-div {
+        .modal-close {
+            width: 50px;
+            height: 50px;
+        }
+    }
+}
+@media (max-width: 768px) {
+    .navbar-main {
+        .navbar-nav {
+            gap: 10px;
+            .nav-item {
+                margin: 0;
+            }
+            & .nav-item:last-child {
+                margin-left: 0;
+            }
+        }
+    }
+    .main-search-section {
+        .search-form-div-main {
+            flex-direction: column;
+
+            .search-submit-btn {
+                width: 100%;
+            }
+        }
+    }
+
+    footer {
+        .footer-logo {
+            display: block;
+            margin-inline: auto;
+        }
+        .footer-large-para {
+            text-align: center;
+            max-width: 100%;
+        }
+        .social-div {
+            display: block;
+            p {
+                text-align: center;
+            }
+            ul {
+                justify-content: center;
+                margin-top: 1rem;
+            }
+        }
+        .each-link-div {
+            margin-top: 3rem;
+            p {
+                text-align: center;
+            }
+            ul {
+                li {
+                    a {
+                        width: fit-content;
+                        margin-inline: auto;
+                    }
+                }
+
+                & li:first-child {
+                    margin-top: 0;
+                }
+            }
+        }
+        .footer-bottom-para {
+            color: #fff;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 500;
+            margin: 75px 0 0 0;
+            padding-bottom: 10px;
+        }
+    }
+    .card-carousel-main-section {
+        .common-slider-heading {
+            display: block;
+            .slide-showing-label {
+                display: block;
+                margin-block: 1rem 2rem;
+            }
+        }
+        .owl-carousel {
+            margin-top: 1rem;
+        }
+        .owl-nav {
+            top: 48px;
+        }
+    }
+    .signup-cta-main-section {
+        text-align: center;
+        .signup-cta-img {
+            border-radius: 15px 15px 0 0;
+        }
+        a.btn {
+            margin-inline: auto;
+        }
+    }
+    .video-modal-div {
+        .modal-close {
+            width: 32px;
+            height: 32px;
+            img {
+                width: 16px;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .main-hero-section {
+        .hero-content-area {
+            position: relative;
+            z-index: 1;
+            padding-top: 75px;
+            h1.hero-head {
+                font-size: 48px;
+            }
+        }
+    }
+
+    .cta-main-section {
+        .design-1 {
+            opacity: 0.5;
+        }
+        .design-2 {
+            opacity: 0.5;
+        }
+        .cta-content-area {
+            .cta-form-div {
+                flex-direction: column;
+
+                button.cta-btn {
+                    max-width: 250px;
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .posted-job-btns-div {
+        display: block !important;
+
+        .view-job-btn {
+            flex-direction: column;
+            align-items: start !important;
+            gap: 10px !important;
+        }
+
+        a.edit-btn,
+        a.delete-btn {
+            margin-top: 15px !important;
+        }
+    }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Login</title>
+</head>
+
+<body>
+    <section class="auth-main-section">
+        <div class="container auth-main-container-div">
+            <div class="auth-form-div">
+                <div class="login-top-logo"><img src="images/ia-logo.svg" alt="Logo" class="img-fluid"></div>
+                <div class="auth-form-main-div">
+                    <h4 class="authHeading">Log In to your Portal</h4>
+                    <p class="authPara">Enter your Email and Password to login</p>
+                    <form action="iso-my-profile.html">
+                        <div class="auth-form-inner-div">
+                            <div class="auth-input-div">
+                                <input type="text" class="form-control" placeholder="Email address">
+                                <div class="auth-left-icon">
+                                    <img src="images/email-icon.svg" alt="Mobile">
+                                </div>
+                                <img src="images/clear-inputs.svg" alt="Clear" class="clearInputIcon">
+                            </div>
+                            <div class="auth-input-div mt-3">
+                                <input type="password" class="form-control" placeholder="Password">
+                                <div class="auth-left-icon">
+                                    <img src="images/lock-icon.svg" alt="Mobile">
+                                </div>
+                                <img src="images/eye-icon.svg" alt="Mobile" class="inputEyeIcon">
+                            </div>
+                            <a href="forgot-password.html" class="forgetPasswordLink">Forgot Password?</a>
+                            <button type="submit" class="submitButton">Log in</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Love Footer Bottom start -->
+       <div class="madeWithNewYorkCityDiv">
+        <p>Lightning Fast Business Funding<span><img src="images/thunder-icon.svg" alt="Love"></span></p>
+      </div>
+        <!-- Love Footer Bottom start -->
+        <img src="images/auth-bg-img.png" alt="Background Image" class="img-fluid auth-bg-image">
+    </section>
+
+    <script>
+        // clear Inputs
+        var clearAllInputs = document.querySelectorAll('.clearInputIcon');
+        clearAllInputs.forEach(function (clearEachInputs) {
+            clearEachInputs.addEventListener('click', function (e) {
+                this.parentElement.querySelector('input').value = "";
+            })
+        });
+
+        // show hide password field
+        var clearAllInputs = document.querySelectorAll('.inputEyeIcon');
+        clearAllInputs.forEach(function (clearEachInputs) {
+            clearEachInputs.addEventListener('click', function (e) {
+                var inputAll = this.parentElement.querySelector('input');
+                if (inputAll.type === "password") {
+                    inputAll.type = "text";
+                    this.src = "images/close-eye-icon.svg";
+                } else {
+                    inputAll.type = "password";
+                    this.src = "images/eye-icon.svg";
+                }
+            })
+        });
+    </script>
+</body>
+
+</html>

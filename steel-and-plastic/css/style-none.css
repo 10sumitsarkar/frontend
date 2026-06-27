@@ -1,0 +1,9092 @@
+* {
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    padding-top: 5rem;
+}
+input:active, .form-control:focus, .btn:active, .btn:focus{
+    box-shadow: none;
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+.lh-1{
+    line-height: 1;
+}
+.offcanvas-body::-webkit-scrollbar {
+    width: 0;
+}
+.p-relative{
+    position: relative;
+}
+.fs-16{
+    font-size: 16px !important;
+}
+/* ------------------------
+     Navbar area start 
+------------------------ */
+/* index (not loged in) page nav css start */
+.navbar {
+    width: 100%;
+    height: 80px;
+    /* position: sticky !important; */
+    /* top: 0; */
+    z-index: 111;
+}
+
+.navbar-brand {
+    margin-right: 0 !important;
+}
+
+.desktop-logo {
+    width: 201.45px;
+    height: 50px;
+    margin-right: 2.284rem;
+}
+
+.mobile-logo {
+    width: 50px;
+    height: 50px;
+}
+
+#nav-mobile-extra-icon a {
+    text-decoration: none;
+}
+
+#nav-mobile-extra-icon button {
+    border: none;
+    background: transparent;
+    margin: 0px 15px 0px 15px;
+}
+
+.nav-btn {
+    padding: 0.7rem 1.7rem;
+    background: #77C050;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+}
+
+.nav-btn:hover {
+    background: #46b00f;
+}
+
+.nav-close-button {
+    color: #03ABE3 !important;
+    background: inherit;
+    font-size: 24px !important;
+}
+
+.nav-collapse-button {
+    font-size: 24px;
+    color: #03ABE3;
+}
+
+.nav-search-div {
+    margin: 15px 15px 15px 0px;
+    position: relative;
+    display: flex;
+    background-color: inherit;
+    border: 1px solid #B8B8B8;
+    width: 345px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.nav-search-div button {
+    margin: 15px 0px 15px 16px;
+    border: none;
+    box-shadow: none;
+    background: inherit;
+    color: #03ABE3;
+    font-size: 18px !important;
+}
+
+.nav-search-div input {
+    border: none;
+    box-shadow: none;
+    background: inherit;
+    outline: none;
+    color: #03ABE3;
+}
+
+.nav-search-div input:focus {
+    border: none;
+    box-shadow: none;
+    background: inherit;
+    outline: none;
+    color: #03ABE3;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.nav-signin-btn {
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    background: inherit;
+    padding: 0.7rem 3.5rem;
+    margin: 14px 0px 14px 30px;
+    color: #03ABE3;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.nav-signin-btn:hover {
+    background: #00bfff;
+    color: white;
+}
+
+#offcanvasExample {
+    z-index: 3333333;
+}
+
+.offcanvas-header {
+    background: white;
+}
+
+.offcanvas-body {
+    background: white;
+    padding: 1.5rem !important;
+}
+
+.unloged-menu-list-item {
+    width: 180px;
+    display: flex;
+    margin-top: 24px;
+}
+
+.user-image {
+    width: 48px;
+    height: 48px;
+}
+
+.unloged-menu-list p {
+    color: #03ABE3;
+    font-size: 24px;
+    font-weight: 600px;
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+}
+
+.unloged-menu-list a {
+    text-decoration: none;
+}
+
+.unloged-menu-border {
+    border: 1px dashed #646464;
+    margin-top: 24px;
+}
+
+.sliderDropdown {
+    max-width: 85%;
+    margin-bottom: 1rem;
+    /* overflow-x: scroll; */
+}
+
+.sliderDropdown::-webkit-scrollbar {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    .offcanvas-collapse {
+        display: none;
+    }
+
+    .sliderDropdown {
+        max-width: 100%;
+    }
+}
+/* loged in page nav css start */
+.loged-in-nav-icon {
+    display: flex;
+    align-items: center;
+}
+
+.loged-in-nav-icon a {
+    text-decoration: none;
+    padding: 0px 1rem 0px 1rem;
+}
+
+.loged-in-nav-icon-last {
+    display: flex;
+    align-items: center;
+}
+
+.loged-in-nav-icon-last a {
+    text-decoration: none;
+    padding: 0px 0px 0px 1rem;
+}
+
+.loged-in-nav-icon-last button {
+    border: none;
+    background: transparent;
+}
+
+.loged-in-nav-icon button {
+    border: none;
+    background: transparent;
+}
+
+.nav-close-button-loged-in {
+    color: white !important;
+    background: inherit;
+    font-size: 24px !important;
+}
+
+.logo-div-loged-in {
+    background: #03ABE3;
+}
+
+.loged-in-ofcanvas {
+    background: #03ABE3;
+}
+
+.loged-in-ofcanvas a {
+    text-decoration: none;
+}
+
+.loged-in-ofcanvas::-webkit-scrollbar {
+    width: 0px;
+}
+
+.mobile-slider-body-div1 {
+    display: flex;
+    border-bottom: 1px dashed #FFFFFF;
+    padding-bottom: 0.5rem;
+}
+
+.mobile-slider-body-div1-para {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.mobile-slider-body-div2 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.mobile-slider-body-div2-para {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.mobile-slider-body-div3 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.mobile-slider-body-div3-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+.mobile-slider-body-div4 {
+    display: flex;
+}
+
+.mobile-slider-body-div4-para {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.logo-div-loged-in-notification {
+    background: #FFFFFF;
+}
+
+.logo-div-loged-in-notification a {
+    text-decoration: none;
+}
+
+.logo-div-loged-in-notification a span {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding: 8rem 0px 0px 0.5rem !important;
+}
+
+.loged-in-ofcanvas-notification {
+    background: #FFFFFF;
+}
+
+.login-canvas-notifiation-list {
+    list-style-image: url('../images/icons/notification-list-icon.svg');
+    padding-left: 1rem;
+}
+
+.notification-list-div li {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    padding-left: 0.6rem;
+}
+
+.notification-list-div li span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.notification-list-div p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+}
+
+/* desktop notification css start */
+.notification-model-innerdiv {
+    margin-top: 5rem !important;
+    float: right !important;
+    padding-right: 42vw !important;
+}
+
+.notification-model-main-content-area {
+    width: 450px !important;
+    height: 670px !important;
+    background: #FFFFFF !important;
+}
+
+.all-notificationdiv {
+    overflow-y: scroll !important;
+    height: 590px;
+}
+
+.all-notificationdiv::-webkit-scrollbar {
+    width: 0px;
+}
+
+.notification-small-square-design {
+    width: 30px;
+    height: 30px;
+    background: #FFFFFF;
+    transform: rotate(45deg);
+    margin-top: -1.5rem;
+}
+
+.notification-modal-body-div1 {
+    display: flex;
+    margin-top: -2rem;
+    justify-content: space-between;
+}
+
+.notification-modal-body-div1 a {
+    text-decoration: none;
+    padding-top: 0.3rem;
+}
+
+.notification-modal-body-div1-para {
+    font-size: 18px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.desktop-login-modal-notifiation-list {
+    list-style-image: url('../images/icons/desktop-notification-list-icon.svg');
+    margin-left: -5px;
+}
+
+.desktop-notification-list-div li {
+    font-size: 18px;
+    font-weight: 400;
+    color: #646464;
+    padding-left: 1rem;
+}
+
+.desktop-notification-list-div li span {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.desktop-notification-list-div p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+}
+
+/* ------------------------
+     Navbar area end 
+------------------------ */
+/* ------------------------
+   top story area start 
+------------------------ */
+.story-section {
+    padding: 15px 0px 28px 0px;
+    background: #F3F3F4;
+}
+
+#image-scroller {
+    width: 100%;
+    height: 120px;
+    overflow-x: auto;
+    border-bottom: 1px dashed #646464;
+}
+
+#image-scroller::-webkit-scrollbar {
+    width: 0px;
+}
+
+#image-scroller a {
+    margin: 0px 20px 0px 20px;
+    text-decoration: none;
+}
+
+.image-box {
+    background: transparent;
+    height: 72px;
+    width: 72px;
+    position: relative;
+    border-radius: 50% !important;
+}
+
+.image-box i {
+    position: absolute;
+    right: 3px;
+    padding: 2px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 50% !important;
+    color: #03ABE3;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.image-box i:hover {
+    color: gray;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.image-scroller-text {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: 7px;
+}
+
+@media (max-width: 375px) {
+    .image-box {
+        background: transparent;
+        height: 56px;
+        width: 56px;
+        position: relative;
+        border-radius: 50% !important;
+    }
+
+    .image-box i {
+        right: 0px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        color: #03ABE3;
+        border-radius: 50%;
+    }
+}
+
+@media (max-width:768px) {
+    #image-scroller {
+        border: none;
+    }
+
+    .story-section {
+        padding: 15px 0px 0.6px 0px;
+        background: #F3F3F4;
+    }
+}
+
+/* ------------------------
+   top story area end 
+------------------------ */
+/* ------------------------
+Grid and list Section Start 
+------------------------ */
+
+.grid-section {
+    padding: 10px 0px 28px 0px;
+    background: #F3F3F4;
+    margin-top: -0.7rem;
+}
+
+.list-grid-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+
+/* grid css below */
+.image-card-main-div {
+    border-radius: 10px;
+}
+
+.card-box {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.Grid-Card-Car-Image {
+    box-shadow: none !important;
+    border: none;
+    background: transparent;
+    width: 100%;
+    height: 191px !important;
+    border-radius: 10px;
+}
+
+.image-star-div {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+#card-redBlue-line-main-div {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.card-redBlue-lines {
+    background-color: #5A050B;
+    border-radius: 0px 0px 0px 10px;
+    height: 5px;
+    width: 0%;
+    transition: all 5s;
+}
+
+.bid-and-time-parent-div {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.bid-and-time-child-div {
+    display: flex;
+}
+
+.white-part {
+    width: 86.48px;
+    height: 30.52px;
+    background: white;
+    border-radius: 5px 0px 0px 5px !important;
+    color: #03ABE3;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.white-part-1 {
+    height: 30.52px;
+    background: white;
+    border-radius: 5px;
+    color: #03ABE3;
+    font-weight: 500;
+    font-size: 14px;
+    text-align: center;
+    padding: 5px 8px;
+    white-space: nowrap;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.white-part-1 span {
+    font-weight: 700;
+}
+
+.blue-part {
+    height: 30.52px;
+    background: #03ABE3;
+    border-radius: 0px 5px 5px 0px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.card-para1 {
+    color: #03ABE3;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.card-para2 {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: -0.8rem;
+}
+
+.card-para3 {
+    color: #B8B8B8;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: -0.8rem;
+    padding: 0 1rem;
+    margin-bottom: 0;
+}
+
+.card-below-para-div {
+    padding: 0px 0px 0px 0.2rem;
+}
+
+.SeeMore-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.SeeMore-btn button {
+    padding: 12px 23px 12px 23px;
+    font-size: 18px;
+    font-weight: 700;
+    background: #03ABE3;
+    border-radius: 10px;
+}
+
+.SeeMore-btn button:hover {
+    background: #006C90;
+}
+
+#container .buttons {
+    margin-bottom: 20px;
+}
+
+#container .list .grid-text-image-div {
+    width: 100%;
+    border-bottom: 1px dotted #CCC;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+#container .grid .grid-text-image-div {
+    float: left;
+    padding: 20px;
+}
+
+#scroller::-webkit-scrollbar {
+    width: 0px;
+}
+
+#scroller {
+    flex: 1;
+    overflow-x: auto;
+}
+
+#scroller select {
+    background: #FFFFFF;
+    width: auto !important;
+    height: 50px;
+    border-radius: 10px;
+    margin: 0px 8px 0px 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #B8B8B8;
+    padding: 10px 28px 10px 20px;
+    box-shadow: none;
+    background-image: url('../images/icons/blue-chavrolet.png');
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+#scroller select option {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+}
+
+#scroller .active {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/logos/down-chavroleet.png');
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+#scroller select:hover {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/logos/down-chavroleet.png');
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.buttons {
+    margin-top: 8px;
+}
+
+.buttons .grid {
+    position: relative;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    color: white;
+    border: none;
+    display: flex;
+    border: 2px solid #646464;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttons .active {
+    background: #03ABE3;
+    border: none;
+    fill: #2E740A;
+}
+
+.buttons path {
+    background: #03ABE3;
+    border: none;
+    fill: #646464;
+}
+
+.buttons .active path {
+    background: #03ABE3;
+    border: none;
+    fill: white;
+}
+
+.buttons .list {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid #646464;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    #scroller {
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (min-width: 1300px) {
+    #scroller select {
+        background-position: 93%;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1399.99px) {
+    .container {
+        max-width: 95%;
+    }
+}
+
+/* list css below */
+.cars-list-formate {
+    width: 100%;
+    height: auto;
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.image-list-formate {
+    border: none;
+    object-fit: cover;
+    border-radius: 10px 0px 0px 10px;
+    width: 137px;
+    height: 100%;
+}
+
+.first-main-div {
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+.first-div-para1 {
+    font-weight: 700;
+    font-size: 22px;
+    padding: .5rem 1.5rem .5rem 2rem;
+    color: #03ABE3;
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+
+.second-main-div {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    padding-left: 1rem;
+}
+
+.second-div-para1 {
+    font-size: 16px;
+    font-weight: 400;
+    padding: .25rem 1rem 0;
+    color: #646464;
+    margin-bottom: 0;
+}
+.second-div-para2 {
+    padding: 0 1rem;
+    /* margin-top: -0.9rem;
+    font-size: 12px;
+    color: #7B7B7B; */
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+}
+.third-main-div {
+    width: 280px;
+}
+.third-inernal1-div {
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.third-inernal2-div {
+    margin-left: 5px;
+    display: flex;
+}
+.third-div-para1 {
+    color: #03ABE3;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+.third-div-para2 {
+    margin-left: 21px;
+    color: #03ABE3;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.blue-and-red-line-div-list {
+    background-color: #5A050B;
+    width: 116px;
+    height: 7px;
+    margin-left: 60px;
+    margin-top: -0.6rem;
+}
+
+.fourth-main-div {
+    width: 5px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.fourth-internal1-div {
+    border-left: 1px solid #B8B8B8;
+    height: 92px;
+}
+
+.fifth-main-div {
+    width: 83px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-star-svg:hover {
+    fill: #03ABE3ed;
+    stroke: white;
+    stroke-width: 2px;
+}
+
+/* Modal start */
+.closest-to-me-innerdiv {
+    margin-top: 8rem !important;
+    width: 411px !important;
+    height: 398px !important;
+}
+
+.model-main-content-area {
+    border-radius: 10px !important;
+}
+
+.model-button {
+    margin-top: -0.5rem !important;
+}
+
+.model-button:focus {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.close-svg-model:hover {
+    fill: #006C91;
+}
+
+.model-body-image-div {
+    margin-top: -2.5rem;
+}
+
+.model-body-image-div-para1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3 !important;
+    margin-top: 1rem;
+}
+
+.model-body-image-div-para2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: -1rem;
+}
+
+.zip-label {
+    color: #646464;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.maxDstance-label {
+    color: #646464;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.zip-input {
+    width: 175px;
+    height: 40px;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.maxDstance-input {
+    width: 175px;
+    height: 40px;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.closestToMe-btn-model {
+    background-color: #77C050 !important;
+    width: 100%;
+    color: white !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+    margin-top: 1.25rem;
+    padding: 10px 0px 10px 0px !important;
+}
+
+.model-bottom-text {
+    color: #03ABE3;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 1rem;
+    padding-bottom: 2px;
+}
+
+@media (max-width:575px) {
+    .closestToMe {
+        width: 100% !important;
+    }
+
+    .modal-center-main-div {
+        display: flex !important;
+        justify-content: center !important;
+        position: relative !important;
+    }
+
+    .closest-to-me-innerdiv {
+        margin-top: 8rem !important;
+        width: 315px !important;
+        height: 400px !important;
+        position: absolute;
+    }
+
+    .model-main-content-area {
+        border-radius: 10px !important;
+    }
+
+    .model-button {
+        margin-top: -0.5rem !important;
+    }
+
+    .model-button:focus {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .close-svg-model:hover {
+        fill: #006C91;
+    }
+
+    .model-body-image-div {
+        margin-top: -2.5rem;
+    }
+
+    .model-body-image-div-para1 {
+        font-size: 24px;
+        font-weight: 600;
+        color: #03ABE3 !important;
+        margin-top: 1rem;
+    }
+
+    .model-body-image-div-para2 {
+        font-size: 14px;
+        font-weight: 400;
+        color: #646464;
+        margin-top: -1rem;
+    }
+
+    .zip-label {
+        color: #646464;
+        font-weight: 700;
+        font-size: 14px;
+    }
+
+    .maxDstance-label {
+        color: #646464;
+        font-weight: 700;
+        font-size: 14px;
+    }
+
+    .zip-input {
+        width: 132px;
+        height: 40px;
+        border: 1px solid #B8B8B8;
+        border-radius: 10px;
+    }
+
+    .maxDstance-input {
+        width: 132px;
+        height: 40px;
+        border: 1px solid #B8B8B8;
+        border-radius: 10px;
+    }
+
+    .closestToMe-btn-model {
+        background-color: #77C050 !important;
+        width: 100%;
+        color: white !important;
+        font-size: 18px !important;
+        font-weight: 700 !important;
+        border-radius: 10px !important;
+        margin-top: 1.25rem;
+        padding: 10px 0px 10px 0px !important;
+    }
+
+    .model-bottom-text {
+        color: #03ABE3;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+        margin-top: 1rem;
+        padding-bottom: 2px;
+    }
+}
+
+/* ------------------------
+Grid and list Section end 
+------------------------ */
+/* Profile Menu section start */
+.profile-bid-and-time-child-div {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.profile-bid-and-time-child-div {
+    display: flex;
+}
+
+.profile-white-part {
+    width: 86.48px;
+    height: 30.52px;
+    background: white;
+    border-radius: 5px 0px 0px 5px !important;
+    color: #03ABE3;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.profile-blue-part {
+    width: 86.48px;
+    height: 30.52px;
+    background: #03ABE3;
+    border-radius: 0px 5px 5px 0px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.desktop-profile-modal-center-main-div {
+    display: flex;
+    justify-content: end;
+}
+
+.profile-model-innerdiv {
+    margin-top: 5rem !important;
+    float: right !important;
+    padding-right: 7vw !important;
+}
+
+.profile-model-main-content-area {
+    width: 341px !important;
+    height: auto !important;
+    background: #03ABE3 !important;
+}
+
+.profile-small-square-design {
+    width: 30px;
+    height: 30px;
+    background: #03ABE3;
+    transform: rotate(45deg);
+    margin-top: -1.5rem;
+}
+
+.profiles-modal-divs a {
+    text-decoration: none;
+}
+
+.modal-body-div1 {
+    display: flex;
+    margin-top: -2rem;
+    border-bottom: 1px dashed #FFFFFF;
+    padding-bottom: 1rem;
+}
+
+.modal-body-div1-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.modal-body-div2 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.modal-body-div2-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.modal-body-div3 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.modal-body-div3-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.modal-body-div4 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.modal-body-div4-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+.modal-body-div5 {
+    border-bottom: 1px dashed #FFFFFF;
+    padding-top: 1rem;
+}
+
+.modal-body-div5-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+.modal-body-div6 {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.modal-body-div6-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+.modal-body-div7 {
+    display: flex;
+    margin-top: 1rem;
+}
+.w-100{
+    width: 100%;
+}
+.modal-body-div7-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0px 0.8rem;
+}
+
+/* Profile Menu section end */
+/* ------------------------
+     Footer area Start 
+------------------------ */
+.footer-area {
+    width: 100%;
+    height: auto;
+}
+
+.footer-container {
+    padding: 62px 0px 54px 0px;
+}
+
+.footer-list {
+    list-style: none;
+}
+
+.footer-list a {
+    text-decoration: none;
+}
+
+.footer-list p {
+    color: #03ABE3;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.footer-list li {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.footer-list li:hover {
+    color: #006C91;
+}
+
+.footer-social-icon-main-div {
+    display: flex;
+}
+
+.footer-social-icon-div {
+    display: flex;
+    justify-content: space-around;
+    width: 220px;
+}
+
+.footer-social-icon {
+    position: relative;
+    width: 36px;
+    height: 36px;
+    background: #03ABE3;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: -1;
+}
+
+.footer-social-icon:hover {
+    background-color: #006C91;
+}
+
+.footer-social-icon i {
+    position: absolute;
+    font-size: 18px;
+    color: white;
+}
+
+.copyright-text-div {
+    display: flex;
+}
+
+.copyright-text-div li {
+    width: 220px;
+    margin-top: 16px;
+}
+
+@media (max-width:767px) {
+    .footer-social-icon-div {
+        display: flex;
+        justify-content: space-between;
+        width: 220px;
+    }
+}
+
+/* ------------------------
+     Footer area end 
+------------------------ */
+/* ------------------------
+Sticky Chat window area start 
+------------------------ */
+.StickyChatWindowMainDiv {
+    width: 324px;
+    height: 62px;
+    background: #03ABE3;
+    border-radius: 10px 10px 0px 0px;
+    position: fixed;
+    right: 2.5rem;
+    bottom: 0;
+}
+
+.StickyChatWindowMainDiv p {
+    font-weight: 600;
+    font-size: 24px;
+    color: white;
+    height: 100%;
+    width: 100%;
+    align-items: center !important;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.sticky-Chat-all-comment-and-offer-main-div {
+    background: white;
+    border: 1px solid #B8B8B8;
+    width: 315px;
+    height: 100%;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    z-index: 9999;
+}
+
+.mobile-all-comment-and-offer-middle-div {
+    margin: 0.5rem;
+    overflow-y: auto !important;
+    height: calc(100vh - 135px);
+}
+
+.mobile-all-comment-and-offer-middle-div::-webkit-scrollbar {
+    width: 0 !important;
+}
+
+.mobile-all-comment-and-offer-bottom-div {
+    bottom: 0;
+    background: #fff;
+    position: absolute;
+    width: 100%;
+}
+
+.mobile-input-field-comment-div {
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.mobile-input-field-comment-div input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.mobile-input-field-comment-div input:focus {
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.mobile-input-field-comment-div input::placeholder {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.mobile-input-field-comment-div {
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.mobile-all-comment-and-offer-top-div {
+    display: flex;
+    justify-content: space-between;
+    background: #03ABE3;
+    padding: 0 .5rem;
+}
+
+.mobile-all-comment-btn {
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 5px 6px 5px 6px;
+    margin: 0.3rem 0.1rem 0.3rem 0.1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mobile-all-comment-and-offer-top-div .active {
+    background: white;
+    color: #03ABE3;
+}
+
+.mobile-minimize-and-maximize-btn {
+    background: white;
+    border-radius: 10px;
+    padding: 0 10px 0 10px;
+    margin: 0.3rem 0.3rem 0.3rem 0.1rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.active-stickyChatOverlay {
+    position: absolute;
+    background: #0F1721;
+    opacity: 0.85;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    position: fixed;
+    display: none;
+}
+
+@media (max-width:600px) {
+    .StickyChatWindowMainDiv {
+        display: none;
+    }
+}
+
+/* ------------------------
+Sticky Chat window area end 
+------------------------ */
+/* *********************************************************************
+                      Past result page css start here 
+********************************************************************* */
+/* ------------------------
+   Grid and List area 
+------------------------ */
+.past-result-bid-and-time-parent-div {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.past-result-bid-and-time-child-div {
+    display: flex;
+}
+
+.past-result-blue-part {
+    /* width: 122px; */
+    height: 30.52px;
+    background: #FFFFFF !important;
+    border-radius: 5px 5px 5px 5px;
+    color: #03ABE3;
+    padding-top: 5px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.past-result-blue-part span {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.past-result-blue-partA {
+    height: 30.52px;
+    background: white;
+    border-radius: 5px;
+    color: #03ABE3;
+    font-weight: 500;
+    font-size: 14px;
+    text-align: center;
+    padding: 5px 8px;
+    white-space: nowrap;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.past-result-blue-partA span {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.white-space-nowrap {
+    white-space: nowrap;
+}
+
+/* *********************************************************************
+                      Past Auction page css start here 
+********************************************************************* */
+/* *********************************************************************
+                      Past auction page css start here 
+********************************************************************* */
+#past-auction-main-section {
+    background: #E5E5E5;
+    padding-top: 2rem;
+}
+
+.top-auction-ended-red-div {
+    background: #A20030;
+    border-radius: 5px;
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.top-auction-ended-red-div p {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0.2rem 1rem;
+}
+
+.carosil-and-thumnail-main-div {
+    display: flex;
+}
+
+.main-top-carousil-div1 {
+    width: 85%
+}
+
+.top-carousil-thumbnail-div1 {
+    width: 15% !important;
+}
+
+.carousil-images-auction {
+    height: 492px !important;
+}
+
+.carousil-display-none-class {
+    display: none !important;
+}
+
+.carausil-activation {
+    height: 98.2px;
+    position: relative;
+    cursor: pointer;
+}
+
+.carousil-active-class .active {
+    border-right: 3px solid #006C91;
+}
+
+.top-carousil-thumnail-images {
+    position: absolute;
+    height: inherit;
+}
+
+.after-thumbImage-div {
+    position: absolute;
+    width: 100%;
+    padding: 0.5rem;
+}
+
+.after-thumbImage-div p {
+    text-align: center !important;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+}
+
+@media (max-width:1200px) {
+    .carousil-active-class {
+        display: flex !important;
+        width: 100%;
+    }
+
+    .carosil-and-thumnail-main-div {
+        display: block;
+    }
+
+    .main-top-carousil-div1 {
+        width: 100% !important;
+    }
+
+    .top-carousil-thumbnail-div1 {
+        width: 100% !important;
+    }
+
+    .carausil-activation {
+        height: 89px;
+        width: 139.5px;
+        position: relative;
+        cursor: pointer;
+    }
+}
+
+.carfact-icon-and-text-div {
+    margin: 0px 0px -1.2rem 0px;
+    color: #0F1721;
+    padding-top: 11px;
+}
+
+.botom-border p {
+    border-bottom: 1px dashed #B8B8B8;
+    padding: 0.5rem 0px 0.5rem 0px;
+}
+
+.carfact-icon-and-text-div span {
+    color: #0F1721;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.carfact-icon-and-text-div h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.carfact-icon-and-text-div p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.soldfor-price-div p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-top: -0.5rem !important;
+}
+
+.soldfor-price-div p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-top: -1.5rem;
+    margin-bottom: -1rem;
+}
+
+.sold-for-table-div {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.sold-for-table-row {
+    display: flex;
+}
+
+.sold-for-table-row .sold-for-table-column {
+    flex: 1 1 50%;
+    display: flex;
+    border-bottom: 1px solid #B8B8B8;
+    ;
+}
+
+.table-column-no1 {
+    flex: 1 1 35%;
+    border-right: 1px solid #B8B8B8;
+    ;
+    padding: 0.5rem 0px 0.5rem 1rem;
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.table-column-no2 {
+    flex: 1 1 65%;
+    border-right: 1px solid #B8B8B8;
+    ;
+    padding: 0.5rem 0px 0.5rem 1rem;
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C90;
+}
+
+.border-right-column2 {
+    border-right: 0;
+}
+
+.sold-for-table-div .sold-for-table-row:last-child .sold-for-table-column {
+    border-bottom: 0;
+}
+
+.executive-summery-div {
+    border-radius: 10px;
+    padding: 1rem;
+    border: 1px solid #B8B8B8;
+}
+
+.executive-summery-div p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #006C90;
+}
+
+.executive-summery-div p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.issue-modifications-div {
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0px 1rem 0px;
+    border: 1px solid #B8B8B8;
+}
+
+.issue-modifications-div ul {
+    margin-left: 0;
+    padding-left: 1.2rem;
+    list-style: none;
+}
+
+.issue-modifications-div ul li {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 0.2rem;
+}
+
+.issue-modifications-div p {
+    color: #006C90;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.issue-modifications-div ul li::before {
+    content: "";
+    background-color: #006C91;
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-left: -1.2rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.18rem;
+    border-radius: 50%;
+}
+
+.key-features-div {
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0px 1rem 0px;
+    border: 1px solid #B8B8B8;
+}
+
+.key-features-div ul {
+    margin-left: 0;
+    padding-left: 1.2rem;
+    list-style: none;
+}
+
+.key-features-div ul li {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 0.2rem;
+}
+
+.key-features-div p:nth-child(1) {
+    color: #006C90;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.key-features-div p:nth-child(2) {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.key-features-div ul li::before {
+    content: "";
+    background-color: #006C91;
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-left: -1.2rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.18rem;
+    border-radius: 50%;
+}
+
+.recent-service-history-div {
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0px 1rem 0px;
+    border: 1px solid #B8B8B8;
+}
+
+.recent-service-history-div ul {
+    margin-left: 0;
+    padding-left: 1.2rem;
+    list-style: none;
+}
+
+.recent-service-history-div ul li {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 0.2rem;
+}
+
+.recent-service-history-div p {
+    color: #006C90;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.recent-service-history-div ul li::before {
+    content: "";
+    background-color: #006C91;
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-left: -1.2rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.18rem;
+    border-radius: 50%;
+}
+
+.additional-included-items-div {
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0px 1rem 0px;
+    border: 1px solid #B8B8B8;
+}
+
+.additional-included-items-div ul {
+    margin-left: 0;
+    padding-left: 1.2rem;
+    list-style: none;
+}
+
+.additional-included-items-div ul li {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 0.2rem;
+}
+
+.additional-included-items-div p {
+    color: #006C90;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.additional-included-items-div ul li::before {
+    content: "";
+    background-color: #006C91;
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-left: -1.2rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.18rem;
+    border-radius: 50%;
+}
+
+.ownership-history-div {
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0rem 0px 1rem 0px;
+    border: 1px solid #B8B8B8;
+}
+
+.ownership-history-div p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #006C90;
+}
+
+.ownership-history-div p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.que-and-ans-top-div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.que-and-ans-top-div div:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #646464;
+}
+
+.que-and-ans-top-div div:nth-child(2) {
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    border: 1px solid #77C050;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: white;
+    border-radius: 10px;
+    padding: 0.66rem 1.22rem 0.66rem 1.22rem;
+    text-align: center;
+}
+
+
+.QAborderRadiusTop {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.QAborderRadiusbottom {
+    border-radius: 0 0 10px 10px !important;
+}
+
+.bottom-que-and-ans-div1 {
+    border: 1px solid #B8B8B8;
+    border-bottom: none;
+    min-height: 80px;
+    width: 300px;
+    padding: 0.6rem;
+    background: white;
+}
+
+.bottom-que-and-ans-div2 {
+    border: 1px solid #B8B8B8;
+    border-top: none;
+    min-height: 80px;
+    width: 300px;
+    padding: 0.6rem;
+    border-radius: 0px 0px 10px 10px;
+    background: white;
+}
+
+.bottom-que-and-ans-div2.answered {
+    border: 1px solid #B8B8B8;
+}
+
+.bottom-que-and-ans-para-div {
+    padding: 0px 0px 0px 1rem;
+}
+
+.bottom-que-and-ans-para-div p:nth-child(1) {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+    margin-bottom: 0px;
+}
+
+.bottom-que-and-ans-para-div p:nth-child(1) span {
+    font-weight: 400;
+    font-size: 12px;
+    color: #B8B8B8;
+}
+
+.bottom-que-and-ans-para-div p:nth-child(2) {
+    font-weight: 400;
+    font-size: 14px;
+    color: #646464;
+}
+
+.bottom-que-and-ans-para-div p:nth-child(2) span {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+}
+
+.que-and-ans-carausil-card-main-div {
+    width: 95%;
+}
+
+/* right part css start*/
+.all-comment-and-offer-main-div {
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+.getSticky{
+    top: 110px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: .5rem 1rem !important;
+    box-shadow: 0 0 15px rgba(0,0,0,0.125);
+}
+.ByItAndBitMainDiv.getSticky{
+    top: 110px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: .35rem 1rem !important;
+    box-shadow: 0 0 15px rgba(0,0,0,0.125);
+}
+.three-dots-dropList {
+    position: relative;
+}
+
+.three-dots-data {
+    background: #FFFFFF;
+    box-shadow: 0px 0px 10px rgb(0 0 0 / 25%);
+    padding: 0 !important;
+    min-width: 6rem !important;
+}
+.three-dots-data a{
+    padding: .35rem 1rem;
+    display: block;
+    text-decoration: none;
+}
+.three-dots-data a:hover{
+    background-color: #f5f5f5;
+}
+
+.three-dots-data a:focus {
+    text-decoration: none;
+    background: rgb(250, 248, 248);
+}
+
+.three-dots-data li:nth-child(2) a {
+    border-top: 1px solid rgba(198, 207, 250, 0.35);
+}
+
+.three-dots-data p {
+    font-size: 18px;
+}
+
+.three-dots-data li:nth-child(1) a p:before {
+    content: url('../images/icons/pin.svg');
+    padding-right: 0.6rem;
+}
+
+.three-dots-data li:nth-child(2) a p:before {
+    content: url('../images/icons/flag.svg');
+    padding-right: 0.6rem;
+}
+
+.three-dots-data li:hover {
+    background: rgb(250, 248, 248);
+    color: #2B5E9F !important;
+}
+
+.three-dots-dropList:hover .three-dots-data {
+    display: block;
+    cursor: pointer;
+}
+
+.all-comment-and-offer-top-div {
+    display: flex;
+    justify-content: space-between;
+    background: #03ABE3;
+    border-radius: 10px 10px 0px 0px;
+    padding: 0.7rem 0.6rem;
+    gap: 0.5rem;
+}
+
+.all-comment-and-offer-top-div .all-comment-btn:nth-child(1){
+    flex: 1;
+}
+.all-comment-btn {
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    font-weight: 700;
+    padding: 5px 6px 5px 6px;
+    /* margin: 0.7rem 0.6rem 0.7rem 0.6rem; */
+    text-align: center;
+    cursor: pointer;
+}
+
+.all-comment-and-offer-top-div .active {
+    background: white;
+    color: #03ABE3;
+}
+
+.minimize-and-maximize-btn {
+    background: white;
+    border-radius: 10px;
+    padding: 0 10px 0 10px;
+    /* margin: 0.7rem 0.6rem 0.7rem 0.6rem; */
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.all-comment-and-offer-middle-div {
+    margin: 0.5rem;
+    overflow-y: auto !important;
+    height: 425px;
+}
+
+.all-comment-and-offer-middle-div::-webkit-scrollbar {
+    width: 0 !important;
+}
+
+.all-comment-and-offer-midle-div1 {
+    border: 1px solid #B8B8B8;
+    padding: 0.6rem;
+    border-radius: 10px;
+    background: white;
+    margin-bottom: 0.625rem;
+}
+
+.all-comment-and-offer-midle-div1-para {
+    padding: 0px 0px 0px 1rem;
+    flex-grow: 1;
+}
+
+.all-comment-and-offer-midle-div1-para p:nth-child(1) {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+    margin-bottom: 0px;
+}
+
+.all-comment-and-offer-midle-div1-para p:nth-child(1) span {
+    font-weight: 400;
+    font-size: 12px;
+    color: #B8B8B8;
+}
+
+.all-comment-and-offer-midle-div1-para p:nth-child(2) {
+    font-weight: 400;
+    font-size: 14px;
+    color: #646464;
+    word-break: break-word;
+}
+
+.all-comment-and-offer-midle-bid-para {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #77C050 !important;
+}
+
+.all-comment-and-offer-bottom-div {
+    margin: 1rem 0px 0.1rem 0px;
+}
+
+.input-field-comment-div {
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.input-field-comment-div input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.input-field-comment-div input:focus {
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.input-field-comment-div input::placeholder {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.all-comment-and-offer-midle-bid-para {
+    font-size: 24px;
+    font-weight: 700;
+    color: #77C050;
+}
+
+.past-auction-right-cars-heading-div {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0px 0px -1rem 0px;
+}
+
+.past-auction-right-cars-inner-div {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    border-radius: 10px;
+}
+
+.past-auction-right-cars-image-div {
+    position: relative;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.past-auction-right-cars-star-div {
+    position: absolute;
+    padding: 15px 15px 0px 0px;
+}
+
+.past-auction-right-cars-para1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.past-auction-right-cars-para2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: -1rem;
+    line-height: 22px;
+}
+
+.past-auction-right-cars-para3 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+    margin-top: -0.8rem;
+}
+
+/* moble-view-css start */
+#mobile-view-main-section {
+    background: #F3F3F4;
+}
+
+.top-auction-eded-div-sticky {
+    position: sticky;
+    top: 65px;
+    z-index: 2;
+}
+
+.mobile-view-top-header1 {
+    background: #A20030;
+    font-size: 14px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding: 2px 0px 2px 0px;
+    border-radius: 10px 10px 0px 0px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.mobile-view-top-header2 {
+    background: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    color: #A20030;
+    padding: 2px 0px 2px 0px;
+    border-radius: 0px 0px 10px 10px;
+    text-align: center;
+}
+
+.mobile-view-card-main-div {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.mobile-view-card-image-div {
+    position: relative;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.mobile-view-card-star-div {
+    position: absolute;
+    padding: 15px 15px 0px 0px;
+    z-index: 1;
+}
+
+.mobile-view-car-name-head {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-bottom: -1rem;
+}
+
+.mobile-view-cmnt-btn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background-color: white;
+    padding: 0.58rem 1rem 0.58rem 1rem;
+    border-radius: 10px 0px 0px 10px;
+    text-align: center;
+    width: 50%;
+    cursor: pointer;
+}
+
+.mobile-view-features-btn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background-color: white;
+    padding: 0.58rem 1rem 0.58rem 1rem;
+    border-radius: 0px 10px 10px 0px;
+    text-align: center;
+    width: 50%;
+    border-top: 1px solid #B8B8B8;
+    border-right: 1px solid #B8B8B8;
+    border-bottom: 1px solid #B8B8B8;
+    cursor: pointer;
+}
+
+#cmnt-feature-btn .active {
+    color: white;
+    background-color: #03ABE3;
+}
+
+.mobile-view-left-soldfor {
+    width: 50%;
+}
+
+.mobile-view-right-sellerEnded-side {
+    width: 50%;
+}
+
+.mobile-view-left-soldfor p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.mobile-view-left-soldfor p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-top: -1rem;
+    margin-bottom: 0;
+    word-wrap: break-word;
+}
+
+.mobile-view-right-sellerEnded-side {
+    display: flex;
+    align-items: center;
+}
+
+.left-border-div-seller-ended {
+    border-left: 1px solid #B8B8B8;
+    height: 60px;
+    padding-left: 0.8rem;
+}
+
+.left-border-div-seller-ended p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: 0.5rem;
+    margin-bottom: -0.05rem;
+}
+
+.left-border-div-seller-ended span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+}
+
+.mobile-botom-border {
+    padding-top: 0;
+    border-top: 1px dashed #B8B8B8;
+}
+
+.mobile-sold-for-table-div {
+    border: 1px solid #B8B8B8;
+    ;
+    border-radius: 10px;
+}
+
+.mobile-sold-for-table-row {
+    display: block;
+}
+
+.mobile-sold-for-table-row .mobile-sold-for-table-column {
+    flex: 1 1 50%;
+    display: flex;
+    border-bottom: 1px solid #B8B8B8;
+    ;
+}
+
+.mobile-table-column-no1 {
+    flex: 1 1 35%;
+    border-right: 1px solid #B8B8B8;
+    ;
+    padding: 0.5rem 0px 0.5rem 1rem;
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.mobile-table-column-no2 {
+    flex: 1 1 65%;
+    border-right: none;
+    ;
+    padding: 0.5rem 0px 0.5rem 1rem;
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C90;
+}
+
+.mobile-border-right-column2 {
+    border-right: 0;
+}
+
+.mobile-sold-for-table-div .mobile-sold-for-table-row:last-child .mobile-sold-for-table-column {
+    border-bottom: 0;
+}
+
+.mobile-que-and-ans-top-div {
+    display: flex;
+    justify-content: center;
+}
+
+.mobile-que-and-ans-top-div div:nth-child(1) {
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    border: 1px solid #77C050;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: white;
+    border-radius: 10px;
+    padding: 0.66rem 1.22rem 0.66rem 1.22rem;
+    text-align: center;
+    width: 100%;
+}
+
+.mobile-bottom-que-and-ans-div1 {
+    border: 1px solid #B8B8B8;
+    padding: 0.6rem;
+    border-radius: 10px 10px 10px 10px;
+    background: white;
+}
+
+.mobile-bottom-que-and-ans-div2 {
+    border: 1px solid #B8B8B8;
+    padding: 0.6rem;
+    border-radius: 10px 10px 10px 10px;
+    background: white;
+}
+
+.mobile-bottom-que-and-ans-para-div {
+    padding: 0px 0px 0px 1rem;
+}
+
+.mobile-bottom-que-and-ans-para-div p:nth-child(1) {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+    margin-bottom: 0px;
+}
+
+.mobile-bottom-que-and-ans-para-div p:nth-child(1) span {
+    font-weight: 400;
+    font-size: 12px;
+    color: #B8B8B8;
+}
+
+.mobile-bottom-que-and-ans-para-div p:nth-child(2) {
+    font-weight: 400;
+    font-size: 14px;
+    color: #646464;
+}
+
+.mobile-bottom-que-and-ans-para-div p:nth-child(2) span {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+}
+
+.mobile-que-and-ans-carausil-card-main-div {
+    width: 95%;
+}
+
+/* *********************************************************************
+                      Past auction page css end here 
+********************************************************************* */
+/* *********************************************************************
+                     auction live page1 css start here 
+********************************************************************* */
+
+#removingClass {
+    display: flex;
+}
+
+.hideCountdownCircle {
+    display: none !important;
+}
+
+.red-green-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.top-auction-buyItNow-red-div {
+    display: flex;
+    justify-content: space-between;
+    background: #5A050B;
+    border-radius: 5px 5px 0px 0px;
+}
+
+.top-auction-buyItNow-red-div .redGreenFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+.top-auction-buyItNow-red-div.timeout .redGreenFirstPara {
+      color: #fff;
+}
+
+#green-top-circle-rating1,
+#top-circle-rating2,
+#top-circle-rating3,
+#top-circle-rating4,
+#top-circle-rating5,
+#top-circle-rating6,
+#top-circle-rating7,
+#top-circle-rating8,
+#top-circle-rating9,
+#top-circle-rating10,
+#top-circle-rating11,
+#top-circle-rating12,
+#top-circle-rating13,
+#top-circle-rating14,
+#top-circle-rating15,
+#top-circle-rating16,
+#top-circle-rating17,
+#top-circle-rating18,
+#top-circle-rating19,
+#top-circle-rating20,
+#top-circle-rating21,
+#top-circle-rating22,
+#top-circle-rating23,
+#top-circle-rating24 {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+#top-circle-rating1,
+#top-circle-rating2,
+#top-circle-rating3,
+#top-circle-rating4,
+#top-circle-rating5,
+#top-circle-rating6,
+#top-circle-rating7,
+#top-circle-rating8,
+#top-circle-rating9,
+#top-circle-rating10,
+#top-circle-rating11,
+#top-circle-rating12,
+#top-circle-rating13,
+#top-circle-rating14,
+#top-circle-rating15,
+#top-circle-rating16,
+#top-circle-rating17,
+#top-circle-rating18,
+#top-circle-rating19,
+#top-circle-rating20,
+#top-circle-rating21,
+#top-circle-rating22,
+#top-circle-rating23,
+#top-circle-rating24 {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #F30C1C;
+    border: 1px solid #F30C1C;
+}
+
+.top-auction-buyItNow-red-div .redGreenSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F30C1C;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+.top-auction-buyItNow-red-div.timeout .redGreenSecondPara {
+    color: #FFF;
+}
+
+.top-auction-EndedIn-green-div {
+    display: flex;
+    justify-content: space-between;
+    background: #153901;
+    border-radius: 0px 0px 5px 5px;
+}
+
+.top-auction-EndedIn-green-div .redGreenThirdPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
+    padding: 2px 0px 2px 1rem;
+}
+
+.top-auction-EndedIn-green-div .redGreenFourthPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    margin: 0px;
+    padding: 2px 1rem 2px 0rem;
+}
+
+.ByItAndBitDiv1 p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.ByItAndBitDiv2 p {
+    font-size: 26px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    word-break: break-all;
+}
+
+.ByItAndBitDiv3 button {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    background: #77C050;
+    border-radius: 10px;
+    padding: 0.6rem 1rem 0.6rem 1rem;
+    box-shadow: none;
+}
+
+.ByItAndBitDiv3 button:hover {
+    color: #77C050;
+    background: white;
+    border: 1px solid #77C050;
+    box-shadow: none;
+}
+
+.ByItAndBitDiv4 p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.ByItAndBitDiv5 p:nth-child(1) {
+    font-size: 26px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+    word-break: break-all;
+    float: right;
+}
+
+.ByItAndBitDiv5 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    float: right;
+}
+
+.ByItAndBitDiv5 p:nth-child(2) span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C90;
+}
+
+.ByItAndBitDiv6 button {
+    font-size: 16px;
+    font-weight: 700;
+    color: #77C050;
+    background: white;
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    padding: 0.6rem 1.5rem 0.6rem 1.5rem;
+    box-shadow: none;
+}
+
+.ByItAndBitDiv6 button:hover {
+    color: white;
+    background: #77C050;
+    box-shadow: none;
+}
+
+/* mobile view css start */
+.mobile-top-circle-divs1 {
+    width: 7.2px;
+    overflow: hidden;
+    float: right;
+    margin: 0;
+    margin-bottom: -0.002rem;
+}
+
+.mobile-top-circle-divs2 {
+    width: 6.5px;
+    overflow: hidden;
+    float: left;
+    transform: rotate(180deg);
+    margin: 0;
+    margin-bottom: 0.002rem;
+    margin-left: -0.05rem;
+}
+
+.mobileTopCircleMarginDiv {
+    display: flex;
+    width: 100%;
+    margin-left: 3.5px;
+    margin-right: 3.5px;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#mobile-removingClass {
+    display: flex;
+}
+
+.mobile-red-green-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.mobile-top-auction-buyItNow-red-div {
+    display: flex;
+    justify-content: space-between;
+    background: #5A050B;
+    border-radius: 5px 5px 0px 0px;
+    margin: 0;
+    padding: 0;
+}
+
+#mobile-card-redBlue-line-main-div {
+    position: absolute;
+    width: 99%;
+    bottom: 2px;
+    left: 1px;
+}
+
+#mobile-card-redBlue-line {
+    border-radius: 0px 0px 0px 10px;
+    height: 7px;
+    background: #A10030;
+}
+
+.mobile-top-auction-buyItNow-red-div .mobile-redGreenFirstPara {
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+.mobile-top-auction-buyItNow-red-div.timeout .mobile-redGreenFirstPara {
+    color: white;
+}
+
+#mobile-top-circle-rating1,
+#mobile-top-circle-rating2,
+#mobile-top-circle-rating3,
+#mobile-top-circle-rating4,
+#mobile-top-circle-rating5,
+#mobile-top-circle-rating6,
+#mobile-top-circle-rating7,
+#mobile-top-circle-rating8,
+#mobile-top-circle-rating9,
+#mobile-top-circle-rating10,
+#mobile-top-circle-rating11,
+#mobile-top-circle-rating12,
+#mobile-top-circle-rating13,
+#mobile-top-circle-rating14,
+#mobile-top-circle-rating15,
+#mobile-top-circle-rating16,
+#mobile-top-circle-rating17,
+#mobile-top-circle-rating18,
+#mobile-top-circle-rating19,
+#mobile-top-circle-rating20,
+#mobile-top-circle-rating21,
+#mobile-top-circle-rating22,
+#mobile-top-circle-rating23,
+#mobile-top-circle-rating24 {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+#mobile-top-circle-rating1,
+#mobile-top-circle-rating2,
+#mobile-top-circle-rating3,
+#mobile-top-circle-rating4,
+#mobile-top-circle-rating5,
+#mobile-top-circle-rating6,
+#mobile-top-circle-rating7,
+#mobile-top-circle-rating8,
+#mobile-top-circle-rating9,
+#mobile-top-circle-rating10,
+#mobile-top-circle-rating11,
+#mobile-top-circle-rating12,
+#mobile-top-circle-rating13,
+#mobile-top-circle-rating14,
+#mobile-top-circle-rating15,
+#mobile-top-circle-rating16,
+#mobile-top-circle-rating17,
+#mobile-top-circle-rating18,
+#mobile-top-circle-rating19,
+#mobile-top-circle-rating20,
+#mobile-top-circle-rating21,
+#mobile-top-circle-rating22,
+#mobile-top-circle-rating23,
+#mobile-top-circle-rating24 {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: #F30C1C;
+    border: 1px solid #F30C1C;
+}
+
+.mobile-top-auction-buyItNow-red-div .mobile-redGreenSecondPara {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F30C1C;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+.mobile-top-auction-buyItNow-red-div.timeout .mobile-redGreenSecondPara {
+    color: #FFF;
+}
+
+.mobile-top-auction-EndedIn-green-div {
+    display: flex;
+    justify-content: space-between;
+    background: #153901;
+    border-radius: 0px 0px 5px 5px;
+    margin-top: -1px;
+}
+
+.mobile-top-auction-EndedIn-green-div .mobile-redGreenThirdPara {
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
+    padding: 2px 0px 2px 1rem;
+}
+
+.mobile-top-auction-EndedIn-green-div .mobile-redGreenFourthPara {
+    font-size: 14px;
+    font-weight: 700;
+    color: #77C050;
+    margin: 0px;
+    padding: 2px 1rem 2px 0rem;
+}
+
+.MobileCarosilSliders {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.mobile-buyItNow-col1 p:nth-child(1) {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.mobile-buyItNow-col1 p:nth-child(2) {
+    color: #03ABE3;
+    font-size: 38px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+    word-break: break-all;
+}
+
+.mobile-buyItNow-col1 p:nth-child(3) {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.mobile-buyItNow-col1 p:nth-child(3) span {
+    color: #006C91;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.mobile-buyItNow-col2 button {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 0.7rem 1.5rem 0.7rem 1.5rem;
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+    text-align: center;
+}
+
+.mobile-buyItNow-col2 button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+.mobile-PlaceBid-col2 button {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 0.6rem 1.9rem 0.6rem 1.9rem;
+    border-radius: 10px;
+    box-shadow: none;
+    text-align: center;
+}
+
+.mobile-PlaceBid-col2 button:hover {
+    background: #77C050;
+    color: white;
+}
+
+.mobileView-input-comment-main-div {
+    margin: 1rem 0px 0.1rem 0px;
+    background: white;
+    border-radius: 10px;
+}
+
+.mobileView-input-field-comment-div {
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.mobileView-input-field-comment-div input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.mobileView-input-field-comment-div input:focus {
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.mobileView-input-field-comment-div input::placeholder {
+    color: #B8B8B8;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* *********************************************************************
+                     auction live page1 css end here 
+********************************************************************* */
+/* *********************************************************************
+           auction live page only buy it now css start here 
+********************************************************************* */
+.red-BuyItNowActivetop-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.red-BuyItNowActive-top-auction-buyItNow-red-div {
+    display: flex;
+    justify-content: space-between;
+    background: #5A050B;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.red-BuyItNowActive-top-auction-buyItNow-red-div .red-BuyItNowActiveFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+
+.red-BuyItNowActive-circle-rating {
+    margin-left: 3.5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #F30C1C;
+    border: 1px solid #F30C1C;
+}
+
+.red-BuyItNowActive-circle-rating:nth-child(1) {
+    margin-left: 5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+.red-BuyItNowActive-top-auction-buyItNow-red-div .red-BuyItNowActiveSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F30C1C;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+
+.BuyItNowActive-ByItAndBitDiv1{
+    display: flex;
+    align-items: center;
+}
+
+.BuyItNowActive-ByItAndBitDiv1 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    margin-right: 2rem;
+}
+
+.BuyItNowActive-ByItAndBitDiv1 p:nth-child(2) {
+    font-size: 32px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.BuyItNowActive-ByItAndBitDiv1 p:nth-child(3) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.BuyItNowActive-ByItAndBitDiv1 p:nth-child(3) span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+    margin: 0;
+}
+
+.BuyItNowActive-ByItAndBitDiv1 p.highest-bid-amount{
+    font-size: 32px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    line-height: 1;
+}
+.BuyItNowActive-ByItAndBitDiv1 p.highest-bidder-introduction{
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+.BuyItNowActive-ByItAndBitDiv1 p.highest-bidder-introduction span{
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+    margin: 0;
+}
+.BuyItNowActive-ByItAndBitDiv3 button {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    background: #77C050;
+    border-radius: 10px;
+    padding: 0.6rem 2rem 0.6rem 2rem;
+    box-shadow: none;
+}
+
+.BuyItNowActive-ByItAndBitDiv3 button:hover {
+    color: #77C050;
+    background: white;
+    border: 1px solid #77C050;
+    box-shadow: none;
+}
+
+/* mobile css */
+.mobile-red-BuyItNowActivetop-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.mobile-red-BuyItNowActive-top-auction-buyItNow-red-div {
+    display: flex;
+    justify-content: space-between;
+    background: #5A050B;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.mobile-red-BuyItNowActive-top-auction-buyItNow-red-div .mobile-red-BuyItNowActiveFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+
+.mobile-BuyItNowActive-circle-rating {
+    margin-left: 4px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: #F30C1C;
+    border: 1px solid #F30C1C;
+}
+
+.mobile-BuyItNowActive-circle-rating:nth-child(1) {
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+.mobile-red-BuyItNowActive-top-auction-buyItNow-red-div .mobile-red-BuyItNowActiveSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F30C1C;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+
+/* *********************************************************************
+           auction live page only buy it now css end here 
+********************************************************************* */
+/* *********************************************************************
+           auction live page only place biding css start here 
+********************************************************************* */
+.green-BidingNowActivetop-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.green-BidingNowActive-top-auction-BidingNow-green-div {
+    display: flex;
+    justify-content: space-between;
+    background: #153901;
+    border-radius: 5px 5px 5px 5px;
+    overflow: hidden;
+}
+
+.green-BidingNowActive-top-auction-BidingNow-green-div .green-BidingNowActiveFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+
+.green-top-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #77C050;
+}
+
+.active-green-circle {
+    background-color: #77C050;
+}
+
+.red-top-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+.active-red-circle {
+    background-color: #F30C1C;
+}
+
+.green-BidingNowActive-top-auction-BidingNow-green-div .green-BidingNowActiveSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+.green-BidingNowActive-top-auction-BidingNow-green-div.timeout .green-BidingNowActiveSecondPara {
+    color: #FFF;
+}
+
+.BidingNowActive-ByItAndBitDiv1 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.BidingNowActive-ByItAndBitDiv1 p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.BidingNowActive-ByItAndBitDiv3 button {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    background: #77C050;
+    border-radius: 10px;
+    padding: 0.6rem 2rem 0.6rem 2rem;
+    box-shadow: none;
+}
+
+.BidingNowActive-ByItAndBitDiv3 button:hover {
+    color: #77C050;
+    background: white;
+    border: 1px solid #77C050;
+    box-shadow: none;
+}
+
+/* mobile css */
+.mobile-green-BidingNowActivetop-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.mobile-green-BidingNowActive-top-auction-BidingNow-green-div {
+    display: flex;
+    justify-content: space-between;
+    background: #153901;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.mobile-green-BidingNowActive-top-auction-BidingNow-green-div .mobile-green-BidingNowActiveFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+.mobile-green-BidingNowActive-top-auction-BidingNow-green-div.timeout .mobile-green-BidingNowActiveFirstPara {
+    color: white;
+}
+
+.green-mobile-top-circle {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #77C050;
+}
+
+.active-green-mobile-circle {
+    background-color: #77C050;
+}
+
+.red-mobile-top-circle {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #F30C1C;
+}
+
+.active-red-mobile-circle {
+    background-color: #F30C1C;
+}
+.mobile-green-BidingNowActive-top-auction-BidingNow-green-div .mobile-green-BidingNowActiveSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+.mobile-green-BidingNowActive-top-auction-BidingNow-green-div.timeout .mobile-green-BidingNowActiveSecondPara {
+    color: #fff;
+}
+
+/* *********************************************************************
+           auction live page only place biding css end here 
+********************************************************************* */
+/* *********************************************************************
+          second chance nonBidder css start here 
+********************************************************************* */
+.blue-non-binding-top-div {
+    position: sticky !important;
+    top: 80px;
+    z-index: 2;
+}
+
+.blue-non-binding-top-auction-BidingNow-blue-div {
+    display: flex;
+    justify-content: space-between;
+    background: #03ABE3;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.blue-non-binding-top-auction-BidingNow-blue-div .blue-non-bindingFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+
+.blue-non-binding-top-auction-BidingNow-blue-div .blue-non-bindingSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+
+/* mobile css */
+.mobile-blue-non-binding-top-div {
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.mobile-blue-non-binding-top-auction-BidingNow-blue-div {
+    display: flex;
+    justify-content: space-between;
+    background: #03ABE3;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.mobile-blue-non-binding-top-auction-BidingNow-blue-div .mobile-blue-non-bindingFirstPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 2px 0px 2px 1rem;
+    margin: 0;
+}
+
+.mobile-blue-non-binding-top-auction-BidingNow-blue-div .mobile-blue-non-bindingSecondPara {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
+    padding: 2px 1rem 2px 0.6rem;
+    margin: 0;
+}
+
+.SecondChanceOfferPeriod {
+    border-radius: 10px;
+    padding: 1rem;
+    border: 1px solid #B8B8B8;
+}
+
+.SecondChanceOfferPerioddiv1 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0.5;
+}
+
+.SecondChanceOfferPerioddiv1 p span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #03ABE3;
+}
+
+.SecondChanceOfferPerioddiv2 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    padding: 0;
+}
+
+.SecondChanceOfferPerioddiv2 p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.SecondChanceOfferPerioddiv2 p:nth-child(3) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.SecondChanceOfferPerioddiv2 p:nth-child(3) span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.SecondChanceOfferPerioddiv3 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+}
+
+.SecondChanceOfferPerioddiv3 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: -0.8rem;
+}
+
+.all-comment-and-offer-top-div .deactiveOnlybidBtn {
+    opacity: 0.5;
+}
+
+/* mobile css */
+.mobileSecondChanceOfferPeriod {
+    border-radius: 10px;
+    padding: 1rem;
+    border: 1px solid #B8B8B8;
+}
+
+.mobileSecondChanceOfferPerioddiv1 p {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0.5;
+}
+
+.mobileSecondChanceOfferPerioddiv1 p span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #03ABE3;
+}
+
+.mobileSecondChanceOfferPerioddiv2 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    padding: 0;
+}
+
+.mobileSecondChanceOfferPerioddiv2 p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.mobileSecondChanceOfferPerioddiv2 p:nth-child(3) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.mobileSecondChanceOfferPeriodcolumn {
+    border-left: 1px solid #B8B8B8;
+}
+
+.mobileSecondChanceOfferPerioddiv2 p:nth-child(3) span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+    margin: -0.5rem 0px 0px 0px;
+    padding: 0;
+}
+
+.mobileSecondChanceOfferPerioddiv3 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+}
+
+.mobileSecondChanceOfferPerioddiv3 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: -0.8rem;
+}
+
+/* *********************************************************************
+          second chance nonBidder css end here 
+********************************************************************* */
+/* *********************************************************************
+          second chance Bidder css start here 
+********************************************************************* */
+.PlaceOfferMainDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 0.8rem;
+}
+
+.PlaceOfferDiv1 {
+    width: 75%;
+}
+
+.PlaceOfferDiv1 input {
+    height: 50px;
+    border-radius: 10px;
+    padding-left: 1.75rem;
+}
+.PlaceOfferDiv1 .dollar-sign {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 1rem;
+    font-size: 1.125rem;
+}
+.ml-28{
+    padding-left: 1.75rem !important;
+}
+.focus-color:focus{
+    color: #202020;
+}
+.dollar-sign {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 1rem;
+    font-size: 1.125rem;
+    line-height: 1;
+    font-weight: 500;
+}
+
+
+.PlaceOfferDiv1.error input {
+    border-color: #A10030;
+}
+
+.PlaceOfferDiv1 input:focus {
+    box-shadow: none;
+}
+
+.PlaceOfferDiv1 input::placeholder {
+    font-size: 18px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.PlaceOfferDiv2 {
+    width: 25%;
+}
+
+.PlaceOfferDiv2 a {
+    text-decoration: none;
+    float: right;
+}
+
+.PlaceOfferDiv2 a button {
+    font-size: 18px;
+    font-weight: 700;
+    padding: 0.66rem 2.2rem 0.66rem 2.2rem;
+    border-radius: 10px;
+    background: #77C050;
+    color: white;
+}
+
+.PlaceOfferDiv2 a button:hover {
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    background: transparent;
+    color: #77C050;
+}
+
+@media (max-width:1400px) {
+    .PlaceOfferDiv2 a button {
+        padding: 0.66rem 2rem;
+        font-size: 14px;
+    }
+}
+
+@media (max-width:1200px) {
+    .PlaceOfferDiv2 a button {
+        padding: 0.66rem 1.5rem;
+        font-size: 14px;
+    }
+}
+
+/* mobile css */
+.MobilePlaceOfferMainDiv {
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 0.8rem;
+}
+
+.MobilePlaceOfferDiv1 input {
+    height: 50px;
+    border-radius: 10px;
+}
+
+
+.MobilePlaceOfferDiv1.error input {
+    border-color: #A10030;
+}
+
+.MobilePlaceOfferDiv1 input:focus {
+    box-shadow: none;
+}
+
+.MobilePlaceOfferDiv1 input::placeholder {
+    font-size: 18px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.MobilePlaceOfferDiv2 a {
+    text-decoration: none;
+}
+
+.MobilePlaceOfferDiv2 a button {
+    font-size: 18px;
+    font-weight: 700;
+    padding: 0.66rem 0rem 0.66rem 0rem;
+    border-radius: 10px;
+    background: #77C050;
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: 0.7rem 0px 0.2rem 0px;
+}
+
+.MobilePlaceOfferDiv2 a button:hover {
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    background: transparent;
+    color: #77C050;
+}
+
+.border-para-padding-0 {
+    padding: 0;
+    margin: 0;
+}
+
+/* Second chance period modal css start */
+.secondChance-model-innerdiv {
+    margin-top: 6rem !important;
+}
+
+.secondChance-model-main-content-area {
+    width: 411px !important;
+    height: 338px !important;
+    background: #FFFFFF !important;
+}
+
+.secondChance-model-para1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: -1.5rem 0px 6px 0px;
+}
+
+.secondChance-model-para2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.secondChance-model-para3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding: 0;
+    margin: 0;
+    padding-bottom: -5srem;
+}
+
+/* *********************************************************************
+          second chance Bidder css end here 
+********************************************************************* */
+/* *********************************************************************
+          seler see no Offermade css start here 
+********************************************************************* */
+.SelerSee-no-offerMade-drop-para p {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.SelerSee-no-offerMade-drop-para img {
+    cursor: pointer;
+}
+
+.dropdownTable1 tr th {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    border: 0;
+    padding-bottom: 0;
+}
+
+.dropdownTable1 tr td {
+    font-size: 14px;
+    font-weight: 400;
+    color: #006C90;
+    border: 0;
+    text-align: right;
+    padding-bottom: 0;
+}
+
+.dropdownTable1div {
+    margin-top: -1rem;
+}
+
+.SelerSeeNoOfferMadebeforeInput-para {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-bottom: 0;
+}
+
+.selerSee-table-div {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.selerSee-table-row {
+    display: flex;
+}
+
+.selerSee-table-row .selerSee-table-column {
+    flex: 1 1 50%;
+    display: flex;
+    border-bottom: 1px solid #B8B8B8;
+}
+
+.selerSee-table-column-no1 {
+    flex: 1 1 50%;
+    border-right: 1px solid #B8B8B8;
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.selerSee-table-column-no2 {
+    flex: 1 1 50%;
+    border-right: 1px solid #B8B8B8;
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C90;
+}
+
+.border-right-column2 {
+    border-right: 0;
+}
+
+.selerSee-table-div .selerSee-table-row:last-child .selerSee-table-column {
+    border-bottom: 0;
+}
+
+.selerSee-table-heading {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding: 0 0px 0px 1rem;
+    padding-top: 1.2rem;
+}
+
+.selerSee-table-FirstThirdColumn {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    padding: 0 0px 0px 1rem;
+    padding-top: 1.2rem;
+}
+
+.selerSee-table-FirstThirdColumn span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+    margin: 0;
+}
+
+.selerSee-table-secondColumn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #006C91;
+    padding: 0 0px 0px 1rem;
+    padding-top: 1.2rem;
+}
+
+.forAcceptPara {
+    color: #77C050 !important;
+}
+
+.selerSee-table-fourthColumn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #A10030;
+    padding: 0 0px 0px 1rem;
+    padding-top: 1.7rem;
+}
+
+.selerSeeFourthColBtn {
+    height: 25px;
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+    padding: 0px 1.4rem 0px 1.4rem;
+    margin: 1.7rem 1rem 0px 0px;
+    border-radius: 5px;
+}
+
+/* *********************************************************************
+          seler see no Offermade css end here 
+********************************************************************* */
+/* *********************************************************************
+          ask seller que modal css start here 
+********************************************************************* */
+.QandAInnerCarousel{
+    width: 90%!important;
+}
+.QandAPrevBtn{
+    position: absolute!important;;
+    left:-3.6rem!important;
+}
+.QandANextvBtn{
+    position: absolute!important;
+    right: -3.6rem!important;
+}
+@media (max-width:1400px) {
+    .QandAPrevBtn{
+        position: absolute!important;;
+        left:-3rem!important;
+    }
+    .QandANextvBtn{
+        position: absolute!important;
+        right: -3rem!important;
+    }   
+}
+@media (max-width:1200px) {
+    .QandAPrevBtn{
+        position: absolute!important;;
+        left:-2.5rem!important;
+    }
+    .QandANextvBtn{
+        position: absolute!important;
+        right: -2.5rem!important;
+    }   
+}
+.rotateCarouselPrevIcon{
+    transform: rotate(180deg);
+}
+.askquestion-model-main-content-area {
+    width: 411px !important;
+    height: 391px !important;
+    background: #FFFFFF !important;
+}
+
+.askSellerQuestionModalMainBody label {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding: 0;
+    margin-top: -1.5rem;
+}
+
+.askSellerQuestionModalMainBody textarea {
+    border-radius: 10px;
+    border: 1px solid #B8B8B8;
+    width: 376px;
+    height: 127px;
+    resize: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0.5rem;
+}
+
+.askSellerQuestionModalMainBody textarea:focus {
+    outline: none !important;
+    color: #616060;
+}
+
+.ask-seller-a-question-modal-button button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+}
+
+.ask-seller-a-question-modal-button button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+/* mobile css */
+.askSeller-mobile-topDiv p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.askSellerQuestionsliderMainBody textarea {
+    border-radius: 10px;
+    border: 1px solid #B8B8B8;
+    width: 100%;
+    height: 328px;
+    resize: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0.5rem;
+}
+
+.askSellerQuestionsliderMainBody textarea:focus {
+    outline: none !important;
+    color: #616060;
+}
+
+.ask-seller-a-question-slide-button button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+}
+
+.ask-seller-a-question-slide-button button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+/* *********************************************************************
+          ask selle  que modal css end here 
+********************************************************************* */
+/* *********************************************************************
+          watchlist modal css start here 
+********************************************************************* */
+.watchList-model-main-content-area {
+    width: 411px !important;
+    height: auto !important;
+    background: #FFFFFF !important;
+}
+
+.watchlistHeader p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.watchList-close-btn {
+    margin-top: -6rem;
+}
+
+.watchListModalDiv1 p {
+    margin: -2rem 0px 0px 0px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.watchListModalDiv2 p {
+    margin: 1rem 0px 0px 0px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.watchListModalDiv3 input[type=checkbox] {
+    height: 0;
+    width: 0;
+    visibility: hidden;
+}
+
+.watchListModalDiv3 label {
+    cursor: pointer;
+    text-indent: -9999px;
+    width: 40px;
+    height: 24px;
+    background: #646464;
+    border: 1px solid #646464;
+    display: block;
+    border-radius: 100px;
+    position: relative;
+}
+
+.watchListModalDiv3 label:after {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+
+.watchListModalDiv3 input:checked+label {
+    background: #03ABE3;
+    border: none !important;
+}
+
+.watchListModalDiv3 input:checked+label:after {
+    top: 2px;
+    left: calc(100% - 2px);
+    transform: translateX(-100%);
+}
+
+.watchListModalDiv3 {
+    margin: 0.8rem 0px 0.8rem 0px;
+}
+
+.watchListModalDiv3 p {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.watchListModalDiv3 input {
+    padding: 0;
+    margin: 0;
+}
+
+.watchListModalDiv4 {
+    text-align: center;
+}
+
+.watchListModalDiv4 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    padding: 0.6rem 0px 0px 0px;
+}
+
+.watchListModalDiv4 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #03ABE3;
+    padding: 0;
+    margin: -1rem 0px 0px 0px;
+}
+
+/* mobile */
+.watchListsliderDiv1 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.mobileWatchListSliderDiv3 input[type=checkbox] {
+    height: 0;
+    width: 0;
+    visibility: hidden;
+}
+
+.mobileWatchListSliderDiv3 label {
+    cursor: pointer;
+    text-indent: -9999px;
+    width: 40px;
+    height: 24px;
+    background: #646464;
+    border: 1px solid #646464;
+    display: block;
+    border-radius: 100px;
+    position: relative;
+}
+
+.mobileWatchListSliderDiv3 label:after {
+    content: '';
+    position: absolute;
+    top: 1.5px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+
+.mobileWatchListSliderDiv3 input:checked+label {
+    background: #03ABE3;
+    border: none !important;
+}
+
+.mobileWatchListSliderDiv3 input:checked+label:after {
+    left: calc(100% - 2px);
+    transform: translateX(-100%);
+}
+
+.mobileWatchListSliderDiv3 {
+    margin: 0.8rem 0px 0.8rem 0px;
+}
+
+.mobileWatchListSliderDiv3 p {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.mobileWatchListSliderDiv3 input {
+    padding: 0;
+    margin: 0;
+}
+
+.mobileWatchListSliderDiv4 {
+    text-align: center;
+}
+
+.mobileWatchListSliderDiv4 p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    padding: 0.6rem 0px 0px 0px;
+}
+
+.mobileWatchListSliderDiv4 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #03ABE3;
+    padding: 0;
+    margin: -1rem 0px 0px 0px;
+}
+
+/* *********************************************************************
+          watchlist modal css end here 
+********************************************************************* */
+/* *********************************************************************
+          sign in css start here 
+********************************************************************* */
+.signIn-model-main-content-area {
+    width: 411px !important;
+    height: auto !important;
+    background: #FFFFFF !important;
+}
+
+.signIn-modal-button button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+}
+
+.signIn-modal-button button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+.signInParadiv {
+    margin: -1rem 0px 1rem 0px;
+}
+
+.signInParadiv p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+}
+
+.signInParadiv p:nth-child(2) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #646464;
+    margin: 0;
+    padding: 0;
+}
+
+.signInParadiv a {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+}
+
+.signInFormDiv label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 10px;
+}
+
+.signInFormDiv input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.signInFormDiv a>p {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding-top: 1rem;
+}
+
+/* mobile */
+.SignIn-mobile-topDiv .top-signIn-header1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.SignIn-mobile-topDiv .top-signIn-header2 {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    color: #646464 !important;
+    padding: 0;
+    margin: 0;
+}
+
+.SignIn-mobile-topDiv a {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+/* *********************************************************************
+                      sign in css end here 
+********************************************************************* */
+/* *********************************************************************
+                      sign Up css start here 
+********************************************************************* */
+.sign-up-using-socialMedia a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: #77C050;
+    background-color: white;
+    border: 1px solid #77C050;
+    padding: 0;
+    border-radius: 10px;
+    padding: 7px 0px 7px 0px;
+}
+
+.sign-up-using-socialMedia a:hover {
+    color: white;
+    background-color: #77C050;
+}
+
+.signUp-checkboxDiv {
+    display: flex;
+    width: 100%;
+}
+
+.signUp-checkboxDiv div:nth-child(1) {
+    width: 6%;
+}
+
+.signUp-checkboxDiv div:nth-child(2) {
+    width: 94%;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+/* *********************************************************************
+                      sign Up css end here 
+********************************************************************* */
+/* *********************************************************************
+                      user profile start here 
+********************************************************************* */
+/* left part css start */
+.userProfileMainSection {
+    background: #F3F3F4;
+}
+
+.UserprofileLeftPart {
+    margin: 0.9rem 0px 0.9rem 0px;
+}
+
+.UserprofileLeftPart a {
+    text-decoration: none;
+}
+
+.UserprofileLeftPart a button {
+    border: 1px solid #B8B8B8;
+    width: 100%;
+    max-width: 170px;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+    padding-left: 0.8rem;
+}
+
+.UserprofileLeftPart .expandindMsgBtn {
+    border: 1px solid #B8B8B8;
+    width: 170px;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+    padding-left: 0.8rem;
+}
+
+.UserprofileLeftPart a button:hover {
+    border: 1px solid #03ABE3;
+    background: #03ABE3;
+    color: white;
+}
+
+.UserprofileLeftPart .expandindMsgBtnAncor button {
+    background: #FFFFFF;
+    box-shadow: none;
+    background-image: url('../images/icons/blue-chavrolet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.UserprofileLeftPart a .active {
+    background: #03ABE3;
+    color: #FFFFFF;
+}
+
+.UserprofileLeftPart .expandindMsgBtnAncor button:hover {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/logos/down-chavroleet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.UserprofileLeftPart .expandindMsgBtnAncor button.active {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/icons/up-chavroleet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+    border-radius: 10px;
+    border: none;
+}
+
+/* right part css start */
+.userprofileSettingdiv1 p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.userprofileSettingdiv2Common {
+    border: 1px solid #B8B8B8;
+    width: 100%;
+    max-width: 670px;
+    padding: 1rem;
+    background: white;
+    border-radius: 10px;
+}
+
+.userprofileSettinginner1divCommon p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0rem 0px 0rem 0.5rem;
+}
+
+.userprofileSettinginner1divCommon p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1F1A17;
+    margin: 1rem 0px 0rem 0.5rem;
+}
+
+.userprofileSettinginner1divCommon input {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1F1A17;
+    margin: 0rem 0px 0rem 0.5rem;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+.userprofileSettinginner1divCommon input:focus {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+.userprofileSettinginner2divCommon {
+    display: flex;
+    justify-content: right;
+}
+
+.userprofileSettinginner2divCommon a {
+    margin: auto 10px 10px 0px;
+}
+
+.userprofileSettinginner2divCommon a button {
+    border: 1px solid #77C050;
+    ;
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    background: white;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+    padding: 0.68rem 0.5rem 0.68rem 0.5rem;
+}
+
+.userprofileSettinginner3divCommon p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0rem 0px 0rem 0.5rem;
+}
+
+.userprofileSettinginner3divCommon p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1F1A17;
+    margin: 1rem 0px 1rem 0.5rem;
+}
+
+.userprofileSettinginner4divCommon {
+    display: flex;
+    justify-content: right;
+}
+
+.userprofileSettinginner4divCommon a {
+    margin: auto 10px 10px 0px;
+}
+
+.userprofileSettinginner4divCommon a button {
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+    box-shadow: none;
+    outline: none;
+    border: 1px solid #77C050;
+    padding: 0.68rem 3.1rem 0.68rem 3.1rem;
+}
+
+.userprofileSettinginner4divCommon a button:hover {
+    border: 1px solid #77C050;
+    color: #77C050;
+    background-color: white;
+}
+
+.userprofileSettinginner5divCommon .uderProfileSettingHeadPara {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0rem 0px 0rem 0.5rem;
+}
+
+.userprofileSettinginner5divCommon p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1F1A17;
+    margin: 0rem 0px 1rem 0.5rem;
+}
+
+.userprofileSettinginner5divCommon p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1F1A17;
+    margin: 1rem 0px 1rem 0.5rem;
+}
+
+.userprofileSettingCheckboxDiv1 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.userprofileSettingCheckboxDiv1 input[type=checkbox] {
+    height: 0;
+    width: 0;
+    visibility: hidden;
+}
+
+.userprofileSettingCheckboxDiv1 label {
+    cursor: pointer;
+    text-indent: -9999px;
+    width: 40px;
+    height: 24px;
+    background: #646464;
+    border: 1px solid #646464;
+    display: block;
+    border-radius: 100px;
+    position: relative;
+}
+
+.userprofileSettingCheckboxDiv1 label:after {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+
+.userprofileSettingCheckboxDiv1 input:checked+label {
+    background: #03ABE3;
+    border: none !important;
+}
+
+.userprofileSettingCheckboxDiv1 input:checked+label:after {
+    top: 2px;
+    left: calc(100% - 2px);
+    transform: translateX(-100%);
+}
+
+.userprofileSettingCheckboxDiv1 {
+    display: flex;
+    justify-content: right;
+    margin: auto 20px 1rem auto;
+}
+
+.userprofileSettingCheckboxDiv2 {
+    display: flex;
+    justify-content: right;
+    margin: 0rem 20px 1rem auto;
+}
+
+.UserprofileLeftPartMsgBtnExpand {
+    padding: 1rem 0rem 0.9rem 0rem;
+    background: #03ABE3;
+    max-width: 170px;
+    width: 100%;
+    height: 210px;
+    margin-top: -30px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.UserprofileLeftPartMsgBtnExpand div p {
+    padding: 0.8rem 0.3rem 1rem 0.7rem;
+    margin: 0rem 0px -0.12rem 0px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.LeftMsg-List-LinesCommonDiv div {
+    border-top: 1px solid white;
+    margin: 0;
+    padding: 0;
+    width: 143px;
+}
+
+.RegisterToBidLongPara {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #646464 !important;
+}
+
+.RegToBidCreditCardInfo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-bottom: -1rem;
+    margin-top: 1rem;
+}
+
+.CreditNum span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.RegToBidContactInfo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.biddingsTerm-modal-signInButton button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+}
+
+.biddingsTerm-modal-signInButton button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+.biddingsTerm-modal-CnclButton button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+    border-radius: 10px;
+    border: 1px solid #03ABE3;
+}
+
+.biddingsTerm-modal-CnclButton button:hover {
+    background: #03ABE3;
+    color: white;
+}
+
+.PlaceBidPrice input {
+    font-size: 18px;
+    font-weight: 700;
+    width: 100%;
+    color: #B8B8B8;
+    border-radius: 10px;
+    border: 1px solid #B8B8B8;
+    height: 50px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.PlaceBidPrice input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.PlaceBidPrice input::placeholder {
+    color: #B8B8B8;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.LastBidInneraDiv {
+    font-size: 18px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.Last-bidding-topic {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #646464 !important;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.bottom-bordered-para {
+    border-bottom: 1px dashed #B8B8B8;
+}
+
+.LastBidInneraDivLongPara p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.LastBidInneraDivLongPara p .LastBidInneraDivLongspan1 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.LastBidInneraDivLongPara p .LastBidInneraDivLongspan2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #03ABE3 !important;
+}
+
+/* User profile main manu start */
+#UserProfilemainMenuData {
+    display: none;
+}
+
+.userprofileMainMenudiv1 {
+    max-width: 670px;
+    width: 100%;
+    padding: 1rem 0px 1rem 0px;
+}
+
+.UserMainProfileinnerDiv1 p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0;
+    margin: 0;
+}
+
+.UserMainProfileinnerDiv1 p:nth-child(2) {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0;
+    margin: 0;
+}
+
+.UserMainProfileinnerDiv1 p:nth-child(3) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0;
+    margin: 0;
+}
+
+.UserMainProfileinnerDiv2 a button {
+    font-size: 18px;
+    font-weight: 700;
+    border: 1px solid #77C050;
+    color: white;
+    background: #77C050;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+    padding: 0.69rem 2.2rem 0.69rem 2.2rem;
+    float: right;
+}
+
+.UserMainProfileinnerDiv2 a button:hover {
+    border: 1px solid #77C050;
+    color: #77C050;
+    background: white;
+}
+
+.userprofileThreeDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 169px;
+    height: 100%;
+    padding: 1.5rem 1rem;
+    border-radius: 16px;
+}
+
+.userprofileThreeDiv div p:nth-child(1) {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding: 0;
+    margin: 0;
+}
+
+.userprofileThreeDiv div p:nth-child(2) {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0;
+    margin: 0;
+}
+/* .userprofileThreeDiv div p{
+    margin-bottom: 0.5rem !important;
+} */
+/* message menu css start */
+#UserMessageData {
+    display: none;
+}
+
+.userprofilemessageTopdiv2 {
+    width: 670px;
+    padding: 1rem;
+}
+
+.userprofileMssagediv1 p {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #03ABE3 !important;
+}
+
+.userprofileMssagediv2 select {
+    background: #FFFFFF;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #B8B8B8;
+    padding: 8px 5px 10px 10px;
+    box-shadow: none;
+    outline: none;
+}
+
+.userprofileMssagediv2 select option {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+}
+
+.userprofileMssagediv2 select:hover {
+    background: #03ABE3;
+    color: #FFFFFF;
+}
+
+.user-msg-common-div {
+    height: 42px;
+}
+
+.UserMsgDetails {
+    display: none;
+}
+
+.user-msgLeftPara p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0px 0px 0.2rem 0px;
+    padding: 0;
+}
+
+.user-msgLeftPara p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0px 0px 0rem 0px;
+    padding: 0;
+}
+
+.Profile-Msg-Card p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 10px 0px 0px 0px;
+    padding: 0;
+}
+
+.Profile-Msg-Card p:nth-child(1) span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+}
+
+.Profile-Msg-Card p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 5px 0px 0px 0px;
+}
+
+.UserProfileMsgdBorderDiv {
+    width: 670px;
+    padding: 1rem;
+}
+
+.UserProfileMsgCmntDiv {
+    width: 670px;
+    padding: 0.5rem;
+    border: 1px solid #B8B8B8;
+    background: white;
+    border-radius: 10px;
+}
+
+.UserProfileMsgCmntDiv textarea {
+    border-radius: 10px;
+    border: none;
+    width: 595px;
+    height: 63px;
+    resize: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0.2rem;
+}
+
+.UserProfileMsgCmntDiv textarea:focus {
+    outline: none !important;
+    color: #616060;
+}
+
+.UserProfileMsgCmntDiv textarea::placeholder {
+    color: #B8B8B8;
+}
+
+.UserProfileMsgCmntDiv textarea::-webkit-scrollbar {
+    outline: none !important;
+}
+
+.cmnt-Send-Arrow-Div {
+    width: 36px;
+    height: 36px;
+    background: #03ABE3;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.cmnt-Send-Arrow-Div:hover {
+    width: 36px;
+    height: 36px;
+    background: #006C91;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+}
+
+.userprofileMssagediv2 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+#userprofileMsgRequestData {
+    display: none;
+}
+
+#userprofileMsgRequestBtn {
+    cursor: pointer;
+}
+
+.userprofileMsgRequestMainDiv {
+    width: 670px;
+    padding: 1rem 0px 1rem 0px;
+}
+
+.userprofileMsgRequestParaDiv {
+    width: 509px;
+}
+
+.userprofileMsgRequestParaDiv p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.userprofileMsgRequestBtnDiv a button {
+    background: #77C050;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.7rem 1.5rem 0.7rem 1.5rem;
+}
+
+.userprofileMsgRequestBtnDiv a button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+
+.displayBlockCls {
+    display: block;
+}
+
+.RightMsgAllDatas {
+    cursor: pointer;
+}
+
+.BackToAllMsg {
+    cursor: pointer;
+}
+
+.LeftMsgAllBtns {
+    cursor: pointer;
+}
+
+.LeftMyListingAllBtns {
+    cursor: pointer;
+}
+
+.MyListingHeading {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #03ABE3 !important;
+}
+
+.UserprofileLeftPartMsgBtnExpand .active {
+    background: #006C90;
+}
+
+.UserprofileLeftPartMsgBtnExpand div:last-child .active {
+    border-radius: 0px 0px 10px 10px;
+}
+
+.MywatchList-star-svg {
+    fill: #03ABE3ed;
+    stroke: white;
+    stroke-width: 2px;
+}
+
+/* Mobile profile page css start */
+#TopProfileMenuScroller::-webkit-scrollbar {
+    width: 0px;
+}
+
+#TopProfileMenuScroller {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.MobileuserProfileMainSection {
+    background: #F3F3F4;
+}
+
+.UserprofileTopPart {
+    margin: 0rem 0.6rem 0rem 0.6rem;
+}
+
+.UserprofileTopPart a {
+    text-decoration: none;
+}
+
+.UserprofileTopPart a button {
+    border: 1px solid #B8B8B8;
+    width: 122px;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.UserprofileTopPart a button:hover {
+    border: 1px solid #03ABE3;
+    background: #03ABE3;
+    color: white;
+}
+
+.UserprofileTopPart .msg-Listing-Ancor button {
+    background: #FFFFFF;
+    box-shadow: none;
+    background-image: url('../images/icons/blue-chavrolet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 85%;
+}
+
+.UserprofileTopPart a .active {
+    background: #03ABE3;
+    color: #FFFFFF;
+}
+
+.UserprofileTopPart .msg-Listing-Ancor button:hover {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/logos/down-chavroleet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 85%;
+}
+
+.UserprofileTopPart .msg-Listing-Ancor button.active {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url('../images/icons/up-chavroleet.png') !important;
+    background-repeat: no-repeat;
+    background-position: 85%;
+    border-radius: 10px;
+    border: none;
+}
+
+.displayBlockCol {
+    display: block;
+}
+
+/* mobile profile setting css start */
+.mob-white-bg-div {
+    width: 100%;
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.mob-setting-MainHeading {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.mob-setting-SubHeading {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.mob-setting-acnt {
+    display: flex;
+    justify-content: space-between;
+}
+
+.mob-setting-acnt div:nth-child(1) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1F1A17;
+}
+
+.mob-setting-acnt div:nth-child(2) input {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1F1A17;
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    text-align: end;
+}
+
+.mob-setting-acnt div:nth-child(2) input:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.mob-setting-acnt-button button {
+    width: 100%;
+    padding: 0.7rem 1rem 0.7rem 1rem;
+    background: white;
+    color: #77C050 !important;
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    box-shadow: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.mob-setting-acnt-button button:hover {
+    background: #77C050;
+    color: white !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.mob-setting-pmynt-button button {
+    width: 100%;
+    padding: 0.7rem 1rem 0.7rem 1rem;
+    background: #77C050;
+    color: white !important;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.mob-setting-pmynt-button button:hover {
+    background: white;
+    color: #77C050 !important;
+    border: 1px solid #77C050;
+    box-shadow: none;
+    outline: none;
+}
+
+.mobileUserprofileSettingCheckboxDiv {
+    margin-top: -1.5rem;
+}
+
+.mobileUserprofileSettingCheckboxDiv input[type=checkbox] {
+    height: 0;
+    width: 0;
+    visibility: hidden;
+}
+
+.mobileUserprofileSettingCheckboxDiv label {
+    cursor: pointer;
+    text-indent: -9999px;
+    width: 40px;
+    height: 24px;
+    background: #646464;
+    border: 1px solid #646464;
+    display: block;
+    border-radius: 100px;
+    position: relative;
+}
+
+.mobileUserprofileSettingCheckboxDiv label:after {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+
+.mobileUserprofileSettingCheckboxDiv input:checked+label {
+    background: #03ABE3;
+    border: none !important;
+}
+
+.mobileUserprofileSettingCheckboxDiv input:checked+label:after {
+    top: 2px;
+    left: calc(100% - 2px);
+    transform: translateX(-100%);
+}
+
+.mobile-checkbox-paraDiv p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.RgtrdToBid {
+    margin: -1rem 0px 1rem 0px;
+}
+
+.RgtrdToBid p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+    padding: 0;
+}
+.MobilePlaceBidPrice{
+    margin-top: 2rem;
+}
+.MobilePlaceBidPrice input {
+    background: white;
+    font-size: 18px;
+    font-weight: 700;
+    color: #B8B8B8;
+    border-radius: 10px;
+    border: 1px solid #B8B8B8;
+    width: 100%;
+    height: 50px;
+    text-align: left;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.MobilePlaceBidPrice input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.MobilePlaceBidPrice input::placeholder {
+    color: #B8B8B8;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.MobileRegisterToBidLongPara {
+    font-size: 12px !important;
+    font-weight: 400px !important;
+    color: #646464 !important;
+}
+
+.LastBidNowParaDiv p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+}
+
+.UserprofileTopPartMsgBtnExpand {
+    background: #03ABE3;
+    width: 122px;
+    border-radius: 0px 0px 10px 10px;
+    display: none;
+    margin: 0px 0px 0px 9.6px;
+    padding: 0;
+}
+
+.UserprofileTopPartMsgBtnExpand div p {
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    padding: 10px 10px 10px 10px;
+}
+
+.TopMsg-List-LinesCommonDiv div {
+    border-top: 1px solid white;
+    width: 100px;
+}
+
+.MobMsgTopBtn .active {
+    border-radius: 10px 10px 10px 10px;
+}
+
+.overlaydiv {
+    background-color: #0F1721;
+    position: fixed !important;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    display: none;
+    opacity: 0.5;
+}
+
+/* user profile css start  */
+.MobUserProfileParaDiv {
+    padding-top: 0.5rem;
+    text-align: center;
+}
+
+.MobTopMsgAllBtns {
+    cursor: pointer;
+}
+
+.MobUserProfileParaDiv p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0;
+    margin: 0;
+}
+
+.MobUserProfileParaDiv p:nth-child(2) {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0;
+    margin: 0;
+}
+
+.MobUserProfileParaDiv p:nth-child(3) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    padding: 0;
+    margin: 0;
+}
+
+.MobProfileMenuCards {
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 16px;
+    margin-bottom: 0.8rem;
+}
+
+.MobProfileMenuCardsParaDiv {
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.MobProfileMenuCardsParaDiv p:nth-child(1) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.MobProfileMenuCardsParaDiv p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: -0.6rem 0px 0.5rem 0px;
+    padding: 0;
+}
+.MobProfileMenuCardsParaDiv p{
+    margin-bottom: .5rem !important;
+}
+.ProfieMenuEditProBtn button {
+    width: 100%;
+    background: #77C050;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    padding: 0.7rem 0px 0.7rem 0px;
+}
+
+.ProfieMenuEditProBtn button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+    box-shadow: none;
+    outline: none;
+}
+
+/* user message css start  */
+.MobileUserProMsgcards {
+    border: 1px solid #B8B8B8;
+    width: auto;
+    padding: 1rem;
+    background: white;
+    border-radius: 10px;
+}
+
+.MobileUsermsgLeftPara p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0px 0px 0.2rem 0px;
+    padding: 0;
+}
+
+.MobileUsermsgLeftPara p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0px 0px 0rem 0px;
+    padding: 0;
+}
+
+.MobileProfile-Msg-Card {
+    margin-top: -0.8rem;
+}
+
+.MobileProfile-Msg-Card p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 10px 0px 0px 0px;
+    padding: 0;
+    direction: rtl;
+}
+
+.MobileProfile-Msg-Card p:nth-child(1) span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B8B8B8;
+}
+
+.MobileProfile-Msg-Card p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 5px 0px 0px 0px;
+    direction: rtl;
+}
+
+.MobileUserProfileMsgdBorderDiv {
+    padding: 0.5rem;
+}
+
+.bottomMsg-bordered {
+    border-bottom: 1px dashed #B8B8B8;
+}
+
+.MobUserProfileMsgCmntDiv {
+    padding: 0.5rem;
+    border: 1px solid #B8B8B8;
+    background: white;
+    border-radius: 10px;
+}
+
+.MobUserProfileMsgCmntDiv textarea {
+    border-radius: 10px;
+    width: 280px;
+    border: none;
+    resize: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8B8B8;
+    padding: 0.1rem;
+}
+
+.MobUserProfileMsgCmntDiv textarea:focus {
+    outline: none !important;
+    color: #616060;
+}
+
+.MobUserProfileMsgCmntDiv textarea::placeholder {
+    color: #B8B8B8;
+}
+
+.MobUserProfileMsgCmntDiv textarea::-webkit-scrollbar {
+    outline: none !important;
+}
+
+.MobUserReqstCls {
+    display: none;
+}
+
+.MobListSecondChanceCard-blue-part {
+    width: 122px;
+    height: 30.52px;
+    background: #03ABE3 !important;
+    border-radius: 5px;
+    color: white;
+    padding-top: 5px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.forMarginMobile {
+    padding-top: 5rem;
+}
+
+/* *********************************************************************
+                      user profile end here 
+********************************************************************* */
+/* *********************************************************************
+                      How it works css start here 
+********************************************************************* */
+.HowItsWorkMainSection {
+    background: #F3F3F4;
+}
+
+.HowItsWorkDiv2 {
+    width: 70%;
+}
+
+.HowItsWorkDiv2 h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.HowItsWorkDiv2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.HowItsWorkDiv3 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.HowItsWorkBtnDiv {
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem 0rem 1.5rem 0rem;
+}
+
+.HowItsWorkBtnDiv button {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    background: #77C050;
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    padding: 0.7rem 2.4rem 0.7rem 2.4rem;
+    box-shadow: none;
+    outline: none;
+}
+.HowItsWorkBtnDiv button:hover {
+    font-size: 18px;
+    font-weight: 700;
+    border: 1px solid #77C050;
+    color: #77C050;
+    background: white;
+    box-shadow: none;
+    outline: none;
+}
+@media (max-width:992px) {
+    .HowItsWorkDiv2 {
+        width: 100%;
+    }
+    .footer-list{
+        padding-left: 0;
+    }
+}
+/* *********************************************************************
+                      How it works css end here 
+********************************************************************* */
+/* *********************************************************************
+                      About Us css start here 
+********************************************************************* */
+.AboutUsMainSection {
+    background: #F3F3F4;
+}
+
+.AboutUsDiv2 {
+    width: 70%;
+}
+
+.AboutUsDiv2 h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.AboutUsDiv2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.AboutUsDiv3 div:nth-child(2) p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.AboutUsDiv3 div:nth-child(2) p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.AboutUsDiv4 p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.AboutUsDiv5 {
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.AboutUsDiv5 p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.AboutUsDiv5 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.AboutUsDiv6 {
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.AboutUsDiv6 div:nth-child(1) div:nth-child(1) p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.AboutUsDiv6 div:nth-child(1) div:nth-child(2) i {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.AboutUsDiv6 div:nth-child(2) p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.AbouUsFaqBtnArw {
+    cursor: pointer;
+}
+
+@media (max-width:992px) {
+    .AboutUsDiv2 {
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                      About Us css end here 
+********************************************************************* */
+
+/* *********************************************************************
+                      Sell a car css start here 
+********************************************************************* */
+.SellAcarMainSection {
+    background: #F3F3F4;
+}
+
+.SellAcarDiv2 {
+    width: 70%;
+}
+
+.SellAcarDivTopImg {
+    display: flex;
+    justify-content: center;
+}
+
+.SellAcarDivTopImgHead {
+    display: flex;
+    justify-content: center;
+}
+
+.SellAcarDivTopImgHead h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.SellAcarDiv2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.SellAcarDiv3 div:nth-child(2) p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellAcarDiv3 div:nth-child(2) p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.SellAcarDiv4 p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellAcarDiv5 {
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.SellAcarDiv5 p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellAcarDiv5 p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.SellAcarDiv6 {
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.SellAcarDiv6 div:nth-child(1) div:nth-child(1) p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellAcarDiv6 div:nth-child(1) div:nth-child(2) i {
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellAcarDiv6 div:nth-child(2) p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.AbouUsFaqBtnArw {
+    cursor: pointer;
+}
+
+.SellAcarBottomParaDiv {
+    display: flex;
+    justify-content: center;
+}
+
+.SellAcarBottomParaDiv p {
+    width: 60%;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+@media (max-width:992px) {
+    .SellAcarDiv2 {
+        width: 100%;
+    }
+
+    .SellAcarBottomParaDiv p {
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                      Sell a car css start here 
+********************************************************************* */
+
+/* *********************************************************************
+                      New Car List css start here 
+********************************************************************* */
+.NewCarListingMainSection {
+    background: #F3F3F4;
+}
+
+.NewCarListingDiv2 {
+    width: 55%;
+}
+
+.NewCarListingDivTopImgHead h1 {
+    font-size: 24px !important;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.NewCarListingDivTopImgHead p {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #646464 !important;
+}
+
+.WhiteBackGroundDiv {
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+.NewCarListingAboutYou-Radio-form-input div,
+.NewCarListingAboutVehicle-Radio-form-input div,
+.NewCarListingVehicleTitle-Radio-form-input div,
+.NewCarListingVehicleTitle-Radio-form-input2 div,
+.NewCarListingVehicleTitle-Radio-form-input3 div,
+.NewCarListingVehicleTitle-Radio-form-input4 div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+
+.NewCarListingAboutYou-Radio-form-input div input:checked,
+.NewCarListingAboutVehicle-Radio-form-input div input:checked,
+.NewCarListingVehicleTitle-Radio-form-input div input:checked,
+.NewCarListingVehicleTitle-Radio-form-input2 div input:checked,
+.NewCarListingVehicleTitle-Radio-form-input3 div input:checked,
+.NewCarListingVehicleTitle-Radio-form-input4 div input:checked {
+    background: #77C050 !important;
+    border-radius: 10px;
+    height: 40px;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.NewCarListingAboutYou-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingAboutVehicle-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingVehicleTitle-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingVehicleTitle-Radio-form-input2 div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingVehicleTitle-Radio-form-input3 div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingVehicleTitle-Radio-form-input4 div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.NewCarListingAboutYou-Radio-form-input div .NewCarListingActiveCol1,
+.NewCarListingAboutVehicle-Radio-form-input div .NewCarListingActiveCol2,
+.NewCarListingVehicleTitle-Radio-form-input div .NewCarListingActiveCol3,
+.NewCarListingVehicleTitle-Radio-form-input2 div .NewCarListingActiveCol4,
+.NewCarListingVehicleTitle-Radio-form-input3 div .NewCarListingActiveCol5,
+.NewCarListingVehicleTitle-Radio-form-input4 div .NewCarListingActiveCol6 {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #B8B8B8;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.NewCarListingAboutYou-Radio-form-input div .active,
+.NewCarListingAboutVehicle-Radio-form-input div .active,
+.NewCarListingVehicleTitle-Radio-form-input div .active,
+.NewCarListingVehicleTitle-Radio-form-input2 div .active,
+.NewCarListingVehicleTitle-Radio-form-input3 div .active,
+.NewCarListingVehicleTitle-Radio-form-input4 div .active {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.NewCarListingDiv2 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.AreYouDelerlabel {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.NewCarListinput label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 5px;
+}
+
+.NewCarListinput input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.NewCarListinput input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.NewCarListSelectInputDiv label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 5px;
+}
+
+.NewCarListSelectInputDiv input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.NewCarListSelectInputDiv select {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    background: none;
+    background-image: url('../images/icons/green-dropdown.png');
+    background-repeat: no-repeat;
+    background-position: 95%;
+}
+
+.NewCarListSelectInputDiv select option {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.NewCarListSelectInputDiv select:focus,
+.NewCarListSelectInputDiv input:focus {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.NewCarListinput div div p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+    margin-top: 3px;
+}
+
+.NewCarListSelectTextAreaDiv label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 5px;
+}
+
+.NewCarListSelectTextAreaDiv textarea {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    height: 105px;
+    resize: none;
+}
+
+.NewCarListingbottomDivPara {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #646464 !important;
+    margin: 0;
+    padding: 0;
+}
+
+.image_file_selecting_inputDiv {
+    width: 100%;
+}
+
+.image_file_selecting_inputDiv input[type="file"] {
+    display: none;
+}
+
+.NewCarLIstInputBtnDiv input {
+    width: 72%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    background: white !important;
+    outline: none;
+    box-shadow: none;
+    padding: 0.45rem 0rem 0.45rem 0rem;
+}
+
+.NewCarLIstInputBtnDiv input:focus {
+    outline: none;
+    box-shadow: none;
+    border: 1px solid #B8B8B8;
+}
+
+.NewCarLIstInputBtnDiv label {
+    width: 21%;
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    text-align: center;
+    padding: 0.45rem 0rem 0.45rem 0rem;
+    font-size: 18px;
+    font-weight: 700;
+    color: #77C050;
+    cursor: pointer;
+}
+
+.NewCarLIstInputBtnDiv label:hover {
+    background: #77C050;
+    color: white;
+}
+
+.Mobile_image_file_selecting_inputDiv {
+    width: 100%;
+    height: 140px;
+    justify-content: center;
+    border: 1px dashed #B8B8B8;
+    border-radius: 16px;
+    background: #F3F3F4;
+}
+
+.Mobile_image_file_selecting_inputDiv input[type="file"] {
+    display: none;
+}
+
+.MobNewCarLIstInputBtnDiv {
+    height: 100%;
+}
+
+.MobNewCarLIstInputBtnDiv label {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    cursor: pointer;
+}
+
+@media (max-width:992px) {
+    .NewCarListingDivTopImg {
+        display: flex;
+        justify-content: center;
+    }
+
+    .NewCarListingDivTopImgHead {
+        display: block;
+        justify-content: center;
+    }
+
+    .NewCarListingDiv2 {
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                      New Car List css end here 
+********************************************************************* */
+
+/* *********************************************************************
+                     Thank you page 1 css start here 
+********************************************************************* */
+
+.ThankYouHead1 p {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.ThankYouHead2 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.ThankYouHead3 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    width: 634px;
+    text-align: center;
+}
+
+.ThankYouButton button {
+    background: #77C050;
+    color: white !important;
+    padding: 0.7rem 1.8rem 0.7rem 1.8rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+.ThankYouButton button:hover {
+    border: 1px solid #77C050;
+    background: white;
+    color: #77C050 !important;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width:800px) {
+    .ThankYouHead3 p {
+        font-size: 14px;
+        font-weight: 400;
+        color: #646464;
+        width: 100%;
+        text-align: center;
+    }
+
+    .ThankYouButton {
+        width: 100%;
+    }
+
+    .ThankYouButton button {
+        width: 100% !important;
+    }
+}
+
+/* *********************************************************************
+                     Thank you page 1 css end here 
+********************************************************************* */
+/* *********************************************************************
+                     Thank you page 2 css start here 
+********************************************************************* */
+.ThankYou2Head1 p {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.ThankYou2Head2 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0;
+    width: 684px;
+    text-align: center;
+}
+
+.ThankYou2Head3 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.ThankYou2Head4 p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+.ThankYou2ButtonDiv .ThankYou2ButtonDiv1 a button {
+    border: 1px solid #03ABE3;
+    background: white;
+    color: #03ABE3 !important;
+    padding: 0.7rem 1.8rem 0.7rem 1.8rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+    box-shadow: none;
+    outline: none;
+}
+
+.ThankYou2ButtonDiv .ThankYou2ButtonDiv1 a button:hover {
+    background: #03ABE3;
+    color: white !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.ThankYou2ButtonDiv .ThankYou2ButtonDiv2 a button {
+    background: #77C050;
+    color: white !important;
+    padding: 0.7rem 2.2rem 0.7rem 2.2rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+}
+
+.ThankYou2ButtonDiv .ThankYou2ButtonDiv2 a button:hover {
+    border: 1px solid #77C050;
+    background: white;
+    color: #77C050 !important;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width:800px) {
+    .ThankYou2Head2 p {
+        font-size: 24px;
+        font-weight: 600;
+        color: #03ABE3;
+        margin: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .ThankYou2ButtonDiv .ThankYou2ButtonDiv1 a button {
+        margin: 1.2rem 0px 0px 0px !important;
+        padding: 0.7rem 0 0.7rem 0;
+        width: 100%;
+    }
+
+    .ThankYou2ButtonDiv .ThankYou2ButtonDiv2 a button {
+        margin: 0.5rem 0px 0px 0px;
+        padding: 0.7rem 0 0.7rem 0;
+        width: 100%;
+    }
+}
+
+.ThankYouFirstInputModal {
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.ThankYou2InputModal div input[type=number]::-webkit-inner-spin-button,
+.ThankYou2InputModal div input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.ThankYou2InputModal div .ThankYouFirstInputModal div input {
+    border: none;
+    box-shadow: none;
+    outline: none;
+    height: 50px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #646464;
+    width: 330px;
+}
+
+.ThankYou2InputModal div input:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.ThankYou2InputModalInnerDiv {
+    width: 25px;
+    margin: 0;
+}
+
+.ThankYouDollarInputModal {
+    font-weight: 400;
+    font-size: 18px;
+    color: #646464;
+    top: 0.72rem;
+    left: 0.1rem;
+}
+
+.ThankYou2InputModalInnerDiv #increase {
+    cursor: pointer;
+}
+
+.ThankYou2InputModalInnerDiv #decrease {
+    cursor: pointer;
+}
+
+/* *********************************************************************
+                     Thank you page 2 css end here 
+********************************************************************* */
+/* *********************************************************************
+                     Thank you page 4 css start here 
+********************************************************************* */
+
+.ThankYou4ButtonDiv .ThankYou4ButtonDiv1 a button {
+    border: 1px solid #03ABE3;
+    background: white;
+    color: #03ABE3 !important;
+    padding: 0.7rem 5rem 0.7rem 5rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+    box-shadow: none;
+    outline: none;
+}
+
+.ThankYou4ButtonDiv .ThankYou4ButtonDiv1 a button:hover {
+    background: #03ABE3;
+    color: white !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.ThankYou4ButtonDiv .ThankYou4ButtonDiv2 a button {
+    background: #77C050;
+    color: white !important;
+    padding: 0.7rem 5rem 0.7rem 5rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+}
+
+.ThankYou4ButtonDiv .ThankYou4ButtonDiv2 a button:hover {
+    border: 1px solid #77C050;
+    background: white;
+    color: #77C050 !important;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width:800px) {
+    .ThankYou4ButtonDiv .ThankYou4ButtonDiv1 a button {
+        margin: 1.2rem 0px 0px 0px !important;
+        padding: 0.7rem auto 0.7rem auto;
+        width: 100%;
+    }
+
+    .ThankYou4ButtonDiv .ThankYou4ButtonDiv2 a button {
+        margin: 0.5rem 0px 0px 0px;
+        padding: 0.7rem auto 0.7rem auto;
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                     Thank you page 4 css end here 
+********************************************************************* */
+/* *********************************************************************
+                     Sorry page css start here 
+********************************************************************* */
+.SorryHead3 {
+    display: flex;
+    justify-content: center;
+}
+
+.SorryHead3 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+    width: 50%;
+    text-align: center;
+}
+
+@media (max-width:800px) {
+    .SorryHead3 p {
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                     Sorry page css end here 
+********************************************************************* */
+/* *********************************************************************
+                    Car Accepted css start here 
+********************************************************************* */
+.CarAcceptHead1 p {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.CarAcceptHead2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+    width: 560px;
+    text-align: center;
+}
+
+.CarAcceptHead3 {
+    display: flex;
+    justify-content: center;
+}
+
+.CarAcceptHead3 p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    text-align: center;
+}
+
+.CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv1 a button {
+    border: 1px solid #03ABE3;
+    background: white;
+    color: #03ABE3 !important;
+    padding: 0.7rem 7rem 0.7rem 7rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+    box-shadow: none;
+    outline: none;
+}
+
+.CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv1 a button:hover {
+    background: #03ABE3;
+    color: white !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv2 a button {
+    background: #77C050;
+    color: white !important;
+    padding: 0.7rem 7rem 0.7rem 7rem;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0.5rem;
+}
+
+.CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv2 a button:hover {
+    border: 1px solid #77C050;
+    background: white;
+    color: #77C050 !important;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width:800px) {
+    .CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv1 a button {
+        margin: 1.2rem 0px 0px 0px !important;
+        padding: 0.7rem auto 0.7rem auto;
+        width: 100%;
+    }
+
+    .CarAcceptHeadButtonDiv .CarAcceptHeadButtonDiv2 a button {
+        margin: 0.5rem 0px 0px 0px;
+        padding: 0.7rem auto 0.7rem auto;
+        width: 100%;
+    }
+}
+
+/* *********************************************************************
+                        Car Accepted css end here 
+    ********************************************************************* */
+
+/* *********************************************************************
+                      Selling car css start here 
+********************************************************************* */
+/* left part css start */
+.SellingCarMainSection {
+    background: #F3F3F4;
+}
+
+.SellingCarLeftPart {
+    margin: 0.9rem 0px 0.9rem 0px;
+}
+
+.SellingCarLeftPart a {
+    text-decoration: none;
+}
+
+.SellingCarLeftPart a button {
+    border: 1px solid #B8B8B8;
+    width: 170px;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+    border-radius: 10px;
+    text-align: left !important;
+    box-shadow: none;
+    outline: none;
+    padding-left: 0.8rem;
+}
+
+.SellingCarLeftPart a button:hover {
+    border: 1px solid #03ABE3;
+    background: #03ABE3;
+    color: white;
+}
+
+.SellingCarLeftPart a .active {
+    background: #03ABE3;
+    color: #FFFFFF;
+}
+
+/* ---right part css start---- */
+/* application part */
+.SellingCarRightPartCommon {
+    width: 670px;
+    display: none;
+}
+
+.SellingCarRightPartCommon:first-child {
+    width: 670px;
+    display: block;
+}
+
+.SellingCarApplicationDiv1 p {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellingCarApplicationDiv2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.SellingCarWhitedivCommon {
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.SellingCarAppDiv1para1 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.SellingCarAppDiv1para2 p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.SellingCarAppDiv1para2 p span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.SellingCarApplicationImgDiv {
+    position: relative;
+    border: 1px dashed #B8B8B8;
+    box-sizing: border-box;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+
+}
+
+.ApplicationSellingCarButtonDiv {
+    width: 670px;
+    float: right;
+}
+
+.ApplicationSellingCarButtonDiv button {
+    float: right;
+    background: #77C050;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 0.6rem 5rem;
+    border: 1px solid #77C050 !important;
+}
+
+.ApplicationSellingCarButtonDiv button:hover {
+    border: 1px solid #77C050 !important;
+    background: white;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+}
+
+/* detail part */
+.DetailAreaLabels {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 5px;
+}
+
+.Detail-Area-AboutYou-Radio-form-input div,
+.Detail-Area-Title-Radio-form-input div,
+.Detail-Area-BuyItNow-Radio-form-input div,
+.Detail-Area-Reserve-Radio-form-input div,
+.Detail-Area-VehicleTitled-Radio-form-input div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+
+.Detail-Area-AboutYou-Radio-form-input div input:checked,
+.Detail-Area-Title-Radio-form-input div input:checked,
+.Detail-Area-BuyItNow-Radio-form-input div input:checked,
+.Detail-Area-Reserve-Radio-form-input div input:checked,
+.Detail-Area-VehicleTitled-Radio-form-input div input:checked {
+    background: #77C050;
+    border-radius: 10px;
+    height: 40px;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-AboutYou-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-BuyItNow-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-Title-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-Reserve-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-VehicleTitled-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-AboutYou-Radio-form-input div .DetailActiveCol1,
+.Detail-Area-Title-Radio-form-input div .DetailActiveCol2,
+.Detail-Area-BuyItNow-Radio-form-input div .DetailActiveCol3,
+.Detail-Area-Reserve-Radio-form-input div .DetailActiveCol4,
+.Detail-Area-VehicleTitled-Radio-form-input div .DetailActiveCol5 {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #B8B8B8;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.Detail-Area-AboutYou-Radio-form-input div .active,
+.Detail-Area-Title-Radio-form-input div .active,
+.Detail-Area-BuyItNow-Radio-form-input div .active,
+.Detail-Area-Reserve-Radio-form-input div .active,
+.Detail-Area-VehicleTitled-Radio-form-input div .active {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.Detail-Area-Select-form-input select {
+    background: none;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    background-image: url('../images/icons/green-dropdown.png');
+    background-repeat: no-repeat;
+    background-position: 98%;
+    height: 40px;
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    box-shadow: none;
+    outline: none;
+}
+
+.Detail-Area-Select-form-input select:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.Detail-Area-input-form input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    height: 40px;
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    box-shadow: none;
+    outline: none;
+}
+
+.Detail-Area-input-form input:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.Detail-Area-input-form div div p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin-top: 3px;
+}
+
+.Detail-Area-textarea-form textarea {
+    resize: none;
+    height: 99px;
+    width: 100%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+.Detail-Area-textarea-form textarea:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.Detail-Area-textarea-form div div p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.DetailBottomButtonDiv {
+    border: 1px solid #B8B8B8;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.DetailBottomButtonDiv p {
+    color: #B8B8B8;
+    font-size: 18px;
+    font-weight: 700;
+    padding-top: 1rem;
+}
+
+.AncorTagDetail {
+    text-decoration: none;
+}
+
+/* Condition part */
+.SellingCarConditionDiv1 p {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.SellingCarConditionDiv1para1 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.ConditionAreaLabels {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.Condition-Area-textarea-form textarea {
+    resize: none;
+    height: 99px;
+    width: 100%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+.Condition-Area-textarea-form textarea:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-textarea-form div div p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.Condition-Area-PaintAndBody-Radio-form-input div,
+.Condition-Area-DentDingScratch-Radio-form-input div,
+.Condition-Area-Rust-Radio-form-input div,
+.Condition-Area-Issues-Radio-form-input div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+
+.Condition-Area-PaintAndBody-Radio-form-input div input:checked,
+.Condition-Area-DentDingScratch-Radio-form-input div input:checked,
+.Condition-Area-Rust-Radio-form-input div input:checked,
+.Condition-Area-Issues-Radio-form-input div input:checked {
+    background: #77C050 !important;
+    border-radius: 10px;
+    height: 40px;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-PaintAndBody-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-DentDingScratch-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-Rust-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-Issues-Radio-form-input div input {
+    background: white;
+    border: 1px solid #B8B8B8;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.Condition-Area-PaintAndBody-Radio-form-input div .ConditionActiveCol1,
+.Condition-Area-DentDingScratch-Radio-form-input div .ConditionActiveCol2,
+.Condition-Area-Rust-Radio-form-input div .ConditionActiveCol3,
+.Condition-Area-Issues-Radio-form-input div .ConditionActiveCol4 {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #B8B8B8;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.Condition-Area-PaintAndBody-Radio-form-input div .active,
+.Condition-Area-DentDingScratch-Radio-form-input div .active,
+.Condition-Area-Rust-Radio-form-input div .active,
+.Condition-Area-Issues-Radio-form-input div .active {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Media part */
+.MediaSelectImageLabelDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F3F3F4;
+    border: 1px dashed #B8B8B8;
+    border-radius: 10px;
+    height: 100px;
+    width: 100%;
+}
+
+.MediaSelectImageLabelDiv label {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.MediaCrntImgPara p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.ConditionAreaVideoURlsDiv label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.ConditionAreaVideoURlsDiv div div input {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+
+.ConditionAreaVideoURlsDiv a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #03ABE3;
+}
+
+/* sheduling */
+.Sheduling-Area-WhenToStart-Radio-form-input div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+
+.Sheduling-Area-WhenToStart-Radio-form-input div input:checked {
+    background: #77C050 !important;
+    border-radius: 10px;
+    height: 40px;
+    color: white !important;
+    outline: none;
+    box-shadow: none;
+}
+
+.Sheduling-Area-WhenToStart-Radio-form-input div input {
+    background: white;
+    border: 1px solid #77C050;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+.Sheduling-Area-WhenToStart-Radio-form-input div .ShedulingActiveCol1 {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.Sheduling-Area-WhenToStart-Radio-form-input div .active {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #77C050;
+    border-radius: 10px;
+}
+
+/* Fees */
+.FeesDivPara2 p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.FeesDivTopButton button {
+    background: white;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.85rem 6rem 0.85rem 6rem;
+    outline: none;
+    box-shadow: none;
+}
+
+.FeesDivTopButton button:hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.FeesCardDetailsRowDiv input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.FeesCardDetailsRowDiv input:hover {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.FeesCheckboxes {
+    display: flex;
+    margin: 0.5rem 0px 0.5rem 0px;
+}
+
+.FeesCheckboxes label {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    padding: 0px 0.5rem 0px 0.5rem;
+}
+
+.FeesCheckboxes span {
+    color: #03ABE3;
+}
+
+.FeesCheckboxes input {
+    margin: 0.3rem 0px 0.3rem 0px;
+    border: 1px solid #B8B8B8;
+    border-radius: 2px;
+}
+
+/* Listing */
+.ListingPara1Div p {
+    width: 600px;
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    text-align: center;
+}
+
+.ListingPara2Div p {
+    width: 550px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    text-align: center;
+}
+
+/* ****Mobile view area start**** */
+/* application part */
+.MobileSellingCarPartCommon {
+    width: 100% !important;
+    display: none;
+}
+
+.MobileSellingCarPartCommon:first-child {
+    width: 100%;
+    display: block;
+}
+
+.MobileSellingCarApplicationDiv1 div p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.MobileSellingCarApplicationDiv2 div p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+    margin: 0;
+}
+
+.MobileSellingCarWhitedivCommon {
+    background: white;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.MobileSellingCarAppDiv1para1 p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.MobileSellingCarAppDiv1para2 p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.MobileSellingCarAppDiv1para2 p span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.MobileSellingCarApplicationImgDiv {
+    border: 1px dashed #B8B8B8;
+    box-sizing: border-box;
+    border-radius: 16px;
+    height: auto;
+    margin: 1rem 0px 1rem 0px;
+}
+
+.MobileSellingCarApplicationImgDiv img {
+    width: 100%;
+}
+
+.MobileApplicationSellingCarButtonDiv {
+    width: 100%;
+    padding: 1rem 0px 2rem 0px;
+}
+
+.MobileApplicationSellingCarButtonDiv a button {
+    background: #77C050;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+    outline: none !important;
+    box-shadow: none !important;
+    border: 1px solid #77C050 !important;
+    width: 100%;
+}
+
+.MobileApplicationSellingCarButtonDiv a button:hover {
+    border: 1px solid #77C050 !important;
+    background: white;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Detail part */
+.MobDetailTopCircles div {
+    background: #B8B8B8;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.MobTopCircleMainDiv {
+    width: 40%;
+}
+
+.MobDetailTopCircles div:nth-child(1) {
+    background: #03ABE3;
+}
+
+/* Condition part */
+.MobConditionTopCircles div {
+    background: #B8B8B8;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.MobConditionTopCircles div:nth-child(1),
+.MobConditionTopCircles div:nth-child(2) {
+    background: #03ABE3;
+}
+
+/* Media part */
+.MobMediaTopCircles div {
+    background: #B8B8B8;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.MobMediaTopCircles div:nth-child(1),
+.MobMediaTopCircles div:nth-child(2),
+.MobMediaTopCircles div:nth-child(3) {
+    background: #03ABE3;
+}
+
+/* scheduling Part */
+.MobSchedulingTopCircles div {
+    background: #B8B8B8;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.MobSchedulingTopCircles div:nth-child(1),
+.MobSchedulingTopCircles div:nth-child(2),
+.MobSchedulingTopCircles div:nth-child(3),
+.MobSchedulingTopCircles div:nth-child(4) {
+    background: #03ABE3;
+}
+
+/* Fees part */
+.MobFeesDivTopButton button {
+    background: white;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.85rem 0px 0.85rem 0px;
+    width: 100%;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobFeesDivTopButton button:hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobFeesTopCircles div {
+    background: #B8B8B8;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.MobFeesTopCircles div:nth-child(1),
+.MobFeesTopCircles div:nth-child(2),
+.MobFeesTopCircles div:nth-child(3),
+.MobFeesTopCircles div:nth-child(4),
+.MobFeesTopCircles div:nth-child(5) {
+    background: #03ABE3;
+}
+
+/* Listing */
+.MobListingDivTopButton {
+    padding: 1rem 0px 5rem 0px;
+}
+
+.MobListingDivTopButton button {
+    background: white;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.8rem 0rem 0.8rem 0rem;
+    width: 100%;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobListingDivTopButton button:hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobListingPara1Div p {
+    width: 100%;
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    text-align: center;
+}
+
+/* *********************************************************************
+                      Selling car css end here 
+********************************************************************* */
+/* *********************************************************************
+                      Request change css start here 
+********************************************************************* */
+/* Desktop */
+.RequestChange-top-blue-div {
+    background: #07AAE2;
+    border-radius: 5px;
+    position: sticky;
+    top: 80px;
+    z-index: 2;
+}
+
+.RequestChange-top-blue-div p {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding: 0.2rem 0px 0.2rem 1rem;
+}
+
+.RequestChange-soldfor-price-div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.RequestChange-soldfor-price-div div p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+}
+
+.RequestChange-soldfor-price-div div p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: -0.5rem 0px 0px 1rem;
+}
+
+.RequestChange-TwoBtn-div button:nth-child(1) {
+    border: 1px solid #03ABE3;
+    color: #03ABE3;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    background: white;
+    height: 100%;
+    margin-right: 1rem;
+}
+
+.RequestChange-TwoBtn-div button:nth-child(1):hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.RequestChange-TwoBtn-div button:nth-child(2) {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    box-shadow: none;
+    height: 100%;
+}
+
+.RequestChange-TwoBtn-div button:nth-child(2):hover {
+    border: 1px solid #77C050;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.RequestChange-right-cars-heading-div {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+}
+
+/* Mobile */
+.mobile-view-RequestChangeTop-Div {
+    background: #03ABE3;
+    font-size: 14px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding: 2px 0px 2px 0px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.RequestChangeMobileView-car-name-headDate p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0F1721;
+}
+
+.RequestChangeMobileView-car-name-head {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #03ABE3;
+}
+
+.RequestChangeMobileView-car-name-Para p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #646464;
+}
+
+.MobRequestChange-Btn1-div button {
+    border: 1px solid #03ABE3;
+    color: #03ABE3;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    background: white;
+    height: 50px;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.MobRequestChange-Btn1-div button:hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobRequestChange-Btn2-div button {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    box-shadow: none;
+    height: 50px;
+    width: 100%;
+}
+
+.MobRequestChange-Btn2-div button:hover {
+    border: 1px solid #77C050;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.RequestChangeReviewsliderPara {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #646464 !important;
+}
+
+/* *********************************************************************
+                      Request change css end here 
+********************************************************************* */
+/* *********************************************************************
+                      Lower Reserve css start here 
+********************************************************************* */
+.LowerReserve-TwoBtn-div button {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px 10px 10px 10px;
+    color: white;
+    outline: none !important;
+    box-shadow: none !important;
+    height: 100%;
+}
+
+.LowerReserve-TwoBtn-div button:hover {
+    border: 1px solid #B8B8B8;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.MobileLowerReserve-TwoBtn-div button {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 0px 10px 10px 0px;
+    color: white;
+    outline: none !important;
+    box-shadow: none !important;
+    height: 100%;
+    width: 100%;
+}
+
+.MobileLowerReserve-TwoBtn-div button:hover {
+    border: 1px solid #B8B8B8;
+    border-left: none;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.MobileLowerReserveMobile-view-left-soldfor {
+    width: 50%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px 0px 0px 10px;
+    padding: 1rem;
+    background: white;
+}
+
+.MobileLowerReserveMobile-view-left-soldfor p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.MobileLowerReserveMobile-view-left-soldfor p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-top: -1rem;
+    margin-bottom: 0;
+}
+
+.MobLowerReserveDivButton {
+    padding: 1rem 0px 5rem 0px;
+}
+
+.MobLowerReserveDivButton button {
+    background: white;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #03ABE3;
+    border-radius: 10px;
+    padding: 0.8rem 0rem 0.8rem 0rem;
+    width: 100%;
+    outline: none;
+    box-shadow: none;
+}
+
+.MobLowerReserveDivButton button:hover {
+    background: #03ABE3;
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+/* *********************************************************************
+                      Lower Reserve css end here 
+********************************************************************* */
+/* *********************************************************************
+                      Serching Details css start here 
+********************************************************************* */
+.searchingDetailBtn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.searchingDetailBtn div button {
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    background: white;
+    margin: 1rem;
+    border: 1px solid #03ABE3;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.searchingDetailBtn div button:hover {
+    color: #03ABE3;
+    background: white;
+    border: 1px solid #03ABE3;
+    outline: none;
+    box-shadow: none;
+}
+
+.searchingDetailBtn .SaveSearchBtn button {
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #77C050;
+    background: white;
+    margin: 1rem;
+    border: 1px solid #77C050;
+    padding: 0.6rem 1.2rem 0.6rem 1.2rem;
+}
+
+.searchingDetailBtn .SaveSearchBtn button:hover {
+    color: white;
+    background: #77C050;
+    border: 1px solid #77C050;
+}
+
+.MobileSaveSearchBtn button {
+    width: 100%;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    background: #77C050;
+    margin: 0.3rem 0px 1rem 0px;
+    border: 1px solid #77C050;
+    padding: 0.6rem 0px 0.6rem 0px;
+}
+
+.MobileSaveSearchBtn button:hover {
+    color: #77C050;
+    background: white;
+}
+
+
+.SearchDropDownList {
+    padding-left: 1.3rem !important;
+    width: 100.5%;
+    margin-top: -0.5rem !important;
+    border: 1px solid #B8B8B8 !important;
+    border-top: none !important;
+    border-radius: 0px 0px 10px 10px !important;
+    margin-left: -0.05rem !important;
+}
+
+.SearchDropDownList a {
+    text-decoration: none;
+}
+
+.SearchDropDownList a {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    color: #03ABE3;
+    padding: 0.2rem 1.5rem 0.2rem 1.5rem;
+}
+
+.SearchingModalAllButons {
+    overflow-x: auto;
+}
+
+.SearchingModalAllButons::-webkit-scrollbar {
+    width: 0;
+}
+
+.SearchingModalAllButons button {
+    font: 14px;
+    font-weight: 700;
+    color: white;
+    background: #03ABE3;
+    border-radius: 10px;
+    padding: 0.8rem;
+    margin: 0.4rem;
+}
+
+.SerchingModalPara {
+    color: #646464 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+}
+
+.SerchingModalLabel {
+    color: #03ABE3 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+}
+
+.SerchingModalBottomPara p {
+    color: #646464 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.SerchingModalBottomPara a {
+    text-decoration: none;
+    color: #03ABE3 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+}
+
+.ModalCarosilTopLinesRow {
+    display: flex;
+}
+
+.ModalCarosilTopLines {
+    width: 100%;
+    top: 0;
+}
+
+.ModalCarosilTopLines .ModalCarosilTopLinesRow .ModalCarosilTopLinesCol {
+    width: 32%;
+    height: 4.92px;
+    background: white !important;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.TakMeAndBidForButtons {
+    bottom: 20px;
+    right: -5rem;
+}
+
+.SerchingModal-TwoBtn-div button {
+    background: #77C050;
+    font-size: 22px;
+    font-weight: 700;
+    border-radius: 0px 10px 10px 0px;
+    color: white;
+    outline: none !important;
+    box-shadow: none !important;
+    height: 82px;
+}
+
+.SerchingModal-TwoBtn-div button:hover {
+    border: 1px solid #B8B8B8;
+    border-left: none;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.Serching-view-right-soldfor {
+    width: 50%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px 0px 0px 10px;
+    padding: 0.2rem 1rem 0.2rem 1rem;
+    background: white;
+    height: 82px;
+}
+
+.Serching-view-right-soldfor p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+}
+
+.Serching-view-right-soldfor p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin-top: -1rem;
+    margin-bottom: 0;
+}
+
+.SearchingCarousilModalPara {
+    bottom: 0;
+    left: 0;
+    padding-left: 1rem;
+}
+
+.SearchingCarousilModalPara p:nth-child(1) {
+    color: white;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.SearchingCarousilModalPara p:nth-child(2) {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    width: 700px;
+}
+
+.SearchModalCarousilCutBtn {
+    background: none !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.SearchInputDataMobileTopHead {
+    color: #03ABE3;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.SearchInputDataMobileTop {
+    font-weight: 700;
+    font-size: 14px;
+    color: #03ABE3;
+    text-align: center;
+    background: #FFFFFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.SearchInputDataMobileTopBtn button {
+    width: 100%;
+    font-weight: 700;
+    font-size: 18px;
+    color: white;
+    background: #77C050;
+    border-radius: 10px;
+    box-shadow: none;
+    outline: none;
+    padding: 0.5rem 0rem 0.5rem 0rem;
+}
+
+.SearchInputDataMobileTopBtn button:hover {
+    color: #77C050;
+    background: white;
+    border: 1px solid #77C050;
+    box-shadow: none;
+    outline: none;
+}
+
+/* mobile caroslit modal */
+#MobileSearchModalCarousil {
+    background: #0F1721;
+    padding: 1.5rem 0rem 1rem 0rem;
+}
+
+.MobilesearchingModalBody {
+    background: #0F1721;
+}
+
+.MobilesearchingModalImageDiv {
+    border-radius: 20px;
+}
+
+.MobileModalCarosilTopLinesRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Mobile-Modal-Carosil-modal-Contant-div {
+    background: transparent !important;
+}
+
+.MobileModalCarosilTopLines .MobileModalCarosilTopLinesRow .MobileModalCarosilTopLinesCol1 {
+    height: 4.92px;
+    background: white !important;
+    margin-right: 0.5rem;
+    border-radius: 8px;
+}
+
+.MobileModalCarosilTopLines .MobileModalCarosilTopLinesRow .MobileModalCarosilTopLinesCol2 {
+    height: 4.92px;
+    background: white !important;
+    margin-left: 0.5rem;
+    border-radius: 8px;
+}
+
+.MobileTakMeAndBidForButtons {
+    margin-top: 5rem;
+}
+
+.MobileSerchingModal-TwoBtn-div button {
+    background: #77C050;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 0px 10px 10px 0px;
+    color: white;
+    outline: none !important;
+    box-shadow: none !important;
+    height: 82px;
+}
+
+.MobileSerchingModal-TwoBtn-div button:hover {
+    border: 1px solid #B8B8B8;
+    border-left: none !important;
+    color: #77C050;
+    outline: none;
+    box-shadow: none;
+    background: white;
+}
+
+.MobileSerching-view-right-soldfor {
+    width: 100%;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px 0px 0px 10px;
+    padding: 0.5rem 0rem 0.2rem 0.5rem;
+    background: white;
+    height: 82px;
+    border-right: none !important;
+}
+
+.MobileSerching-view-right-soldfor p:nth-child(1) {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin: 0;
+    padding: 0;
+}
+
+.MobileSerching-view-right-soldfor p:nth-child(2) {
+    font-size: 38px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+    margin-top: -0.5rem;
+}
+
+.MobileSearchingCarousilModalPara p:nth-child(1) {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.MobileSearchingCarousilModalPara p:nth-child(2) {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* *********************************************************************
+                      Serching Details css end here 
+********************************************************************* */
+.loader {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.425);
+    z-index: 9999999;
+}
+
+.car__body {
+    animation: shake 0.2s ease-in-out infinite alternate;
+}
+
+.car__line {
+    transform-origin: center right;
+    stroke-dasharray: 22;
+    animation: line 0.8s ease-in-out infinite;
+    animation-fill-mode: both;
+}
+
+.car__line--top {
+    animation-delay: 0s;
+}
+
+.car__line--middle {
+    animation-delay: 0.2s;
+}
+
+.car__line--bottom {
+    animation-delay: 0.4s;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateY(-1%);
+    }
+
+    100% {
+        transform: translateY(3%);
+    }
+}
+
+@keyframes line {
+    0% {
+        stroke-dashoffset: 22;
+    }
+
+    25% {
+        stroke-dashoffset: 22;
+    }
+
+    50% {
+        stroke-dashoffset: 0;
+    }
+
+    51% {
+        stroke-dashoffset: 0;
+    }
+
+    80% {
+        stroke-dashoffset: -22;
+    }
+
+    100% {
+        stroke-dashoffset: -22;
+    }
+}
+
+/* slider header css */
+.nav-dropdown .btn {
+    min-width: 175px;
+    background: #FFFFFF;
+    width: auto !important;
+    height: 50px;
+    border-radius: 10px;
+    margin: 0px 8px 0px 0px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    border: 1px solid #B8B8B8;
+    padding: 10px 28px 10px 20px;
+    box-shadow: none;
+    background-image: url(../images/icons/blue-chavrolet.png);
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.nav-dropdown .btn:hover {
+    background: #03ABE3;
+    color: #FFF;
+    background-image: url(../images/logos/down-chavroleet.png);
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.nav-dropdown .btn.active {
+    background: #03ABE3;
+    color: #FFFFFF;
+    background-image: url(../images/logos/down-chavroleet.png);
+    background-repeat: no-repeat;
+    background-position: 93% 1.3rem;
+}
+
+.nav-dropdown .btn::after {
+    display: none;
+}
+
+.nav-dropdown .dropdown-menu {
+    width: 100%;
+}
+
+.nav-dropdown .dropdown-menu .dropdown-item {
+    color: #03ABE3;
+    font-weight: 700;
+    font-size: 14px;
+    padding: .35rem 1rem;
+}
+
+.nav-dropdown .dropdown-menu .dropdown-item:active,
+.nav-dropdown .dropdown-menu .dropdown-item:focus {
+    background-color: #eee;
+    color: #03ABE3;
+}
+
+.td-none {
+    text-decoration: none;
+}
+
+/* carousel tab css  */
+
+.car-image-carousel .tab-content {
+    flex-basis: 85%;
+}
+
+.car-image-carousel .nav-pills {
+    flex-basis: 15%;
+}
+
+.car-image-carousel .nav-pills .nav-link {
+    border-radius: 0;
+    width: 100%;
+    height: 20%;
+    padding: 0;
+}
+
+.car-image-carousel .nav-pills .nav-link.active {
+    background-color: transparent;
+}
+
+.car-image-carousel .nav-pills .nav-link .carausil-activation {
+    width: 100%;
+    height: 100%;
+}
+
+.car-image-carousel .nav-pills .nav-link .carausil-activation img {
+    top: 0;
+    left: 0;
+}
+
+.car-image-carousel .carousel .carousel-inner .carousel-item img {
+    object-fit: cover;
+}
+
+.modal.show {
+    display: block !important;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1040;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.modal-overlay.show {
+    opacity: .5;
+    visibility: visible;
+}
+
+/* Snackbar */
+.notification-container {
+    --notification-width: 500px;
+    --gapping: 15px;
+    --animation-duration: .35s;
+    --animation-easing: .15s;
+    position: fixed;
+    width: var(--notification-width);
+    top: 0;
+    left: 0;
+    z-index: 999999;
+}
+
+.notification-container .notification-message {
+    width: var(--notification-width);
+    padding: 1rem 1.25rem;
+    border-radius: 0.5rem;
+    background-color: #03abe3;
+    display: flex;
+    top: var(--gapping);
+    left: 0;
+    gap: var(--gapping);
+    position: absolute;
+    justify-content: space-between;
+    color: #fff;
+    font-weight: 600;
+    font-size: 18px;
+    transform: translateX(calc(var(--notification-width) * -1));
+    opacity: 0;
+    visibility: hidden;
+    -webkit-animation: slide-from-left var(--animation-duration) var(--animation-easing) ease forwards;
+    animation: slide-from-left var(--animation-duration) var(--animation-easing) ease forwards;
+    transition: top 0.15s ease, bottom 0.15s ease;
+    box-shadow: 0 0 25px rgba(0, 0, 0, .25);
+}
+
+.notification-container.active .notification-message {
+    opacity: 1;
+    visibility: visible;
+}
+
+.notification-container.active {
+    left: auto;
+    right: 0;
+}
+
+.notification-container.active .notification-message {
+    transform: translateX(var(--notification-width));
+    -webkit-animation: none;
+    animation: none;
+    -webkit-animation: slide-from-right var(--animation-duration) var(--animation-easing) ease forwards;
+    animation: slide-from-right var(--animation-duration) var(--animation-easing) ease forwards;
+}
+
+.close-btn {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #fff;
+    outline: none;
+    border-radius: 0.25rem;
+    background-color: rgba(255, 255, 255, .90);
+    transition: all 0.1s ease-in;
+    padding: 0;
+}
+
+.close-btn:hover {
+    background-color: #fff;
+}
+
+@-webkit-keyframes slide-from-right {
+    100% {
+        transform: translateX(calc(var(--gapping) * -1));
+        opacity: 1;
+    }
+}
+
+@keyframes slide-from-right {
+    100% {
+        transform: translateX(calc(var(--gapping) * -1));
+        opacity: 1;
+    }
+}
+
+@media (max-width:528px) {
+    .notification-container {
+        --notification-width: 95%;
+        --gapping: 0px;
+        --animation-duration: .35s;
+        --animation-easing: .15s;
+        position: fixed;
+        width: var(--notification-width);
+        top: 0;
+        left: 0;
+        z-index: 999999;
+    }
+}
+
+/* End of Snackbar */
+
+.QandARow {
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    gap: 1rem;
+}
+
+.QandACol {
+    -webkit-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    padding: 1em;
+    margin: 0 0.25em;
+}
+
+.aboutVehicleTxtPara p {
+    color: #766b6b;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    margin-top: .5rem;
+}
+
+.NewCarListingAboutYou_btn_div div {
+    background: #fff !important;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    height: 40px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #B8B8B8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.NewCarListingAboutYou_btn_div div.active {
+    background: #77C050 !important;
+    border: 1px solid #77C050;
+    color: #fff;
+
+}
+
+.comment-txtArea-div textarea {
+    border: none;
+    resize: none;
+}
+
+.comment-txtArea-div textarea::-webkit-scrollbar {
+    width: 0;
+}
+
+.comment-txtArea-div textarea:focus {
+    outline: none !important;
+    color: #616060;
+    box-shadow: none;
+}
+
+.addFavoriteListInactiveSvg:hover path:nth-child(1) {
+    fill: #03ABE3ed;
+}
+
+.addFavoriteListInactiveSvg:hover path:nth-child(2) {
+    fill: #fff;
+}
+
+.addFavoriteListInactiveSvg:hover path:nth-child(3) {
+    fill: #fff;
+}
+
+.addFavoriteListactiveSvg:hover path:nth-child(1) {
+    fill: #fff;
+}
+
+.addFavoriteListactiveSvg:hover path:nth-child(2) {
+    fill: #03ABE3ed;
+}
+
+.addFavoriteListactiveSvg:hover path:nth-child(3) {
+    fill: #03ABE3ed;
+}
+
+.imgPrevCheckBox {
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+}
+
+.imgPrevSelect {
+    width: 100%;
+    padding: 0.2rem;
+    border: 1px solid #B8B8B8;
+    border-radius: 5px;
+    margin-top: 1rem;
+    margin-bottom: 0.2rem;
+    color: #555555;
+
+    cursor: pointer;
+}
+
+.imgPrevSelect:hover {
+    border: 1px solid #B8B8B8;
+    outline: none;
+}
+
+.imgPrevSelect:focus {
+    border: 1px solid #B8B8B8;
+    outline: none;
+}
+
+.newCarLstngUpldImg {
+    height: 135px !important;
+    width: 100%;
+}
+
+.NewCarCrossIconSvg {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.NewCarCrossIconSvg:hover {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 21px;
+    height: 21px;
+    cursor: pointer;
+}
+@media (max-width: 1200px) {
+    .nav-btn {
+        padding: 0.7rem 1.5rem;
+    }
+    .nav-signin-btn {
+        padding: 0.7rem 2.5rem;
+    }
+    .nav-search-div {
+        max-width: 300px;
+        width: 100%;
+    }
+    .footer-container {
+        padding-right: var(--bs-gutter-x,.75rem);
+        padding-left: var(--bs-gutter-x,.75rem);
+    }
+}
+@media (min-width: 1200px) and (max-width: 1300px) {
+    .all-comment-btn{
+        font-size: 11.5px;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199.99px) {
+    .container{
+        max-width: 90%;
+    }
+    .price-and-btn{
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    .ByItAndBitDiv1{
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .ByItAndBitDiv4{
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .ByItAndBitDiv5{
+        margin-top: .5rem;
+    }
+}
+@media (min-width: 768px) and (max-width: 900px) {
+    .container{
+        max-width: 90%;
+    }
+    .price-and-btn{
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    .ByItAndBitDiv1{
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .ByItAndBitDiv4{
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .ByItAndBitDiv5{
+        margin-top: .5rem;
+    }
+}
+@media (min-width: 768px) and (max-width: 991.99px) {
+    .container{
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .newCarLstngUpldImg {
+        height: 200px !important;
+        width: 100%;
+    }
+    .PlaceOfferDiv1 {
+        width: auto;
+        margin-right: 0.5rem;
+    }
+    .PlaceOfferDiv2{
+        width: auto;
+    }
+    .dropdownTable1div table{
+        display: flex;
+        flex-direction: column;
+    }
+    .dropdownTable1div table tr{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .dropdownTable1div table tr th{
+        font-size: 14px;
+    }
+    .dropdownTable1div table tr td{
+        margin-bottom: 1rem;
+        font-size: 14px
+    }
+    .mobile-green-BidingNowActive-top-auction-BidingNow-green-div .mobile-green-BidingNowActiveFirstPara{
+        font-size: 14px;
+    }
+    .mobile-green-BidingNowActive-top-auction-BidingNow-green-div .mobile-green-BidingNowActiveSecondPara{
+        font-size: 14px;
+    }
+    .mobile-blue-non-binding-top-auction-BidingNow-blue-div .mobile-blue-non-bindingFirstPara{
+        font-size: 14px;
+    }
+    .mobile-blue-non-binding-top-auction-BidingNow-blue-div .mobile-blue-non-bindingSecondPara{
+        font-size: 14px;
+    }
+    .ListingMainDivPart{
+        z-index: 1
+    }
+}
+
+.noOfferTopPara {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+@media (max-width:441px) {
+    .selerSee-table-div {
+        border-right: 0;
+    }
+}
+
+@media (max-width:441px) {
+    .dropdownTable1 tr th {
+        font-size: 10px;
+        font-weight: 700;
+        color: #646464;
+        border: 0;
+        padding-bottom: 0;
+    }
+
+    .dropdownTable1 tr td {
+        font-size: 10px;
+        font-weight: 400;
+        color: #006C90;
+        border: 0;
+        text-align: right;
+        padding-bottom: 0;
+    }
+}
+
+.MobReserVPriceTxt {
+    font-weight: 700;
+    font-size: 18px;
+    color: #03ABE3;
+    margin: 0;
+}
+
+.bgBlueOriginalBidMob.active {
+    background: #03ABE3;
+}
+
+.bgBlueOriginalBidMob.active p {
+    color: white;
+}
+
+.verHorAligment {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobOfferParaDiv {
+    font-weight: 700 !important;
+    font-size: 14px !important;
+    color: #006C91 !important;
+    margin: 0;
+}
+
+.secChanceBtnMob {
+    background: #FFFFFF;
+    border: 1px solid #77C050;
+    border-radius: 5px;
+}
+
+.mobOfferParaDivRed {
+    color: #A20030 !important;
+}
+
+.mobOfferParaDivGreen {
+    color: #77C050 !important;
+}
+
+.mobOfferParaDivblue {
+    color: #006C91 !important;
+}
+
+.stayTunedScndChance {
+    color: #03ABE3;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.priceNotMet {
+    position: absolute;
+    color: #A10030;
+    left: 21px;
+    top: -11px;
+    background-color: white;
+    margin: 0;
+    padding: 0 5px;
+}
+/* Bottom Bid Section */
+.flex-1{
+    flex: 1;
+}
+.bottom-place-bid-section{
+    padding: 1rem 0;
+    border-top: 1px dashed #b8b8b8;
+    border-bottom: 1px dashed #b8b8b8;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+.bottom-car-name-heading{
+    font-weight: 700;
+    font-size: 32px;
+    color: #006C91;
+}
+.bottom-bid-details h3{
+    font-weight: 700;
+    font-size: 38px;
+    line-height: 52px;
+    color: #03ABE3;
+}
+.bottom-bid-details label{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 19px;
+    color: #646464;
+}
+.bottom-bid-details label span{
+    color: #006C90
+}
+.bottom-place-bid-btn{
+    background-color: #FFF;
+    border: 1px solid #77C050;
+    border-radius: 10px;
+    padding: .75rem 3.5rem;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+    color: #77C050;
+}
+.bottom-place-bid-btn:hover{
+    background-color: #77C050;
+    color: #fff;
+}
+.bottom-seller-time-details{
+    background-color: #FFF;
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+}
+.bottom-seller-time-details .nav-item{
+    display: flex;
+    border-bottom: 1px solid #B8B8B8;
+
+}
+.bottom-seller-time-details .nav-item:last-child{
+    border-bottom: 0;
+}
+.bottom-seller-time-details label{
+    padding: .65rem .5rem 0.65rem 1.25rem;
+    margin-bottom: 0;
+    font-weight: 700;
+    font-size: 14px;
+    color: #646464;
+    width: 25%;
+    min-width: 125px;
+    border-right: 1px solid #b8b8b8;
+    white-space: nowrap;
+}
+.bottom-seller-time-details p{
+    padding: .65rem .5rem .65rem 1.25rem;
+    margin-bottom: 0;
+    flex: 1;
+    font-weight: 600;
+    font-size: 14px;
+    color: #006C91;
+}
+.bottom-seller-time-details p .seller-contact-link{
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+    color: #77C050;
+    margin-left: 1rem;
+}
+.bottom-seller-time-details p .seller-contact-link:hover{
+    text-decoration: none;
+    color: #006C91;
+}
+.usual-heading{
+    font-size: 24px;
+    font-weight: 600;
+    color: #646464;
+}
+.bottom-comment-bid-section{
+    margin-bottom: 2rem;
+}
+.bottom-comment-bid-section .input-field-comment-div{
+    padding-block: 0;
+    background-color: #fff;
+}
+.bottom-comment-bid-section .leave-comment-input{
+    padding: 1rem;
+}
+.bottom-comment-bid-section .btn:focus, .bottom-comment-bid-section .btn:active{
+    box-shadow: none;
+}
+.bottom-comment-bid-section  .all-comment-and-offer-middle-div{
+    margin-inline: 0;
+    height: auto;
+}
+.bottom-comment-bid-section  .all-comment-and-offer-middle-div .all-comment-and-offer-midle-div1-para{
+    flex: 1
+}
+.span-bid-number{
+    display: inline-flex;
+    align-items: flex-start;
+    margin-left: .25rem;
+}
+.person-badge{
+    border-radius: 5px;
+    display: inline-block;
+    padding: .25rem .65rem;
+    margin-inline: .5rem;
+    font-weight: 400;
+    font-size: 12px;
+    text-align: center;
+}
+.person-badge.seller{
+    background-color: rgba(119, 192, 80, 0.2);   
+    color: #77C050 !important;
+}
+.person-badge.bidder{
+    background: rgba(3, 171, 227, 0.2);
+    color: #03ABE3 !important;
+}
+/* Bottom Bid Section Ends */
+.auction-progress-bar{
+    border-radius: 4px;
+    background-color: #515151;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.auction-progress-bar.straight{
+    border-radius: 0;
+    background-color: #d2d1d1;
+    max-height: 10px;
+}
+.auction-progress-bar .bg-success{
+    background-color: #77C050 !important;
+}
+.auction-progress-bar .progress-bar{
+    transition: width 1.75s ease;
+}
+.getSticky{
+    top: 140px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: .35rem 1rem !important;
+    box-shadow: 0 0 15px rgba(0,0,0,0.125);
+    z-index: 3;
+}
+@media screen and (max-width: 767px){
+    .auction-progress-bar.straight{
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+}
+.list-bottom-bar{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #efefef;
+}
+.list-bottom-bar .blue-and-red-line-div-list{
+    margin: 0;
+    height: 5px;
+    background-color: #77C050;
+}
+.list-top-bar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #efefef;
+}
+.list-top-bar .blue-and-red-line-div-list{
+    margin: 0;
+    height: 5px;
+    background-color: #A20030;
+}
+.z-index-1{
+    z-index: 1;
+}
+.bin-time-and-amt-div{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    gap: .5rem;
+    position: absolute;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.bin-time-and-amt-div .image-star-div{
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+}
+.bin-time-and-amt-inner-div{
+    display: flex;
+}
+.btn.bin-little-btn{
+    background: #77C050;
+    border-radius: 5px 0px 0px 5px !important;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    padding: .35rem .5rem;
+    text-align: center;
+    white-space: nowrap;
+    /* line-height: 1; */
+}
+.btn.bin-little-btn:hover{
+    background: #2E740A;
+    color: #fff;
+}
+.bin-white-part {
+    background: white;
+    color: #03ABE3;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    padding: .35rem .5rem;
+    /* line-height: 1; */
+}
+.bin-white-part span{
+    line-height: 1;
+    position: relative;
+    top: 1px;
+}
+.bin-blue-part {
+    background: #03ABE3;
+    border-radius: 0px 5px 5px 0px;
+    color: white;
+    padding: .35rem .5rem;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    white-space: nowrap;
+    /* line-height: 1; */
+}
+.bin-time-and-amt-inner-div .image-star-div{
+    flex-shrink: 0;
+}
+.card-top-line-main-div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.card-top-line {
+    border-radius: 0px 0px 0px 10px;
+    width: 50%;
+    height: 5px;
+    background: #03ABE3;
+}
+.ByItAndBitDiv6 .list-buy-it-now-btn {
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #77C050;
+    border: 0;
+    border-radius: 10px;
+    padding: 0.65rem 1.5rem 0.65rem 1.5rem;
+    box-shadow: none;
+}
+.ByItAndBitDiv6 .list-buy-it-now-btn:hover {
+    background: #46b00f;
+}
+/*  */
+
+.password-model-innerdiv {
+    margin-top: 6rem !important;
+}
+.password-model-innerdiv .modal-header button{
+    background-color: transparent;
+    border: 0;
+}
+.password-content-area {
+    width: 411px !important;
+    height: auto !important;
+    background: #FFFFFF !important;
+    border-radius: 10px!important;
+}
+.passwordParadiv {
+    margin: -1rem 0px 0 0px;
+}
+.passwordParadiv p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #03ABE3;
+    margin: 0;
+    padding: 0;
+}
+
+.pwChangeLongPara {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #646464 !important;
+}
+.pwChangeFormDiv form label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #646464;
+    margin-bottom: 5px;
+}
+.pwChangeFormDiv form input {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 0.45rem 0.75rem;
+    width: 100%;
+    display: block;
+}
+.pwChangeFormDiv form input:focus {
+   box-shadow: none;
+    outline: none;
+    border: 1px solid #B8B8B8;
+}
+.pwChangeFormDiv form textarea {
+    border: 1px solid #B8B8B8;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    resize: none;
+}
+.pwChangeFormDiv form textarea:focus {
+   box-shadow: none;
+   outline: none;
+   border: 1px solid #B8B8B8;
+}
+.pwChangeFormDiv form a>p {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #03ABE3;
+    padding-top: 1rem;
+}
+.changePw-modal-button button {
+    width: 100%;
+    height: 50px;
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: 700;
+    background: #77C050;
+    color: white;
+    border-radius: 10px;
+    border: 0;
+}
+.changePw-modal-button button:hover {
+    background: white;
+    color: #77C050;
+    border: 1px solid #77C050;
+}
+.changePw-modal-button button:focus {
+  box-shadow: none;
+  outline: none;
+}
+@media (max-width:575px) {
+    .modal-centering-div {
+        display: flex !important;
+        justify-content: center !important;
+        position: relative !important;
+    }
+}
+
+.commonOvrwrtClass{
+    border-radius: 10px 10px 0 0;
+    padding:1rem 1.5rem 0 1.5rem;
+    border-bottom: 1px solid #B8B8B8;
+}
+.commonOvrwrtClass2{
+    padding:1rem 1.5rem 0 1.5rem;
+    position: relative;
+}
+.submitAnswerBtn{
+    background: #FFFFFF;
+border: 1px solid #77C050;
+border-radius: 10px;
+color: #77C050;
+text-decoration: none;
+position: absolute;
+padding: 0.5rem 1.5rem;
+white-space: nowrap;
+bottom:1.5rem;
+left: 50%;
+transform: translate(-50%);
+}

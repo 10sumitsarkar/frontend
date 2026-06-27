@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>One Last Step! Have You Reviewed Your Profile Yet? 🚀</title>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    </head>
+
+
+    <body style="margin: 0; overflow-x: hidden;">
+        <div style="background:#F3F7FF; padding: 1rem 0;min-height: 100vh;">
+            <table align="center" style="max-width: 600px; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td style="background: #fff">
+                        <table style="width: 100%; border-spacing: 0;" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td style="text-align: center;border-bottom: 1px solid #E4FFEA; background: linear-gradient(90deg, rgba(100, 214, 32, 0.13) 0%, rgba(1, 186, 239, 0.13) 100%);padding-top: 10px; padding-bottom: 10px;">
+                                        <img src="{{ asset('images/logo.png') }}" alt="Header" width="182" height="32" style="max-width: 100%;">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                            <tr>
+                                <td style="padding-left: 25px;padding-right: 25px;">
+                                    <p style="font-size:18px; color: #000749;font-weight: 700;text-align: left; font-family: 'Lato', sans-serif;margin-top: 35px; margin-bottom: 15px;line-height: 1.5;"> Hi <span style="color: #007090;">{{ ucwords($name) }}</span>, </p>
+                                    <p style="text-align: left;color: #333;font-size: 18px;font-weight:400;font-family: 'Lato', sans-serif;margin-top: 0;margin-bottom: 10px;line-height: 1.5;">Hope you’re enjoying LogicHook! We want to make sure you have the best possible experience, and a quick profile review can help.</p>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding-left: 25px;padding-right: 25px;">
+                                    <p style="font-size:18px; color: #000749;font-weight: 700;text-align: left; font-family: 'Lato', sans-serif;margin-top: 10px; margin-bottom: 10px;line-height: 1.5;">Checking your profile ensures that:</p>
+                                    <ul style="padding-left: 25px; padding-right: 25px;">
+                                        <li style="font-size:16px; color: #000749;font-weight: 400;text-align: left; font-family: 'Lato', sans-serif;margin-top:0; margin-bottom: 8px;line-height: 1.4;"> Your details (such as Phone Number, Date of Birth (DOB), Qualification, Address, Bio, etc.) are up-to-date for a seamless learning journey </li>
+                                    <li style="font-size:16px; color: #000749;font-weight: 400;text-align: left; font-family: 'Lato', sans-serif;margin-top:0; margin-bottom: 8px;line-height: 1.4;">  You receive relevant course recommendations and offers</li>
+                                    <li style="font-size:16px; color: #000749;font-weight: 400;text-align: left; font-family: 'Lato', sans-serif;margin-top:0; margin-bottom: 8px;line-height: 1.4;"> We can keep you informed about important updates</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+
+                            <tr>
+                                <td style="padding-left: 25px;padding-right: 25px;">
+
+                                    <div style="font-size:18px; color: #333333;font-weight: 500;text-align: center; font-family: 'Lato', sans-serif;margin-bottom: 25px;border-radius: 5px;border: 1px dashed #B8D3D8;background: #F6FDFF;max-width: 100%;margin-left: auto;margin-right:auto;padding: 25px 25px;line-height: 1.5;margin-top: 20px;">
+                                        <p style="font-size:18px; color: #000749;font-weight: 700;text-align: left; font-family: 'Lato', sans-serif;margin-top: 10px; margin-bottom: 10px;line-height: 1.5;text-align: center;">Take a minute to review it now:</p>
+                                        <a href="{{ $url }}" style="display: block;border-radius: 50px;background: #22A300;width: fit-content; padding: 10px 40px;font-size: 14px;font-weight: 600;color: #fff;text-decoration: none;text-align: left;margin-left: auto;margin-right: auto;margin-top: 10px;">Review Profile</a>
+                                        <p style="font-size: 14px;font-weight: 400;text-align: center;font-family: 'Lato', sans-serif;line-height: 1.5;color: #333;margin-bottom: 0;margin-top: 10px;">That’s it! Just a quick check to ensure everything is set up properly. Let us know if you need any help—we’re always here.</p>
+                                        <p style="font-size: 16px;font-weight: 400;text-align: center;font-family: 'Lato', sans-serif;line-height: 1.5;color: #7F7F7F;margin-top: 5px; margin-bottom: 0;">Looking forward to seeing you inside,</p>
+                                    </div>
+
+
+                                    <p style="font-size:18px;font-family: 'Lato', sans-serif;text-align:left;margin:20px 0 0 0 ;color: #333;line-height: 1.6;"><span style="color: #555;font-size: 14px;">Best Regards,</span> <br><b>LogicHook Team</b></p>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin-top: 35px;">
+                            <tr>
+                                <td style="padding: 1rem 1.5rem; width: 100%;border-top: 1px solid #EBEBEB;">
+                                    <p style="text-align: center;font-family: 'Lato', sans-serif; font-size:12px; font-weight:400;margin:0;color:#727272;">LogicHook © {{ date('Y') }}. All Rights Reserved.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </body>
+
+</html>

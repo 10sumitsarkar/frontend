@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <title>Login</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand nav-main-area">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="images/logo/logo.svg" class="img-fluid" alt="Logo" width="250"
+                    height="40"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <!-- <a class="nav-link active" aria-current="page" href="#">Home</a> -->
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="common-main-section">
+        <div class="container">
+            <h1 class="heading text">Tax Scorecard Login</h1>
+
+            <div class="row d-md-flex align-items-center">
+                <div class="col-md-6 text-center">
+                    <img src="images/icons/login.svg" alt="Login" class="img-fluid">
+                </div>
+                <div class="col-md-6">
+                    <form action="https://wlxvue.bizbybot.com/tax-score-card">
+                        <div class="auth-form-div mx-auto mt-4 ms-md-0 mt-md-0">
+                            <div class="each-inputs mt-3">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" placeholder="Username" value="wlxuser129">
+                            </div>
+                            <div class="each-inputs mt-4">
+                                <label for="password">Password</label>
+                                <div class="password-field">
+                                    <img src="images/icons/open-eye.svg" class="eye-btn" alt="Open Eye">
+                                    <input type="password" id="password" placeholder="Password">
+                                </div>
+                            </div>
+
+                            <label class="form-check-area" for="checkbox">
+                                <input type="checkbox" id="checkbox" hidden>
+                                <label for="checkbox" class="checkbox-label">
+                                    <img src="images/icons/check-tick.svg" alt="Tick">
+                                </label>
+                                Remember Me
+                            </label>
+
+                            <button class="btn auth-submit-btn">
+                                Sign In
+                            </button>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        © Tax Scorecard 2023 powered by WealthLogix. All Rights Reserved.
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        var passwordEye = document.querySelectorAll('.eye-btn');
+        passwordEye.forEach(function (eachPasswordEye) {
+            eachPasswordEye.addEventListener('click', function (e) {
+                var parentPassword = e.target.closest('.password-field');
+                var input = parentPassword.querySelector('input');
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    parentPassword.querySelector('.eye-btn').src = 'images/icons/close-eye.svg'
+                }
+                else {
+                    input.type = 'password';
+                    parentPassword.querySelector('.eye-btn').src = 'images/icons/open-eye.svg'
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>

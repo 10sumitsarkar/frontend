@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Messages</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+
+    <body>
+        <main>
+            <!-- Navbar start -->
+            <nav>
+                <a href="index.html"><img src="assets/images/logo/logo.svg" width="94" height="50" class="img-fluid" alt="Logo"></a>
+                <div class="profile-btn-div">
+                    <div class="profile-image-div">
+                        <img src="assets/images/icons/user.svg" class="profile-img d-none" alt="Users">
+                        <img src="assets/images/icons/user.svg" width="36" height="36" class="default-img" alt="Users">
+                    </div>
+                    <button class="btn"><img src="assets/images/icons/close-btn.svg" alt="Close"></button>
+                </div>
+            </nav>
+            <!-- Navbar end -->
+
+            <!-- Nav tab start -->
+            <section class="nav-all-tabs">
+                <div class="tab-area">
+                    <a href="index.html" class="btn">
+                        <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g id="ICON" clip-path="url(#clip0_6467_12030)">
+                                <g id="Group">
+                                    <path id="Vector" d="M30.7759 4.0304C25.3448 -1.34347 16.444 -1.34347 11.0129 4.0304C6.33621 8.65789 5.5819 15.823 8.90086 21.1969L0.905172 28.9592C-0.301724 30.3026 -0.301724 32.3925 0.905172 33.5867C2.26293 34.9301 4.375 34.9301 5.73276 33.5867L13.5776 25.8244C19.0086 29.1084 26.0991 28.3621 30.7759 23.7346C36.3578 18.3607 36.3578 9.55354 30.7759 4.0304ZM27.9095 7.01588C31.681 10.897 31.681 17.0172 27.9095 20.7491C23.9871 24.6302 17.8017 24.6302 13.8793 20.7491C10.1078 17.0172 10.1078 10.897 13.8793 7.01588C17.8017 3.28403 23.9871 3.28403 27.9095 7.01588Z" fill="#9AABBC" />
+                                    <path id="Vector_2" d="M26.8536 13.5838C26.8536 15.0766 29.2674 14.9273 29.1166 13.4346C28.9657 11.3447 28.0605 9.55344 26.7028 8.20998C25.345 6.71724 23.3838 5.97087 21.4226 5.82159C19.914 5.67232 19.7631 7.91143 21.2717 8.0607C22.6295 8.20998 23.9873 8.80707 25.0433 9.85199C26.0993 10.8969 26.7028 12.0911 26.8536 13.5838Z" fill="#9AABBC" />
+                                </g>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6467_12030">
+                                    <rect width="35" height="35" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </a>
+                    <a href="connection.html" class="btn">
+                        <svg width="55" height="35" viewBox="0 0 55 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g id="ICON" clip-path="url(#clip0_6467_12036)">
+                                <path id="Vector" d="M43.6778 30.593C43.6778 30.6169 43.6778 30.643 43.6778 30.6712C43.6784 30.8015 43.6783 31.1119 43.6641 31.4978C38.7868 33.7297 33.3059 34.9834 27.5111 34.9834C21.7344 34.9834 16.2683 33.7378 11.4025 31.5184C11.3872 31.1201 11.3872 30.7998 11.3877 30.669C11.3872 30.5263 11.3883 30.4416 11.3883 30.4416L11.3915 30.4421C11.38 30.244 11.3734 30.0264 11.3745 29.7952C11.3542 28.0377 11.7812 25.3597 14.447 24.7106C18.4852 23.726 21.95 22.064 21.9747 22.0526C22.3051 21.5137 22.4779 20.7364 22.5646 20.1817C21.5341 18.8455 21.055 17.2421 20.8421 15.8651C20.4629 15.8347 19.9614 15.3007 19.4231 13.3972C18.7322 10.9542 19.3775 10.4641 20.0069 10.4641C20.0486 10.4641 20.0903 10.4663 20.1315 10.4701C19.6442 9.10176 19.6343 7.75571 19.9608 6.51061C20.3043 5.04406 21.0962 3.87007 21.9846 2.96202C22.546 2.36444 23.182 1.84176 23.8564 1.41406C24.4052 1.0325 25.0121 0.706296 25.675 0.481592L25.6755 0.481049C26.1935 0.305736 26.745 0.192842 27.3289 0.165704C27.5736 0.144536 27.8101 0.134766 28.039 0.134766C29.4959 0.134766 30.6324 0.540753 31.4807 1.04335C32.9459 1.85207 33.5018 2.9224 33.5018 2.9224C33.5018 2.9224 37.1888 3.18184 35.575 10.913C36.071 11.0845 36.4211 11.7656 35.846 13.7972C35.2913 15.7598 34.7754 16.2668 34.3924 16.2668C34.2876 16.2668 34.1921 16.2288 34.1087 16.1718C33.8815 17.45 33.4167 18.8851 32.502 20.1074C32.5936 20.7223 32.7955 21.6613 33.2159 22.2166C33.2159 22.2166 36.5781 23.7222 40.6317 24.7095C43.2915 25.3575 43.7222 28.0241 43.7047 29.7816C43.7063 30.0785 43.6948 30.3537 43.6778 30.593ZM52.8095 21.3992C51.3378 20.7142 50.5888 20.5774 50.5372 20.5497C50.4927 20.5264 48.0277 19.8854 46.8968 19.277C46.6312 19.1087 46.4644 18.9828 46.4644 18.9828V18.8123H46.4627V17.773C46.4627 17.773 49.7821 17.8734 51.3576 16.2825C51.3576 16.2825 49.0654 15.6404 49.4775 11.5133C49.8897 7.38609 48.9639 3.7626 45.6105 4.06926C45.6105 4.06926 44.1569 2.33893 41.2633 3.42717C40.2701 3.80113 37.6042 4.74554 37.7403 10.4636C37.793 12.6905 37.4934 14.0556 37.1071 14.892C36.8673 15.6128 36.6121 16.1745 36.3333 16.5962C36.3031 16.6418 36.273 16.6842 36.2422 16.7265C36.909 17.1998 38.249 17.8283 40.6482 17.8077V18.9697C40.6482 18.9697 40.4813 19.0957 40.2157 19.2639C39.0848 19.8724 36.6192 20.5128 36.5753 20.5367C36.5287 20.5617 35.9113 20.6767 34.709 21.2032C35.9295 21.6955 38.3127 22.5905 40.9977 23.2446C43.4984 23.8541 45.003 25.9144 45.2083 28.9523C47.7012 28.7362 52.5302 28.0578 54.3598 25.9839V23.5735C54.3587 23.5724 54.2813 22.0836 52.8095 21.3992ZM14.081 23.2435C16.558 22.6399 18.8342 21.7596 20.1463 21.2065C18.9577 20.6881 18.3475 20.5742 18.3009 20.5492C18.2564 20.5259 15.7914 19.8848 14.6605 19.2764C14.3949 19.1082 14.228 18.9822 14.228 18.9822V18.8118L14.2275 17.7724C14.2275 17.7724 17.4454 17.869 19.0477 16.352C19.0148 16.3075 18.9824 16.2614 18.95 16.2131C18.4249 15.9656 16.8994 14.943 17.2418 11.5127C17.6539 7.38555 16.7281 3.76206 13.3747 4.06872C13.3747 4.06872 11.9211 2.33839 9.02753 3.42663C8.03429 3.80059 5.36847 4.745 5.50456 10.463C5.6401 16.1816 3.45004 16.2147 3.45004 16.2147C3.45004 16.2147 4.57936 17.8397 8.41238 17.8061V18.9681C8.41238 18.9681 8.24556 19.094 7.97997 19.2623C6.84899 19.8707 4.38346 20.5112 4.33956 20.5351C4.28798 20.5622 3.53893 20.6995 2.06719 21.3845C0.59544 22.0695 0.518066 23.5577 0.518066 23.5577V25.9681C2.35199 28.0464 7.31982 28.7314 9.87261 28.9495C10.0762 25.9122 11.5803 23.8524 14.081 23.2435Z" fill="#9AABBC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6467_12036">
+                                    <rect width="54.875" height="35.12" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                    </a>
+                    <a href="messages.html" class="btn active">
+                        <svg width="44" height="35" viewBox="0 0 44 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g id="ICON" clip-path="url(#clip0_6467_12065)">
+                                <path id="Vector" fill-rule="evenodd" clip-rule="evenodd" d="M0 15.1443C0 6.81916 6.8293 0.0703125 15.2537 0.0703125C23.6781 0.0703125 30.5075 6.81916 30.5075 15.1443C30.5075 23.4695 23.6781 30.2184 15.2537 30.2184C12.4355 30.2184 9.79712 29.4574 7.53181 28.1404L1.8295 30.1245C0.91813 30.4423 -0.243125 29.2977 0.0831588 28.3987L2.11461 22.7988C0.771282 20.5537 0 17.9414 0 15.1443ZM24.3893 8.92219H6.15374C5.62766 8.92219 5.21524 9.34148 5.21524 9.86137C5.21524 10.3813 5.62766 10.8006 6.15374 10.8006H24.3893C24.9155 10.8006 25.3397 10.3813 25.3397 9.86137C25.3397 9.34148 24.9155 8.92219 24.3893 8.92219ZM24.3893 14.1817H6.15374C5.62766 14.1817 5.21524 14.6009 5.21524 15.1208C5.21524 15.6407 5.62766 16.0601 6.15374 16.0601H24.3893C24.9155 16.0601 25.3397 15.6407 25.3397 15.1208C25.3397 14.6009 24.9155 14.1817 24.3893 14.1817ZM24.3893 19.4528H6.15374C5.62766 19.4528 5.21524 19.8721 5.21524 20.392C5.21524 20.912 5.62766 21.3195 6.15374 21.3195H24.3893C24.9155 21.3195 25.3397 20.912 25.3397 20.392C25.3397 19.8721 24.9155 19.4528 24.3893 19.4528ZM32.1767 11.4527C32.4353 11.4484 32.6989 11.4548 32.961 11.4673C39.3831 11.779 44.3335 17.1767 44.018 23.5231C43.912 25.6554 43.2231 27.6225 42.114 29.2842L43.4443 33.6273C43.659 34.3247 42.7328 35.1521 42.0501 34.8761L37.7825 33.1526C36.0057 34.0727 33.9669 34.5542 31.8185 34.4499C28.5416 34.2908 25.6453 32.8078 23.6389 30.5501C28.9343 28.3957 32.7734 23.3764 33.073 17.3498C33.1759 15.2801 32.852 13.2848 32.1767 11.4527Z" fill="#9AABBC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6467_12065">
+                                    <rect width="44.0323" height="35" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <p class="all-count">11</p>
+                    </a>
+                    <a href="notification.html" class="btn">
+                        <svg width="28" height="35" viewBox="0 0 28 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_6467_12072)">
+                                <path d="M27.3112 25.704L24.5572 21.637V12.019C24.5572 7.505 21.0117 5.33 17.6574 4.438C17.4383 2.785 15.941 1.5 14.1076 1.5C12.2763 1.5 10.7801 2.781 10.5578 4.431C7.22277 5.318 3.65684 7.493 3.65684 12.019V21.637L0.901841 25.705C0.419582 26.418 0.368026 27.244 0.765434 27.914C1.16177 28.583 1.9394 28.982 2.84484 28.982H25.3703C26.2758 28.982 27.0534 28.583 27.4508 27.914C27.8461 27.244 27.7945 26.419 27.3112 25.704ZM4.91243 25.783L7.09388 22.56V12.019C7.09388 7.336 13.8573 7.123 14.0721 7.117C14.36 7.123 21.1191 7.303 21.1191 12.019V22.561L23.3017 25.784L4.91243 25.783Z" fill="#9AABBC" />
+                                <path d="M9.10986 29.9863C9.7296 32.0143 11.7295 33.5003 14.1065 33.5003C16.4823 33.5003 18.4822 32.0153 19.103 29.9863H9.10986Z" fill="#9AABBC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6467_12072">
+                                    <rect width="28" height="35" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <p class="all-count">25</p>
+                    </a>
+                </div>
+                <div class="sub-tab-area mt-4">
+                    <div class="tab-btns" role="tablist">
+                        <button class="connection-tab-btn active" id="connection-tab" data-bs-toggle="tab" data-bs-target="#connection">Connections <span class="result-count">12</span></button>
+                        <button class="following-tab-btn" id="following-tab" data-bs-toggle="tab" data-bs-target="#following">Other Users <span class="result-count">10</span></button>
+                    </div>
+                </div>
+            </section>
+            <!-- Nav tab end -->
+            <!-- Send Message to friend popup start-->
+            <div class="select-user-modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <p>New Message</p>
+                        <button type="button" class="modal-close-bnt">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M11.1 10.0002L15.7726 5.32735C16.0758 5.02415 16.0758 4.53218 15.7726 4.22783C15.4694 3.92349 14.9774 3.92463 14.6731 4.22783L10.0002 8.90037L5.32736 4.22783C5.02415 3.92463 4.53218 3.92463 4.22783 4.22783C3.92349 4.53104 3.92462 5.02301 4.22783 5.32735L8.9004 10.0002L4.22783 14.673C3.92462 14.9762 3.92462 15.4682 4.22783 15.7725C4.3793 15.9243 4.57888 16 4.77703 16C4.97632 16 5.17476 15.9243 5.32622 15.7725L10.0002 11.1L14.6731 15.7725C14.8245 15.9243 15.0241 16 15.2223 16C15.4204 16 15.62 15.9243 15.7715 15.7725C16.0747 15.4693 16.0747 14.9773 15.7715 14.673L11.1 10.0002Z" fill="#7B7979" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="top-selected-users-main-div">
+                            <p>To:</p>
+                            <input type="text" class="input-div">
+                        </div>
+
+                        <p class="heading">My Connections</p>
+
+                        <div class="users-checkboxes-main-div">
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-1.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Frank Montecito</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_1" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_1" data-username="Frank Montecito" data_id="1" hidden>
+                                        <label for="user_checkbox_1">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-2.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Devin Walker</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_2" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_2" data-username="Devin Walker" data_id="2" hidden>
+                                        <label for="user_checkbox_2">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-3.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Becca Pine</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_3" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_3" data-username="Becca Pine" data_id="3" hidden>
+                                        <label for="user_checkbox_3">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-4.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Freddie Miller</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_4" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_4" data-username="Freddie Miller" data_id="4" hidden>
+                                        <label for="user_checkbox_4">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-5.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Steven Jacobson</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_5" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_5" data-username="Steven Jacobson" data_id="5" hidden>
+                                        <label for="user_checkbox_5">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="each-users-checkboxes-div">
+                                <div class="left-div">
+                                    <div class="user-img-div">
+                                        <img src="assets/images/user-6.png" alt="User">
+                                    </div>
+                                    <div class="para-div">
+                                        <p class="name museo-400">Steven Jacobson</p>
+                                        <p class="address">(Seattle, WA)</p>
+                                    </div>
+                                </div>
+                                <div class="right-div">
+                                    <label for="user_checkbox_6" class="check-box-label">
+                                        <input type="radio" name="friendList" id="user_checkbox_6" data-username="Steven Jacobson" data_id="6" hidden>
+                                        <label for="user_checkbox_6">
+                                            <div class="check"></div>
+                                        </label>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- If no searchable data -->
+                            <div class="no-search-result">
+                                <img src="assets/images/icons/no-result.svg" alt="No result">
+                            </div>
+                        </div>
+                        <div class="send-msg-btn">
+                            <a href="" class="send-btn form-control">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="21" viewBox="0 0 22 21" fill="none">
+                                    <path d="M11 0C4.92059 0 0 4.69613 0 10.5C0 12.3417 0.503204 14.1405 1.45876 15.7269L0.0414581 19.9281C-0.0574036 20.221 0.0238342 20.5421 0.25177 20.7597C0.477524 20.9752 0.813049 21.0556 1.12289 20.9604L5.52417 19.6076C7.18619 20.5197 9.0706 21 11 21C17.0794 21 22 16.3039 22 10.5C22 4.69693 17.0802 0 11 0ZM11 19.3594C9.25725 19.3594 7.55847 18.8952 6.0873 18.0171C5.87564 17.8908 5.61279 17.8567 5.36824 17.9318L2.19107 18.9085L3.21426 15.8758C3.29181 15.6457 3.25908 15.3945 3.1248 15.1894C2.205 13.7851 1.71875 12.1635 1.71875 10.5C1.71875 5.61497 5.88235 1.64062 11 1.64062C16.1176 1.64062 20.2812 5.61497 20.2812 10.5C20.2812 15.385 16.1176 19.3594 11 19.3594ZM12.0742 10.5C12.0742 11.0662 11.5933 11.5254 11 11.5254C10.4067 11.5254 9.92578 11.0662 9.92578 10.5C9.92578 9.93363 10.4067 9.47461 11 9.47461C11.5933 9.47461 12.0742 9.93363 12.0742 10.5ZM16.3711 10.5C16.3711 11.0662 15.8902 11.5254 15.2969 11.5254C14.7035 11.5254 14.2227 11.0662 14.2227 10.5C14.2227 9.93363 14.7035 9.47461 15.2969 9.47461C15.8902 9.47461 16.3711 9.93363 16.3711 10.5ZM7.77734 10.5C7.77734 11.0662 7.29646 11.5254 6.70312 11.5254C6.10995 11.5254 5.62891 11.0662 5.62891 10.5C5.62891 9.93363 6.10995 9.47461 6.70312 9.47461C7.29646 9.47461 7.77734 9.93363 7.77734 10.5Z" fill="white" />
+                                </svg>
+                                Send Message</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Send Message to friend popup end -->
+            <!-- Contents start -->
+            <div class="main-content">
+                <!-- If no message there start -->
+                <div class="no-message-area */active/*">
+                    <div class="new-bg no-message-div">
+                        <img src="assets/images/icons/empty-message.svg" alt="No Message">
+                        <p class="para1">Direct Messages</p>
+                        <p class="para2">Send private messages to a friend.</p>
+                        <button class="sendMessageBtn"><img src="assets/images/icons/send-message-icon.svg" alt="Send messages"> Send
+                            Message</button>
+                    </div>
+                </div>
+                <!-- If no message there end -->
+                <div class="new-and-archive-msg-btn">
+                    <button class="new-msg-btn sendMessageBtn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6.64158 13.0263C6.43997 12.8247 6.1132 12.8247 5.91159 13.0263L4.55935 14.3786C4.35774 14.5798 4.35774 14.9069 4.55935 15.1082C4.75954 15.3091 5.0867 15.3109 5.28934 15.1082L6.64158 13.756C6.84319 13.5543 6.84319 13.2276 6.64158 13.0263ZM2.97356 9.35828C2.77228 9.15667 2.44551 9.15667 2.2439 9.35828L0.891655 10.7105C0.690044 10.9121 0.690044 11.2389 0.891655 11.4405C1.09294 11.6418 1.4192 11.6426 1.62132 11.4405L2.97356 10.0883C3.17518 9.88669 3.17518 9.55989 2.97356 9.35828ZM5.41902 10.5809C5.21741 10.3793 4.89064 10.3796 4.68903 10.5809L1.26197 14.0079C1.06036 14.2095 1.06036 14.5363 1.26197 14.7379C1.46352 14.9388 1.78964 14.9396 1.99196 14.7379L5.41902 11.3109C5.62063 11.1093 5.62063 10.7825 5.41902 10.5809ZM15.9737 0.677164L11.0828 15.6447C10.9446 16.0671 10.3704 16.1288 10.1461 15.7437L6.85707 10.0873C6.7532 9.90895 6.76578 9.68605 6.88868 9.52024L8.06963 7.93027L6.47965 9.11122C6.31385 9.23412 6.09095 9.2467 5.91256 9.14283L0.256179 5.85382C-0.127558 5.63063 -0.0685269 5.05574 0.35521 4.91706L15.3228 0.0261743C15.7228 -0.104372 16.1049 0.275428 15.9737 0.677164Z" fill="white" />
+                        </svg>
+                        Send Message</button>
+
+                    <label for="archiveBtn" class="archive-btn-label d-flex flex-wrap align-items-center gap-2">
+                        <span class="text">Show archived</span>
+                        <div class="button-cover">
+                            <div class="button r" id="button-1">
+                                <input type="checkbox" id="archiveBtn" class="checkbox" checked />
+                                <div class="knobs"></div>
+                                <div class="layer"></div>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+                <div class="tab-content" id="nav-tabContent">
+                    <div class="tab-pane fade show active" id="connection" aria-labelledby="connection-tab">
+                        <div class="loading-div-area">
+                            <i class="fa-circle-loading d-block mx-auto "></i>
+                        </div>
+                        <!-- All Post start-->
+                        <div class="all-data-div">
+                            <a href="inbox.html" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-1.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="d-block" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-2.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-3.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="following" aria-labelledby="following-tab">
+                        <div class="loading-div-area">
+                            <i class="fa-circle-loading d-block mx-auto "></i>
+                        </div>
+                        <!-- All Post start-->
+                        <div class="all-data-div">
+                            <a href="javascript:void(0)" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-1.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="d-block" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-2.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="msg-div-card mb-3">
+                                <div class="img-div">
+                                    <div>
+                                        <img src="assets/images/user-3.png" class="img-fluid" alt="User" width="60" height="60">
+                                    </div>
+                                </div>
+                                <div class="msg-details">
+                                    <h3 class="name-div museo-700">Lucas Rodriquez</h3>
+                                    <p class="msg">That was an amazing show, I really ...</p>
+                                </div>
+                                <div class="messages-view-and-archive-btn">
+                                    <span class="three-dot"><img src="assets/images/icons/three-dot.svg" alt="Dots">
+                                        <div class="archive-dropdown">
+                                            <div class="unfollow-inner-dropdown">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                                                    <path d="M15.6926 2.30374L14.9022 0.523334C14.7735 0.233415 14.4873 0.046875 14.1717 0.046875H1.63817C1.32251 0.046875 1.03611 0.233645 0.907657 0.523334L0.117257 2.30374C-1.08991e-07 2.57023 0 2.80065 0 2.8992V16.0324C0 16.5399 0.409371 16.9513 0.914286 16.9513H14.8955C15.4005 16.9513 15.8098 16.5399 15.8098 16.0324V2.8992C15.8098 2.80065 15.8098 2.56931 15.6926 2.30374ZM7.90491 13.0719L4.08663 8.89492H6.27154V5.93669H9.53851V8.89492H11.7234L7.90491 13.0719ZM1.78423 2.51647L2.15726 1.65498H13.6528L14.0258 2.51647H1.78423Z" fill="#9AABBC" />
+                                                </svg>
+                                                <span class="archive-text">Archive Message</span>
+                                            </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- Hastag tab end -->
+                    </div>
+                </div>
+            </div>
+            <!-- Contents end -->
+
+
+        </main>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.min.js"></script>
+
+        <script>
+            // Show loading div for some time start
+            setTimeout(function () {
+                $('.loading-div-area').each(function () {
+                    $(this).fadeOut(1000);
+                })
+            }, 2000);
+            setTimeout(function () {
+                $('.all-data-div').each(function () {
+                    $(this).fadeIn(3000);;
+                })
+            }, 2000);
+            // Show loading div for some end
+
+
+
+            // Select user and send message popup start
+            $('.sendMessageBtn').click(function () {
+                $('.main-content').hide()
+                $('.sub-tab-area').hide()
+                $('.select-user-modal').show()
+            })
+            $('.modal-close-bnt').click(function () {
+                $('.select-user-modal').hide()
+                $('.sub-tab-area').show()
+                $('.main-content').show()
+            })
+            // Archive toogle btn start
+            $('#archiveBtn').change(function () {
+                if ($(this).is(':checked')) {
+                    $('.archive-btn-label span.text').text('Show archived')
+                    $('.msg-div-card.archived').show()
+                }
+                else {
+                    $('.archive-btn-label span.text').text('Hide archived')
+                    $('.msg-div-card.archived').hide()
+                }
+
+            })
+            // Archive user message
+            $('.archive-dropdown').click(function () {
+                if ($(this).closest('.msg-div-card').hasClass('archived')) {
+                    $(this).closest('.msg-div-card').removeClass('archived');
+                    $(this).children('.unfollow-inner-dropdown').children('.archive-text').text('Archive Message')
+                }
+                else {
+                    $(this).closest('.msg-div-card').addClass('archived');
+                    $(this).children('.unfollow-inner-dropdown').children('.archive-text').text('Unarchive Message')
+                }
+                if ($('#archiveBtn').is(':checked')) {
+
+                    $(this).closest('.msg-div-card').show();
+                }
+                else {
+                    $(this).closest('.msg-div-card').hide();
+                }
+            })
+            // Search user from list to message
+            const inputFilterSearch = document.querySelectorAll('.input-div');
+            inputFilterSearch.forEach(function (eachInputSearch) {
+                eachInputSearch.addEventListener('input', function () {
+                    const inputValue = event.target.value.toUpperCase();
+                    const drodownList = document.querySelectorAll(".each-users-checkboxes-div");
+                    for (i = 0; i < drodownList.length; i++) {
+                        const txtValue = drodownList[i].textContent || drodownList[i].innerText;
+                        if (txtValue.toUpperCase().indexOf(inputValue) > -1) {
+                            drodownList[i].classList.remove('hide');
+                        } else {
+                            drodownList[i].classList.add('hide');
+                        }
+                    }
+                    const drodownHiddenList = document.querySelectorAll(".each-users-checkboxes-div.hide");
+                    if (drodownList.length == drodownHiddenList.length) {
+                        document.querySelector('.no-search-result').style.display = 'block'
+                    } else {
+                        document.querySelector('.no-search-result').style.display = 'none'
+                    }
+                })
+            })
+        </script>
+    </body>
+</html>

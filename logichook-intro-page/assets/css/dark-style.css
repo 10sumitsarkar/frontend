@@ -1,0 +1,1155 @@
+.dark-mode {
+    input.form-control:-webkit-autofill,
+    input.form-control:-webkit-autofill:hover,
+    input.form-control:-webkit-autofill:focus,
+    textarea.form-control:-webkit-autofill,
+    textarea.form-control:-webkit-autofill:hover,
+    textarea.form-control:-webkit-autofill:focus,
+    select.form-control:-webkit-autofill,
+    select.form-control:-webkit-autofill:hover,
+    select.form-control:-webkit-autofill:focus {
+        -webkit-text-fill-color: #fff !important;
+        -webkit-box-shadow: 0 0 0 30px #2e384a inset !important;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+    .text-success {
+        color: #0ee149;
+    }
+    .text-danger {
+        color: #fd0b23;
+    }
+    input.form-control:focus {
+        color: #fff !important;
+    }
+    header {
+        background: linear-gradient(180deg, #181c24 -4.83%, #181c24 116.91%);
+    }
+    .each-cards {
+        background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+        border-color: #353f54;
+    }
+    .dashboard-right-part .header-noty-div .close-btn svg path {
+        stroke: #fff;
+    }
+    .mode-button {
+        img:first-child {
+            display: block;
+        }
+        img:last-child {
+            display: none;
+        }
+    }
+    .units img,
+    .topics img,
+    .unit img,
+    .topic img {
+        filter: invert(1);
+    }
+    .course-details-div .accordion-item {
+        .accordion-button {
+            &::after {
+                filter: brightness(10);
+            }
+            &::before {
+                background: #4f4f4f;
+            }
+        }
+        .accordion-body {
+            background: #040c1d;
+            &::before {
+                display: none;
+            }
+        }
+    }
+
+    .course-details-div .step-icon {
+        background-color: #000;
+        border-color: #000;
+    }
+    .not-attemped .exam-status {
+        border-color: #fff;
+        background-color: transparent;
+        color: #fff;
+    }
+    .not-qualified .exam-status {
+        background-color: transparent;
+        color: #ff5d5d;
+    }
+    .qualified .exam-status {
+        background-color: transparent;
+        color: #5dff75;
+    }
+
+    .each-details-div {
+        background-color: #555 !important;
+    }
+
+    .form-control:disabled {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #8f9cba;
+    }
+    .form-control {
+        background-color: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #fff;
+    }
+
+    .custom-form-control:focus {
+        background-color: #2e384a;
+    }
+    .custom-date-input:disabled ~ #formattedDate {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #8f9cba;
+    }
+    .custom-date-input ~ #formattedDate {
+        background-color: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #8f9cba;
+    }
+    .custom-date-input:not(:disabled) ~ #formattedDate.selected {
+        color: #fff;
+    }
+    input[type="date"]:before {
+        content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M3.125 10.4165V20.8335C3.125 21.1097 3.23473 21.3746 3.43005 21.5699C3.62537 21.7653 3.89028 21.875 4.1665 21.875H20.8335C21.1097 21.875 21.3746 21.7653 21.57 21.5699C21.7653 21.3746 21.875 21.1097 21.875 20.8335V10.4165M3.125 10.4165H21.875M3.125 10.4165V6.25C3.125 5.97377 3.23473 5.70886 3.43005 5.51354C3.62537 5.31823 3.89028 5.2085 4.1665 5.2085H20.8335C21.1097 5.2085 21.3746 5.31823 21.57 5.51354C21.7653 5.70886 21.875 5.97377 21.875 6.25V10.4165" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.6665 3.125V7.2915M8.3335 3.125V7.2915" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    }
+
+    .interests-container.disabled .interests-input {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #8f9cba;
+    }
+    .interests-container .interests-input {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+        color: #fff;
+    }
+    .interests-input .interest-placeholder {
+        color: #8f9cba;
+    }
+    .interests-dropdown {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+    }
+    #dropdown-search {
+        color: #fff;
+        border-color: #8f9cba;
+    }
+    .interest-options {
+        background: #2e384a;
+    }
+    .interest-options.selected {
+        background-color: #4298f4;
+    }
+    #more-tags {
+        color: #fff;
+    }
+    .individual-course-detail-box .inner-div {
+        background: var(--inp-bg);
+    }
+
+    .icon-right img {
+        filter: invert(1);
+    }
+    .form-control:disabled ~ .icon-right img {
+        opacity: 0.2;
+    }
+
+    .mcq-result-noty-para.passed {
+        background: transparent;
+        color: #0fff57;
+        border: 1px solid #0fff57;
+    }
+    .mcq-result-noty-para.failed {
+        background: transparent;
+        color: #ff0f0f;
+        border: 1px solid #ff0f0f;
+    }
+    .profile-area-div .left-part .img-div {
+        .img {
+            background-color: #242424;
+        }
+        label {
+            background-color: #242424;
+        }
+    }
+
+    .search-div {
+        border-radius: 0.5rem;
+        background: var(--inp-bg);
+
+        img {
+            filter: invert();
+        }
+
+        input {
+            color: #fff;
+            &::placeholder {
+                color: #b9b9b9;
+            }
+        }
+    }
+    .certificate-search-div {
+        .inner-search-div {
+            border-radius: 0.5rem;
+            background: var(--inp-bg);
+
+            img {
+                filter: invert();
+            }
+
+            input {
+                color: #fff;
+                &::placeholder {
+                    color: #b9b9b9;
+                }
+            }
+        }
+    }
+    .student-auth-div .google-signin-btn {
+        background: #0048c7;
+    }
+    .input-div i img {
+        filter: invert();
+    }
+
+    .authentication-section .otp-login-checkbox {
+        color: #15d832;
+
+        .checkbox-inner-div {
+            border-color: #15d832;
+        }
+        input:checked ~ div svg {
+            stroke: #15d832;
+        }
+    }
+
+    .toggle-password img {
+        filter: invert(1);
+    }
+    .course-filter-area {
+        background: #1f1f1f;
+        &.collapsed {
+            background-color: #3c3c3c !important;
+            border-color: #3c3c3c;
+        }
+    }
+
+    .course-filter-area .course-scroll-div .sidebar-dropdown a.side-link::before {
+        content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="16" viewBox="0 0 15 16" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.8647 6.90286C11.8198 6.8549 11.7659 6.81627 11.7061 6.78916C11.6463 6.76205 11.5817 6.74699 11.516 6.74486C11.4503 6.74272 11.3849 6.75354 11.3234 6.77671C11.262 6.79987 11.2057 6.83492 11.1577 6.87986L7.49973 10.3099L3.84173 6.87986C3.74493 6.78915 3.61606 6.74062 3.48347 6.74493C3.35088 6.74925 3.22544 6.80605 3.13473 6.90286C3.04403 6.99966 2.9955 7.12853 2.99981 7.26112C3.00412 7.39371 3.06093 7.51915 3.15773 7.60986L7.15773 11.3599C7.25041 11.4468 7.37269 11.4951 7.49973 11.4951C7.62678 11.4951 7.74906 11.4468 7.84173 11.3599L11.8417 7.60986C11.8897 7.56496 11.9283 7.51105 11.9554 7.45121C11.9825 7.39138 11.9976 7.32678 11.9997 7.26112C12.0019 7.19547 11.991 7.13003 11.9679 7.06856C11.9447 7.00709 11.9097 6.95078 11.8647 6.90286Z" fill="white"/></svg>');
+    }
+
+    .course-filter-area .course-scroll-div .sidebar-dropdown ul a.active,
+    .course-filter-area .course-scroll-div .sidebar-dropdown ul a:hover {
+        background-color: #3c3c3c;
+    }
+    .course-filter-area .course-scroll-div .sidebar-dropdown ul a.mcq-btn:hover {
+        background-color: #3c3c3c;
+        color: #d718ff;
+    }
+
+    .nothing-there-para {
+        color: #fff !important;
+        font-size: 16px;
+    }
+    .quizzes-main-tab .select-filter-box {
+        select {
+            background: #686868;
+        }
+    }
+    .quizzes-main-tab {
+        border-color: #696969;
+        background: #242c3b;
+
+        li {
+            span {
+                background: #4c5770;
+            }
+            &.active {
+                span {
+                    background: var(--dark-green);
+                }
+            }
+        }
+    }
+
+    table {
+        th {
+            background-color: #636363;
+            color: var(--text-clr2);
+            border-color: #3e3e3e;
+        }
+        td {
+            background-color: #414141;
+            color: var(--text-clr2);
+            border: none !important;
+
+            &.text-success {
+                color: #0ee149 !important;
+            }
+            &.text-danger {
+                color: #fd0b23 !important;
+            }
+        }
+    }
+
+    .cart-right-part {
+        background-color: #555;
+        border: #555;
+
+        &.wallet-balance {
+            .low-balance {
+                color: #ff3700;
+                text-align: center;
+                font-size: 12px;
+                font-weight: 600;
+                border-radius: 5px;
+                background: #414141;
+                padding: 10px 5px;
+                margin-bottom: 10px;
+            }
+        }
+    }
+    .cart-area .c-table {
+        background: transparent;
+        tr {
+            border: none !important;
+        }
+    }
+    .cart-area .c-table__header th {
+        background-color: #555;
+        border-radius: 0;
+        border: 0;
+    }
+    .cart-area .course-topic-unit span {
+        color: #f4f4f4;
+
+        svg path {
+            fill: #f4f4f4;
+        }
+    }
+
+    .payment-success-fail .heading.success {
+        color: #fff;
+    }
+
+    .payment-success-fail .transaction-summary-div {
+        background-color: #555;
+        border: #555;
+        p {
+            border-bottom-color: #656565;
+        }
+    }
+
+    .wallet-popup-icon path {
+        fill: #61abff;
+    }
+
+    .nav-cart-icon {
+        svg path {
+            fill: #fff;
+        }
+
+        img {
+            filter: invert();
+        }
+    }
+
+    .summernotes-content {
+        code {
+            color: #ff0983 !important;
+        }
+
+        ul {
+            list-style-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='15' height='14' viewBox='0 0 15 14' fill='none'><path d='M9.47826 1H1V12.8696H12.8696V8.91304' stroke='%230fff' stroke-linecap='round' stroke-linejoin='round'/><path d='M4.39062 6.65211L7.21671 9.4782L13.9993 2.13037' stroke='%230fff' stroke-linecap='round' stroke-linejoin='round'/></svg>") !important;
+        }
+    }
+
+    .questions-section {
+        .each-question {
+            border: none;
+            background-color: #000;
+        }
+    }
+
+    .flatpickr-calendar {
+        background-color: #555;
+        border-color: transparent;
+
+        & .flatpickr-day,
+        & .flatpickr-weekday,
+        & .flatpickr-current-month input.cur-year {
+            color: #fff !important;
+        }
+        & .flatpickr-day:hover {
+            color: #000 !important;
+        }
+        & .flatpickr-monthDropdown-months {
+            background: #555 !important;
+            color: #fff !important;
+        }
+        svg path {
+            stroke: #fff;
+        }
+    }
+
+    .cupon-applied-div {
+        img {
+            filter: invert();
+        }
+    }
+    .checkout-summary-details span.discount {
+        color: #f4f4f4;
+    }
+
+    .snackbar-div {
+        .snackbar-user {
+            background-color: #bebebe;
+            .snackbar-user-img {
+                img {
+                    filter: brightness(0);
+                }
+            }
+        }
+    }
+
+    .help-contact-div {
+        div {
+            &:first-child a {
+                color: #ffffff;
+            }
+            &:last-child a {
+                color: #ffffff;
+            }
+
+            svg path {
+                fill: #fff;
+            }
+        }
+    }
+
+    .my-progress-table-div {
+        table {
+            tr {
+                &:nth-child(odd) {
+                    background-color: #555;
+                }
+                td {
+                    background: transparent;
+
+                    span.completed {
+                        border-radius: 2px;
+                        background: rgba(192, 192, 192, 0.23);
+                        color: var(--text-clr2);
+                        font-size: 14px;
+                        font-weight: 500;
+                        padding: 2px 5px;
+                    }
+                    .progress {
+                        background: #181818;
+                        .progress-bar {
+                            background-color: #717171;
+                        }
+                    }
+
+                    .btn {
+                        &.continue {
+                            background: rgb(0 0 0 / 34%);
+                            color: #9bb1ff;
+                            border: 1px solid transparent;
+
+                            &:hover {
+                                border-color: #9bb1ff;
+                            }
+                        }
+                        &.start-exam {
+                            background: rgb(0 0 0 / 34%);
+                            color: #00fdd5;
+                            border: 1px solid transparent;
+
+                            &:hover {
+                                border-color: #00fdd5;
+                            }
+                        }
+
+                        &.Certificate {
+                            background: rgb(0 0 0 / 34%);
+                            color: #f6fe00;
+                            border: 1px solid transparent;
+
+                            &:hover {
+                                border-color: #f6fe00;
+                            }
+                        }
+                        &.review-quiz {
+                            background: rgb(0 0 0 / 34%);
+                            color: #00fdd5;
+                            border: 1px solid transparent;
+
+                            &:hover {
+                                border-color: #00fdd5;
+                            }
+                        }
+                    }
+                }
+                &:hover {
+                    background-color: #313131;
+                }
+            }
+        }
+    }
+
+    .empty-cart-div {
+        img {
+            filter: brightness(100);
+        }
+    }
+
+    .cupon-inp-btn {
+        border-color: #6f6f6f;
+    }
+
+    .alert-dismissible.alert-danger {
+        background-color: #000;
+        color: #ff3b3b;
+        button {
+            background: #ff3b3b;
+        }
+    }
+
+    .alert-dismissible.alert-success {
+        background-color: #000;
+        color: #3bff3b;
+        button {
+            background: #3bff3b;
+        }
+    }
+
+    .quizzes-each-card .content-area .add-to-cart-btn:hover {
+        color: #86b1ff;
+        border-color: #86b1ff;
+    }
+
+    .quizzes-each-card .attemped-label {
+        background-color: #212529bf;
+        color: #fff;
+    }
+
+    .scrore-card-section {
+        .dark-mode-img {
+            display: block;
+        }
+        .light-mode-img {
+            display: none;
+        }
+        .right-part .return-btn {
+            background: transparent;
+            color: #fff;
+            border-color: #fff;
+            svg path {
+                fill: #fff;
+            }
+
+            &:hover {
+                color: var(--link-clr);
+                border-color: var(--link-clr);
+
+                svg path {
+                    fill: var(--link-clr);
+                }
+            }
+        }
+    }
+
+    .no-quiz-found-div {
+        .light {
+            display: none;
+        }
+        .dark {
+            display: block;
+        }
+    }
+
+    .checkout-list {
+        &.heading-part {
+            .checkout-each-list {
+                background-color: #555;
+            }
+        }
+        .checkout-each-list {
+            background-color: #414141;
+            border-bottom: transparent;
+
+            &:nth-child(even) {
+                background-color: #353535;
+            }
+        }
+    }
+
+    @media (max-width: 991px) {
+        .checkout-each-list {
+            display: block;
+            background-color: #414141;
+            .delete-cart-btn {
+                border: 5px solid #1f1f1f;
+            }
+        }
+    }
+
+    .sc-responsive-table tbody tr {
+        background-color: #414141;
+    }
+    .sc-responsive-table tbody tr:nth-child(even) {
+        background-color: #353535;
+    }
+
+    @media only screen and (max-width: 767px) {
+        .sc-responsive-table td {
+            &:nth-child(even) {
+                background-color: #353535 !important;
+            }
+        }
+    }
+
+    .pagination {
+        .page-item {
+            .page-link {
+                background-color: #1e1e1e95;
+                &:hover {
+                    background-color: #000000;
+                }
+            }
+            &.active {
+                .page-link {
+                    background-color: var(--blue-2);
+                }
+            }
+        }
+    }
+
+    .review-counting {
+        border: 3px solid var(--inp-bg);
+        background-color: #050a13;
+        color: var(--text-clr3);
+    }
+
+    .select-filter-box {
+        .filter-search-div {
+            input[type="search"]::-webkit-search-cancel-button {
+                filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(200deg);
+            }
+        }
+    }
+
+    #locked-explaination {
+        svg path {
+            stroke: #fff;
+        }
+        .btn-close {
+            filter: invert(1);
+        }
+    }
+
+    .one-time-checkout-div {
+        .powered-by-img {
+            filter: saturate(0) invert(1);
+        }
+
+        .price-div {
+            background: #4c5770;
+            border-color: #4c5770;
+
+            img {
+                filter: brightness(0.5) invert(47) hue-rotate(176deg);
+            }
+            button {
+                color: #0bff85;
+            }
+        }
+    }
+
+    /* New latest update */
+    .dark-mode-logo {
+        display: block;
+    }
+    .light-mode-logo {
+        display: none;
+    }
+
+    .nav-dropdown {
+        .inner-dropdown {
+            background: #182133;
+            a {
+                border-color: #1f2a41 !important;
+                svg path {
+                    fill: #fff;
+                }
+                &:hover {
+                    background: #202d47 !important;
+                }
+                &:first-child {
+                    svg path {
+                        stroke: #fff;
+                        fill: unset;
+                    }
+                }
+            }
+            .nav-logout-btn {
+                &:hover {
+                    border: 1px solid var(--btn-gradient);
+                    background: var(--btn-gradient);
+                    transform: scale(1.02);
+                }
+            }
+        }
+    }
+
+    .each-quizzes-card {
+        border: 1px solid transparent;
+
+        &:hover {
+            /* transform: translateY(-1px); */
+            .card-attemp-now-btn {
+                height: 42px;
+                opacity: 1;
+            }
+        }
+        .total-attemped-label {
+            color: #ff7700;
+        }
+        .type-and-que {
+            .card-dificulty-level {
+                .level-icon-div {
+                    position: relative;
+                    width: 20px;
+                    height: 20px;
+
+                    &.beginner::before {
+                        content: url("../images/icons/que-type-icon-dark.svg");
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                    }
+                    &.intermediate::before {
+                        content: url("../images/icons/que-type-intermediate-icon-dark.svg");
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                    }
+                    &.advanced::before {
+                        content: url("../images/icons/que-type-advance-icon-dark.svg");
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                span {
+                    background-clip: text;
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+
+                    &.beginner {
+                        background: linear-gradient(90deg, #11ff00 2.78%, #0062ff 94.44%);
+                        background-clip: text;
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                    }
+                    &.intermediate {
+                        background: linear-gradient(90deg, #e6ff00 2.78%, #ff9e00 94.44%);
+                        background-clip: text;
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                    }
+                    &.advanced {
+                        background: linear-gradient(90deg, #ff0700 2.78%, #ffb100 94.44%);
+                        background-clip: text;
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                    }
+                }
+            }
+        }
+
+        & .bookmark-label svg path:first-child {
+            fill: rgb(204 193 255);
+        }
+
+        &.bookmarked .bookmark-label svg path:first-child {
+            fill: #fde860;
+        }
+        &.bookmarked .bookmark-label svg path:last-child {
+            fill: #857300;
+        }
+    }
+
+    .mobile-footer-area {
+        background-color: #262e3d;
+        a {
+            svg path,
+            svg rect {
+                stroke: #fff;
+            }
+            &.active {
+                background: var(--dark-green);
+                color: #fff;
+
+                svg path,
+                svg rect {
+                    stroke: #fff;
+                }
+            }
+        }
+    }
+    .recent-quizes-exam-area {
+        background: rgba(34, 40, 52, 0.6);
+        border: 2px solid rgba(53, 63, 84, 0.6);
+        box-shadow: drop-shadow(0px 20px 60px rgba(16, 20, 28, 0.6)) drop-shadow(0px -20px 60px rgba(59, 71, 95, 0.5));
+        backdrop-filter: blur(50px);
+
+        .each-inner-card {
+            background: var(--inp-bg);
+            border-color: var(--inp-bg);
+
+            .right-part .status {
+                color: #fff;
+            }
+            &:hover {
+                background: #617193;
+            }
+        }
+    }
+    .individual-quize-detail-box {
+        .inner-div {
+            background: rgba(53, 63, 84, 0.6);
+            border: 2px solid rgba(53, 63, 84, 0.6);
+            backdrop-filter: blur(10px);
+        }
+    }
+
+    .scrore-card-section {
+        .right-part {
+            .scrore-card-div {
+                background: var(--inp-bg);
+
+                .each-details-div {
+                    background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+                }
+
+                .time-taken-para {
+                    color: #fff;
+                }
+
+                .progress-count-div {
+                    .progress {
+                        background: #ffffff42;
+                    }
+                }
+            }
+        }
+    }
+    .questions-section .question-section {
+        background: var(--inp-bg);
+        border: 2px solid rgba(53, 63, 84, 0.6);
+
+        .each-question {
+            background: rgba(53, 63, 84, 0.6);
+        }
+
+        .options label.option-label {
+            background: #050a13;
+            border: 1px solid #050a13;
+        }
+
+        .summernotes-content code[class*="language-"],
+        .summernotes-content pre[class*="language-"] {
+            background: #222834;
+        }
+        .answer-explaination {
+            background: #181c24;
+        }
+    }
+
+    .pagination {
+        .prevNextBtn {
+            background: #181c24;
+        }
+
+        .paginationBtn.pageNoBtn {
+            background-color: #63708f;
+            &.active {
+                background-color: #5686f4;
+            }
+        }
+    }
+
+    .scroll-to-top-button {
+        background: linear-gradient(171deg, #37b6e9 6.44%, #4b4ced 99.29%);
+    }
+
+    .add-edit-main-div {
+        background: rgba(53, 63, 84, 0.6);
+        border: 2px solid rgba(53, 63, 84, 0.6);
+    }
+
+    .account-setting-tab-btn {
+        border: 1px solid var(--border-clr);
+
+        div {
+            &.active,
+            &:hover {
+                background-color: #0a101b;
+                color: #fff;
+            }
+        }
+    }
+    .filter-buttons {
+        background: transparent;
+        svg {
+            background-color: #353f54;
+        }
+    }
+
+    .all-level-tab {
+        background-color: #181c24;
+
+        button {
+            color: var(--text-clr2);
+
+            &.active,
+            &:hover {
+                color: var(--text-clr2);
+                background: var(--dark-green);
+            }
+        }
+    }
+    .modal-backdrop {
+        opacity: 0.8 !important;
+    }
+
+    .questions-section .question-section .quiz-options label {
+        background: #050a13;
+        border-color: #050a13;
+    }
+
+    .individual-quize-detail-box .inner-div .right-part .timer-div {
+        background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+        border: 1px solid #ffffff25;
+    }
+
+    .recent-quizes-exam-area .each-inner-card .left-part .details .position {
+        .level-icon-div {
+            position: relative;
+            background: #000;
+            border-color: #000;
+
+            &.beginner::before {
+                content: "";
+                background-image: url("../images/icons/que-type-icon-dark.svg");
+            }
+            &.intermediate::before {
+                content: "";
+                background-image: url("../images/icons/que-type-intermediate-icon-dark.svg");
+            }
+            &.advanced::before {
+                content: "";
+                background-image: url("../images/icons/que-type-advance-icon-dark.svg");
+            }
+        }
+    }
+    .recent-quizes-exam-area .recent-exam-inner {
+        background: var(--inp-bg);
+        border-color: var(--inp-bg);
+    }
+
+    .individual-quize-detail-box .inner-div .left-part .level {
+        .level-icon-div {
+            position: relative;
+            background: #000;
+            border-color: #000;
+
+            &.beginner::before {
+                content: "";
+                background-image: url("../images/icons/que-type-icon-dark.svg");
+            }
+            &.intermediate::before {
+                content: "";
+                background-image: url("../images/icons/que-type-intermediate-icon-dark.svg");
+            }
+            &.advanced::before {
+                content: "";
+                background-image: url("../images/icons/que-type-advance-icon-dark.svg");
+            }
+        }
+    }
+
+    .report-issue-area {
+        textarea {
+            background: #2e384a;
+
+            &:disabled {
+                background-color: #3a435691;
+            }
+        }
+        .action-btns {
+            button {
+                background: var(--dark-blue);
+            }
+        }
+    }
+
+    .credit-page-border-div {
+        background: rgba(53, 63, 84, 0.6);
+        border: 2px solid rgba(53, 63, 84, 0.6);
+    }
+
+    .modal-close-btn {
+        filter: invert(1);
+    }
+
+    .coming-soon-section {
+        .light {
+            display: none;
+        }
+        .dark {
+            display: block;
+        }
+    }
+
+    .each-courses-card {
+        border: none;
+        background: var(--inp-bg);
+
+        .top-image-div {
+            /* background: linear-gradient(180deg, rgb(103 123 168) 0%, rgb(76 87 112) 100%); */
+            background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+        }
+        .duration {
+            background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+            svg path {
+                fill: #fff;
+            }
+        }
+        .head-details-part {
+            .dicount span.span-2 {
+                background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+                color: #00ff0d;
+            }
+            & .price-per-day {
+                background-color: #0b000459;
+                color: #fff;
+            }
+
+            .total-student {
+                svg path {
+                    fill: #fff;
+                }
+            }
+        }
+        .card-attemp-now-btn {
+            background-color: #2e364899;
+        }
+    }
+
+    .individual-course-detail-box {
+        border: none;
+        background: var(--inp-bg);
+        .duration {
+            background: linear-gradient(180deg, rgb(103 123 168) 0%, rgb(76 87 112) 100%);
+
+            svg path {
+                fill: #fff;
+            }
+        }
+
+        .top-image-div {
+            /* background: linear-gradient(180deg, rgb(103 123 168) 0%, rgb(76 87 112) 100%); */
+            background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+        }
+
+        .lists li::before {
+            content: url('data:image/svg+xml,<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.30727 15.9522C8.25952 15.9522 8.21229 15.9423 8.16855 15.9232C8.12481 15.904 8.08549 15.8761 8.05309 15.841L1.19969 8.42759C1.15401 8.37816 1.12372 8.31649 1.11254 8.25012C1.10136 8.18375 1.10977 8.11557 1.13674 8.0539C1.16371 7.99224 1.20807 7.93977 1.2644 7.90293C1.32072 7.86609 1.38657 7.84647 1.45387 7.84646H4.75272C4.80225 7.84647 4.8512 7.8571 4.89627 7.87764C4.94135 7.89817 4.98149 7.92814 5.014 7.96551L7.30443 10.6006C7.55196 10.0714 8.03114 9.19041 8.87202 8.11685C10.1151 6.52973 12.4274 4.19558 16.3834 2.08847C16.4598 2.04776 16.5488 2.03719 16.6326 2.05886C16.7165 2.08052 16.7892 2.13285 16.8364 2.20551C16.8836 2.27817 16.9018 2.36587 16.8874 2.45131C16.8731 2.53674 16.8272 2.61369 16.7589 2.66696C16.7438 2.67877 15.2185 3.87992 13.4631 6.08004C11.8476 8.1047 9.69995 11.4153 8.64318 15.6893C8.62461 15.7644 8.58144 15.8311 8.52053 15.8787C8.45963 15.9264 8.38451 15.9523 8.30717 15.9523L8.30727 15.9522Z" fill="%235fffff"/></svg>');
+        }
+
+        .card-content-area .dicount span.span-2 {
+            background: linear-gradient(170deg, #353f54 27.98%, #222834 81.2%);
+            color: #00ff0d;
+        }
+    }
+
+    .selected-filtered-item {
+        .each-item {
+            background-color: #000000;
+            color: #fff;
+
+            .remove-btn {
+                color: #fff;
+
+                &:hover {
+                    color: var(--dark-green);
+                }
+            }
+        }
+    }
+    .no-aswered {
+        border: 1px solid #ff0000;
+        color: #ff0000;
+        background: #000;
+    }
+
+    .all-attempt-part {
+        background: var(--inp-bg);
+        box-shadow: var(--card-box-shadow);
+
+        .head {
+            border-color: #6a7ba3;
+            &::before {
+                content: "";
+                background: #00ff51;
+            }
+        }
+        .attemps-scroll-div {
+            a {
+                &:hover {
+                    background: #5a6887;
+                }
+                &.active {
+                    background: #23324e;
+                }
+
+                .attemp {
+                    color: #fff;
+                }
+
+                .date {
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .mob-dropdown-div .select-box {
+        border-color: #57698b;
+
+        &::before{
+            content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="7" viewBox="0 0 12 7" fill="none"><path d="M1 1L6 6L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+        }
+
+        .attemp {
+            color: #fff;
+        }
+        .date {
+            color: #fff;
+        }
+    }
+
+    .all-atempts-list-modal .btn-close{
+        filter: invert(1);
+    }
+}

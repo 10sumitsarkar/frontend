@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>Admin Login - Machine Test Evaluation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="container-fluid authentication-section">
+        <div class="row h-100">
+            <div class="col-md-6">
+                <nav class="navbar">
+                    <div class="container-fluid">
+                      <a class="navbar-brand" href="javascript:void(0)">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                      </a>
+                    </div>
+                </nav>
+                <div class="authentication-form-section">
+                    <div class="text-center w-100">
+                        <h2 class="fw-bold">ADMIN LOGIN</h2>
+                        <p class="gray-text">Let's get started</p>
+                        <!-- Error Label -->
+                        <label class="error-label error-text d-block fs-14">Incorrect email address or password.</label>
+                        <form action="">
+                            <div class="mb-3 py-3">                                
+                                <div class="position-relative input-div">
+                                    <input type="email" class="form-control custom-form-control" id="loginEmail" placeholder="Email Address">
+                                    <i><img src="images/icons/mail.svg" class="img-fluid" alt="Mail"></i>
+                                </div>
+
+                                <div class="position-relative input-div mt-3">
+                                    <input type="password" class="form-control custom-form-control" id="loginEmail" placeholder="Password">
+                                    <i><img src="images/icons/password.svg" class="img-fluid" alt="Mail"></i>
+                                </div>
+                                
+                                <div class="mt-4">
+                                    <!-- Remove the "disabled" attribute if valid email address typed -->
+                                    <button class="btn blue-btn px-5" disabled>SUBMIT</button>
+                                </div>
+                                
+                              </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 px-0 h-100 right-half-part position-relative">
+                <img src="images/bg.png" class="login-background img-fluid" alt="Login Background">
+                <div class="py-5 px-4 py-md-2">
+                    <picture>
+                        <img src="images/login.png" class="img-fluid cen" alt="Login Image">
+                    </picture>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

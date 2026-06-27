@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Add a New Demo Class</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="javascript:void(0)">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <div class="user d-flex align-items-center gap-2">
+                        <label class="user-circle fw-semibold fs-20">JD</label>
+                        <div>
+                            <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                            <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Left part start -->
+        <aside class="aside-area">
+            <div class="scroll-div pt-5">
+                <a href="javascript:void(0)">
+                    <img src="images/icons/dashboard.svg" alt="Dashboard">
+                    Dashboard</a>
+                <a href="javascript:void(0)" class="active">
+                    <img src="images/icons/demo-class.svg" alt="Demo Class">
+                    Demo Class</a>
+            </div>
+        </aside>
+        <!-- Left part end -->
+
+        <!-- Right part start -->
+        <div class="dashboard-right-part">
+            <div class="header-div">
+                <h1>Add a New Demo Class</h1>
+                <button onclick="history.back()" class="go-back-btn">Go Back</button>
+            </div>
+
+            <div class="add-edit-main-div">
+                <div class="col-md-7 mx-auto pt-2 pb-3">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-12 mb-4">
+                                <label for="candidateInput" class="mb-2 inp-label">Demo Class Title</label>
+                                <div class="w-100">
+
+                                    <input id="candidateInput" type="text" class="form-control ps-3 custom-form-control" placeholder="Intro to ReactJS">
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="startDate" class="mb-2 inp-label">Timer Start Date & Time</label>
+                                <div class="w-100">
+                                    <input type="datetime-local" id="startDate" class="form-control ps-3 custom-form-control">
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="endDate" class="mb-2 inp-label">Timer End Date & Time</label>
+                                <div class="w-100">
+                                    <input type="datetime-local" id="endDate" class="form-control ps-3 custom-form-control">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="duration-div" id="duration">
+                            <span>Duration</span>
+                            <div id="durationDisplay">00 days 00 hrs 00 min 00 sec</div>
+                        </div>
+
+                        <div class="mt-4 mx-auto text-center">
+                            <!-- Remove the "disabled" attribute if valid email address typed -->
+                            <button class="btn blue-btn px-5 text-bold">Submit Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Right part end -->
+
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/bootstrap-datepicker.min.js"></script>
+        <script>
+function calculateDuration() {
+    const startDate = new Date(document.getElementById("startDate").value);
+    const endDate = new Date(document.getElementById("endDate").value);
+
+    if (endDate > startDate) {
+        const duration = endDate - startDate;
+
+        const days = Math.floor(duration / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((duration % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((duration % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((duration % (1000 * 60)) / 1000);
+
+        document.getElementById("durationDisplay").innerHTML = 
+            `${days} days ${hours} hrs ${minutes} min ${seconds} sec`;
+    } else {
+        document.getElementById("durationDisplay").innerHTML = 
+            "00 days 00 hrs 00 min 00 sec";
+    }
+}
+
+document.getElementById("startDate").addEventListener("change", calculateDuration);
+document.getElementById("endDate").addEventListener("change", calculateDuration);
+
+document.getElementById("timerForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert('Timer submitted successfully!');
+});
+
+        </script>
+    </body>
+</html>

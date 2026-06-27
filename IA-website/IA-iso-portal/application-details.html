@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <title>Application Details</title>
+</head>
+
+<body>
+  <!-- Nav Bar Start -->
+  <nav class="navbar navbar-expand-lg navbar-bg-clr">
+    <div class="container-fluid nav-container">
+      <a class="navbar-brand" href="#"><img src="images/imperial-logo.svg" alt="Logo" class="img-fluid"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"><img src="images/navbar-collapse-icon.svg" alt="logo"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="ms-auto navRightMainDrpdownDiv">
+          <div class="navRightUserDrpdown">
+            <div class="navUserImg">
+              <img src="images/user-img.svg" alt="user" class="img-fluid">
+            </div>
+            <p class="userNamePara">Daniel</p>
+            <img src="images/dropdown-arrow.svg" class="navDropdownArrowIcon" alt="Arrow">
+          </div>
+          <div class="navDropDownTopDiv">
+            <div class="navDropDownListMainDiv">
+              <a href="my-profile.html"><img src="images/dropdown-user.svg" alt="account"
+                  class="img-fluid me-2">Account</a>
+              <a href="login.html"><img src="images/dropdown-logout.svg" alt="account" class="img-fluid me-2">Logout</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Nav Bar End -->
+  <!-- Middle Part Start -->
+  <section class="middlePartMainDiv">
+    <!-- left part start -->
+    <div class="leftPartMainDiv">
+      <a href="my-application.html" class="leftPartTabsDiv active">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M1.1665 2.91667C1.1665 2.60725 1.28942 2.3105 1.50821 2.09171C1.72701 1.87292 2.02375 1.75 2.33317 1.75H11.6665C11.9759 1.75 12.2727 1.87292 12.4915 2.09171C12.7103 2.3105 12.8332 2.60725 12.8332 2.91667V9.33333C12.8332 9.64275 12.7103 9.9395 12.4915 10.1583C12.2727 10.3771 11.9759 10.5 11.6665 10.5H7.58317V11.6667H9.33317C9.48788 11.6667 9.63625 11.7281 9.74565 11.8375C9.85505 11.9469 9.9165 12.0953 9.9165 12.25C9.9165 12.4047 9.85505 12.5531 9.74565 12.6625C9.63625 12.7719 9.48788 12.8333 9.33317 12.8333H4.6665C4.51179 12.8333 4.36342 12.7719 4.25402 12.6625C4.14463 12.5531 4.08317 12.4047 4.08317 12.25C4.08317 12.0953 4.14463 11.9469 4.25402 11.8375C4.36342 11.7281 4.51179 11.6667 4.6665 11.6667H6.4165V10.5H2.33317C2.02375 10.5 1.72701 10.3771 1.50821 10.1583C1.28942 9.9395 1.1665 9.64275 1.1665 9.33333V2.91667ZM11.6665 9.33333V2.91667H2.33317V9.33333H11.6665Z"
+              fill="#555555" />
+          </svg>
+        </div>
+        My Application
+      </a>
+      <a href="my-profile.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M6.99984 7C8.84098 7 10.3332 5.4332 10.3332 3.5C10.3332 1.5668 8.84098 0 6.99984 0C5.15869 0 3.6665 1.5668 3.6665 3.5C3.6665 5.4332 5.15869 7 6.99984 7ZM9.33317 7.875H8.89827C8.32015 8.15391 7.67692 8.3125 6.99984 8.3125C6.32275 8.3125 5.68213 8.15391 5.1014 7.875H4.6665C2.73421 7.875 1.1665 9.52109 1.1665 11.55V12.6875C1.1665 13.4121 1.7264 14 2.4165 14H11.5832C12.2733 14 12.8332 13.4121 12.8332 12.6875V11.55C12.8332 9.52109 11.2655 7.875 9.33317 7.875Z"
+              fill="#555555" />
+          </svg>
+
+        </div>
+        My Profile
+      </a>
+      <a href="login.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_49_58)">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M2.21055 0C1.62428 0 1.06201 0.221249 0.647456 0.615076C0.232897 1.0089 0 1.54305 0 2.1V11.9C0 12.457 0.232897 12.9911 0.647456 13.3849C1.06201 13.7788 1.62428 14 2.21055 14H6.63165C7.21793 14 7.78019 13.7788 8.19475 13.3849C8.60931 12.9911 8.84221 12.457 8.84221 11.9V2.1C8.84221 1.54305 8.60931 1.0089 8.19475 0.615076C7.78019 0.221249 7.21793 0 6.63165 0H2.21055ZM9.79495 3.7051C9.93313 3.57387 10.1205 3.50015 10.3159 3.50015C10.5113 3.50015 10.6987 3.57387 10.8369 3.7051L13.7843 6.5051C13.9224 6.63637 14 6.81438 14 7C14 7.18561 13.9224 7.36363 13.7843 7.4949L10.8369 10.2949C10.6979 10.4224 10.5118 10.493 10.3186 10.4914C10.1254 10.4898 9.94055 10.4162 9.80393 10.2864C9.66731 10.1566 9.58982 9.98102 9.58814 9.79748C9.58646 9.61394 9.66073 9.43712 9.79495 9.3051L11.4846 7.7H5.15795C4.96253 7.7 4.77511 7.62625 4.63692 7.49497C4.49873 7.3637 4.4211 7.18565 4.4211 7C4.4211 6.81435 4.49873 6.6363 4.63692 6.50502C4.77511 6.37375 4.96253 6.3 5.15795 6.3H11.4846L9.79495 4.6949C9.65681 4.56363 9.57921 4.38561 9.57921 4.2C9.57921 4.01439 9.65681 3.83637 9.79495 3.7051Z"
+                fill="#555555" />
+            </g>
+            <defs>
+              <clipPath id="clip0_49_58">
+                <rect width="14" height="14" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+
+        </div>
+        Log out
+      </a>
+    </div>
+    <!-- left part End -->
+
+    <!-- Right part Start -->
+
+    <div class="RightPartMainDiv">
+      <div class="row mt-5">
+        <div class="col-lg-8 offset-lg-2">
+          <!-- Progres step start -->
+          <ul class="progresShowingBar">
+            <li class="completed">
+              <p class="stepNumber">1</p>
+              <p class="stepPara">Application</p>
+              <p class="needStatement">(Bank Statement needed)</p>
+            </li>
+            <li class="completed">
+              <p class="stepNumber">2</p>
+              <p class="stepPara">Underwriting</p>
+            </li>
+            <li class="">
+              <p class="stepNumber">3</p>
+              <p class="stepPara">Approved</p>
+            </li>
+            <li class="">
+              <p class="stepNumber">4</p>
+              <p class="stepPara">Contract</p>
+            </li>
+            <li class="">
+              <p class="stepNumber">5</p>
+              <p class="stepPara">Funded</p>
+            </li>
+          </ul>
+          <!-- Progres step End -->
+
+          <!-- Details area start -->
+          <div class="detailsAreaMainArea appReceivMainDiv">
+            <!-- ***after completation of step 1 start***-->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Your application has been received.</h6>
+                <p>Your documents are being verified. You will be notified here if any document needed.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 1 end***-->
+
+            <!-- ***after completation of step 1 with upload documents error start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/info-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Please upload latest bank statements & any additional documents.</h6>
+                <p>You are requested to follow the instructions & attach the necessary documents. </p>
+              </div>
+            </div>
+            <!-- ***after completation of step 1 with upload documents error end*** -->
+
+            <!-- ***after completation of step 2 start*** -->
+            <div class="appReceivInnerDiv">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Your documents have been successfully verified.</h6>
+                <p>We are processing your documents finally for the loan approval.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 2 end*** -->
+
+            <!-- ***after completation of step 3 if approved start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Congratulations! Your application has been approved.</h6>
+                <p>Please sign the contract by clicking the link below. Terms & Conditions applied.</p>
+                <a
+                  href="https://imperialadvance.com/sign-contract/1244121012145121">https://imperialadvance.com/sign-contract/1244121012145121</a>
+              </div>
+            </div>
+            <!-- ***after completation of step 3 if approved end*** -->
+
+            <!-- ***after completation of step 3 if Declined start*** -->
+            <div class="m-0 p-0 d-none">
+              <div class="appReceivInnerDiv">
+                <div>
+                  <p class="tickCircleDiv">
+                    <img src="images/info-icon.svg" class="img-fluid" alt="tick">
+                  </p>
+                </div>
+                <div class="appReceiveParaDiv">
+                  <h6>We may have additional options to get you approved, please contact your dedicated Loan Specialist
+                  </h6>
+                </div>
+              </div>
+              <div class="declineContactDetailsParaDiv">
+                <p class="declineContactDetails"><img src="images/declined-user-icon.svg" alt="Person"> Gary Francois
+                </p>
+                <p class="declineContactDetails"><img src="images/declined-mail-icon.svg"
+                    alt="Mail">g.francois@imperialadvance.com</p>
+                <p class="declineContactDetails"><img src="images/declined-call-icon.svg" alt="Call">(631) 897-8458</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 3 if Declined end*** -->
+
+            <!-- ***after completation of step 4 start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Thanks! We are now processing your funding. </h6>
+                <p>You will be directly notified here when funding will be done from our side.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 4 end*** -->
+
+            <!-- ***after completation of step 5 start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Congratulations! Your funds are being deposited now and should be available within 1-2 business days
+                  or less.</h6>
+              </div>
+            </div>
+            <!-- ***after completation of step 5 end*** -->
+          </div>
+          <!--  -->
+          <!-- section for all except approved(3) and funded(5) start-->
+          <div class="detailsAreaMainArea">
+            <div class="appNumANdStatusDiv">
+              <p class="appNumDetails">Application Number: <span>SN23678456</span></p>
+              <p class="appStatusDetail d-none">Status: <span class="approved incomplete Declined ">Approved</span></p>
+            </div>
+            <!--  -->
+            <div class="row">
+              <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                <p class="detailsHeadPara">Desired Amount</p>
+                <p class="detailsDataPara detailsAmountDataPara">$100,000.00</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                <p class="detailsHeadPara">Applied On</p>
+                <p class="detailsDataPara detailsApplyOnPara">11/08/2022</p>
+              </div>
+            </div>
+            <!--  -->
+          </div>
+          <!-- section for all except approved(3) and funded(5) end-->
+
+          <!-- section for approved(3) start-->
+          <div class="m-0 p-0 d-none">
+            <div class="detailsAreaMainArea">
+              <div class="appNumANdStatusDiv">
+                <p class="appNumDetails">Application Number: <span>SN23678456</span></p>
+                <p class="appStatusDetail d-none">Status: <span class="approved incomplete Declined ">Approved</span>
+                </p>
+              </div>
+              <!--  -->
+              <div class="row">
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Approval Amount</p>
+                  <p class="detailsDataPara detailsAmountDataPara">$100,000.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Approval Date</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Nov 10, 2022</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Net Deposit Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$85,536.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Term (Months)</p>
+                  <p class="detailsDataPara detailsApplyOnPara">12</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Payback Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$114,053.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Payback Frequency</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Monthly</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Fixed Payment Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$9,504.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Deal Type</p>
+                  <p class="detailsDataPara detailsApplyOnPara">ACH</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Factor Rate</p>
+                  <p class="detailsDataPara detailsApplyOnPara">1.5</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Expected Renewal Date</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Mar 25, 2023</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Syndication Fee</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$0.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Syndication Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$0.00</p>
+                </div>
+              </div>
+            </div>
+            <!--  -->
+            <p class="reviewContractPara"><a href="javascript:void(0)">Click here</a> to review the Contract</p>
+          </div>
+          <!-- section for approved(3) end-->
+
+          <!-- section for funded(5) start-->
+          <div class="m-0 p-0 d-none">
+            <div class="detailsAreaMainArea">
+              <div class="appNumANdStatusDiv">
+                <p class="appNumDetails">Application Number: <span>SN23678456</span></p>
+                <p class="appStatusDetail d-none">Status: <span class="approved incomplete Declined ">Approved</span>
+                </p>
+              </div>
+              <!--  -->
+              <div class="row">
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Amount Funded</p>
+                  <p class="detailsDataPara detailsAmountDataPara">$100,000.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Funded Date</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Nov 10, 2022</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Net Deposit Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$85,536.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Term (Months)</p>
+                  <p class="detailsDataPara detailsApplyOnPara">12</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Payback Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$114,053.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Payback Frequency</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Monthly</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Fixed Payment Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$9,504.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Deal Type</p>
+                  <p class="detailsDataPara detailsApplyOnPara">ACH</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Factor Rate</p>
+                  <p class="detailsDataPara detailsApplyOnPara">1.5</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Expected Renewal Date</p>
+                  <p class="detailsDataPara detailsApplyOnPara">Mar 25, 2023</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Syndication Fee</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$0.00</p>
+                </div>
+                <div class="col-md-6 detailsHeadAndDataDiv mt-3">
+                  <p class="detailsHeadPara">Total Syndication Amount</p>
+                  <p class="detailsDataPara detailsApplyOnPara">$0.00</p>
+                </div>
+              </div>
+            </div>
+            <!--  -->
+            <p class="reviewContractPara"><a href="javascript:void(0)">Click here</a> to review the Contract</p>
+          </div>
+          <!-- section for funded(5) end-->
+
+          <div class="detailsAreaMainArea">
+            <!--  -->
+            <h3 class="DetailsMainHeading mt-0">Business Information</h3>
+            <div class="row">
+              <div class="col-md-6 detailsHeadAndDataDiv mt-md-3">
+                <p class="detailsHeadPara">Legal Business Name</p>
+                <p class="detailsDataPara">XYZ Business Private Limited</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv mt-md-3">
+                <p class="detailsHeadPara">DBA (Business Name)</p>
+                <p class="detailsDataPara">XYZ Business Private Limited</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Annual Revenue</p>
+                <p class="detailsDataPara">$2,550,000</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Use of Fund</p>
+                <p class="detailsDataPara">Purchasing of equipment</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Business Start Date</p>
+                <p class="detailsDataPara">07/12/2021</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Business Email</p>
+                <p class="detailsDataPara">xyzcompany@email.com</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Business Phone</p>
+                <p class="detailsDataPara">+13453679034</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Website</p>
+                <p class="detailsDataPara">www.xyzcompany.com</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Entity</p>
+                <p class="detailsDataPara">Corporation</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Business Address</p>
+                <p class="detailsDataPara">1306 Ave Streat Apt #23
+                  New York, NY, 71067</p>
+              </div>
+            </div>
+            <div class="details-border-div"></div>
+            <h3 class="DetailsMainHeading">Owner Information</h3>
+            <div class="row">
+              <div class="col-md-6 detailsHeadAndDataDiv mt-md-3">
+                <p class="detailsHeadPara">Owner Name</p>
+                <p class="detailsDataPara">Wall Hersey</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv mt-md-3">
+                <p class="detailsHeadPara">Ownership</p>
+                <p class="detailsDataPara">100%</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Email Address</p>
+                <p class="detailsDataPara">wallhersey@email.com</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Phone Number</p>
+                <p class="detailsDataPara">+13452345676</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Date of Birth</p>
+                <p class="detailsDataPara">12/11/1992</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">SSN</p>
+                <p class="detailsDataPara">154154125412</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Existing Loan</p>
+                <p class="detailsDataPara">No</p>
+              </div>
+              <div class="col-md-6 detailsHeadAndDataDiv">
+                <p class="detailsHeadPara">Business Address</p>
+                <p class="detailsDataPara">1306 Ave Streat Apt #23
+                  New York, NY, 71067</p>
+              </div>
+            </div>
+          </div>
+          <div class="GoBackBtn">
+            <a href="#">Go Back</a>
+          </div>
+          <!-- Love Footer Bottom start -->
+          <div class="madeWithNewYorkCityDiv">
+            <p>Lightning Fast Business Funding<span><img src="images/thunder-icon.svg" alt="Love"></span></p>
+          </div>
+          <!-- Love Footer Bottom start -->
+
+          <!-- Details area end -->
+        </div>
+      </div>
+    </div>
+    <!-- Right part End -->
+  </section>
+  <!-- Middle Part End -->
+  <img src="images/status-of-liberty.png" alt="Background Image" class="mainBgImageForAll">
+
+  <script src="js/jquery.min.js"></script>
+  <script>
+    // sidebar close/open on small screen
+    $('.leftPartMainDiv').click(function () {
+      $('.leftPartMainDiv').toggleClass('leftOverRightMainDiv');
+    })
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #f3f3f3;
+    flex-direction: column;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.certificate-div {
+    position: relative;
+    padding: 35px 25px;
+    width: 800px;
+    height: calc(800px * 2550 / 3300);
+    aspect-ratio: 3300 / 2550;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: visible;
+}
+
+@media print {
+    .certificate-div {
+      width: 11in;
+      height: 8.5in;
+      page-break-inside: avoid
+    }
+  }
+
+.certificate-div .design-1 {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.certificate-div .design-2 {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.certificate-div .design-3 {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.certificate-div .design-4 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.certificate-div .inner-div {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+}
+.certificate-div .certificate-id {
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+    font-size: .875rem;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+}
+
+.certificate-div .logo {
+    display: block;
+    margin-inline: auto;
+    margin-top: 15px;
+}
+
+.certificate-div .certificate-head {
+    color: #202020;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 3.125rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-block: 5px 0;
+    line-height: 1.2;
+}
+.certificate-div .of-completation {
+    color: #314e85;
+    text-align: center;
+    font-size: 1.375rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.certificate-div .proudly {
+    color: #000;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-block: 20px;
+}
+
+.certificate-div .student-name {
+    color: #3fa800;
+    text-align: center;
+    font-size: 2.625rem;
+    font-weight: 600;
+    border-bottom: 1px solid #314e85;
+    width: calc(100% - 23%);
+    margin-inline: auto;
+    padding-bottom: 10px;
+}
+.certificate-div .certificate-course-details {
+    color: #000;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    width: calc(100% - 30%);
+    margin-inline: auto;
+    margin-top: 10px;
+}
+
+.certificate-div .signatures-left-part,
+.certificate-div .signatures-right-part {
+    text-align: center;
+    max-width: 205px;
+    margin-inline: auto;
+}
+.certificate-div .signatures-left-part img , .certificate-div .signatures-right-part img {
+    text-align: center;
+}
+
+.certificate-div .signatures-left-part hr , .certificate-div .signatures-right-part hr{
+    margin-top: 5px;
+}
+.certificate-div .certificate-div .instructor-ceo-name {
+    color: #000;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-block: 5px 0;
+}
+.certificate-div .certificate-div .instructor-ceo {
+    color: #000;
+    text-align: center;
+    font-size: .875rem;
+    font-weight: 400;
+    margin-block:0;
+}
+
+.certificate-div .issue-date{
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    font-size: .875rem;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+}

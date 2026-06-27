@@ -1,0 +1,24 @@
+@mixin flexProp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin buttonProp ($width, $height, $color, $fontSize, $fontWeight, $borderRadius) {
+   width: $width;
+   height: $height;
+   box-shadow: none;
+   outline: none;
+   color:$color;
+   font-size: $fontSize;
+   font-weight: $fontWeight;
+   border-radius: $borderRadius;
+}
+@mixin hoverButtonProp{
+   background: transparent;
+   color: $main_orange_clr;
+}
+@mixin inputProp{
+   box-shadow: none;
+   outline: none;
+}

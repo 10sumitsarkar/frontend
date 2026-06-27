@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>Feedback - Machine Test Evaluation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.webp" alt="Logo" width="90" height="40">
+                </a>
+                <div class="user d-flex align-items-center gap-2">
+                    <label class="user-circle fw-semibold fs-20">JD</label>
+                    <div>
+                        <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                        <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="pb-5">
+        <div class="common-inline-padding">
+            <div class="container-fluid pt-3">
+                <h2 class="pt-4 fw-bold text-center">MACHINE TEST EVALUATION</h2>
+                <div class="col-md-4 mx-auto text-center pt-2 pb-3">
+                    <label for="candidateInput" class="mb-2">Select the candidate</label>
+                    <div class="autocomplete w-100">
+                        <input id="candidateInput" type="text" class="form-control ps-3 custom-form-control">
+                    </div>
+                </div>
+
+                <h4 id="candidateName" class="candidate-name fs-32 text-center fw-bold d-none">Akash Bhardwaj</h4>
+
+                <div id="selectTestandDate" class="col-md-7 mx-auto pt-3 d-none">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <label for="machineTest" class="mb-1">Machine Test</label>
+                            <div class="position-relative">
+                                <select name="" id="machineTest" class="form-control custom-form-control form-select ps-3">
+                                    <option value="0">Select the machine test</option>
+                                    <option value="1">HTML/CSS/JS/Figma</option>
+                                    <option value="2">HTML/CSS/ReactJS</option>
+                                    <option value="3">HTML/CSS/VueJS</option>
+                                    <option value="4">PHP/Laravel</option>
+                                    <option value="5">FullStack - HTML/CSS/ReactJS/Laravel</option>
+                                    <option value="6">FullStack - HTML/CSS/VueJS/Laravel</option>
+                                </select>
+                                <i class="icon-right"><img src="images/icons/down-chevron.svg" class="img-fluid" alt="Chevron"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="submissionDate" class="mb-1">Submission Date</label>
+                            <div class="position-relative">
+                                <input id="submissionDate" type="text" class="form-control custom-form-control ps-3">
+                                <i class="icon-right"><img src="images/icons/calendar.svg" class="img-fluid" alt="Calendar"></i>
+                            </div>
+                        </div>    
+                    </div>
+                </div>
+
+                <!-- Inner Section -->
+                <section class="inner-section d-none pt-4 mt-2">                    
+                    <!-- Evaluation Table -->
+                    <div class="evaluation-table-wrapper container col-md-10 px-0 mx-auto pb-4">
+                        <div class="table-responsive">
+                            <table class="table evaluation-table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Evaluation Criteria</th>
+                                    <th>Score</th>
+                                    <th>Feedback</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        Accuracy in replicating the design                    
+                                    </td>
+                                    <td>
+                                        <div class="d-flex align-items-center gap-2">
+                                            <input type="number" class="form-control score-input">
+                                            <span class="text-nowrap">out of 20</span>
+                                        </div>
+                                    </td>
+                                    <td rowspan="5">
+                                        <textarea class="form-control h-100" name="" id="" rows="8" placeholder="Share your detailed feedback here..."></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Code quality and organization</td>
+                                    <td> <div class="d-flex align-items-center gap-2">
+                                        <input type="number" class="form-control score-input">
+                                        <span class="text-nowrap">out of 20</span>
+                                    </div></td>
+                                </tr>
+                                <tr>
+                                    <td>Responsiveness of the design</td>
+                                    <td> <div class="d-flex align-items-center gap-2">
+                                        <input type="number" class="form-control score-input">
+                                        <span class="text-nowrap">out of 20</span>
+                                    </div></td>
+                                </tr>
+                                <tr>
+                                    <td>Correct implementation of form validation</td>
+                                    <td> <div class="d-flex align-items-center gap-2">
+                                        <input type="number" class="form-control score-input">
+                                        <span class="text-nowrap">out of 20</span>
+                                    </div></td>
+                                </tr>
+                                <tr>
+                                    <td>Adherence to best practices in HTML, CSS and Javascript.</td>
+                                    <td> <div class="d-flex align-items-center gap-2">
+                                        <input type="number" class="form-control score-input">
+                                        <span class="text-nowrap">out of 20</span>
+                                    </div></td>
+                                </tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <div class="text-center pt-2">
+                            <button class="btn mt-2 blue-btn" disabled>SUBMIT FEEDBACK</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Feedback submitted successfully -->
+                <div class="row d-none">
+                    <div class="col-md-8 mx-auto pb-4">
+                        <div class="gray-div text-center">
+                            <img src="images/icons/green-check.svg" class="img-fluid" alt="Done">
+                            <h2 class="fw-semibold fs-24 py-3">Your feedback has been successfully submitted.</h2>
+                            <a href="evaluatior.html" class="btn mt-2 blue-btn">EVALUATE NEXT TEST</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>                
+          
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap-datepicker.min.js"></script>
+    <script>
+        $('#submissionDate').datepicker();
+        const innerSection = document.querySelector(".inner-section");
+        const selectedMachineTest = document.querySelector("#machineTest");
+        const candidateName = document.querySelector("#candidateName");
+        const selectTestandDate = document.querySelector("#selectTestandDate");
+        
+
+        selectedMachineTest.addEventListener("change", (e) => {
+            if(e.target.value > 1){
+                innerSection.classList.remove("d-none");
+            }else{
+                innerSection.classList.add("d-none");
+            }
+        })
+
+
+        function autocomplete(inp, arr) {
+          var currentFocus;
+          /* execute a function when someone writes in the text field:*/
+          inp.addEventListener("input", function(e) {
+              var a, b, i, val = this.value;
+              /*close any already open lists of autocompleted values*/
+              closeAllLists();
+              if (!val) { return false;}
+              currentFocus = -1;
+              /*create a DIV element that will contain the items (values):*/
+              a = document.createElement("DIV");
+              a.setAttribute("id", this.id + "autocomplete-list");
+              a.setAttribute("class", "autocomplete-items");
+              /*append the DIV element as a child of the autocomplete container:*/
+              this.parentNode.appendChild(a);
+              for (i = 0; i < arr.length; i++) {
+                /* check if the item starts with the same letters as the text field value: */
+                if (arr[i].email.substr(0, val.length).toUpperCase() == val.toUpperCase()) {
+                  /* create a DIV element for each matching element: */
+                  b = document.createElement("DIV");
+                  /*make the matching letters bold:*/
+                  b.innerHTML = "<strong>" + arr[i].email.substr(0, val.length) + "</strong>";
+                  b.innerHTML += arr[i].email.substr(val.length);
+                  /*insert a input field that will hold the current array item's value:*/
+                  b.innerHTML += "<input type='hidden' value='" + arr[i].email + "'>";
+                  const nameOfCandidate = arr[i].name;
+                  /*execute a function when someone clicks on the item value (DIV element):*/
+                  b.addEventListener("click", function(e) {
+                      /*insert the value for the autocomplete text field:*/
+                      inp.value = this.getElementsByTagName("input")[0].value;
+                      /*close the list of autocompleted values,
+                      (or any other open lists of autocompleted values:*/
+                      closeAllLists();
+                      candidateName.classList.remove("d-none");
+                      selectTestandDate.classList.remove("d-none");
+                      candidateName.textContent = nameOfCandidate;
+                  });
+                  a.appendChild(b);
+                }
+              }
+          });
+          /*execute a function presses a key on the keyboard:*/
+          inp.addEventListener("keydown", function(e) {
+              var x = document.getElementById(this.id + "autocomplete-list");
+              if (x) x = x.getElementsByTagName("div");
+              if (e.keyCode == 40) {
+                /*If the arrow DOWN key is pressed,
+                increase the currentFocus variable:*/
+                currentFocus++;
+                /*and and make the current item more visible:*/
+                addActive(x);
+              } else if (e.keyCode == 38) { //up
+                /*If the arrow UP key is pressed,
+                decrease the currentFocus variable:*/
+                currentFocus--;
+                /*and and make the current item more visible:*/
+                addActive(x);
+              } else if (e.keyCode == 13) {
+                /*If the ENTER key is pressed, prevent the form from being submitted,*/
+                e.preventDefault();
+                if (currentFocus > -1) {
+                  /*and simulate a click on the "active" item:*/
+                  if (x) x[currentFocus].click();
+                }
+              }
+          });
+          function addActive(x) {
+            /*a function to classify an item as "active":*/
+            if (!x) return false;
+            /*start by removing the "active" class on all items:*/
+            removeActive(x);
+            if (currentFocus >= x.length) currentFocus = 0;
+            if (currentFocus < 0) currentFocus = (x.length - 1);
+            /*add class "autocomplete-active":*/
+            x[currentFocus].classList.add("autocomplete-active");
+          }
+          function removeActive(x) {
+            /*a function to remove the "active" class from all autocomplete items:*/
+            for (var i = 0; i < x.length; i++) {
+              x[i].classList.remove("autocomplete-active");
+            }
+          }
+          function closeAllLists(elmnt) {
+            /*close all autocomplete lists in the document,
+            except the one passed as an argument:*/
+            var x = document.getElementsByClassName("autocomplete-items");
+            for (var i = 0; i < x.length; i++) {
+              if (elmnt != x[i] && elmnt != inp) {
+                x[i].parentNode.removeChild(x[i]);
+              }
+            }
+          }
+          /*execute a function when someone clicks in the document:*/
+          document.addEventListener("click", function (e) {
+              closeAllLists(e.target);
+          });
+        }
+        
+        /*An array containing all the country names in the world:*/
+        var countries = [
+        {email: "rahul.sharma@example.com", name: "Rahul Sharma"},
+        {email: "sneha.kapoor@example.com", name: "Sneha Kapoor"},
+        {email: "amit.verma@example.com", name: "Amit Verma"},
+        {email: "priya.singh@example.com", name: "Priya Singh"},
+        {email: "vikas.malhotra@example.com", name: "Vikas Malhotra"},
+        {email: "neha.jain@example.com", name: "Neha Jain"},
+        {email: "rohit.kumar@example.com", name: "Rohit Kumar"},
+        {email: "anita.das@example.com", name: "Anita Das"},
+        {email: "manish.patel@example.com", name: "Manish Patel"},
+        {email: "deepika.rao@example.com", name: "Deepika Rao"},
+        {email: "arjun.nair@example.com", name: "Arjun Nair"},
+        {email: "megha.sen@example.com", name: "Megha Sen"},
+        {email: "sachin.gupta@example.com", name: "Sachin Gupta"},
+        {email: "swati.mishra@example.com", name: "Swati Mishra"},
+        {email: "ankit.agarwal@example.com", name: "Ankit Agarwal"}
+        ];
+        
+        /*initiate the autocomplete function on the "myInput" element, and pass along the countries array as possible autocomplete values:*/
+        autocomplete(document.getElementById("candidateInput"), countries);
+    </script>
+</body>
+</html>

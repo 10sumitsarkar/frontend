@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Funding</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+    </head>
+
+    <body>
+
+        <div class="sidebar-area d-none d-md-block">
+            <div class="collapse-btn">
+                <img src="assets/images/icons/aside-bar.svg" width="24" height="24" class="img-fluid aside-bar" alt="Bar">
+            </div>
+            <div class="header-part">
+                <img src="assets/images/logo.svg" width="198" height="38" class="img-fluid logo" alt="Logo">
+                <img src="assets/images/icons/small-logo.svg" width="24" class="img-fluid small-logo" height="38" alt="Logo">
+
+                <div class="profile-img">
+                    <img src="assets/images/icons/profile-img.svg" width="50" height="50" alt="Profile">
+                    <p class="name">John Doe</p>
+                </div>
+            </div>
+
+            <div class="links-area">
+                <a href="my-fundings.html" class="each-link active"><img src="assets/images/icons/my-funding-icon.svg" width="32" height="32" class="img-fluid" alt="My Funding"> <span>My Fundings</span></a>
+                <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="32" height="32" class="img-fluid" alt="Account"> <span>Account</span></a>
+            </div>
+
+            <a href="index.html" class="logout-btn"> <img src="assets/images/icons/logout-icon.svg" width="32" height="32" class="img-fluid" alt="Logout"> <span>Logout</span></a>
+        </div>
+
+        <div class="main-content-area">
+            <div class="page-bg d-none d-md-block">
+                <img src="assets/images/blue-bg.png" class="img-fluid page-blue-bg" alt="BG">
+            </div>
+            <!-- Navbar Start -->
+            <nav class="nav-bar custom-container">
+                <img src="assets/images/white-logo.svg" class="img-fluid mob-nav-logo" alt="Logo">
+
+                <div class="nav-profile">
+                    <div>
+                        <img src="assets/images/icons/nav-pro-icon.svg" alt="Profile">
+                    </div>
+                    <img src="assets/images/icons/nav-chev.svg" alt="Chev">
+
+                    <div class="nav-dropdown">
+                        <div class="inner-div">
+                            <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="20" height="20" class="img-fluid" alt="My Funding"> My Fundings</a>
+                            <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Account</a>
+                            <a href="index.html" class="each-link"><img src="assets/images/icons/nav-logout.svg" width="20" height="20" class="img-fluid" alt="Account"> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- Navbar End -->
+
+            <!-- Mob Footer Nav Start-->
+            <footer class="mob-footer-nav d-md-none">
+                <a href="my-fundings.html" class="each-link active"><img src="assets/images/icons/my-funding-icon.svg" width="26" height="26" class="img-fluid" alt="My Funding"> My Fundings</a>
+                <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="26" height="26" class="img-fluid" alt="Account"> Account</a>
+            </footer>
+            <!-- Mob Footer Nav End-->
+
+
+            <div class="content-area-box">
+                <div class="common-heading">
+                    <h1 class="fs-mob-24">My Fundings </h1>
+                    <button class="back-btn invisible" onclick="history.back()"> <img src="assets/images/icons/back-icon.svg" alt="Back"> Back</button>
+                </div>
+
+                <div class="represantive-details">
+                    <h2 class="heading">Funding Representative</h2>
+                    <div class="container-fluid p-0">
+                        <div class="row">
+                            <div class="col-lg-4 mt-3">
+                                <div class="each-details details-1">
+                                    <div>
+                                        <img src="assets/images/icons/rep-name.svg" alt="Name">
+                                    </div>
+                                    <div class="details-text">
+                                        <label>Name</label>
+                                        <p>Danny Eaker</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 mt-3">
+                                <div class="each-details details-2">
+                                    <div>
+                                        <img src="assets/images/icons/rep-email.svg" alt="Name">
+                                    </div>
+                                    <div class="details-text">
+                                        <label>Email Address</label>
+                                        <p>dan@funderial.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 mt-3">
+                                <div class="each-details details-3">
+                                    <div>
+                                        <img src="assets/images/icons/rep-phone.svg" alt="Name">
+                                    </div>
+                                    <div class="details-text">
+                                        <label>Phone Number</label>
+                                        <p>(315) 235-1705</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-area">
+                    <div class="search-filter-area">
+                        <div class="search">
+                            <img src="assets/images/icons/search-icon.svg" width="20" height="20" class="img-fluid inp-icon" alt="Search">
+                            <input type="text" name="" id="" placeholder="Search">
+                        </div>
+
+                        <div class="filter">
+                            <label for="filter">Filter :</label>
+                            <select name="" id="filter">
+                                <option class="d-none">Status</option>
+                                <option value="Rejected">Rejected</option>
+                                <option value="Underwriting">Underwriting</option>
+                                <option value="Approved">Approved</option>
+                            </select>
+
+                        </div>
+                    </div>
+
+                   <div class="resposive-table">
+                     <table class="application-table">
+                        <thead>
+                            <tr>
+                                <th>Application #</th>
+                                <th>Business Name</th>
+                                <th>Requested Amount</th>
+                                <th>Applied On</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#CM9801</td>
+                                <td>Nexus Innovations</td>
+                                <td>$170,000.00</td>
+                                <td><div class="date"><img src="assets/images/icons/table-date.svg" width="16" height="16" alt="Date">Nov 12, 2024 </div></td>
+                                <td>
+                                    <div class="status-cell is-rejected">
+                                        <span class="indicator"></span> Rejected
+                                    </div>
+                                </td>
+                                <td class="action-cell"><a href="application-status.html" class="view-link"><img src="assets/images/icons/view-btn.svg" alt="View"> View</a></td>
+                            </tr>
+                            <tr>
+                                <td>#CM9802</td>
+                                <td>Kinetic Solutions</td>
+                                <td>$100,000.00</td>
+                                <td><div class="date"><img src="assets/images/icons/table-date.svg" width="16" height="16" alt="Date">Aug 31, 2024 </div></td>
+                                <td>
+                                    <div class="status-cell is-underwriting">
+                                        <span class="indicator"></span> Underwriting
+                                    </div>
+                                </td>
+                                <td class="action-cell"><a href="application-status.html" class="view-link"><img src="assets/images/icons/view-btn.svg" alt="View"> View</a></td>
+                            </tr>
+                            <tr>
+                                <td>#CM9803</td>
+                                <td>Dynamo Enterprises</td>
+                                <td>$130,000.00</td>
+                                <td><div class="date"><img src="assets/images/icons/table-date.svg" width="16" height="16" alt="Date">July 2, 2024</div></td>
+                                <td>
+                                    <div class="status-cell is-approved">
+                                        <span class="indicator"></span> Approved
+                                    </div>
+                                </td>
+                                <td class="action-cell"><a href="application-status.html" class="view-link"><img src="assets/images/icons/view-btn.svg" alt="View"> View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                   </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="help-fixed-btn">
+            <img src="assets/images/icons/que-mark.svg" alt="Question Mark">
+            <div class="nav-dropdown">
+                <div class="inner-div">
+                    <div class="head">
+                        <p>Ask a Question</p>
+                    </div>
+                    <a href="tel:(855) 386-3464" class="each-link"><img src="assets/images/icons/call-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> (855) 386-3464</a>
+                    <a href="mailto:info@funderial.com" class="each-link"><img src="assets/images/icons/mail-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <script>
+            (function () {
+                const asideCollapseBtn = document.querySelector(".collapse-btn");
+
+                asideCollapseBtn.addEventListener("click", () => {
+                    document.body.classList.toggle('aside-collapsed')
+                })
+            })();
+        </script>
+    </body>
+</html>

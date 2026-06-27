@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleet NG</title>
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- google font and font awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarpanch:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="overflow-x-hidden">
+    <!-- ---------------------
+    Middle Area Start
+---------------------- -->
+    <section class="overflow-hidden">
+        <div class="row">
+            <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2 col-xl-6 offset-xl-3 text-center">
+                <div class="dashboard_main_div">
+                    <div class="dashboard_top_div">
+                        <div><img src="images/icons/dashboard-truck.png" alt=""></div>
+                        <div class="mt-3 dashboard_top_para">
+                            <p>New Trip</p>
+                        </div>
+                        <div class="back_btn ps-3"><a href="javacript:void(0)"><img src="images/icons/left-arrow.png" alt=""></a></div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="newtrip_second_div">
+                    <div class="row">
+                        <div class="col-6">
+                            <div>
+                                <div class="new_trip_user_img">
+                                    <img src="images/other-images/user-img.png" width="50" height="50" alt="">
+                                </div>
+                                <div class="w-100 new_trip_para mt-2">
+                                    <p class="text-left">Aiden Shark</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div>
+                                <div class="new_trip_trk_img m-0 p-0">
+                                    <img src="images/icons/truck-dtl.png" width="30" height="29" alt="">
+                                </div>
+                                <div class="w-100 new_trip_para  m-0 p-0 mt-2">
+                                    <p class="text-left  m-0 p-0">Truck ID:</p>
+                                    <p class="text-left  m-0 p-0">Aiden Shark</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="px-3">
+                    <div class="border-bottom"></div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-around m-3 ">
+                        <div class="new-trip-timing"><img src="images/icons/calender.png" width="15" alt="">&nbsp;<span>Sep 10, 2021</span></div>
+                        <div class="new-trip-timing"><img src="images/icons/time.png" width="16" alt="">&nbsp;<span>Sep 10, 2021</span></div>
+                    </div>
+                    <div class="p-3">
+                        <!-- <form> -->
+                        <div class="py-2">
+                            <label class="login_label" for="username">Choose the location</label>
+                            <div class="login_input_field">
+                                <div>
+                                    <svg width="19" height="21" viewBox="0 0 19 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M15.855 15.3725L14.668 16.5465C13.793 17.4045 12.658 18.5085 11.262 19.8585C10.8424 20.2642 10.2816 20.491 9.69797 20.491C9.11434 20.491 8.55354 20.2642 8.13397 19.8585L4.64297 16.4625C4.20397 16.0315 3.83697 15.6685 3.54097 15.3725C2.32334 14.1548 1.49414 12.6034 1.15823 10.9144C0.822317 9.22542 0.994781 7.47476 1.65381 5.8838C2.31284 4.29284 3.42884 2.93303 4.86069 1.97632C6.29253 1.01961 7.97591 0.508972 9.69797 0.508972C11.42 0.508972 13.1034 1.01961 14.5353 1.97632C15.9671 2.93303 17.0831 4.29284 17.7421 5.8838C18.4012 7.47476 18.5736 9.22542 18.2377 10.9144C17.9018 12.6034 17.0726 14.1548 15.855 15.3725ZM12.198 9.49053C12.198 8.82749 11.9346 8.1916 11.4657 7.72276C10.9969 7.25392 10.361 6.99053 9.69797 6.99053C9.03493 6.99053 8.39904 7.25392 7.9302 7.72276C7.46136 8.1916 7.19797 8.82749 7.19797 9.49053C7.19797 10.1536 7.46136 10.7895 7.9302 11.2583C8.39904 11.7271 9.03493 11.9905 9.69797 11.9905C10.361 11.9905 10.9969 11.7271 11.4657 11.2583C11.9346 10.7895 12.198 10.1536 12.198 9.49053Z" fill="#A8A8A8"/>
+                                    </svg>
+                                </div>
+                                <input type="text" class="form-control" placeholder="e.g. Bauchi Road, Yelwa, Jos"
+                                    id="txtPassportNumber" onkeyup="EnableDisable(this)">
+                            </div>
+                        </div>
+                        <div class="py-2">
+                            <label class="login_label" for="username">Enter the Trip Cost</label>
+                            <div class="login_input_field">
+                                <div>
+                                    <svg width="18" height="13" viewBox="0 0 18 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M2.22646 0.293335C1.74338 0.293335 1.2801 0.485235 0.938513 0.826819C0.596929 1.1684 0.405029 1.63169 0.405029 2.11476V10.6148C0.405029 11.0978 0.596929 11.5611 0.938513 11.9027C1.2801 12.2443 1.74338 12.4362 2.22646 12.4362H15.5836C16.0667 12.4362 16.53 12.2443 16.8715 11.9027C17.2131 11.5611 17.405 11.0978 17.405 10.6148V2.11476C17.405 1.63169 17.2131 1.1684 16.8715 0.826819C16.53 0.485235 16.0667 0.293335 15.5836 0.293335H2.22646ZM5.26217 1.50762V2.72191C5.26217 3.366 5.00631 3.98372 4.55086 4.43917C4.09541 4.89461 3.4777 5.15048 2.8336 5.15048H1.61932V3.93619H2.8336C3.15565 3.93619 3.46451 3.80826 3.69223 3.58054C3.91995 3.35281 4.04789 3.04396 4.04789 2.72191V1.50762H5.26217ZM8.90503 8.48976C8.34144 8.48976 7.80094 8.26588 7.40243 7.86737C7.00391 7.46885 6.78003 6.92835 6.78003 6.36476C6.78003 5.80118 7.00391 5.26068 7.40243 4.86216C7.80094 4.46365 8.34144 4.23976 8.90503 4.23976C9.46861 4.23976 10.0091 4.46365 10.4076 4.86216C10.8061 5.26068 11.03 5.80118 11.03 6.36476C11.03 6.92835 10.8061 7.46885 10.4076 7.86737C10.0091 8.26588 9.46861 8.48976 8.90503 8.48976ZM1.61932 8.79333V7.57905H2.8336C3.4777 7.57905 4.09541 7.83492 4.55086 8.29036C5.00631 8.74581 5.26217 9.36352 5.26217 10.0076V11.2219H4.04789V10.0076C4.04789 9.68557 3.91995 9.37671 3.69223 9.14899C3.46451 8.92127 3.15565 8.79333 2.8336 8.79333H1.61932ZM14.9765 8.79333C14.6544 8.79333 14.3456 8.92127 14.1178 9.14899C13.8901 9.37671 13.7622 9.68557 13.7622 10.0076V11.2219H12.5479V10.0076C12.5479 9.36352 12.8038 8.74581 13.2592 8.29036C13.7146 7.83492 14.3324 7.57905 14.9765 7.57905H16.1907V8.79333H14.9765ZM14.9765 3.93619H16.1907V5.15048H14.9765C14.3324 5.15048 13.7146 4.89461 13.2592 4.43917C12.8038 3.98372 12.5479 3.366 12.5479 2.72191V1.50762H13.7622V2.72191C13.7622 3.04396 13.8901 3.35281 14.1178 3.58054C14.3456 3.80826 14.6544 3.93619 14.9765 3.93619Z" fill="#A8A8A8"/>
+                                    </svg>
+                                </div>
+                                <input type="text" class="form-control" placeholder="e.g. 5000, 10000, 15000"
+                                    id="txtPassportNumber" onkeyup="EnableDisable(this)">
+                            </div>
+                        </div>
+                        <div class="py-2">
+                            <label class="login_label" for="username">Enter the client’s name</label>
+                            <div class="login_input_field">
+                                <div>
+                                    <svg width="18" height="16" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M17.6107 13.2502C17.2744 12.9192 13.1997 11.343 12.4603 11.0457C11.7248 10.7536 11.4314 9.9441 11.4314 9.9441C11.4314 9.9441 11.1004 10.1272 11.1004 9.61303C11.1004 9.09826 11.4314 9.9441 11.7625 7.959C11.7625 7.959 12.681 7.70129 12.4986 5.57013H12.2779C12.2779 5.57013 12.8297 3.29161 12.2779 2.52042C11.7242 1.74923 11.5074 1.2351 10.2915 0.866386C9.07761 0.498318 9.51903 0.571672 8.63749 0.609322C7.75464 0.646324 7.0198 1.1241 7.0198 1.38051C7.0198 1.38051 6.46803 1.41751 6.24861 1.63823C6.0279 1.85894 5.66048 2.88719 5.66048 3.14425C5.66048 3.40132 5.84419 5.13065 6.0279 5.49677L5.80914 5.56818C5.62543 7.69999 6.54398 7.95835 6.54398 7.95835C6.87504 9.94345 7.20611 9.09761 7.20611 9.61238C7.20611 10.1265 6.87504 9.94345 6.87504 9.94345C6.87504 9.94345 6.58098 10.7523 5.84614 11.0451C5.1113 11.3391 1.03204 12.9192 0.700329 13.2496C0.369263 13.5871 0.406264 15.1295 0.406264 15.1295H8.21943L8.78939 12.8835L8.28305 12.3771L9.15486 11.504L10.0267 12.3765L9.52033 12.8828L10.0903 15.1289H17.9035C17.9035 15.1289 17.9444 13.5852 17.6094 13.2483L17.6107 13.2502Z" fill="#A8A8A8"/>
+                                    </svg>
+                                </div>
+                                <input type="text" class="form-control" placeholder="e.g. John Doe, Michael Pitz"
+                                    id="txtPassportNumber" onkeyup="EnableDisable(this)">
+                            </div>
+                        </div>
+
+
+                        <div class="new_trip_btn"><button class="btn form-control" id="btnSubmit"
+                                value="Submit">Submit</button></div>
+                        <!-- </form> -->
+                    </div>
+                </div>
+                <footer class="footer-bg mt-4">
+                    <div>
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="footer-txt">
+                                        <div><img src="images/icons/footer-complete.png" alt=""></div>
+                                        <div>
+                                            <p>Completed Trips </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="footer-txt">
+                                        <div><img src="images/icons/footer-commision.png" alt=""></div>
+                                        <div>
+                                            <p>Commission Earned</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------
+    Middle Area Start
+---------------------- -->
+</body>
+
+</html>

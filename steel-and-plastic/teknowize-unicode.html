@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logos/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery.min.js"></script>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font CDN -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>Teknowize</title>
+</head>
+
+<body>
+    <div class="html-unicode-main-div">
+        <div class="html-unicode-inner-div">
+            <div class="html-unicode-img-div">
+                &#8478;
+            </div>
+            <div class="html-unicode-code-div">
+                <div class="html-unicode-all-code-div">
+                    <div class="html-unicode-each-div">
+                        <p class="html-unicode-leftText-para">UNICODE<img src="images/unicode-arrow.svg" alt="arrow">
+                        </p>
+                        <div class="html-unicode-rightText-div">
+                            <input type="text" value="U+0211E" readonly>
+                            <img src="images/copy-text.svg" alt="Copy" title="Copy" class="copyTxtBtn">
+                            <div class="copied-notify-absolute-div">
+                                Copied
+                            </div>
+                        </div>
+                    </div>
+                    <div class="html-unicode-each-div">
+                        <p class="html-unicode-leftText-para">HEX CODE<img src="images/unicode-arrow.svg" alt="arrow">
+                        </p>
+                        <div class="html-unicode-rightText-div">
+                            <input type="text" value="&amp;#x211E;" readonly>
+                            <img src="images/copy-text.svg" alt="Copy" title="Copy" class="copyTxtBtn">
+                            <div class="copied-notify-absolute-div">
+                                Copied
+                            </div>
+                        </div>
+                    </div>
+                    <div class="html-unicode-each-div">
+                        <p class="html-unicode-leftText-para">HTML CODE<img src="images/unicode-arrow.svg" alt="arrow">
+                        </p>
+                        <div class="html-unicode-rightText-div">
+                            <input type="text" value="&amp;#8478;" readonly>
+                            <img src="images/copy-text.svg" alt="Copy" title="Copy" class="copyTxtBtn">
+                            <div class="copied-notify-absolute-div">
+                                Copied
+                            </div>
+                        </div>
+                    </div>
+                    <div class="html-unicode-each-div">
+                        <p class="html-unicode-leftText-para">HTML ENTITY<img src="images/unicode-arrow.svg"
+                                alt="arrow">
+                        </p>
+                        <div class="html-unicode-rightText-div">
+                            <input type="text" value="&amp;rx;" readonly>
+                            <img src="images/copy-text.svg" alt="Copy" title="Copy" class="copyTxtBtn">
+                            <div class="copied-notify-absolute-div">
+                                Copied
+                            </div>
+                        </div>
+                    </div>
+                    <div class="html-unicode-each-div">
+                        <p class="html-unicode-leftText-para">CSS CODE<img src="images/unicode-arrow.svg" alt="arrow">
+                        </p>
+                        <div class="html-unicode-rightText-div">
+                            <input type="text" value="\211E" readonly>
+                            <img src="images/copy-text.svg" alt="Copy" title="Copy" class="copyTxtBtn">
+                            <div class="copied-notify-absolute-div">
+                                Copied
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    var copyBtns = document.querySelectorAll('.copyTxtBtn');
+    copyBtns.forEach(function (copyEachBtns) {
+        copyEachBtns.addEventListener('click', function (e) {
+            var copiedText = copyEachBtns.parentElement.firstElementChild;
+            // Select the text field
+            copiedText.select();
+            copiedText.setSelectionRange(0, 99999); // For mobile devices
+            // Copy the text inside the text field
+            navigator.clipboard.writeText(copiedText.value);
+            // Alert the copied text
+            // alert(code);
+            // Showing copied successfull notice
+            copyEachBtns.parentElement.lastElementChild.classList.add('copiedSuccefully');
+            setTimeout(function () {
+                // Showing copied successfull notice
+                copyEachBtns.parentElement.lastElementChild.classList.remove('copiedSuccefully');
+            }, 3500);
+        })
+    })
+
+
+</script>
+
+</html>

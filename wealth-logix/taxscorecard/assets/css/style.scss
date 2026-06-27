@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.nav-main-area {
+    display: flex;
+    align-items: center;
+    background: #101010;
+    padding-block: 10px;
+
+    .navbar-nav {
+        .nav-link {
+            color: #000;
+            font-weight: 500;
+            color: 16px;
+        }
+    }
+}
+
+.common-main-section {
+    padding-block: 50px 100px;
+    h1 {
+        position: relative;
+        color: #0e6651;
+        font-size: 42px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 50px;
+        font-family: "Poppins", sans-serif;
+        &::before {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 69.262px;
+            height: 4px;
+            background-color: #000;
+        }
+    }
+
+    .auth-form-div {
+        max-width: 375px;
+        width: 100%;
+
+        .each-inputs {
+            label {
+                color: #202020;
+                font-size: 14px;
+                font-weight: 400;
+                margin-bottom: 4px;
+            }
+
+            input {
+                border-radius: 5px;
+                border: 1px solid #dfdfdf;
+                padding: 11.2px 15px;
+                width: 100%;
+                display: block;
+                color: #202020;
+                font-size: 16px;
+                font-weight: 500;
+                font-family: "Roboto", sans-serif !important;
+
+                &::placeholder {
+                    color: #cacaca;
+                    font-size: 16px;
+                    font-weight: 400;
+                }
+                &:not(:placeholder-shown) {
+                    border: 1px solid #298b74;
+                }
+
+                &:focus {
+                    border: 1px solid #298b74;
+                    outline: none;
+                }
+            }
+
+            .password-field {
+                position: relative;
+                .eye-btn {
+                    position: absolute;
+                    right: 10px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    cursor: pointer;
+                }
+                input {
+                    padding-right: 35px;
+                }
+            }
+        }
+        .form-check-area {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 12px;
+            color: #707070;
+            font-size: 14px;
+            font-weight: 400;
+            user-select: none;
+
+            .checkbox-label {
+                position: relative;
+                display: block;
+                width: 16px;
+                height: 16px;
+                border: 1px solid #298b74;
+                user-select: none;
+                cursor: pointer;
+
+                img {
+                    position: absolute;
+                    display: block;
+                    left: 50%;
+                    top: 50%;
+                    transform: translate(-50%, -50%);
+                }
+            }
+
+            input:checked ~ label {
+                background-color: #298b74;
+            }
+        }
+        .auth-submit-btn {
+            border-radius: 25px;
+            border: 1px solid #0e6651;
+            background-color: #0e6651;
+            width: 100%;
+            padding: 13px;
+            color: #fff;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow: none;
+            margin-top: 25px;
+
+            &:hover {
+                background-color: transparent;
+                color: #0e6651;
+            }
+        }
+    }
+}
+
+.footer {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    background: #101010;
+    text-align: center;
+    padding: 8px;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 500;
+}

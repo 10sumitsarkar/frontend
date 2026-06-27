@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Pick The Topic</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+         <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/dark-style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <a href="index.html" class="btn nav-continue-btn disabled" id="continue-btn">Continue</a>
+                </div>
+            </nav>
+        </header>
+        <section class="container-fluid pick-topic-area">
+            <div class="row w-100 py-5">
+                <div class="col-md-10 col-lg-7 mx-auto">
+                    <h1>Pick topics that are relevant to you</h1>
+                    <div class="search-div">
+                        <img src="images/icons/search.svg" alt="Search">
+                        <input type="text" id="search" placeholder="Search topics like HTML, CSS, Javascript...">
+                    </div>
+                    <div class="topics-div">
+                        <button class="each-topic" data-topic="HTML">HTML</button>
+                        <button class="each-topic" data-topic="CSS">CSS</button>
+                        <button class="each-topic" data-topic="JavaScript">JavaScript</button>
+                        <button class="each-topic" data-topic="PHP">PHP</button>
+                        <button class="each-topic" data-topic="Laravel">Laravel</button>
+                        <button class="each-topic" data-topic="ReactJS">ReactJS</button>
+                        <button class="each-topic" data-topic="VueJS">VueJS</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+
+        <script>
+            const topics = document.querySelectorAll('.each-topic');
+            const continueBtn = document.getElementById('continue-btn');
+            const searchInput = document.getElementById('search');
+
+            let selectedTopics = [];
+
+            // Topic Selection
+            topics.forEach(topic => {
+                topic.addEventListener('click', () => {
+                    const topicText = topic.getAttribute('data-topic');
+
+                    if (selectedTopics.includes(topicText)) {
+                        // If topic is already in the array, remove it
+                        selectedTopics = selectedTopics.filter(t => t !== topicText);
+                        topic.classList.remove('selected');
+                    } else {
+                        // If topic is not in the array, add it
+                        selectedTopics.push(topicText);
+                        topic.classList.add('selected');
+                    }
+
+                    console.log("Selected Topics Array:", selectedTopics); // Take data from there for development
+                    toggleContinueButton();
+                });
+            });
+
+            // Enable or disable the "Continue" button
+            function toggleContinueButton() {
+                if (selectedTopics.length > 0) {
+                    continueBtn.classList.remove('disabled');
+                    continueBtn.disabled = false;
+                } else {
+                    continueBtn.classList.add('disabled');
+                    continueBtn.disabled = true;
+                }
+            }
+
+            // Search functionality for topics
+            searchInput.addEventListener('input', () => {
+                const searchText = searchInput.value.toLowerCase();
+                topics.forEach(topic => {
+                    const topicText = topic.getAttribute('data-topic').toLowerCase();
+                    if (topicText.includes(searchText)) {
+                        topic.style.display = 'inline-block';
+                    } else {
+                        topic.style.display = 'none';
+                    }
+                });
+            });
+
+        </script>
+    </body>
+</html>

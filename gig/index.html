@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/daterangepicker.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font and font awesome CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>GIG - Orders</title>
+</head>
+
+<body>
+    <!-- -------------------------
+            Nav Area Start
+     ------------------------- -->
+    <header class="navHeader">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo/logo.png" alt="logo">
+                    <span class="navlnerht"></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="fa-solid fa-bars text-white"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Orders</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Specifications</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Billing</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="d-flex align-items-center justify-content-center">
+                            <!-- Profile dropdown start -->
+                            <div class="navUserDrpdwn">
+                                <a class="nav-link usriconNav" aria-current="page" href="#"> <img src="images/icons/nav-user-icon.svg" alt="User">&nbsp;&nbsp;Mike Roser<i class="fa-solid fa-caret-down text-white ms-2"></i></a>
+                                <div class="navUsrDrpLnk">
+                                    <div class="mobusrproscrl">
+                                        <a href="javascript:void(0)">My Profile</a>
+                                        <a href="javascript:void(0)">Change Password</a>
+                                        <a href="javascript:void(0)">Log Out</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Profile dropdown end -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- -------------------------
+        Create order section Start
+     ------------------------- -->
+    <section>
+        <div class="crtodrcntnr">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+                        <div class="crtordrhdng">
+                            <h3 class="montserrat-font bold-fw">My Orders</h3>
+                            <p>Hope, you’re enjoying our services. Please use <span><a href="javascript:void(0)">Chat Support, cs@gig.io</a> </span> or call us <span><a href="tel:505-303-1033">505-303-1033</a></span> in case of any query, we’re always available for you.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 crtordrbtncol ">
+                        <div class="crtordrbtn">
+                            <a href="upload-images.html" class="text-decoration-none">CREATE ORDER</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- -------------------------
+  Create order section end
+-------------------------- -->
+
+<!-- ------------------------------
+ Search & filter ordersection start
+------------------------------ -->
+    <section class="pt-4 pb-3 fltrStckysctn">
+        <div class="container">
+            <div class="srchFltrMnDiv">
+                <div class="srchFltrDiv">
+                    <img src="images/icons/filter-bar-icon.svg" alt="">
+                    <span>Search & Filter Orders</span>
+                </div>
+                <div class="fltrsrchslct">
+                    <div><button data-bs-target="#advanceSearchModal" data-bs-toggle="modal">Click to Advance Search</button></div>
+                    <div>
+                        <select class="form-select" name="" id="">
+                            <option value="" selected>Payment options</option>
+                            <option value="">Pending Payment</option>
+                            <option value="">In Progress</option>
+                            <option value="">Ready</option>
+                            <option value="">Image Rejected</option>
+                            <option value="">Images Approved</option>
+                            <option value="">Pending Quote</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select class="form-select" name="" id="">
+                            <option value="" selected>10</option>
+                            <option value="">50</option>
+                            <option value="">100</option>
+                            <option value="">200</option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+<!-- -----------------------------
+ Search & filter orders ection end
+------------------------------ -->
+
+    <!-- -----------------------------
+ All Orders section start
+------------------------------ -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row gx-4">
+                <div class="col-12 col-lg-8 my-3">
+                    <div class="crtodrrhtcntnr">
+                        <div class="crtodrparas">
+                            <p><span>Order:</span> 2022030920 / March 11, 2022</p>
+                            <p><span>Specifications: </span>White Background</p>
+                        </div>
+                        <div class="crtodrimgdiv">
+                            <div><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img2.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img3.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 d-flex justify-content-center align-items-end my-3">
+                    <div class="crtodrrhtdiv w-100">
+                        <p>$5.00</p>
+                        <div class="crtodrrhtbtn">
+                            
+                            <div><button class="btn pymntPndng">Payment Pending</button></div>
+                            <div><a href="#"><button class="btn form-control">Pay Now</button></a></div>
+                            <div><a href="#"><button class="btn form-control">Cancel</button></a></div>
+                            <!-- <div><a href="#"><button class="btn form-control">Details</button></a></div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--  -->
+            <div class="row gx-4">
+                <div class="col-12 col-lg-8 my-3">
+                    <div class="crtodrrhtcntnr">
+                        <div class="crtodrparas">
+                            <p><span>Order:</span> 2022030920 / March 15, 2022</p>
+                            <p><span>Specifications: </span>Stunning Marketplace</p>
+                        </div>
+                        <div class="crtodrimgdiv">
+                            <div><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img2.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 d-flex justify-content-center align-items-end my-3">
+                    <div class="crtodrrhtdiv w-100">
+                        <p>$3.00</p>
+                        <div class="crtodrrhtbtn">
+                            <div><button class="btn pymntCncl">Cancelled</button></div>
+                            <!-- <div><a href="#"><button class="btn form-control">Pay Now</button></a></div>
+                            <div><a href="#"><button class="btn form-control">Cancel</button></a></div> -->
+                            <div><a href="#"><button class="btn form-control">Details</button></a></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--  -->
+            <div class="row gx-4">
+                <div class="col-12 col-lg-8 my-3">
+                    <div class="crtodrrhtcntnr">
+                        <div class="crtodrparas">
+                            <p><span>Order:</span> 2022030793 / March 21, 2022</p>
+                            <p><span>Specifications: </span>Transparent Background</p>
+                        </div>
+                        <div class="crtodrimgdiv">
+                            <div><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img3.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img2.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 d-flex justify-content-center align-items-end my-3">
+                    <div class="crtodrrhtdiv w-100">
+                        <p>$6.00</p>
+                        <div class="crtodrrhtbtn">
+                            <div><button class="btn pymntRdy">Ready</button></div>
+                            <!-- <div><a href="#"><button class="btn form-control">Pay Now</button></a></div>
+                            <div><a href="#"><button class="btn form-control">Cancel</button></a></div> -->
+                            <div><a href="#"><button class="btn form-control">Details</button></a></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--  -->
+            <div class="row gx-4">
+                <div class="col-12 col-lg-8 my-3">
+                    <div class="crtodrrhtcntnr">
+                        <div class="crtodrparas">
+                            <p><span>Order:</span> 2022030958 / March 24, 2022</p>
+                            <p><span>Specifications: </span>Rockband</p>
+                        </div>
+                        <div class="crtodrimgdiv">
+                            <div><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img3.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                            <div><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 d-flex justify-content-center align-items-end my-3">
+                    <div class="crtodrrhtdiv w-100">
+                        <p>$4.00</p>
+                        <div class="crtodrrhtbtn">
+                            <div><button class="btn pymntInPrgs">In Progress</button></div>
+                            <!-- <div><a href="#"><button class="btn form-control">Pay Now</button></a></div>
+                            <div><a href="#"><button class="btn form-control">Cancel</button></a></div> -->
+                            <div><a href="#"><button class="btn form-control">Details</button></a></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade custom-modal" id="advanceSearchModal" tabindex="-1" aria-labelledby="advanceSearchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-md">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">Advanced Search</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group mb-3">
+                    <label for="keywords" class="form-label">Keywords</label>
+                    <input type="text" id="keywords" class="form-control custom-input" aria-describedby="keywords">
+                </div>
+                <div class="form-group  mb-3">
+                    <label for="dateRange" class="form-label">Date Ranges</label>
+                    <input type="text" id="dateRange" class="form-control custom-input dateRange" aria-describedby="date ranges">
+                </div>
+                <div class="form-group  mb-3">
+                    <label class="form-label">Type</label>
+                    <div class="d-flex gap-5">
+                        <div class="form-check custom-form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="type1">
+                            <label class="form-check-label" for="type1">Cloud Links</label>
+                        </div>
+                        <div class="form-check custom-form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="type2">
+                            <label class="form-check-label" for="type2">Upload</label>
+                        </div>
+                        <div class="form-check custom-form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="type3">
+                            <label class="form-check-label" for="type3">FTP</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn common-green-btn">Apply</button>
+              <button type="button" class="btn common-cancel-btn" data-bs-dismiss="modal">Cancel</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+<!-- -----------------------------
+ All Orders section end
+------------------------------ -->
+  <!-- -----------------------------
+ Footer Area Start
+------------------------------ -->
+<footer>
+<div class="ftrDiv">
+<p>Copyright 2019 GIG. All rights reserved</p>
+</div>
+</footer>
+  <!-- -----------------------------
+ Footer Area End
+------------------------------ -->
+
+    <!-- ---------------------
+    js code start here
+---------------------- -->
+    <!-- <script src="../js/company-pro-multi-select2.js"></script> -->
+    <script src="../js/custom.js"></script>
+    <script src="js/moment.min.js"></script>
+    <script src="js/daterangepicker.js"></script>
+    <script>
+        $(function(){
+            $('.dateRange').daterangepicker({
+                autoUpdateInput: false,
+                locale: {
+                    format: 'MM/DD/YYYY',
+                    cancelLabel: 'Clear'
+                }
+            });
+
+            $('.dateRange').on('apply.daterangepicker', function(ev, picker) {
+            $(this).val(picker.startDate.format('MM/DD/YYYY') + ' - ' + picker.endDate.format('MM/DD/YYYY'));
+            });
+
+            $('.dateRange').on('cancel.daterangepicker', function(ev, picker) {
+                $(this).val('');
+            });
+        });
+    </script>
+    <!-- ---------------------
+   js code end here
+---------------------- -->
+</body>
+
+</html>

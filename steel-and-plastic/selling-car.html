@@ -1,0 +1,2824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logos/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery.min.js"></script>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font CDN -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>Steel And Plastic</title>
+</head>
+
+<body>
+    <!-- --------------------------------
+              Navbar area start
+    --------------------------------- -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/mobile-logo.png"
+                    class="mobile-logo d-block d-lg-none d-md-block" alt="logo" width="35px"> </a>
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/white-logo.png"
+                    class="desktop-logo d-none d-lg-block" alt="logo"> </a>
+            <div class="d-block d-lg-none d-md-block" id="nav-mobile-extra-icon">
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9.39 18.78C4.21 18.78 0 14.57 0 9.39C0 4.21 4.21 0 9.39 0C14.57 0 18.78 4.21 18.78 9.39C18.78 14.57 14.57 18.78 9.39 18.78ZM9.39 3.13C5.94 3.13 3.13 5.94 3.13 9.39C3.13 12.84 5.94 15.65 9.39 15.65C12.84 15.65 15.65 12.84 15.65 9.39C15.65 5.94 12.84 3.13 9.39 3.13Z"
+                            fill="#03ABE3" />
+                        <path
+                            d="M22.43 23.9998C22.03 23.9998 21.63 23.8498 21.32 23.5398L13.81 16.0298C13.2 15.4198 13.2 14.4298 13.81 13.8198C14.42 13.2098 15.41 13.2098 16.02 13.8198L23.53 21.3298C24.14 21.9398 24.14 22.9298 23.53 23.5398C23.24 23.8498 22.84 23.9998 22.43 23.9998Z"
+                            fill="#03ABE3" />
+                    </svg>
+                </button>
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                        <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                        <path
+                            d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                            fill="white" />
+                    </svg>
+                </button>
+                <button data-bs-toggle="offcanvas" data-bs-target="#notificationoffcanvas">
+                    <svg width="26" height="30" viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" /></svg>
+                </button>
+            </div>
+            <button class="btn navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                <i class="fas fa-bars nav-collapse-button" data-bs-target="#offcanvasExample"></i>
+            </button>
+            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="selling-car.html"><button class="nav-btn">Sell a Car</button></a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <form action="#">
+                            <div class="nav-search-div dropdown"> <button class="fas fa-search"></button>
+                                <input type="search" class="form-control dropdown-toggle" id="dropdownMenuButton1"
+                                    data-bs-toggle="dropdown" aria-expanded="false" placeholder="Search"
+                                    autocomplete="off">
+
+                                <div class="dropdown-menu SearchDropDownList" aria-labelledby="dropdownMenuButton1">
+                                    <div class="row w-100">
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M3</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Metallic</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button>
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                                    <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                                    <path
+                                        d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                                        fill="white" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavnotificationModal">
+                                <svg width="28" height="30" viewBox="0 0 26 30" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon-last">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavprofileModal">
+                                <svg width="50" height="50" viewBox="0 0 50 49" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M31.27 41.1806C40.1452 37.7043 44.5219 27.6914 41.0456 18.8161C37.5692 9.94091 27.5563 5.56422 18.6811 9.04054C9.80588 12.5169 5.42919 22.5298 8.90551 31.405C12.3818 40.2802 22.3947 44.6569 31.27 41.1806Z"
+                                        fill="#E9EAEB" />
+                                    <path
+                                        d="M44.2872 39.7125C43.9161 39.4277 43.8385 38.9099 44.106 38.5216C46.9451 34.4484 48.3863 29.6504 48.2655 24.628C47.9807 12.8054 38.5917 2.90727 26.795 2.01842C13.1516 0.991497 1.72606 11.7957 1.72606 25.2234C1.72606 30.0301 3.1672 34.6038 5.89415 38.513C6.16167 38.9013 6.09263 39.4191 5.71293 39.7038C5.3246 39.9973 4.76367 39.9196 4.48752 39.5226C1.56209 35.3373 0.0173959 30.4443 0.00013673 25.3097C-0.0430112 12.3222 10.1313 1.26764 23.0757 0.2925C37.7287 -0.812088 50 10.8033 50 25.2234C50 30.3925 48.4467 35.32 45.5126 39.5226C45.2365 39.9196 44.6755 39.9973 44.2872 39.7125Z"
+                                        fill="#07AAE2" />
+                                    <path
+                                        d="M24.9741 30.2892C26.9503 30.2892 30.5315 27.6485 31.0148 26.8373C31.498 26.0261 31.6879 25.2322 31.8777 24.2484C31.9209 24.0154 32.594 22.721 32.7407 22.5225C33.5519 21.4438 33.6037 18.2077 33.6037 18.2077L32.7407 17.3448C32.7407 17.3448 32.5336 14.6351 32.4128 13.3061C31.9123 9.4228 29.2457 6.98926 24.9741 6.98926C20.7111 6.98926 18.0359 9.4228 17.5354 13.3061C17.4146 14.6351 17.2074 17.3448 17.2074 17.3448L16.3445 18.2077C16.3445 18.2077 16.3963 21.4438 17.2074 22.5225C17.3541 22.721 18.0273 24.0154 18.0704 24.2484C18.2603 25.2322 18.4501 26.0261 18.9334 26.8373C19.4252 27.6399 22.9979 30.2892 24.9741 30.2892Z"
+                                        fill="white" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path
+                                        d="M24.9742 47.5479C31.0149 47.5479 36.5292 45.4509 40.5075 41.5072V38.0554C40.0242 36.3294 38.6435 35.4406 37.0556 34.6035L31.0149 32.0146C31.0149 32.0146 27.9082 34.6035 24.9742 34.6035C22.0401 34.6035 19.7964 32.0146 19.7964 32.0146L12.8928 34.6035C11.3049 35.4406 9.92418 36.3294 9.44092 38.0554V41.5072C13.4192 45.4423 18.9335 47.5479 24.9742 47.5479Z"
+                                        fill="#07AAE2" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path d="M19.7964 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                    <path d="M30.1519 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- mobile profile slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in">
+            <a href=""><img src="images/logos/blue-logo.png" alt="" width="202" height="50"></a>
+            <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                aria-label="Close"><img src="images/icons/slider-close-white.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas">
+            <div class="mobile-slider-body-div1">
+                <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                <p class="mobile-slider-body-div1-para">Parug Demircioğlu</p>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                <a href="sell-a-car.html">
+                    <p class="mobile-slider-body-div2-para">Sell a Car</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/message.png" width="48" height="48" alt="">
+                <a href="my-message.html">
+                    <p class="mobile-slider-body-div2-para">My Messages</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                <a href="my-listing.html">
+                    <p class="mobile-slider-body-div2-para">My Listings</p>
+                </a>
+            </div>
+            <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime1">
+                                <div class="white-part"><span id="mobilecarouselhours1">00</span>:<span
+                                        id="mobilecarouselmins1">00</span>:<span id="mobilecarouselseconds1">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime2">
+                                <div class="white-part"><span id="mobilecarouselhours2">00</span>:<span
+                                        id="mobilecarouselmins2">00</span>:<span id="mobilecarouselseconds2">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime3">
+                                <div class="white-part"><span id="mobilecarouselhours3">00</span>:<span
+                                        id="mobilecarouselmins3">00</span>:<span id="mobilecarouselseconds3">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div class="mobile-slider-body-div3">
+                <p class="mobile-slider-body-div3-para">1986 Porsche 911</p>
+            </div>
+            <div class="mobile-slider-body-div4">
+                <img src="images/icons/logout.png" width="48" height="48" alt="">
+                <a href="javascript:void(0)">
+                    <p class="mobile-slider-body-div4-para">Log Out</p>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- mobile profile slider end -->
+    <!-- desktop profile model start -->
+    <div class="modal fade" id="NavprofileModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog profile-model-innerdiv">
+            <div class="modal-content profile-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="profile-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body profiles-modal-divs">
+                    <div class="modal-body-div1">
+                        <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                        <p class="modal-body-div1-para">Parug Demircioğlu</p>
+                    </div>
+                    <div class="modal-body-div2">
+                        <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                        <a href="sell-a-car.html">
+                            <p class="modal-body-div2-para">Sell a Car</p>
+                        </a>
+                    </div>
+                    <div class="modal-body-div3">
+                        <img src="images/icons/message.png" width="48" height="48" alt="">
+                        <a href="my-message.html">
+                            <p class="modal-body-div3-para">My Messages</p>
+                        </a>
+                    </div>
+                    <div class="modal-body-div4">
+                        <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                        <a href="my-listing.html">
+                            <p class="modal-body-div4-para">My Listings</p>
+                        </a>
+                    </div>
+                    <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;"
+                        data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime1">
+                                        <div class="white-part"><span id="carouselhours1">00</span>:<span
+                                                id="carouselmins1">00</span>:<span id="carouselseconds1">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime2">
+                                        <div class="white-part"><span id="carouselhours2">00</span>:<span
+                                                id="carouselmins2">00</span>:<span id="carouselseconds2">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime3">
+                                        <div class="white-part"><span id="carouselhours3">00</span>:<span
+                                                id="carouselmins3">00</span>:<span id="carouselseconds3">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="prev">
+                            <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="next">
+                            <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    <div class="modal-body-div5">
+                        <p class="modal-body-div5-para">1986 Porsche 911</p>
+                    </div>
+                    <div class="modal-body-div6">
+                        <img src="images/icons/logout.png" width="48" height="48" alt="">
+                        <a href="javascript:void(0)">
+                            <p class="modal-body-div6-para">Log Out</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop Profile model end -->
+    <!-- mobile notification slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="notificationoffcanvas"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in-notification">
+            <a href=""><img src="images/icons/notification-logo.png" alt="" width="202" height="35"></a>
+            <button type="button" class="btn nav-close-button" data-bs-dismiss="offcanvas" aria-label="Close"><img
+                    src="images/icons/slider-close-blue.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas-notification">
+
+            <ul class="login-canvas-notifiation-list">
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+            </ul>
+        </div>
+    </div>
+    <!-- mobile notification slider end -->
+    <!-- desktop notification modal start -->
+    <div class="modal fade" id="NavnotificationModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog notification-model-innerdiv">
+            <div class="modal-content notification-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="notification-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="notification-modal-body-div1">
+                        <img src="images/icons/notification-logo-desktop.png" alt="" width="147" height="32">
+                        <a href="javascript:void(0)">
+                            <p class="notification-modal-body-div1-para">Mark as all read</p>
+                        </a>
+                    </div>
+                    <div class="all-notificationdiv">
+                        <ul class="desktop-login-modal-notifiation-list">
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop notification modal start -->
+    <!-- --------------------------------
+              Navbar area end
+    --------------------------------- -->
+    <!-- --------------------------------
+        Desktop middle area start
+    --------------------------------- -->
+    <section class="SellingCarMainSection pt-3 pb-5 d-none d-lg-block d-md-block">
+        <div class="container">
+            <div class="row">
+                <!-- ***********left part start*********** -->
+                <div class="col-12 col-lg-3">
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)" class="CommonBtnOfSellingCar"><button
+                                class="activated-colmn active" SellingCarbtn-id="1">Application</button></a>
+                    </div>
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)"><button class="activated-colmn"
+                                SellingCarbtn-id="2">Details</button></a>
+                    </div>
+
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)"><button class="activated-colmn"
+                                SellingCarbtn-id="3">Condition</button></a>
+                    </div>
+
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)" class="CommonBtnOfSellingCar"><button
+                                class="activated-colmn" SellingCarbtn-id="4">Media</button></a></div>
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)" class="CommonBtnOfSellingCar"><button
+                                class="activated-colmn" SellingCarbtn-id="5">Scheduling</button></a></div>
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)" class="CommonBtnOfSellingCar"><button
+                                class="activated-colmn" SellingCarbtn-id="6">Fees</button></a>
+                    </div>
+                    <div class="SellingCarLeftPart"><a href="javascript:void(0)" class="CommonBtnOfSellingCar"><button
+                                class="activated-colmn" SellingCarbtn-id="7">Listing</button></a>
+                    </div>
+                </div>
+                <!-- ***********left part end*********** -->
+                <!-- ***********Right part start*********** -->
+                <div class="col-12 col-lg-9">
+                    <!-- Application menu area start -->
+                    <div id="SellingRightMenus1" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarApplicationDiv1">
+                                <img src="images/icons/thankYou.png" alt="">
+                                <p class="mt-2">Application Approved</p>
+                            </div>
+                            <div class="SellingCarApplicationDiv2">
+                                <p>Reserve Agreement Reached</p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>About the Seller</p>
+                            </div>
+                            <div class="SellingCarAppDiv1para2">
+                                <p>Seller Name: <span>mr penske</span></p>
+                            </div>
+                            <div class="SellingCarAppDiv1para2">
+                                <p>Phone Number: <span>(805) 452-3937</span></p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>About the Vehicle</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Year: <span>2019</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Make: <span>Ford</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Model: <span>Mustang gt350</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Mileage: <span>250 miles</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>VIN: <span>afjklad;jalkfjdi</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Country: <span>US</span></p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>ZIP Code: <span>mr penske</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Sold Elsewhere: <span>(805) 452-3937</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Features: <span>handing package, carbon fiber wheels, yellow pretzet mustard
+                                                in glovebox</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Modifications: <span>(805) 452-3937</span></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Title</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Condition: <span>Clean</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Name On Title: <span>Freedy Byrd</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Country: <span>US</span></p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Lien Holder: <span>Jim Money Lender</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>ZIP Code: <span>94117 (california)</span></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Condition</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Service Records: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Most Recent Service: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Paint or Body Work: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Dents: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Rust: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Issues: <span>N/A</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Any Thing Else: <span>N/A</span></p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Reserve Price</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Buy it Now Enabled: <span>Yes</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Buy it Now Option: <span>High Selection</span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Buy it Now Price: <span></span></p>
+                                    </div>
+                                    <div class="SellingCarAppDiv1para2">
+                                        <p>Reserve Price: <span>$48,000.00</span></p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Images <span>(10)</span></p>
+                            </div>
+                            <div class="row">
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn">Continue</button></a>
+                        </div>
+                    </div>
+                    <!-- application menu area end -->
+                    <!-- Detail menu area start -->
+                    <div id="SellingRightMenus2" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarApplicationDiv1">
+                                <img src="images/icons/Details.png" alt="">
+                                <p class="mt-2">Details</p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon mb-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>About You</p>
+                            </div>
+                            <div>
+                                <label for="" class="DetailAreaLabels">Are you a Car Dealer?</label>
+                                <div class="row">
+                                    <div class="col-6 Detail-Area-AboutYou-Radio-form-input">
+                                        <div>
+                                            <label for="yes1" class="DetailActiveCol1">Yes</label>
+                                            <input type="radio" class="form-control" name="AboutYOu" id="yes1">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 Detail-Area-AboutYou-Radio-form-input">
+
+                                        <div>
+                                            <label for="No1" class="DetailActiveCol1">No</label>
+                                            <input type="radio" class="form-control" name="AboutYOu" id="No1">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row py-3">
+                                    <div class="col-12">
+                                        <div class="Detail-Area-Select-form-input">
+                                            <label for="" class="DetailAreaLabels">Additional fees</label>
+                                            <select class="form-select" aria-label="Default select">
+                                                <option value="1">150.00</option>
+                                                <option value="2"></option>
+                                                <option value="3"></option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Dealership name</label>
+                                            <input type="text" class="form-control" value="penske">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <p>Name of the dealership</p>
+                                                </div>
+                                                <div>
+                                                    <p>6/1024</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Dealership Website</label>
+                                            <input type="text" class="form-control" value="penksle.com">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <p></p>
+                                                </div>
+                                                <div>
+                                                    <p>6/1024</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Name*</label>
+                                            <input type="text" class="form-control">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <p></p>
+                                                </div>
+                                                <div>
+                                                    <p>6/1024</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Phone Number</label>
+                                            <input type="text" class="form-control">
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>About the Vehicle</p>
+                            </div>
+                            <div class="row py-3">
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Vehicle Location*</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">United States of America</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">Zip Code</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row pb-3">
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Year*</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">2019</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">Make</label>
+                                        <input type="text" class="form-control" value="ford">
+                                        <div class="d-flex justify-content-between">
+                                            <div>
+                                                <p>Car manufacturer.</p>
+                                            </div>
+                                            <div>
+                                                <p>6/1024</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">Model</label>
+                                        <input type="text" class="form-control" value="mustang gt350">
+                                        <div class="d-flex justify-content-between">
+                                            <div>
+                                                <p></p>
+                                            </div>
+                                            <div>
+                                                <p>6/1024</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">VIN*</label>
+                                        <input type="text" class="form-control" value="afjkladj;jalkfjdl">
+                                        <div class="d-flex justify-content-between">
+                                            <div>
+                                                <p>Vehicle Identification Number</p>
+                                            </div>
+                                            <div>
+                                                <p>17/17</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Mileage*</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">250</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="Detail-Area-textarea-form">
+                                        <label for="" class="DetailAreaLabels">Most interesting options and
+                                            features*</label>
+                                        <textarea name="" id=""
+                                            placeholder="handling package, carbon fiber wheels, yellow pretzel mustard in glovebox"></textarea>
+                                        <div class="d-flex justify-content-end">
+                                            <div>
+                                                <p>73</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Has it been modified?*</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">Completely Stock</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Title</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Condition</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">Clean</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row py-3">
+                                <label for="" class="DetailAreaLabels">Are you a Car Dealer?</label>
+                                <div class="col-6 Detail-Area-Title-Radio-form-input">
+                                    <div>
+                                        <label for="yes2" class="DetailActiveCol2">Yes</label>
+                                        <input type="radio" class="form-control" name="Title" id="yes2">
+                                    </div>
+                                </div>
+                                <div class="col-6 Detail-Area-Title-Radio-form-input">
+
+                                    <div>
+                                        <label for="No2" class="DetailActiveCol2">No</label>
+                                        <input type="radio" class="form-control" name="Title" id="No2">
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">Lien Holder’s Name</label>
+                                        <input type="text" class="form-control" value="jim money lender">
+                                        <div class="d-flex justify-content-end">
+                                            <div>
+                                                <p>16/255</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="row pb-3">
+                                <label for="" class="DetailAreaLabels">Is the vehicle titled in your name?</label>
+                                <div class="col-6 Detail-Area-VehicleTitled-Radio-form-input">
+                                    <div>
+                                        <label for="yes5" class="DetailActiveCol5">Yes</label>
+                                        <input type="radio" class="form-control" name="Title" id="yes5">
+                                    </div>
+                                </div>
+                                <div class="col-6 Detail-Area-VehicleTitled-Radio-form-input">
+
+                                    <div>
+                                        <label for="No5" class="DetailActiveCol5">No</label>
+                                        <input type="radio" class="form-control" name="Title" id="No5">
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-input-form">
+                                        <label for="" class="DetailAreaLabels">Name on title</label>
+                                        <input type="text" class="form-control">
+                                        <div class="d-flex justify-content-end">
+                                            <div>
+                                                <p>255</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Condition</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">Clean</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="Detail-Area-Select-form-input">
+                                        <label for="" class="DetailAreaLabels">Condition</label>
+                                        <select class="form-select" aria-label="Default select">
+                                            <option value="1">Clean</option>
+                                            <option value="2"></option>
+                                            <option value="3"></option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Reserve Price</p>
+                            </div>
+                            <div>
+                                <label for="" class="DetailAreaLabels">Do you want a Reserve?</label>
+                                <div class="row">
+                                    <div class="col-6 Detail-Area-Reserve-Radio-form-input">
+                                        <div>
+                                            <label for="yes4" class="DetailActiveCol4">Yes</label>
+                                            <input type="radio" class="form-control" name="Title" id="yes4">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 Detail-Area-Reserve-Radio-form-input">
+
+                                        <div>
+                                            <label for="No4" class="DetailActiveCol4">No</label>
+                                            <input type="radio" class="form-control" name="Title" id="No4">
+                                        </div>
+
+
+                                    </div>
+                                </div>
+
+                                <div class="row py-3">
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Reserve price</label>
+                                            <input type="text" class="form-control" value="48,000.00">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <p>A minimum price for which this item can sell.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Buy it Now Period</p>
+                            </div>
+                            <div>
+                                <label for="" class="DetailAreaLabels">Do you want a Buy it Now Period?</label>
+                                <div class="row">
+                                    <div class="col-6 Detail-Area-BuyItNow-Radio-form-input">
+                                        <div>
+                                            <label for="yes3" class="DetailActiveCol3">Yes</label>
+                                            <input type="radio" class="form-control" name="BuyItNowPeriod" id="yes3">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 Detail-Area-BuyItNow-Radio-form-input">
+
+                                        <div>
+                                            <label for="No3" class="DetailActiveCol3">No</label>
+                                            <input type="radio" class="form-control" name="BuyItNowPeriod" id="No3">
+                                        </div>
+
+
+                                    </div>
+                                </div>
+
+                                <div class="row py-3">
+                                    <div class="col-6">
+                                        <div class="Detail-Area-input-form">
+                                            <label for="" class="DetailAreaLabels">Specifiy a Buy it Now Price</label>
+                                            <input type="text" class="form-control" value="68,000.00">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <p>From $67,480.00 to $72,500.00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <a href="javascript:void(0)" class="AncorTagDetail">
+                                    <div class="DetailBottomButtonDiv d-flex justify-content-center w-100">
+                                        <div class="w-50 text-center">
+                                            <p>Cancel and Proceed without a Buy it Now Period</p>
+                                        </div>
+                                    </div>
+                                </a>
+
+                            </div>
+
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn">Continue</button></a>
+                        </div>
+                    </div>
+                    <!-- Detail menu area end -->
+                    <!-- Condition menu area start -->
+                    <div id="SellingRightMenus3" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarConditionDiv1">
+                                <img src="images/icons/media.png" alt="">
+                                <p class="mt-2">Condition</p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon mb-3">
+                            <div class="SellingCarConditionDiv1para1">
+                                <p>Service History</p>
+                            </div>
+
+                            <div class="Condition-Area-textarea-form pb-2">
+                                <label for="" class="ConditionAreaLabels">How extensive are the service
+                                    records?*</label>
+                                <textarea name="" id="" placeholder=""></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>0</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="Condition-Area-textarea-form pb-2">
+                                <label for="" class="ConditionAreaLabels">When was the vehicle most recently serviced
+                                    and what was done?
+                                    Please include details from the past few services if applicable.*</label>
+                                <textarea name="" id="" placeholder=""></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>0</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarConditionDiv1para1">
+                                <p>Vehicle Condition</p>
+                            </div>
+                            <label for="" class="ConditionAreaLabels">Has the vehicle had any paint or body work
+                                done?</label>
+                            <div class="row pb-3">
+                                <div class="col-6 Condition-Area-PaintAndBody-Radio-form-input">
+                                    <div>
+                                        <label for="PaintAndBodyYes" class="ConditionActiveCol1">Yes</label>
+                                        <input type="radio" class="form-control" name="PaintAndBody"
+                                            id="PaintAndBodyYes">
+                                    </div>
+                                </div>
+                                <div class="col-6 Condition-Area-PaintAndBody-Radio-form-input">
+                                    <div>
+                                        <label for="PaintAndBodyNo" class="ConditionActiveCol1">No</label>
+                                        <input type="radio" class="form-control" name="PaintAndBody"
+                                            id="PaintAndBodyNo">
+                                    </div>
+
+                                </div>
+                            </div>
+                            <label for="" class="ConditionAreaLabels">Any dents, dings, or scratches?</label>
+                            <div class="row pb-3">
+                                <div class="col-6 Condition-Area-DentDingScratch-Radio-form-input">
+                                    <div>
+                                        <label for="DentDingScratchYes" class="ConditionActiveCol2">Yes</label>
+                                        <input type="radio" class="form-control" name="DentDingScratch"
+                                            id="DentDingScratchYes">
+                                    </div>
+                                </div>
+                                <div class="col-6 Condition-Area-DentDingScratch-Radio-form-input">
+                                    <div>
+                                        <label for="DentDingScratchNo" class="ConditionActiveCol2">No</label>
+                                        <input type="radio" class="form-control" name="DentDingScratch"
+                                            id="DentDingScratchNo">
+                                    </div>
+                                </div>
+                            </div>
+                            <label for="" class="ConditionAreaLabels">Is there any rust on the vehicle?</label>
+                            <div class="row pb-3">
+                                <div class="col-6 Condition-Area-Rust-Radio-form-input">
+                                    <div>
+                                        <label for="RustYes" class="ConditionActiveCol3">Yes</label>
+                                        <input type="radio" class="form-control" name="Rust" id="RustYes">
+                                    </div>
+                                </div>
+                                <div class="col-6 Condition-Area-Rust-Radio-form-input">
+                                    <div>
+                                        <label for="RustNo" class="ConditionActiveCol3">No</label>
+                                        <input type="radio" class="form-control" name="Rust" id="RustNo">
+                                    </div>
+                                </div>
+                            </div>
+                            <label for="" class="ConditionAreaLabels">Are there any issues with the vehicle?</label>
+                            <div class="row pb-3">
+                                <div class="col-6 Condition-Area-Issues-Radio-form-input">
+                                    <div>
+                                        <label for="IssuesYes" class="ConditionActiveCol4">Yes</label>
+                                        <input type="radio" class="form-control" name="Issues" id="IssuesYes">
+                                    </div>
+                                </div>
+                                <div class="col-6 Condition-Area-Issues-Radio-form-input">
+                                    <div>
+                                        <label for="IssuesNo" class="ConditionActiveCol4">No</label>
+                                        <input type="radio" class="form-control" name="Issues" id="IssuesNo">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="Condition-Area-textarea-form pb-2">
+                                <label for="" class="ConditionAreaLabels">Elaborate</label>
+                                <textarea name="" id="" placeholder=""></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>0</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="Condition-Area-textarea-form pb-2">
+                                <label for="" class="ConditionAreaLabels">What’s included with the car? Anything else we
+                                    should know?</label>
+                                <textarea name="" id="" placeholder=""></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>0</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn">Continue</button></a>
+                        </div>
+                    </div>
+                    <!-- Condition menu area end -->
+                    <!-- Media menu area Start -->
+                    <div id="SellingRightMenus4" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarApplicationDiv1">
+                                <img src="images/icons/media.png" alt="">
+                                <p class="mt-2">Media</p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon mb-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Pictures</p>
+                            </div>
+                            <div class="MediaSelectImageLabelDiv">
+                                <label for="MediaSelectPhotos">Tap to select photos</label>
+                                <input type="file" id="MediaSelectPhotos" class="d-none">
+                            </div>
+                            <div class="MediaCrntImgPara pt-4">
+                                <p>Current Images</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="SellingCarApplicationImgDiv">
+                                        <img src="images/cars/DemoImages.png" width="100%" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="SellingCarWhitedivCommon my-3">
+                                <div class="SellingCarAppDiv1para1">
+                                    <p>Video</p>
+                                </div>
+                                <div class="ConditionAreaVideoURlsDiv">
+                                    <label for="">Video URLs</label>
+                                    <div class="row">
+                                        <div class="col-6" id="MediaAddMoreInput">
+                                            <input type="text" class="form-control" name="AddMoreInputData">
+                                        </div>
+
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <a href="jascript:void(0)" id="MediaAddMoreBtn">+ Add more</a>
+                                            <div class="Media-Video-Urls-dynamic"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn">Continue</button></a>
+                        </div>
+                    </div>
+                    <!-- Media menu area end -->
+                    <!-- Scheduling menu area Start -->
+                    <div id="SellingRightMenus5" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarApplicationDiv1">
+                                <img src="images/icons/Shedulling.png" alt="">
+                                <p class="mt-2">Scheduling</p>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon mb-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Preferred Auction Start Date</p>
+                            </div>
+                            <label for="" class="ConditionAreaLabels">When to start*</label>
+                            <div class="row pb-3">
+                                <div class="col-2 Sheduling-Area-WhenToStart-Radio-form-input">
+                                    <div>
+                                        <label for="WhenToStartAsap"
+                                            class="ShedulingActiveCol1 cursor-pointer">ASAP</label>
+                                        <input type="radio" class="form-control" name="WhenToStart"
+                                            id="WhenToStartAsap">
+                                    </div>
+                                </div>
+                                <div class="col-4 Sheduling-Area-WhenToStart-Radio-form-input">
+                                    <div>
+                                        <label for="AfterVedioUpload" class="ShedulingActiveCol1 cursor-pointer">After
+                                            Video
+                                            Upload</label>
+                                        <input type="radio" class="form-control" name="WhenToStart"
+                                            id="AfterVedioUpload">
+                                    </div>
+                                </div>
+                                <div class="col-4 Sheduling-Area-WhenToStart-Radio-form-input">
+                                    <div>
+                                        <label for="InTwoThreeWeek" class="ShedulingActiveCol1 cursor-pointer">In 2-3
+                                            Weeks</label>
+                                        <input type="radio" class="form-control" name="WhenToStart" id="InTwoThreeWeek">
+                                    </div>
+                                </div>
+                                <div class="col-2 Sheduling-Area-WhenToStart-Radio-form-input">
+                                    <div>
+                                        <label for="AnyTime" class="ShedulingActiveCol1 cursor-pointer">Anytime</label>
+                                        <input type="radio" class="form-control" name="WhenToStart" id="AnyTime">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="Condition-Area-textarea-form pb-2">
+                                <label for="" class="ConditionAreaLabels">Notes on your desired start date</label>
+                                <textarea name="" id="" placeholder=""></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>0</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn">Continue</button></a>
+                        </div>
+                    </div>
+                    <!-- Scheduling menu area end -->
+                    <!-- Fees menu area Start -->
+                    <div id="SellingRightMenus6" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+                            <div class="SellingCarApplicationDiv1">
+                                <img src="images/icons/fees.png" alt="">
+                                <p class="mt-2">Fees</p>
+                            </div>
+                            <div class="FeesDivPara2">
+                                <p>The listing fee for this auction is FREE!, there is no upfront fee for sellers!" We
+                                    require a payment method now because in the case of a no sale reserve auction only
+                                    you agree to reimburse S&P $25.00 for the cost of the Carfax." Place a footnote here
+                                    to terms and conditions where it will say "For reserve auctions, if the car does not
+                                    sell, either directly at auction or in the subsequent 2nd chance period, Seller will
+                                    be charged a $25 fee to cover the cost of the Carfax.
+
+                                    <br> <br>From the date of submission, you'll have 90 days to provide any additional
+                                    information as requested to complete your listing, or the application will be
+                                    considered abandoned.</p>
+                            </div>
+                            <div class="FeesDivTopButton">
+                                <button class="btn">Add a Payment Method</button>
+                            </div>
+                        </div>
+                        <div class="SellingCarWhitedivCommon my-3">
+                            <div class="SellingCarAppDiv1para1">
+                                <p>Credit Card Information</p>
+                            </div>
+                            <div class="row FeesCardDetailsRowDiv pb-2">
+                                <div class="col-6">
+                                    <label for="" class="DetailAreaLabels">Credit Card Number</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                                <div class="col-3">
+                                    <label for="" class="DetailAreaLabels">Expiration</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                                <div class="col-3">
+                                    <label for="" class="DetailAreaLabels">CVC</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                            </div>
+                            <div class="FeesCheckboxes">
+                                <input type="checkbox">
+                                <label for="">Save this card</label>
+                            </div>
+                            <div class="FeesCheckboxes">
+                                <input type="checkbox">
+                                <label for="">I accept the <span>Terms of Service</span> and <span>Privacy
+                                        Policy</span></label>
+                            </div>
+                            <div class="FeesCheckboxes">
+                                <input type="checkbox">
+                                <label for="">I agree that if the highest bid for my car is below the reserve, Steel &
+                                    Plastic may choose to pay me the difference and mark the car as sold at its below
+                                    reserve price. In this case, Steel & Plastic will pay me the difference between the
+                                    highest bid and the reserve price once the transaction is complete.</label>
+                            </div>
+                        </div>
+                        <div class="ApplicationSellingCarButtonDiv">
+                            <a href="javascript:void(0)"><button class="btn px-4">Save</button></a>
+                        </div>
+                    </div>
+                    <!-- Fees menu area end -->
+                    <!-- Listing menu area Start -->
+                    <div id="SellingRightMenus7" class="SellingCarRightPartCommon">
+                        <div class="SellingCardiv2Common">
+
+                            <div class="d-flex justify-content-center mt-3">
+                                <img src="images/icons/thankYou.png" alt="">
+                            </div>
+                            <div class="ListingPara1Div d-flex justify-content-center">
+                                <p>Thanks for your business! We’re preparing your listing...</p>
+                            </div>
+                            <div class="ListingPara2Div d-flex justify-content-center">
+                                <p>We'll start working on a draft for your auction listing right away. We'll let you
+                                    know when it's ready so you can approve it before it goes live.</p>
+                            </div>
+                            <div class="d-flex justify-content-center">
+                                <div class="FeesDivTopButton">
+                                    <button class="btn">Browse Other Auctions</button>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <!-- Listing menu area end -->
+
+
+                </div>
+                <!-- ***********Right part end*********** -->
+            </div>
+        </div>
+    </section>
+
+    <!-- --------------------------------
+            Desktop middle area end
+    --------------------------------- -->
+    <!-- --------------------------------
+         Mobile Middle Part here 
+--------------------------------- -->
+    <section class="MobileuserProfileMainSection pt-3 d-block d-lg-none d-md-none">
+
+        <!-- Mobile Application menu area start -->
+        <div class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/thankYou.png" alt="" class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Application Approved</p>
+                        </div>
+                    </div>
+                    <div class="MobileSellingCarApplicationDiv2 d-flex justify-content-center">
+                        <p>Reserve Agreement Reached</p>
+                    </div>
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>About the Seller</p>
+                    </div>
+                    <div class="MobileSellingCarAppDiv1para2">
+                        <p>Seller Name: <span>mr penske</span></p>
+                    </div>
+                    <div class="MobileSellingCarAppDiv1para2">
+                        <p>Phone Number: <span>(805) 452-3937</span></p>
+                    </div>
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>About the Vehicle</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Year: <span>2019</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Make: <span>Ford</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Model: <span>Mustang gt350</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Mileage: <span>250 miles</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>VIN: <span>afjklad;jalkfjdi</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Country: <span>US</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>ZIP Code: <span>mr penske</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Sold Elsewhere: <span>(805) 452-3937</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Features: <span>handing package, carbon fiber wheels, yellow pretzet mustard
+                                        in glovebox</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Modifications: <span>(805) 452-3937</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Title</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Condition: <span>Clean</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Name On Title: <span>Freedy Byrd</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Country: <span>US</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Lien Holder: <span>Jim Money Lender</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>ZIP Code: <span>94117 (california)</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Condition</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Service Records: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Most Recent Service: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Paint or Body Work: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Dents: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Rust: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Issues: <span>N/A</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Any Thing Else: <span>N/A</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Reserve Price</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Buy it Now Enabled: <span>Yes</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Buy it Now Option: <span>High Selection</span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Buy it Now Price: <span></span></p>
+                            </div>
+                            <div class="MobileSellingCarAppDiv1para2">
+                                <p>Reserve Price: <span>$48,000.00</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3 pb-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Images <span>(10)</span></p>
+                    </div>
+                    <div class="row">
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="javascript:void(0)" class="activated-Page" MobileSellingCarbtn-id="1"><button
+                            class="btn">Continue</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile application menu area end -->
+        <!-- Mobile Detail menu area start -->
+        <div id="MobileSellingMenus1" class="MobileSellingCarPartCommon">
+            <div class="container">
+
+
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/thankYou.png" alt="" class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Details</p>
+                        </div>
+                        <div class="d-flex justify-content-center pt-1 pb-4">
+                            <div class="MobTopCircleMainDiv">
+                                <Div class="MobDetailTopCircles d-flex justify-content-between">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </Div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileSellingCarWhitedivCommon mb-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>About You</p>
+                    </div>
+                    <div>
+                        <label for="" class="DetailAreaLabels">Are you a Car Dealer?</label>
+                        <div class="row">
+                            <div class="col-6 Detail-Area-AboutYou-Radio-form-input">
+                                <div>
+                                    <label for="mobileyes1" class="DetailActiveCol1">Yes</label>
+                                    <input type="radio" class="form-control" name="AboutYOu" id="mobileyes1">
+                                </div>
+                            </div>
+                            <div class="col-6 Detail-Area-AboutYou-Radio-form-input">
+
+                                <div>
+                                    <label for="mobileNo1" class="DetailActiveCol1">No</label>
+                                    <input type="radio" class="form-control" name="AboutYOu" id="mobileNo1">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row py-3">
+                            <div class="col-12">
+                                <div class="Detail-Area-Select-form-input">
+                                    <label for="" class="DetailAreaLabels">Additional fees</label>
+                                    <select class="form-select" aria-label="Default select">
+                                        <option value="1">150.00</option>
+                                        <option value="2"></option>
+                                        <option value="3"></option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Dealership name</label>
+                                    <input type="text" class="form-control" value="penske">
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Name of the dealership</p>
+                                        </div>
+                                        <div>
+                                            <p>6/1024</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Dealership Website</label>
+                                    <input type="text" class="form-control" value="penksle.com">
+                                    <div class="d-flex justify-content-end">
+                                        <div>
+                                            <p class="m-0">6/1024</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Name*</label>
+                                    <input type="text" class="form-control">
+                                    <div class="d-flex justify-content-end">
+                                        <div>
+                                            <p class="m-0">6/1024</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Phone Number</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>About the Vehicle</p>
+                    </div>
+                    <div class="row py-3">
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Vehicle Location*</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">United States of America</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="Detail-Area-input-form mt-3">
+                                <label for="" class="DetailAreaLabels">Zip Code</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row pb-3">
+                        <div class="col-6">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Year*</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">2019</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="Detail-Area-input-form">
+                                <label for="" class="DetailAreaLabels">Make*</label>
+                                <input type="text" class="form-control" value="ford">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <p>Car manufacturer.</p>
+                                    </div>
+                                    <div>
+                                        <p>6/1024</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="Detail-Area-input-form">
+                                <label for="" class="DetailAreaLabels">Model*</label>
+                                <input type="text" class="form-control" value="mustang gt350">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <p></p>
+                                    </div>
+                                    <div>
+                                        <p>6/1024</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-input-form">
+                                <label for="" class="DetailAreaLabels">VIN*</label>
+                                <input type="text" class="form-control" value="afjkladj;jalkfjdl">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <p>Vehicle Identification Number</p>
+                                    </div>
+                                    <div>
+                                        <p>17/17</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Mileage*</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">250</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-textarea-form mt-3">
+                                <label for="" class="DetailAreaLabels">Most interesting options and
+                                    features*</label>
+                                <textarea name="" id=""
+                                    placeholder="handling package, carbon fiber wheels, yellow pretzel mustard in glovebox"></textarea>
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>73</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Has it been modified?*</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">Completely Stock</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Title</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Condition</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">Clean</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row py-3">
+                        <label for="" class="DetailAreaLabels">Are you a Car Dealer?</label>
+                        <div class="col-6 Detail-Area-Title-Radio-form-input">
+                            <div>
+                                <label for="mobileyes2" class="DetailActiveCol2">Yes</label>
+                                <input type="radio" class="form-control" name="Title" id="mobileyes2">
+                            </div>
+                        </div>
+                        <div class="col-6 Detail-Area-Title-Radio-form-input">
+
+                            <div>
+                                <label for="mobileNo2" class="DetailActiveCol2">No</label>
+                                <input type="radio" class="form-control" name="Title" id="mobileNo2">
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-input-form">
+                                <label for="" class="DetailAreaLabels">Lien Holder’s Name</label>
+                                <input type="text" class="form-control" value="jim money lender">
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p>16/255</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="row pb-3">
+                        <label for="" class="DetailAreaLabels">Is the vehicle titled in your name?</label>
+                        <div class="col-6 Detail-Area-VehicleTitled-Radio-form-input">
+                            <div>
+                                <label for="mobileyes5" class="DetailActiveCol5">Yes</label>
+                                <input type="radio" class="form-control" name="Title" id="mobileyes5">
+                            </div>
+                        </div>
+                        <div class="col-6 Detail-Area-VehicleTitled-Radio-form-input">
+
+                            <div>
+                                <label for="No5" class="DetailActiveCol5">No</label>
+                                <input type="radio" class="form-control" name="mobileTitle" id="mobileNo5">
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-input-form">
+                                <label for="" class="DetailAreaLabels">Name on title</label>
+                                <input type="text" class="form-control">
+                                <div class="d-flex justify-content-end">
+                                    <div>
+                                        <p class="m-0">255</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input">
+                                <label for="" class="DetailAreaLabels">Title location</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">Title location</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="Detail-Area-Select-form-input mt-3">
+                                <label for="" class="DetailAreaLabels">State</label>
+                                <select class="form-select" aria-label="Default select">
+                                    <option value="1">Clean</option>
+                                    <option value="2"></option>
+                                    <option value="3"></option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Reserve Price</p>
+                    </div>
+                    <div>
+                        <label for="" class="DetailAreaLabels">Do you want a Reserve?</label>
+                        <div class="row">
+                            <div class="col-6 Detail-Area-Reserve-Radio-form-input">
+                                <div>
+                                    <label for="mobileyes4" class="DetailActiveCol4">Yes</label>
+                                    <input type="radio" class="form-control" name="Title" id="mobileyes4">
+                                </div>
+                            </div>
+                            <div class="col-6 Detail-Area-Reserve-Radio-form-input">
+
+                                <div>
+                                    <label for="mobileNo4" class="DetailActiveCol4">No</label>
+                                    <input type="radio" class="form-control" name="Title" id="mobileNo4">
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <div class="row py-3">
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Reserve price</label>
+                                    <input type="text" class="form-control" value="48,000.00">
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>A minimum price for which this item can sell.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Buy it Now Period</p>
+                    </div>
+                    <div>
+                        <label for="" class="DetailAreaLabels">Do you want a Buy it Now Period?</label>
+                        <div class="row">
+                            <div class="col-6 Detail-Area-BuyItNow-Radio-form-input">
+                                <div>
+                                    <label for="mobileyes3" class="DetailActiveCol3">Yes</label>
+                                    <input type="radio" class="form-control" name="BuyItNowPeriod" id="mobileyes3">
+                                </div>
+                            </div>
+                            <div class="col-6 Detail-Area-BuyItNow-Radio-form-input">
+
+                                <div>
+                                    <label for="mobileNo3" class="DetailActiveCol3">No</label>
+                                    <input type="radio" class="form-control" name="BuyItNowPeriod" id="mobileNo3">
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <div class="row py-3">
+                            <div class="col-12">
+                                <div class="Detail-Area-input-form">
+                                    <label for="" class="DetailAreaLabels">Specifiy a Buy it Now Price</label>
+                                    <input type="text" class="form-control" value="68,000.00">
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>From $67,480.00 to $72,500.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="javascript:void(0)" class="AncorTagDetail">
+                            <div class="DetailBottomButtonDiv d-flex justify-content-center w-100">
+                                <div class="text-center">
+                                    <p>Cancel and Proceed without a Buy it Now Period</p>
+                                </div>
+                            </div>
+                        </a>
+
+                    </div>
+
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="#" class="activated-Page" MobileSellingCarbtn-id="2"><button
+                            class="btn">Continue</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Detail menu area end -->
+        <!-- Mobile Condition menu area start -->
+        <div id="MobileSellingMenus2" class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/media.png" alt="" class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Condition</p>
+                        </div>
+                        <div class="d-flex justify-content-center pt-1 pb-4">
+                            <div class="MobTopCircleMainDiv">
+                                <Div class="MobConditionTopCircles d-flex justify-content-between">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </Div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileSellingCarWhitedivCommon mb-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Service History</p>
+                    </div>
+
+                    <div class="Condition-Area-textarea-form pb-2">
+                        <label for="" class="ConditionAreaLabels">How extensive are the service
+                            records?*</label>
+                        <textarea name="" id="" placeholder=""></textarea>
+                        <div class="d-flex justify-content-end">
+                            <div>
+                                <p>0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Condition-Area-textarea-form pb-2">
+                        <label for="" class="ConditionAreaLabels">When was the vehicle most recently serviced
+                            and what was done?
+                            Please include details from the past few services if applicable.*</label>
+                        <textarea name="" id="" placeholder=""></textarea>
+                        <div class="d-flex justify-content-end">
+                            <div>
+                                <p>0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileSellingCarWhitedivCommon my-3">
+                    <div class="MobileSellingCarAppDiv1para1">
+                        <p>Vehicle Condition</p>
+                    </div>
+                    <label for="" class="ConditionAreaLabels">Has the vehicle had any paint or body work
+                        done?</label>
+                    <div class="row pb-3">
+                        <div class="col-6 Condition-Area-PaintAndBody-Radio-form-input">
+                            <div>
+                                <label for="MobilePaintAndBodyYes" class="ConditionActiveCol1">Yes</label>
+                                <input type="radio" class="form-control" name="PaintAndBody" id="MobilePaintAndBodyYes">
+                            </div>
+                        </div>
+                        <div class="col-6 Condition-Area-PaintAndBody-Radio-form-input">
+                            <div>
+                                <label for="MobilePaintAndBodyNo" class="ConditionActiveCol1">No</label>
+                                <input type="radio" class="form-control" name="PaintAndBody" id="MobilePaintAndBodyNo">
+                            </div>
+
+                        </div>
+                    </div>
+                    <label for="" class="ConditionAreaLabels">Any dents, dings, or scratches?</label>
+                    <div class="row pb-3">
+                        <div class="col-6 Condition-Area-DentDingScratch-Radio-form-input">
+                            <div>
+                                <label for="MobileDentDingScratchYes" class="ConditionActiveCol2">Yes</label>
+                                <input type="radio" class="form-control" name="DentDingScratch"
+                                    id="MobileDentDingScratchYes">
+                            </div>
+                        </div>
+                        <div class="col-6 Condition-Area-DentDingScratch-Radio-form-input">
+                            <div>
+                                <label for="MobileDentDingScratchNo" class="ConditionActiveCol2">No</label>
+                                <input type="radio" class="form-control" name="DentDingScratch"
+                                    id="MobileDentDingScratchNo">
+                            </div>
+                        </div>
+                    </div>
+                    <label for="" class="ConditionAreaLabels">Is there any rust on the vehicle?</label>
+                    <div class="row pb-3">
+                        <div class="col-6 Condition-Area-Rust-Radio-form-input">
+                            <div>
+                                <label for="MobileRustYes" class="ConditionActiveCol3">Yes</label>
+                                <input type="radio" class="form-control" name="Rust" id="MobileRustYes">
+                            </div>
+                        </div>
+                        <div class="col-6 Condition-Area-Rust-Radio-form-input">
+                            <div>
+                                <label for="MobileRustNo" class="ConditionActiveCol3">No</label>
+                                <input type="radio" class="form-control" name="Rust" id="MobileRustNo">
+                            </div>
+                        </div>
+                    </div>
+                    <label for="" class="ConditionAreaLabels">Are there any issues with the vehicle?</label>
+                    <div class="row pb-3">
+                        <div class="col-6 Condition-Area-Issues-Radio-form-input">
+                            <div>
+                                <label for="MobileIssuesYes" class="ConditionActiveCol4">Yes</label>
+                                <input type="radio" class="form-control" name="Issues" id="MobileIssuesYes">
+                            </div>
+                        </div>
+                        <div class="col-6 Condition-Area-Issues-Radio-form-input">
+                            <div>
+                                <label for="MobileIssuesNo" class="ConditionActiveCol4">No</label>
+                                <input type="radio" class="form-control" name="Issues" id="MobileIssuesNo">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Condition-Area-textarea-form pb-2">
+                        <label for="" class="ConditionAreaLabels">Elaborate</label>
+                        <textarea name="" id="" placeholder=""></textarea>
+                        <div class="d-flex justify-content-end">
+                            <div>
+                                <p>0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Condition-Area-textarea-form pb-2">
+                        <label for="" class="ConditionAreaLabels">What’s included with the car? Anything else we
+                            should know?</label>
+                        <textarea name="" id="" placeholder=""></textarea>
+                        <div class="d-flex justify-content-end">
+                            <div>
+                                <p>0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="#" class="activated-Page" MobileSellingCarbtn-id="3"><button
+                            class="btn">Continue</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Condition menu area end -->
+        <!-- Mobile Media menu area Start -->
+        <div id="MobileSellingMenus3" class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/mobmedia.png" alt="" class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Media</p>
+                        </div>
+                        <div class="d-flex justify-content-center pt-1 pb-4">
+                            <div class="MobTopCircleMainDiv">
+                                <Div class="MobMediaTopCircles d-flex justify-content-between">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </Div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="SellingCarWhitedivCommon mb-3">
+                    <div class="SellingCarAppDiv1para1">
+                        <p>Pictures</p>
+                    </div>
+                    <div class="MediaSelectImageLabelDiv">
+                        <label for="MediaSelectPhotos">Tap to select photos</label>
+                        <input type="file" id="MediaSelectPhotos" class="d-none">
+                    </div>
+                    <div class="MediaCrntImgPara pt-4">
+                        <p>Current Images</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="MobileSellingCarApplicationImgDiv">
+                                <img src="images/cars/DemoImages.png" class="img-fluid" alt="">
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="SellingCarWhitedivCommon my-3">
+                        <div class="SellingCarAppDiv1para1">
+                            <p>Video</p>
+                        </div>
+                        <div class="ConditionAreaVideoURlsDiv">
+                            <label for="">Video URLs</label>
+                            <div class="row">
+                                <div class="col-12" id="MediaAddMoreInput">
+                                    <input type="text" class="form-control" name="AddMoreInputData">
+                                </div>
+
+                            </div>
+                            <div class="row">
+                                <div class="col-12">
+                                    <a href="jascript:void(0)" id="MediaAddMoreBtn">+ Add more</a>
+                                    <div class="Media-Video-Urls-dynamic"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="#" class="activated-Page" MobileSellingCarbtn-id="4"><button
+                            class="btn">Continue</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Media menu area end -->
+        <!-- Mobile Scheduling menu area Start -->
+        <div id="MobileSellingMenus4" class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/Shedulling.png" alt=""
+                                class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Scheduling</p>
+                        </div>
+                        <div class="d-flex justify-content-center pt-1 pb-4">
+                            <div class="MobTopCircleMainDiv">
+                                <Div class="MobSchedulingTopCircles d-flex justify-content-between">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </Div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="SellingCarWhitedivCommon mb-3">
+                    <div class="SellingCarAppDiv1para1">
+                        <p>Preferred Auction Start Date</p>
+                    </div>
+                    <label for="" class="ConditionAreaLabels">When to start*</label>
+                    <div class="row pb-3">
+                        <div class="col-12 Sheduling-Area-WhenToStart-Radio-form-input py-2">
+                            <div>
+                                <label for="MobileWhenToStartAsap" class="ShedulingActiveCol1">ASAP</label>
+                                <input type="radio" class="form-control" name="WhenToStart" id="MobileWhenToStartAsap">
+                            </div>
+                        </div>
+                        <div class="col-12 Sheduling-Area-WhenToStart-Radio-form-input py-2">
+                            <div>
+                                <label for="MobileAfterVedioUpload" class="ShedulingActiveCol1">After Video
+                                    Upload</label>
+                                <input type="radio" class="form-control" name="WhenToStart" id="MobileAfterVedioUpload">
+                            </div>
+                        </div>
+                        <div class="col-12 Sheduling-Area-WhenToStart-Radio-form-input py-2">
+                            <div>
+                                <label for="MobileInTwoThreeWeek" class="ShedulingActiveCol1">In 2-3 Weeks</label>
+                                <input type="radio" class="form-control" name="WhenToStart" id="MobileInTwoThreeWeek">
+                            </div>
+                        </div>
+                        <div class="col-12 Sheduling-Area-WhenToStart-Radio-form-input py-2">
+                            <div>
+                                <label for="MobileAnyTime" class="ShedulingActiveCol1">Anytime</label>
+                                <input type="radio" class="form-control" name="WhenToStart" id="MobileAnyTime">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Condition-Area-textarea-form pb-2">
+                        <label for="" class="ConditionAreaLabels">Notes on your desired start date</label>
+                        <textarea name="" id="" placeholder=""></textarea>
+                        <div class="d-flex justify-content-end">
+                            <div>
+                                <p>0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="javascript:void(0)" class="activated-Page" MobileSellingCarbtn-id="5"><button
+                            class="btn">Continue</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Scheduling menu area end -->
+        <!-- Mobile Fees menu area Start -->
+        <div id="MobileSellingMenus5" class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="MobileSellingCardiv2Common">
+                    <div class="MobileSellingCarApplicationDiv1">
+                        <div class="d-flex justify-content-center"><img src="images/icons/fees.png" alt="" class="">
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <p class="mt-2">Fees</p>
+                        </div>
+                        <div class="d-flex justify-content-center pt-1 pb-4">
+                            <div class="MobTopCircleMainDiv">
+                                <Div class="MobFeesTopCircles d-flex justify-content-between">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </Div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="FeesDivPara2">
+                        <p class="text-center">The listing fee for this auction is FREE!, there is no upfront fee for
+                            sellers!" We
+                            require a payment method now because in the case of a no sale reserve auction only
+                            you agree to reimburse S&P $25.00 for the cost of the Carfax." Place a footnote here
+                            to terms and conditions where it will say "For reserve auctions, if the car does not
+                            sell, either directly at auction or in the subsequent 2nd chance period, Seller will
+                            be charged a $25 fee to cover the cost of the Carfax.
+
+                            <br> <br>From the date of submission, you'll have 90 days to provide any additional
+                            information as requested to complete your listing, or the application will be
+                            considered abandoned.</p>
+                    </div>
+                    <div class="MobFeesDivTopButton">
+                        <button class="btn">Add a Payment Method</button>
+                    </div>
+                </div>
+                <div class="SellingCarWhitedivCommon my-3">
+                    <div class="SellingCarAppDiv1para1">
+                        <p>Credit Card Information</p>
+                    </div>
+                    <div class="row FeesCardDetailsRowDiv pb-2">
+                        <div class="col-12 pb-2">
+                            <label for="" class="DetailAreaLabels">Credit Card Number</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-6">
+                            <label for="" class="DetailAreaLabels">Expiration</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-5">
+                            <label for="" class="DetailAreaLabels">CVC</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                    <div class="FeesCheckboxes">
+                        <input type="checkbox">
+                        <label for="">Save this card</label>
+                    </div>
+                    <div class="FeesCheckboxes">
+                        <input type="checkbox">
+                        <label for="">I accept the <span>Terms of Service</span> and <span>Privacy
+                                Policy</span></label>
+                    </div>
+                    <div class="FeesCheckboxes">
+                        <input type="checkbox">
+                        <label for="">I agree that if the highest bid for my car is below the reserve, Steel &
+                            Plastic may choose to pay me the difference and mark the car as sold at its below
+                            reserve price. In this case, Steel & Plastic will pay me the difference between the
+                            highest bid and the reserve price once the transaction is complete.</label>
+                    </div>
+                </div>
+                <div class="MobileApplicationSellingCarButtonDiv">
+                    <a href="javascript:void(0)" class="activated-Page" MobileSellingCarbtn-id="6"><button
+                            class="btn px-4">Save</button></a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Fees menu area end -->
+        <!-- Listing menu area Start -->
+        <div id="MobileSellingMenus6" class="MobileSellingCarPartCommon">
+            <div class="container">
+                <div class="SellingCardiv2Common">
+
+                    <div class="d-flex justify-content-center mt-3">
+                        <img src="images/icons/thankYou.png" alt="">
+                    </div>
+                    <div class="MobListingPara1Div d-flex justify-content-center">
+                        <p>Thanks for your business! We’re preparing your listing...</p>
+                    </div>
+                    <div class="ListingPara2Div d-flex justify-content-center">
+                        <p>We'll start working on a draft for your auction listing right away. We'll let you
+                            know when it's ready so you can approve it before it goes live.</p>
+                    </div>
+                    <div class="">
+                        <div class="MobListingDivTopButton">
+                            <button class="btn">Browse Other Auctions</button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+        <!-- Listing menu area end -->
+
+    </section>
+    <!-- ************Bootom part end************ -->
+    <!-- --------------------------------
+     Mobile Middle Part end 
+--------------------------------- -->
+
+    <!-- --------------------------------
+              Footer area start
+    --------------------------------- -->
+    <footer class="footer-area">
+        <div class="container footer-container">
+            <div class="row">
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>ABOUT US</P>
+                        <a href="javascript:void(0)">
+                            <li>Buying a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Selling a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Finalizing the Sale</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>FAQs</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>HELPFUL LINKS</P>
+                        <a href="javascript:void(0)">
+                            <li>Support</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Shop S&P Merch</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-2 col-md-2">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <P>HOW IT WORK</P>
+                        <a href="javascript:void(0)">
+                            <li>Submit Your Car </li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Photograpy Guide</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-6 col-md-6 ">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <div
+                            class="footer-social-icon-main-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <div class="footer-social-icon-div">
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-youtube"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-twitter"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-facebook-f"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-instagram"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="copyright-text-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <li>Copyright 2022 Steel and Plastic LLC Terms of Use Privacy Policy</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- --------------------------------
+              Footer area end
+    --------------------------------- -->
+
+    <!-- --------------------------------
+            js code start here 
+    --------------------------------- -->
+    <script src="js/script.js"></script>
+    <script>
+        // desktop js
+        $(document).ready(function () {
+            $('.SellingCarLeftPart .activated-colmn').click(function () {
+                $('.SellingCarLeftPart .activated-colmn').removeClass("active");
+                $(this).addClass("active");
+                if ($('.SellingCarLeftPart button').hasClass('active')) {
+                    $('.SellingCarRightPartCommon').hide();
+                    $('#SellingRightMenus' + $(this).attr('SellingCarbtn-id')).show();
+                };
+            });
+            // Detail
+            $('.Detail-Area-AboutYou-Radio-form-input label').click(function () {
+                $('.Detail-Area-AboutYou-Radio-form-input .DetailActiveCol1').removeClass("active");
+                $(this).addClass("active");
+            })
+            $('.Detail-Area-Title-Radio-form-input label').click(function () {
+                $('.Detail-Area-Title-Radio-form-input .DetailActiveCol2').removeClass("active");
+                $(this).addClass("active");
+            })
+            $('.Detail-Area-BuyItNow-Radio-form-input label').click(function () {
+                $('.Detail-Area-BuyItNow-Radio-form-input .DetailActiveCol3').removeClass("active");
+                $(this).addClass("active");
+            })
+            $('.Detail-Area-Reserve-Radio-form-input label').click(function () {
+                $('.Detail-Area-Reserve-Radio-form-input .DetailActiveCol4 ').removeClass("active");
+                $(this).addClass("active");
+            })
+            $('.Detail-Area-VehicleTitled-Radio-form-input label').click(function () {
+                $('.Detail-Area-VehicleTitled-Radio-form-input .DetailActiveCol5 ').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            // condition
+            $('.Condition-Area-PaintAndBody-Radio-form-input label').click(function () {
+                $('.Condition-Area-PaintAndBody-Radio-form-input .ConditionActiveCol1 ').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            $('.Condition-Area-DentDingScratch-Radio-form-input label').click(function () {
+                $('.Condition-Area-DentDingScratch-Radio-form-input .ConditionActiveCol2').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            $('.Condition-Area-Rust-Radio-form-input label').click(function () {
+                $('.Condition-Area-Rust-Radio-form-input .ConditionActiveCol3').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            $('.Condition-Area-Issues-Radio-form-input label').click(function () {
+                $('.Condition-Area-Issues-Radio-form-input .ConditionActiveCol4').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            // Media
+            $('#MediaAddMoreBtn').click(function () {
+                $('#MediaAddMoreInput').clone().appendTo('.Media-Video-Urls-dynamic');
+                $('.Media-Video-Urls-dynamic #MediaAddMoreInput').addClass('single remove');
+                $('.single #MediaAddMoreBtn').remove();
+                $('.single').append(
+                    '<a href="javascript:void(0)" class="remove-field btn-remove-customer"> </a>'
+                );
+                $('.Media-Video-Urls-dynamic  .single').attr("class", "remove");
+
+                $('.Media-Video-Urls-dynamic input').each(function () {
+                    var count = 0;
+                    var fieldname = $(this).attr("name");
+                    $(this).attr('name', fieldname + count);
+                    count++;
+                });
+            });
+            $(document).on('click', '.remove-field', function () {
+                $(this).parent('.remove').remove();
+            });
+            // sheduling
+            $('.Sheduling-Area-WhenToStart-Radio-form-input label').click(function () {
+                $('.Sheduling-Area-WhenToStart-Radio-form-input .ShedulingActiveCol1 ').removeClass(
+                    "active");
+                $(this).addClass("active");
+            })
+            // *** mobile part
+            $('.MobileApplicationSellingCarButtonDiv .activated-Page').click(function () {
+                $('.MobileSellingCarPartCommon').hide();
+                $('#MobileSellingMenus' + $(this).attr('MobileSellingCarbtn-id')).show();
+            });
+        });
+    </script>
+    <!-- --------------------------------
+            js code start here
+    --------------------------------- -->
+</body>
+
+</html>

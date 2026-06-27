@@ -1,0 +1,263 @@
+[class=dark-mode] {
+  --blue-1: #8775f3;
+  --blue-2: #9889ff;
+  --blue-3: #5038ed;
+  --blue-4: #8ea7ff;
+  --light-blue-1: #3c3c3c;
+  --light-blue-2: #242424;
+  --black-1: #ffffff;
+  --black-2: #ffffff;
+  --white: #fff;
+  --btn-gradient: linear-gradient(100deg, #9181f4 -5.85%, #5038ed 109.55%);
+  --gray-1: #525252;
+  --input-light: rgba(240, 237, 255, 0.8);
+  --disabled: #d3ccff;
+  --error: #f00;
+  --aside-width: 17.1875rem;
+  --price-clr: #b7dfff;
+  --original-price: #f9f9f999;
+  --price-discount:#8bff46;
+}
+
+.dark-mode .mode-button img:first-child {
+  display: block;
+}
+
+.dark-mode .mode-button img:last-child {
+  display: none;
+}
+
+body.dark-mode {
+  background-color: #1f1f1f;
+}
+
+.dark-mode .label-user-name {
+  color: #fff;
+}
+
+.dark-mode .header nav {
+  border-bottom: 1px solid #333;
+}
+
+.dark-mode .dashboard-right-part .header-noty-div .close-btn svg path {
+  stroke: #fff;
+}
+
+.dark-mode .aside-area .sidebar-collapse-btn {
+  background-color: #1f1f1f;
+}
+
+.dark-mode .recent-quizes-exam-area, .dark-mode .quiz-main-div {
+  background-color: #3c3c3c;
+  box-shadow: none;
+}
+
+.dark-mode .each-cards.card1 {
+  background: #00c7a8;
+  border-color: #00c7a8;
+}
+
+.dark-mode .each-cards.card2 {
+  background: #7d60fa;
+  border-color: #7d60fa;
+}
+
+.dark-mode .each-cards.card3 {
+  background: #f39e50;
+  border-color: #f39e50;
+}
+
+.dark-mode .each-cards.card4 {
+  background: #1e9ff3;
+  border-color: #1e9ff3;
+}
+
+.dark-mode .each-cards .progress {
+  background-color: rgba(255, 255, 255, 0.3294117647);
+}
+.dark-mode .each-cards .progress p {
+  background-color: #fff;
+}
+
+.dark-mode .recent-quizes-exam-area .each-inner-card, .dark-mode .recent-quizes-exam-area .recent-exam-inner, .dark-mode .learning-each-card, .dark-mode .add-edit-main-div {
+  background: #555;
+  border-color: #555;
+}
+
+.dark-mode .learning-each-card .e-certificate-label {
+  border-color: #d4dc00;
+  background-color: #d4dc00;
+}
+
+.dark-mode .individual-course-detail-box .inner-div .e-certificate-label {
+  border-color: #d4dc00;
+  background-color: #d4dc00;
+}
+
+.dark-mode .learning-each-card .content-area .course-units-topics-para img, .dark-mode .individual-course-detail-box .inner-div .left-part .course-units-topics-para img {
+  filter: invert(1);
+}
+
+.dark-mode .learning-each-card .content-area .review-btn {
+  background: #242424;
+}
+.dark-mode .learning-each-card .content-area .review-btn:hover {
+  background: var(--blue-3);
+}
+
+.dark-mode .profile-area-div {
+  border-color: #6d6d6d;
+}
+.dark-mode .profile-area-div .left-part .address {
+  color: #fff;
+}
+.dark-mode .profile-area-div .left-part .img-div .img {
+  background-color: #1f1f1f;
+  border-color: #1f1f1f;
+}
+
+.dark-mode .form-control:disabled {
+  background: #666;
+  border-color: #666;
+  color: #c2c2c2;
+}
+
+.dark-mode .form-control {
+  background-color: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+.dark-mode .custom-date-input:disabled ~ #formattedDate {
+  background: #666;
+  border-color: #666;
+  color: #c2c2c2;
+}
+
+.dark-mode .custom-date-input ~ #formattedDate {
+  background-color: #333;
+  border-color: #333;
+  color: #c2c2c2;
+}
+
+.dark-mode .custom-date-input ~ #formattedDate.selected {
+  color: #fff;
+}
+
+.dark-mode input[type=date]:before {
+  content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M3.125 10.4165V20.8335C3.125 21.1097 3.23473 21.3746 3.43005 21.5699C3.62537 21.7653 3.89028 21.875 4.1665 21.875H20.8335C21.1097 21.875 21.3746 21.7653 21.57 21.5699C21.7653 21.3746 21.875 21.1097 21.875 20.8335V10.4165M3.125 10.4165H21.875M3.125 10.4165V6.25C3.125 5.97377 3.23473 5.70886 3.43005 5.51354C3.62537 5.31823 3.89028 5.2085 4.1665 5.2085H20.8335C21.1097 5.2085 21.3746 5.31823 21.57 5.51354C21.7653 5.70886 21.875 5.97377 21.875 6.25V10.4165" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.6665 3.125V7.2915M8.3335 3.125V7.2915" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.dark-mode .interests-container.disabled .interests-input {
+  background: #666;
+  border-color: #666;
+  color: #c2c2c2;
+}
+
+.dark-mode .interests-container .interests-input {
+  background: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+.dark-mode .interests-input .interest-placeholder {
+  color: #c2c2c2;
+}
+
+.dark-mode .interests-dropdown {
+  background: #333;
+  border-color: #333;
+}
+
+.dark-mode #dropdown-search {
+  color: #fff;
+  border-color: #555;
+}
+
+.dark-mode .interest-options {
+  background: #555;
+}
+
+.dark-mode .interest-options.selected {
+  background-color: #4298f4;
+}
+
+.dark-mode #more-tags {
+  color: #fff;
+}
+
+.dark-mode .individual-course-detail-box .inner-div {
+  border: #3c3c3c;
+}
+
+.dark-mode .course-details-div .accordion-item {
+  background-color: transparent;
+  border-color: #3c3c3c;
+}
+
+.dark-mode .course-details-div .accordion-item .accordion-header .accordion-button {
+  background: #3c3c3c;
+}
+
+.dark-mode .course-details-div .accordion-item .accordion-header .accordion-button::after {
+  filter: invert(1);
+}
+
+.dark-mode .course-details-div .accordion-item .accordion-body {
+  background: #3c3c3c;
+}
+
+.dark-mode .course-details-div .accordion-item .accordion-body::before {
+  background: #4f4f4f;
+}
+
+.dark-mode .course-details-div .step-icon {
+  background-color: #000;
+  border-color: #000;
+}
+
+.dark-mode .individual-quize-detail-box .inner-div {
+  border-color: #3c3c3c;
+}
+
+.dark-mode .questions-section .question-section {
+  background: #3c3c3c;
+  box-shadow: none;
+}
+
+.dark-mode .questions-section .question-section .options label.option-label p span {
+  background: #3c3c3c;
+}
+
+.dark-mode .answer-explaination {
+  background: #151515;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div {
+  background: #3c3c3c;
+  box-shadow: none;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .score-count {
+  color: #fff;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .progress-count-div .que-attemped-count {
+  color: #fff;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .progress-count-div .progress p {
+  background-color: #d6d4ff;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .each-details-div {
+  background: #242424;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .each-details-div .count {
+  color: #fff;
+}
+
+.dark-mode .scrore-card-section .right-part .scrore-card-div .time-taken-para {
+  color: var(--blue-2);
+}/*# sourceMappingURL=dark-style.css.map */

@@ -1,0 +1,139 @@
+@media (min-width: 1400px) {
+  .nav-main-section .navbar-links-ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+}
+@media (max-width: 1199.99px) {
+  .all-counts-main-section .each-counts-main-div {
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media (max-width: 991.99px) {
+  .hero-carousel .carousel-inner .carousel-item .para-1 {
+    text-align: center;
+  }
+  .hero-carousel .carousel-inner .carousel-item .para-2 {
+    text-align: center;
+  }
+  .hero-carousel .carousel-inner .carousel-item .para-3 {
+    text-align: center;
+  }
+  .hero-carousel .carousel-inner .carousel-item .apply-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 250px;
+    height: 55px;
+    background-color: #006799;
+    stroke: #226498;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    gap: 15px;
+    margin: 25px auto;
+  }
+  .loan-features-main-section .each-features {
+    border-bottom: none;
+  }
+  .finance-typecontent-main-section {
+    margin-block: 50px 0;
+  }
+  .finance-typecontent-main-section .finance-type-left-side {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-snap-type: x mandatory;
+  }
+  .finance-typecontent-main-section .finance-type-left-side::-webkit-scrollbar {
+    width: 0;
+  }
+  .finance-typecontent-main-section .finance-type-left-side ul {
+    display: flex;
+  }
+  .finance-typecontent-main-section .finance-type-left-side ul li {
+    scroll-snap-align: center;
+  }
+  .finance-typecontent-main-section .finance-type-left-side ul li div {
+    padding: 12px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+  .finance-typecontent-main-section .finance-type-left-side ul li div.active {
+    color: #fff;
+    background-color: #006799;
+  }
+  .finance-typecontent-main-section .finance-type-right-side {
+    margin-top: 1rem;
+    padding: 15px;
+  }
+}
+@media (max-width: 767.99px) {
+  .mt-75 {
+    margin-top: 25px;
+  }
+  .save-time-money-main-section {
+    text-align: center;
+  }
+  .speak-to-loan-expert-main-section .left-part {
+    text-align: center;
+  }
+  .speak-to-loan-expert-main-section .right-part h6.head {
+    text-align: center;
+  }
+  .footer-area {
+    text-align: center;
+  }
+  .footer-area .footer-desc {
+    text-align: center;
+    margin-inline: auto;
+  }
+  .footer-area .cerificate-main-div {
+    display: block;
+    margin-top: 1rem;
+  }
+  .footer-area .cerificate-main-div img {
+    max-width: 110px;
+    display: block;
+    margin-bottom: 20px;
+    margin-inline: auto;
+  }
+  .footer-area .footer-contact-links li {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .footer-area .footer-contact-links li img {
+    margin: 0;
+  }
+  .footer-area .footer-social-media-section {
+    margin-inline: auto;
+  }
+  .footer-area .disclaimer-link-tooltip {
+    position: absolute;
+    bottom: calc(100% + 5px);
+    right: unset;
+    width: 100%;
+  }
+  .business-line-credit-main-section {
+    text-align: center;
+  }
+}
+@media (min-width: 576.99px) {
+  .container-common {
+    max-width: 90%;
+  }
+  .loan-features-main-sectio .each-features {
+    flex-direction: column;
+  }
+}
+@media (max-width: 576.99px) {
+  .loan-features-main-section .each-features {
+    flex-direction: column !important;
+    text-align: center;
+  }
+}/*# sourceMappingURL=responsive.css.map */

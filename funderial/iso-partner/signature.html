@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <title>Signature</title>
+</head>
+
+<body>
+  <section class="common-hero-section">
+    <div></div>
+    <a href="sign-up.html"><img src="assets/images/logo/logo.svg" alt="Logo" class="img-fluid logo"></a>
+    <img src="assets/images/iso-signature-hero.png" alt="Hero image" class="img-fluid hero-img">
+  </section>
+
+ <section class="common-middle-section ">
+  <button class="back-btn signature-page-back" onclick="history.back()"><img src="assets/images/icons/back-arrow.svg"
+    alt="Back Button"></button>
+  <section class="common-middle-main-div p-4">
+    
+    <div class="common-form-div mt-0">
+      <iframe src="assets/images/dummy.pdf" height="1029" class="sign-agreement-iframe"></iframe>
+     
+      
+      <div class="signature-boxed-main-div">
+        <div class="signature-boxed-main-div">
+          <form method="post" action="" onsubmit="getSignature(event);">
+            <div>
+              <p class="signature-box-label-para mt-5">Signature: <i>(Mark your signature below)</i></p>
+              <div id="ctlSignature_Container">
+                <canvas id="ctlSignature" width="350" height="200"></canvas>
+              </div>
+            </div>
+            <input type="submit" class="mark-button" value="Mark signature">
+          </form>
+          <div class="position-relative">
+            <p class="signature-box-label-para invisible mt-5">Signature: <i>(Mark your signature below)</i></p>
+            <div id="imageContainer">
+              <img id="signedImg" src="" alt="" class="img-fluid">
+            </div>
+            <button class="btn" id="clearImgBtn">Clear signature</button>
+          </div>
+        </div>
+      </div>
+      <a href="thank-you.html" type="submit" class="auth-btn">Submit Details
+        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="23" viewBox="0 0 38 23" fill="none">
+          <path
+            d="M36.6807 12.7288C37.2665 12.143 37.2665 11.1932 36.6807 10.6074L27.1348 1.06149C26.549 0.475705 25.5993 0.475704 25.0135 1.06149C24.4277 1.64728 24.4277 2.59703 25.0135 3.18281L33.4988 11.6681L25.0135 20.1534C24.4277 20.7392 24.4277 21.6889 25.0135 22.2747C25.5993 22.8605 26.549 22.8605 27.1348 22.2747L36.6807 12.7288ZM0.620087 13.1681L35.6201 13.1681L35.6201 10.1681L0.620087 10.1681L0.620087 13.1681Z"
+            fill="#006799" />
+        </svg>
+      </a>
+      <div class="footer-area-link-img mt-3 pt-3">
+        <a href="javascript:void(0)"><img src="assets/images/trust-seal.png" alt="Trust Seal"></a>
+        <a href="javascript:void(0)"><img src="assets/images/data-privacy.png" alt="Data Pravacy"></a>
+        <a href="javascript:void(0)"><img src="assets/images/comodo-secure.png" alt="Comodo Secure"></a>
+      </div>
+    </div>
+  </section>
+ </section>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/super_signature.min.js"></script>
+
+  <script type="text/javascript">
+    // var signObjects = new Array('ctlSignature');
+    var objctlSignature = new SuperSignature({ SignObject: "ctlSignature", SignWidth: "350", SignHeight: "200", PenColor: "#0000FF", BorderStyle: "solid", BorderWidth: "2px", BackColor: "#FFF", TransparentSign: "true", BorderColor: "#DDDDDD", RequiredPoints: "15", ClearImage: "assets/images/icons/reset.svg", PenCursor: "assets/images/icons/pen.svg", SuccessMessage: "Nice Signature!", Visible: "true", forceMouseEvent: true, Enabled: "true" });
+
+    $(document).ready(function () {
+      objctlSignature.Init();
+    });
+
+    const clearImgBtn = document.getElementById("clearImgBtn");
+
+    const getSignature = (e) => {
+      e.preventDefault();
+      var canvas = document.getElementById("ctlSignature");
+      var imgTag = document.getElementById("signedImg");
+      var image = canvas.toDataURL("image/png");
+      imgTag.src = "";
+      imgTag.src = image;
+      clearImgBtn.style.display = "block";
+      // ClearSignature('ctlSignature');
+    }
+
+    clearImgBtn.addEventListener("click", () => {
+      var imgTag = document.getElementById("signedImg");
+      imgTag.src = "";
+      clearImgBtn.style.display = "none";
+    });
+
+
+    function SetPenWidth() {
+      SignaturePen('ctlSignature', document.getElementById('selPenW').value);
+    }
+
+
+    $(document).ready(function () {
+      $("#color1").val("#0000FF");
+      $('#color1').colorPicker();
+      $("#color2").val("#FFFFFF");
+      $('#color2').colorPicker();
+      $('#color1').change(function () {
+        var c = $('#color1').val();
+        SignatureColor('ctlSignature', c);
+      })
+
+      $('#color2').change(function () {
+        var c = $('#color2').val();
+        ClearSignature('ctlSignature');
+        SignatureBackColor('ctlSignature', c);
+      }
+      )
+    }); 
+  </script>
+</body>
+
+</html>

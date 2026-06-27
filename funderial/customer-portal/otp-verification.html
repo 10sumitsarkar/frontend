@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>OTP Verification</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/responsive.css" />
+
+    </head>
+
+    <body>
+        <section class="auth-area">
+            <div class="container-fluid p-lg-0">
+                <div class="row p-lg-0">
+                    <div class="col-lg-6 p-lg-0 d-none d-lg-block position-relative">
+                        <img src="assets/images/auth-left-img.png" class="img-fluid auth-left-img" alt="Login">
+                    </div>
+
+                    <div class="col-lg-6 p-lg-5 auth-right-scroll-col">
+                        <div class="auth-right">
+                            <img src="assets/images/logo.svg" width="210" height="50" class="img-fluid logo" alt="Logo">
+                            <div>
+                                <h1 class="auth-head fs-mob-30">OTP Verification</h1>
+                                <p class="auth-para fs-mob-16">Enter the 6-digit code sent on your mobile</p>
+                            </div>
+
+                            <div class="form-area">
+                                <!-- wrap in form for semantics; prevent actual submit default -->
+                                <form id="otp-form" autocomplete="off" onsubmit="return false;">
+                                    <div class="all-otp-inputs" aria-label="OTP inputs">
+                                        <!-- set maxlength=1 for each input and inputmode for numeric keypad on mobile -->
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 1" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 2" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 3" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 4" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 5" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 6" />
+                                    </div>
+
+                                    <p class="inp-error d-none" id="error">The OTP you entered is invalid.</p>
+                                    <p class="success-msg d-none" id="success">OTP submitted successfully.</p>
+
+                                    <p class="otp-timer" id="timer">02:30</p>
+
+                                    <button id="send-btn" type="button" onclick="window.location.href = 'my-fundings.html';" class="auth-btn mt-3">Verify OTP</button>
+                                </form>
+
+                                <p class="resend-otp">
+                                    Didn’t you receive the OTP?
+                                    <button id="resend-btn" type="button" disabled>Resend OTP</button>
+                                </p>
+                            </div>
+
+                            <label class="privacy-label">Data Privacy & Security Guaranteed</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+  <script>
+  (function () {
+    // Config
+    const INITIAL_TIMER_SECONDS = 2 * 60 + 30; // 2:30 -> change if needed
+    const inputs = Array.from(document.querySelectorAll(".all-otp-inputs input"));
+    const timerEl = document.getElementById("timer");
+    const resendBtn = document.getElementById("resend-btn");
+    const inlineResendBtn = document.getElementById("inline-resend-btn");
+    const sendBtn = document.getElementById("send-btn");
+    const errorEl = document.getElementById("error");
+    const successEl = document.getElementById("success");
+    let timer = INITIAL_TIMER_SECONDS;
+    let intervalId = null;
+
+    if (!timerEl) {
+      console.error("Timer element (#timer) not found. Timer won't run.");
+      return;
+    }
+
+    function formatTime(seconds) {
+      const m = String(Math.floor(seconds / 60)).padStart(2, "0");
+      const s = String(seconds % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function startTimer(seconds = INITIAL_TIMER_SECONDS) {
+      if (intervalId) clearInterval(intervalId);
+      timer = seconds;
+      updateTimerUI();
+      setButtonsDisabled(true);
+
+      intervalId = setInterval(() => {
+        timer--;
+        updateTimerUI();
+        if (timer <= 0) {
+          clearInterval(intervalId);
+          intervalId = null;
+          setButtonsDisabled(false);
+        }
+      }, 1000);
+    }
+
+    function updateTimerUI() {
+      timerEl.textContent = formatTime(Math.max(0, timer));
+    }
+
+    function setButtonsDisabled(disabled) {
+      if (resendBtn) resendBtn.disabled = disabled;
+      if (inlineResendBtn) inlineResendBtn.disabled = disabled;
+    }
+
+    function clearInputs() {
+      inputs.forEach(i => i.value = "");
+      if (inputs[0]) inputs[0].focus();
+    }
+
+    function getOtpValue() {
+      return inputs.map(i => i.value.trim()).join("");
+    }
+
+    async function sendOtpRequest() {
+      console.log("Requesting OTP send/resend to server...");
+      return new Promise(resolve => setTimeout(resolve, 600));
+    }
+
+    async function submitOtp(otp) {
+      if (!otp || otp.length !== inputs.length) {
+        console.warn("Attempt to submit incomplete OTP:", otp);
+        return;
+      }
+      if (errorEl) errorEl.classList.add('d-none');
+      if (successEl) successEl.classList.add('d-none');
+
+      console.log("Submitting OTP:", otp);
+      try {
+        // replace with real API call
+        await new Promise(resolve => setTimeout(resolve, 500));
+        if (successEl) {
+          successEl.textContent = "OTP submitted successfully.";
+          successEl.classList.remove('d-none');
+        }
+      } catch (err) {
+        if (errorEl) {
+          errorEl.textContent = "The OTP you entered is invalid.";
+          errorEl.classList.remove('d-none');
+        }
+      }
+    }
+
+    // Input handling
+    inputs.forEach((input, idx) => {
+      input.addEventListener("input", (e) => {
+        const val = input.value;
+        if (!/^\d$/.test(val)) {
+          input.value = val ? val.replace(/\D/g, "") : "";
+        }
+
+        if (input.value) {
+          if (idx < inputs.length - 1) {
+            inputs[idx + 1].focus();
+          } else {
+            input.blur();
+          }
+        }
+
+        if (inputs.length > 0 && inputs.every(i => i.value && /^\d$/.test(i.value))) {
+          const otp = getOtpValue();
+          setTimeout(() => submitOtp(otp), 120);
+        }
+      });
+
+      input.addEventListener("keydown", (e) => {
+        // ALLOW modifier keys so Ctrl/Cmd/Alt shortcuts (like Ctrl+V) work
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+        const key = e.key;
+        if (key === "Backspace" || key === "Delete") {
+          if (!input.value && idx > 0) {
+            inputs[idx - 1].focus();
+            inputs[idx - 1].value = "";
+            e.preventDefault();
+          } else {
+            input.value = "";
+          }
+        } else if (key === "ArrowLeft" && idx > 0) {
+          inputs[idx - 1].focus();
+          e.preventDefault();
+        } else if (key === "ArrowRight" && idx < inputs.length - 1) {
+          inputs[idx + 1].focus();
+          e.preventDefault();
+        } else {
+          // allow digits and Tab; block other printable keys
+          if (/^\d$/.test(key) || key === "Tab") {
+            // allow
+          } else {
+            e.preventDefault();
+          }
+        }
+      });
+
+      // Keep paste handler — we intercept paste and distribute digits
+      input.addEventListener("paste", (e) => {
+        e.preventDefault();
+        const paste = (e.clipboardData || window.clipboardData).getData("text");
+        handlePaste(paste);
+      });
+    });
+
+    // Container-level paste handler
+    const container = document.querySelector(".all-otp-inputs");
+    if (container) {
+      container.addEventListener("paste", (e) => {
+        e.preventDefault();
+        const paste = (e.clipboardData || window.clipboardData).getData("text");
+        handlePaste(paste);
+      });
+    }
+
+    function handlePaste(paste) {
+      if (!paste) return;
+      const digits = paste.replace(/\D/g, "").split("").slice(0, inputs.length);
+      digits.forEach((d, i) => {
+        inputs[i].value = d;
+      });
+      const firstEmpty = inputs.find(i => !i.value);
+      (firstEmpty || inputs[inputs.length - 1] || inputs[0]).focus();
+
+      if (inputs.length > 0 && inputs.every(i => i.value && /^\d$/.test(i.value))) {
+        const otp = getOtpValue();
+        setTimeout(() => submitOtp(otp), 120);
+      }
+    }
+
+    // Send/Resend handlers
+    async function handleInitialSend() {
+      if (errorEl) errorEl.classList.add('d-none');
+      if (successEl) successEl.classList.add('d-none');
+      clearInputs();
+      await sendOtpRequest();
+      startTimer();
+    }
+
+    async function handleResend() {
+      if (errorEl) errorEl.classList.add('d-none');
+      if (successEl) successEl.classList.add('d-none');
+      clearInputs();
+      await sendOtpRequest();
+      startTimer();
+    }
+
+    if (sendBtn) sendBtn.addEventListener("click", handleInitialSend);
+    if (resendBtn) resendBtn.addEventListener("click", handleResend);
+    if (inlineResendBtn) inlineResendBtn.addEventListener("click", handleResend);
+
+    // initialize page: start timer on page load
+    updateTimerUI();
+    setButtonsDisabled(true);
+    if (inputs[0]) inputs[0].focus();
+
+    // Start timer automatically on page load
+    startTimer();
+  })();
+</script>
+
+
+    </body>
+</html>

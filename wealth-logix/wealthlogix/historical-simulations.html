@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/dark-green.css">
+  <link rel="stylesheet" href="css/light-blue.css">
+  <link rel="stylesheet" href="css/dark-blue.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <title>WealthLogix - Historical Simulations</title>
+  
+</head>
+
+<body id="commonSwtchdarkOrLight">
+  <nav class="navbar navbar-expand-lg fixed-top top-navbar report-top-navbar">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/wlx-logo-green.png" class="img-fluid logo-green" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-blue.png" class="img-fluid logo-blue" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-dark.png" class="img-fluid logo-dark" alt="WealthLogix Logo" width="170">
+      </a>
+      <div class="collapse navbar-collapse overWriteNavCollapse show" id="navbar">
+        <div class="dropdown theme-btn-dropdown ms-auto">
+          <button class="btn theme-btn dropdown-toggle no-after" role="button" id="newDropdownBtn2"
+            data-bs-toggle="dropdown" aria-label="false">Theme</span>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="newDropdownBtn2">
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-green">
+               
+                  <span>Light Mode Green</span>
+                <div class="round ms-2 light-mode-green">
+                  <input type="radio" name="modeRadio" id="light-green"/>
+                  <label for="light-green"></label>
+                </div>
+               
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-blue">
+               
+                  <span>Light Mode Blue</span>
+                <div class="round ms-2 light-mode-blue">
+                  <input type="radio" name="modeRadio" id="light-blue"/>
+                  <label for="light-blue"></label>
+                </div>
+                
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-green">
+             
+                <span>Dark Mode Green</span>
+                <div class="round ms-2 dark-mode-green">
+                  <input type="radio" name="modeRadio" id="dark-green" />
+                  <label for="dark-green"></label>
+                </div>
+              
+              </a></li>
+              <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-blue">
+               
+                <span>Dark Mode Blue</span>
+                <div class="round ms-2 dark-mode-blue">
+                  <input type="radio" name="modeRadio" id="dark-blue"/>
+                  <label for="dark-blue"></label>
+                </div>
+              
+              </a></li>
+          </ul>
+        </div>
+        <ul class="navbar-nav ms-auto my-2 my-lg-0">
+          
+          <li class="nav-item dropdown top-user-dropdown ms-4">
+            <a class="nav-link dropdown-toggle no-after" href="#" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <span><img src="images/icons/user.svg" class="img-fluid" alt="User"></span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="main-section mt-0 historical-mainSection marginTopNavbar">
+    <div class="reviewProgressMainDiv py-5 HistoricalPositionStatic">
+      <ul class="mt-1 review-progress" id="reviewProgress">
+        <li class="done"><a href="create-new-scenario.html" class="nav-link p-0">Scenario Details</a></li>
+        <li class="done"><a href="illustration-data.html" class="nav-link p-0">Illustration Data</a></li>
+        <li class="done"><a href="comparative-vehicles.html" class="nav-link p-0">Comparative Vehicles</a></li>
+        <li class="active"><a href="historical-simulations.html" class="nav-link p-0">Historical Simulations</a></li>
+      </ul>
+      
+      <a href="index.html">
+        <img src="images/icons/cross.svg" alt="cross" class="ReviewCrossBtn">
+      </a>
+    </div>
+    <div class="container-fluid">
+      <div class="row justify-content-center form-row">
+        <div class="col-md-9">
+          <div class="main-form-div">
+            <div class="main-form-heading">
+              <div class="heading-container">
+                <h2 class="fs-34 bold-fw main-tab-heading me-2">New Scenario</h2>
+              </div>
+            </div>
+            <div class="form-wrapper">
+              <p class="historicalTopPara1">Add Historical Simulations?</p>
+              <p class="historicalTopPara2">OPTIONAL</p>
+
+              <div class="d-flex align-items-center justify-content-center mt-3">
+
+                <a href="historical-simulations-after-yes.html">
+                  <div class="historical-yesNo-mainDiv">
+                    <div class="historical-yes-div">
+                      <svg width="35" height="25" viewBox="0 0 35 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="34.8984" y="1.41406" width="33.0695" height="2" rx="1"
+                          transform="rotate(135 34.8984 1.41406)" fill="#0E6651" />
+                        <rect x="11.3867" y="24.7969" width="16.1041" height="2" rx="1"
+                          transform="rotate(-135 11.3867 24.7969)" fill="#0E6651" />
+                      </svg>
+                    </div>
+                    <p class="historicalYesNoTxt">Yes
+                      <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1.41797" y="0.00146484" width="8" height="2.00096" rx="1.00048"
+                          transform="rotate(45 1.41797 0.00146484)" fill="black" />
+                        <rect x="7.07422" y="5.76904" width="8" height="2.00318" rx="1.00159"
+                          transform="rotate(135 7.07422 5.76904)" fill="black" />
+                      </svg>
+                    </p>
+                  </div>
+                </a>
+
+                <a href="historical-simulations-after-no.html">
+                  <div class="historical-yesNo-mainDiv ms-4">
+                    <div class="historical-no-div">
+                      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="29.8516" y="1.56641" width="40" height="2" rx="1"
+                          transform="rotate(135 29.8516 1.56641)" fill="#0E6651" />
+                        <rect x="28.4375" y="29.8516" width="40" height="2" rx="1"
+                          transform="rotate(-135 28.4375 29.8516)" fill="#0E6651" />
+                      </svg>
+                    </div>
+                    <p class="historicalYesNoTxt">No
+                      <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1.41797" y="0.00146484" width="8" height="2.00096" rx="1.00048"
+                          transform="rotate(45 1.41797 0.00146484)" fill="black" />
+                        <rect x="7.07422" y="5.76904" width="8" height="2.00318" rx="1.00159"
+                          transform="rotate(135 7.07422 5.76904)" fill="black" />
+                      </svg>
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="text-center mt-30">
+                <span class="d-block mb-2"></span>
+                <a href="comparative-vehicles.html" class="nav-link btn form-back-btn fs-14" disabled="true"><img
+                    src="images/icons/chevron-left-grey.svg" class="img-fluid" alt="Chevron" width="6"> Back</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script defer src="js/mode-switch.js"></script>
+  <script>
+    const templateNameDiv = document.getElementById("templateNameDiv");
+    const scheduleTemplateCheckbox = document.getElementById("scheduleTemplateCheckbox");
+
+    scheduleTemplateCheckbox.addEventListener("click", function (e) {
+      if (e.target.checked) {
+        templateNameDiv.style.display = "block";
+      } else {
+        templateNameDiv.style.display = "none";
+      }
+    });
+
+    const clients = [
+      "Vehicle One",
+      "Vehicle Two",
+      "Vehicle Three",
+      "Vehicle Four",
+      "Vehicle Five",
+      "Vehicle Six",
+      "Vehicle Seven",
+      "Vehicle Eight",
+      "Vehicle Nine"
+    ];
+
+    // Autocomplete dropdown for Clien List
+    function autocomplete(inp, arr) {
+      var currentFocus;
+      inp.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a, b, i, val = this.value;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete-list");
+        a.setAttribute("class", "autocomplete-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arr.length; i++) {
+          b = document.createElement("DIV");
+          b.innerHTML = arr[i];
+          b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+          b.addEventListener("click", function (e) {
+            inp.value = this.getElementsByTagName("input")[0].value;
+            closeAllLists();
+          });
+          a.appendChild(b);
+        }
+      });
+
+      inp.addEventListener("input", function (e) {
+        var a, b, i, val = this.value;
+        closeAllLists();
+        if (!val) { return false; }
+        currentFocus = -1;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete-list");
+        a.setAttribute("class", "autocomplete-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arr.length; i++) {
+          if (arr[i].substr(0, val.length).toUpperCase() == val.toUpperCase() || arr[i].toUpperCase().includes(val.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arr[i].substr(0, val.length);
+            b.innerHTML += arr[i].substr(val.length);
+            b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inp.value = this.getElementsByTagName("input")[0].value;
+              closeAllLists();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inp.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus > -1) {
+            if (x) x[currentFocus].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive(x);
+        if (currentFocus >= x.length) currentFocus = 0;
+        if (currentFocus < 0) currentFocus = (x.length - 1);
+        x[currentFocus].classList.add("autocomplete-active");
+      }
+
+      function removeActive(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete-active");
+        }
+      }
+
+      function closeAllLists(elmnt) {
+        var x = document.getElementsByClassName("autocomplete-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inp) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists(e.target);
+      });
+    }
+
+    autocomplete(document.getElementById("existingInsuranceProfiles"), clients);
+
+
+    // Uploading file
+    let uploadingInput = document.getElementById("uploading");
+    let fileName = document.getElementById("fileName");
+
+    uploadingInput.addEventListener("change", function (e) {
+      let file = e.target.files[0];
+      fileName.innerText = file.name;
+    });
+  </script>
+</body>
+
+</html>

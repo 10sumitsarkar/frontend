@@ -1,0 +1,479 @@
+@import "variables";
+
+@media (min-width: 1199.99px) {
+    .common-container {
+        max-width: 1190px;
+    }
+}
+
+@media (max-width: 1199.99px) {
+    .navbar-main-div {
+        .nav-lets-talk-btn {
+            margin-left: 30px;
+        }
+        .advertising-nav-btn {
+            margin-left: 10px;
+            height: 40px;
+            padding-inline: 36px;
+            font-size: 14px;
+        }
+    }
+    .offer-cta-main-section {
+        .cta-main-div {
+            .cta-design-img {
+                opacity: 0.3;
+            }
+        }
+    }
+    .cta-second-main-secton .cta-main-div .cta-thunder-img {
+        opacity: 0.3;
+    }
+}
+
+@media (max-width: 991.99px) {
+    .hero-area-main-section {
+        .left-part {
+            .hero-applynow-btn {
+                margin-top: 45px;
+            }
+        }
+    }
+    .cta-second-main-secton .cta-main-div .cta-design-img {
+        opacity: 0.3;
+    }
+    .trustpilot-main-section {
+        .trustpilot-main-div {
+            display: block;
+            h2 {
+                margin-top: 20px;
+            }
+            p {
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+@media (max-width: 767.99px) {
+    .footer-area {
+        text-align: center;
+
+        .footer-desc {
+            text-align: center;
+            margin-inline: auto;
+        }
+
+        .cerificate-main-div {
+            display: block;
+            margin-top: 1rem;
+
+            img {
+                max-width: 110px;
+                display: block;
+                margin-bottom: 20px;
+                margin-inline: auto;
+            }
+        }
+
+        .footer-contact-links li {
+            flex-direction: column;
+            gap: 5px;
+
+            img {
+                margin: 0;
+            }
+        }
+
+        .footer-social-media-section {
+            margin-inline: auto;
+        }
+
+        .disclaimer-link-tooltip {
+            position: absolute;
+            bottom: calc(100% + 5px);
+            right: unset;
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 576.99px) {
+    // .common-container {
+    //     max-width: 336px;
+    // }
+    .common-heading {
+        font-size: 28px;
+        line-height: 40px;
+        margin-bottom: 40px;
+        text-align: left;
+    }
+    .each-best-finance-card {
+        padding: 32px 20px;
+
+        .img-heading-div {
+            gap: 20px;
+        }
+        h3 {
+            font-size: 22px;
+        }
+
+        .noty-para {
+            font-size: 16px;
+            margin-top: 16px;
+        }
+
+        .all-points {
+            padding-left: 0;
+            list-style: none;
+            li {
+                font-size: 18px;
+                margin-top: 8px;
+            }
+
+            & li:first-child {
+                margin-top: 12px;
+            }
+        }
+        .learn-more-btn {
+            margin-top: 24px;
+        }
+    }
+    .each-best-rate-term-div {
+        padding: 35px 18px;
+        .head {
+            font-size: 18px;
+            margin-block: 24px 12px;
+        }
+    }
+
+    .best-finance-main-section {
+        padding-block: 72px;
+
+        .best-finance-image1 {
+            position: absolute;
+            right: 0;
+            top: 40px;
+        }
+    }
+
+    .hero-area-main-section {
+        position: relative;
+        background: linear-gradient(80deg, #021e84 6.11%, #076efa 97.03%);
+        padding-block: 72px 140px;
+        overflow: hidden;
+
+        .hero-design-1 {
+            display: none;
+        }
+        .hero-design-2 {
+            display: none;
+        }
+        .left-part {
+            h1 {
+                font-size: 36px;
+                margin-bottom: 16px;
+            }
+            p {
+                font-size: 18px;
+            }
+            .hero-applynow-btn {
+                margin-top: 32px;
+            }
+        }
+
+        .right-part {
+            .hero-form-main-div {
+                padding: 32px 25px 16px 25px;
+
+                .form-heading {
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+
+    .rating-card-main-section {
+        padding-bottom: 64px;
+        .rating-card-each-div {
+            p.count {
+                font-size: 28px;
+            }
+            p.label {
+                font-size: 16px;
+            }
+        }
+    }
+
+    .offer-cta-main-section {
+        .cta-main-div {
+            p {
+                font-size: 24px;
+            }
+        }
+    }
+
+    .cta-second-main-secton {
+        background: rgba(4, 59, 174, 0.03);
+        padding-block: 40px;
+
+        .cta-main-div {
+            padding: 35px 25px;
+
+            h1.common-heading {
+                margin-bottom: 40px;
+            }
+            p.cta-para {
+                color: #fff;
+                text-align: center;
+                font-size: 18px;
+                font-weight: 400;
+                max-width: 465px;
+                width: 100%;
+                margin: 0 auto;
+            }
+
+            .apply-now-btn {
+                text-decoration: none;
+                margin-top: 48px;
+                display: grid;
+                place-items: center;
+                color: #0a77fc;
+                font-size: 20px;
+                font-weight: 500;
+                width: fit-content;
+                padding: 16px 72px;
+                border-radius: 50px;
+                border: 1px solid #fff;
+                background: #fff;
+                box-shadow: 0px 4px 30px 0px rgba(7, 36, 123, 0.1);
+                margin-inline: auto;
+
+                &:hover {
+                    background-color: transparent;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .review-main-section {
+        padding-block: 72px;
+    }
+
+    .navbar-brand img {
+        max-width: 105px;
+    }
+    .hero-area-main-section .hero-design-1 {
+        opacity: 0.3;
+    }
+    .navbar-main-div {
+        .advertising-nav-btn {
+            padding-inline: 36px;
+        }
+    }
+    .best-rate-and-term-main-section {
+        padding-block: 64px;
+    }
+    .offer-cta-main-section {
+        .cta-main-div {
+            .cta-design-img {
+                opacity: 0.3;
+            }
+            p {
+                position: relative;
+
+                span {
+                    position: unset;
+                    img {
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+                }
+            }
+        }
+    }
+    .best-finance-main-section .each-best-finance-card .img-heading-div {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .best-finance-main-section .best-finance-image1,
+    .best-finance-main-section .best-finance-image2 {
+        opacity: 0.3;
+    }
+    .review-main-section {
+        .video-main-div {
+            .video-play-button,
+            .video-pause-button {
+                position: absolute;
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+
+    .advertising-hero-area-main-section {
+        padding-block: 72px 200px;
+
+        .hero-design-1 {
+            display: none;
+        }
+        .left-part {
+            h1 {
+                font-size: 28px;
+                line-height: 40px;
+            }
+            p.para1 {
+                font-size: 18px;
+                margin-block: 8px 24px;
+            }
+            p.para2 {
+                font-size: 16px;
+            }
+
+            .hero-requirment-div {
+                margin-top: 32px;
+                ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        font-size: 14px;
+                        margin-top: 12px;
+                    }
+
+                    & li:first-child {
+                        margin-top: 12px;
+                    }
+                }
+            }
+
+            .hero-rating-div {
+                margin-top: 18px;
+                gap: 7px;
+                flex-wrap: nowrap;
+
+                div {
+                    min-width: 78px;
+                }
+            }
+        }
+
+        .right-part {
+            .hero-form-main-div {
+                padding: 40px 16px;
+                margin-top: 2rem;
+
+                .form-para {
+                    font-size: 14px;
+                }
+
+                .hero-design-3 {
+                    top: -42px;
+                    right: -42px;
+                }
+            }
+        }
+    }
+    .footer-area {
+        .footer-top {
+            padding: 40px;
+
+            // .footer-logo{
+            //     max-width: 150px;
+            // }
+        }
+    }
+    .trustpilot-main-section {
+        margin-top: -120px;
+        padding: 0;
+        .trustpilot-main-div {
+            display: block;
+
+            img {
+                max-width: 100%;
+            }
+            h2 {
+                font-size: 24px;
+                margin-top: 32px;
+            }
+        }
+    }
+
+    .right-finance-option-main-section {
+        padding-block: 72px;
+        .heading-para {
+            margin-bottom: 40px;
+        }
+
+        .right-finance-image1 {
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .each-right-finance-card {
+            padding: 32px 20px;
+
+            .img-heading-div {
+                flex-direction: column;
+                gap: 20px;
+                align-items: start;
+            }
+            h3 {
+                font-size: 22px;
+            }
+            .large-para {
+                color: #0f0f0f;
+                font-size: 16px;
+                font-weight: 400;
+                margin-block: 24px;
+            }
+            .noty-para {
+                font-size: 16px;
+            }
+
+            .all-points {
+                padding-left: 0;
+                list-style: none;
+                li {
+                    font-size: 18px;
+                    margin-top: 8px;
+                }
+
+                & li:first-child {
+                    margin-top: 12px;
+                }
+            }
+        }
+        .apply-now-btn {
+            margin-top: 34px;
+
+            &:hover {
+                background: linear-gradient(79deg, #13bbfc 22.96%, #0970fc 83.46%);
+            }
+        }
+    }
+
+    .advertise-main-footer {
+        margin-top: 72px;
+
+        .footer-inner-div {
+            padding-block: 40px;
+            .desclaimer-para {
+                margin-top: 40px;
+            }
+            .footer-logo-and-btn-div {
+                img {
+                    max-width: 105px;
+                    width: 100%;
+                }
+                .apply-now-btn {
+                    height: 40px;
+                    padding-inline: 36px;
+                }
+            }
+        }
+    }
+}

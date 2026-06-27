@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+
+    <body>
+
+        <div class="main-content w-100 pt-0 px-0 m-0">
+            <div class="inner-div auth-inner p-0">
+                <div class="auth-area">
+
+                    <div class="auth-left">
+                        <div class="auth-left-overlay">
+                            <p class="head">Welcome Back</p>
+                            <p class="para">Great to see you- let’s move your business forward together</p>
+                        </div>
+                        <img src="assets/icons/auth-left-img.png" class="img-fluid auth-left-img" alt="Login">
+                    </div>
+
+                    <div class="auth-right">
+                        <div class="auth-right-inner">
+                            <img src="assets/icons/logo-light.svg" width="292" height="56" class="img-fluid auth-logo logo-light" alt="Logo" />
+                            <img src="assets/icons/logo-dark.svg" width="292" height="56" class="img-fluid auth-logo logo-dark" alt="Logo" />
+                            <div>
+                                <h1 class="auth-head fs-mob-30">OTP Verification</h1>
+                                <p class="auth-para fs-mob-16">Enter the 6-digit code</p>
+                            </div>
+
+                            <div class="form-area">
+                                <!-- wrap in form for semantics; prevent actual submit default -->
+                                <form id="otp-form" autocomplete="off" onsubmit="return false;">
+                                    <div class="all-otp-inputs" aria-label="OTP inputs">
+                                        <!-- set maxlength=1 for each input and inputmode for numeric keypad on mobile -->
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 1" placeholder="&#8226;" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 2" placeholder="&#8226;" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 3" placeholder="&#8226;" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 4" placeholder="&#8226;" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 5" placeholder="&#8226;" />
+                                        <input inputmode="numeric" pattern="\d*" type="text" maxlength="1" aria-label="Digit 6" placeholder="&#8226;" />
+                                    </div>
+
+                                    <p class="inp-error d-none" id="error">The OTP you entered is invalid.</p>
+                                    <p class="success-msg d-none" id="success">OTP submitted successfully.</p>
+
+                                    <p class="otp-timer" id="timer">02:30</p>
+
+                                    <button type="submit" class="auth-btn d-none d-md-block">Verify OTP</button>
+                                    <!-- Mobile bottom nav start -->
+                                    <div class="mob-bottom-nav d-md-none">
+                                        <a href="my-profile.html" class="account-button rounded-3">
+                                            Send OTP
+                                        </a>
+                                    </div>
+                                    <!-- Mobile buttom nav end -->
+                                </form>
+
+                                <p class="resend-otp">
+                                    Didn’t you receive the OTP?
+                                    <button id="resend-btn" type="button" disabled>Resend OTP</button>
+                                </p>
+                            </div>
+                       
+                            <div class="mobile-secure-text d-none d-md-block">
+                                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                                <p class="head">Secure Client Portal</p>
+                                <p class="para">Your information is encrypted and securely stored.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mobile-secure-text d-md-none">
+                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                <p class="head">Secure Client Portal</p>
+                <p class="para">Your information is encrypted and securely stored.</p>
+            </div>
+        </div>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/mode.js"></script>
+    </body>
+</html>

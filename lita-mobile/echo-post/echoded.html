@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Search</title>
+        <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../assets/css/style.css">
+    </head>
+
+    <body>
+        <main>
+            <!-- Navbar start -->
+            <nav class="with-box-shadow">
+                <a href="index.html"><img src="../assets/images/logo/logo.svg" width="94" height="50" class="img-fluid" alt="Logo"></a>
+                <div class="profile-btn-div">
+                    <div class="profile-image-div">
+                        <img src="../assets/images/icons/user.svg" class="profile-img d-none" alt="Users">
+                        <img src="../assets/images/icons/user.svg" width="36" height="36" class="default-img" alt="Users">
+                    </div>
+                    <button class="btn position-relative">
+                        <img src="../assets/new-images/images/nav-bar.svg" width="27" height="21" class="default-img" alt="Nav Menu">
+                        <span class="nav-noty-count">62</span>
+                    </button>
+                </div>
+            </nav>
+            <!-- Navbar end -->
+
+            <!-- Echoed start -->
+            <div class="mt-4 each-echod-post">
+                <div class="top-heading-div">
+                    <div class="left-div">
+                        <div>
+                            <div class="img-div">
+                                <a href="http://localhost/lita-mob-fe/public/my-profile">
+                                    <img loading="lazy" src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/common/users/thumb/1ca124e339eae70a90e1c9c2b002512a.jpg" class="post-user-img" alt="user">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="name-address-div">
+                            <a style="text-decoration:none;" href="http://localhost/lita-mob-fe/public/my-profile">
+                                <p class="name user-name">Ved Pandey</p>
+                            </a>
+                            <p class="location user-address"><a class="location" href="https://mob.loveistheanswer.com/custom-feed?rid=110">(West Covina, CA)</a></p>
+                        </div>
+                    </div>
+                    <div class="right-div">
+                        <span class="time">Posted 5 months ago</span>
+                        <div>
+                            <span class="three-dot"><img loading="lazy" src="http://localhost/lita-mob-fe/public/assets/images/icons/three-dot.svg" alt="Dots">
+                                <div class="dropdown-main-div">
+                                    <div class="dropdown-div"><a onclick="delete_post(883,this);" data-bs-toggle="modal" data-bs-target="#postDeleteModal"><img loading="lazy" src="http://localhost/lita-mob-fe/public/assets/images/icons/delete-icon.svg" alt="Delete Post"> Delete
+                                            Post</a>
+                                        <a data-id="883" class="edit-post" data-bs-toggle="offcanvas" data-bs-target="#createPostCanvas" aria-controls="createPostCanvas"><img loading="lazy" src="http://localhost/lita-mob-fe/public/assets/images/icons/edit.svg" alt="Edit Post"> Edit
+                                            Post</a>
+                                    </div>
+                                </div>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="post-image-text-div">
+                    <p class="post-text">It's really awesome.  <a href="http://localhost/lita-mob-fe/public/hashtag/awesome" style="text-decoration:none;" class="post-tags">#awesome</a> </p>
+                </div>
+                <div class="inner-echod-post echoed-post mt-4">
+                    <div class="top-heading-div">
+                        <div class="left-div">
+                            <div>
+                                <div class="img-div">
+                                    <a href="javascript:void(0)">
+                                        <img loading="lazy" src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/common/users/thumb/1ca124e339eae70a90e1c9c2b002512a.jpg" class="post-user-img" alt="user">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="name-timing-div">
+                                <a href="javascript:void(0)">Monica Hill</a> • 1 hour 22 minutes ago
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-image-text-div">
+                        <div class="post-image-text-div">
+                            <p class="post-text">Hello,  <a href="http://localhost/lita-mob-fe/public/hashtag/awesome" style="text-decoration:none;" class="post-tags">#awesome</a> day! <br> 😎 </p>
+                            <div id="carouselExample941" class="carousel slide">
+                                <div class="carousel-inner"><div class="carousel-item 
+                                         active"><div class="img-div" style="padding-top:66.68%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d30f9ee.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:75.00%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d3d1f72.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:66.67%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d5499ba.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:66.67%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d62b64f.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:75.00%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d6f098b.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:66.67%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d85a35f.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:66.66%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d9169d1.png" loading="lazy">
+                                                    </div></div><div class="carousel-item 
+                                         "><div class="img-div" style="padding-top:66.67%;">
+                                                        <img src="https://lita-prod-b.s3.us-east-2.amazonaws.com/lita-prod/lita-social/posts/65e6f6d9b8668.png" loading="lazy">
+                                                    </div></div></div>
+                                <button class="carousel-control-prev " type="button" data-bs-target="#carouselExample941" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next " type="button" data-bs-target="#carouselExample941" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                <div class="posts-all-btns-div">
+                    <a onclick="post_like(883,this);" id="love-react883" class="love-react active">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path id="Vector" d="M14.7307 2.26807C13.9025 1.36975 12.766 0.875 11.5304 0.875C10.6068 0.875 9.76099 1.16699 9.01636 1.7428C8.64062 2.03345 8.30017 2.38904 8 2.80408C7.69995 2.38916 7.35938 2.03345 6.98352 1.7428C6.23901 1.16699 5.39319 0.875 4.4696 0.875C3.23401 0.875 2.09741 1.36975 1.26917 2.26807C0.450806 3.15588 0 4.36877 0 5.68347C0 7.03662 0.504272 8.27527 1.58691 9.58167C2.55542 10.7502 3.94739 11.9365 5.55933 13.3102C6.10974 13.7793 6.73364 14.311 7.38147 14.8774C7.55261 15.0273 7.77222 15.1099 8 15.1099C8.22766 15.1099 8.44739 15.0273 8.61829 14.8777C9.26611 14.3112 9.89038 13.7792 10.441 13.3098C12.0527 11.9364 13.4447 10.7502 14.4132 9.58154C15.4958 8.27527 16 7.03662 16 5.68335C16 4.36877 15.5492 3.15588 14.7307 2.26807Z" fill="#CFCFCF"></path>
+                        </svg>
+                        <span data-likes="3">3</span>
+                    </a><a href="javascript:void(0);" style="cursor:not-allowed;pointer-events: none;" id="echo-post883" class="echo-post "><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <g clip-path="url(#clip0_642_12310)">
+                                <path d="M5.49616 3.12501C5.49616 2.7798 5.76838 2.50001 6.10427 2.50001H11.2124C12.5537 2.50001 13.6448 3.6216 13.6448 5.00001V10.0938C13.6448 10.439 13.3726 10.7188 13.0367 10.7188C12.7008 10.7188 12.4286 10.439 12.4286 10.0938V5.00001C12.4286 4.3108 11.883 3.75001 11.2124 3.75001H6.10427C5.76838 3.75001 5.49616 3.47023 5.49616 3.12501ZM15.4706 10.7113C15.2315 10.469 14.8464 10.4717 14.6105 10.7174L13.2576 12.1271C13.2004 12.1862 13.1247 12.2188 13.0444 12.2188C13.0443 12.2188 13.0443 12.2188 13.0442 12.2188C12.964 12.2188 12.8884 12.1863 12.8311 12.1273L11.4605 10.715C11.2233 10.4705 10.8382 10.47 10.6005 10.7138C10.3627 10.9575 10.3622 11.3533 10.5994 11.5977L11.97 13.0101C12.2571 13.3059 12.6386 13.4688 13.0442 13.4688H13.0453C13.4512 13.4685 13.8329 13.3051 14.1217 13.0067L15.4764 11.5952C15.7123 11.3495 15.7096 10.9537 15.4706 10.7113ZM9.57049 12.25H4.52319C3.85261 12.25 3.30697 11.6893 3.30697 11V5.75001C3.30697 5.4048 3.03475 5.12501 2.69886 5.12501C2.36298 5.12501 2.09076 5.4048 2.09076 5.75001V11C2.09076 12.3786 3.18191 13.5 4.52319 13.5H9.57049C9.90637 13.5 10.1786 13.2202 10.1786 12.875C10.1786 12.5298 9.90637 12.25 9.57049 12.25ZM2.69114 3.75001H2.69138C2.77155 3.75001 2.84721 3.78248 2.90446 3.84144L4.27507 5.25392C4.39385 5.37636 4.54979 5.43751 4.70562 5.43751C4.86097 5.43751 5.01633 5.37672 5.1351 5.25502C5.37288 5.01137 5.37335 4.61561 5.13617 4.37123L3.76555 2.95875C3.47824 2.66273 3.09675 2.4983 2.69031 2.50001C2.28435 2.50038 1.90262 2.66371 1.61389 2.96205L0.259186 4.37367C0.0233068 4.6194 0.0259197 5.01503 0.265125 5.25746C0.504092 5.49989 0.889148 5.49721 1.12503 5.25148L2.47807 3.84181C2.5352 3.78273 2.61085 3.75014 2.69114 3.75001Z" fill="#CFCFCF"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_642_12310">
+                                    <rect width="15.5676" height="16" fill="white" transform="translate(0.0839844)"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <span>1</span>
+                    </a>
+                    <a onclick="load_post_comments(883,'Ved',594);" class="cursor" id="all-comments883" data-bs-toggle="offcanvas" data-bs-target="#allCommentsCanvas" aria-controls="allCommentsCanvas"><img loading="lazy" src="http://localhost/lita-mob-fe/public/assets/images/icons/comment-icon.svg" alt="Comment">
+                        2 Comments
+                    </a>
+                
+                </div>
+            </div>
+            <!-- Echoed end -->
+        </main>
+        <script src="../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../assets/js/jquery.min.js"></script>
+    </body>
+</html>

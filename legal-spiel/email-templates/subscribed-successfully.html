@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Email Verification</title>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+   </head>
+   <body style="margin: 0; overflow-x: hidden;">
+      <div style="padding: 1rem;background-color: #F1F1F1;min-height: 100vh;">
+         <div style="max-width: 600px; margin: 0 auto;">
+            <table align="center" width="100%" style="border-collapse: collapse;" cellpadding="0" cellspacing="0">
+               <tr>
+                  <td style="background: #fff;">
+                     <table width="100%" style="background: #2D4159; border-collapse: collapse;" cellpadding="0"
+                        cellspacing="0">
+                        <tr>
+                           <td style="border: 0; border-bottom: 0; padding: 5px 0; text-align: center;">
+                              <img src="images/logo.png" alt="Logo" width="225" height="52">
+                           </td>
+                        </tr>
+                     </table>
+                     
+                     <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="padding-top: 35px; text-align: center;padding-left: 15px;padding-right:15px">
+                                    <img src="{{ asset('front/images/mail/subscribed.png') }}" width="500" height="auto" alt="Unsubscribed" style="display:block;margin-bottom: 16px; margin-left: auto;margin-right: auto;max-width:100%">
+                                    <h1
+                                        style="font-family: 'Inter', sans-serif;color: #212121;font-size: 28px;font-weight: 800;margin: 0;text-align:center">Sorry to see you go :(</h1>
+                                    <p
+                                        style="font-family: 'Inter', sans-serif;color: #212121;font-size: 18px;font-weight: 400;margin-top: 25px; margin-bottom: 0;max-width: 535px;margin-left: auto; margin-right: auto; line-height: 26px;text-align:center">You have removed from our mailing list. <br>
+                                        If this is a mistake or if you still want to receive regular updates, <br> you can subscribe again from our web page.</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                   
+                 
+                     <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin-top: 50px;">
+                        <tr>
+                           <td style="padding: 0 2rem;">
+                              <div style="text-align: center;">
+                                 <p style="font-family: 'Inter', sans-serif;color: #597698;font-size: 16px;font-weight: 600;text-align: center;margin-top: 0; margin-bottom: 10px;">You can follow us on</p>
+                                 <a href="https://www.facebook.com/LegalSpiel" target="_blank"><img src="images/facebook.png" width="35" height="35" alt="Facebook"></a>
+                                 <a href="https://www.linkedin.com/company/legal-spiel/" target="_blank" style="margin-left: 10px;"><img src="images/linkedin.png" width="35" height="35" alt="Linkedin"></a>
+                                 <p style="font-family: 'Inter', sans-serif;color: #212121;font-size: 16px;font-weight: 600;text-align: center;margin-top: 35px; margin-bottom: 10px;">You can reach us at</p>
+                                 <a href="mailto: info@legalspiel.com" target="_blank" style="font-family: 'Inter', sans-serif;color: #41A7DC;font-size: 14px;font-size: 400;">info@legalspiel.com</a>
+                                 <p style="font-family: 'Inter', sans-serif;color: #555;font-size: 16px;font-weight: 400;line-height: 24px;
+                                 margin-top: 25px; margin-bottom: 0;">Legal Spiel is a platform where you can easily search, manage and apply for the jobs based on the different searching criteria set by you.</p>
+                              </div>
+                              <p style="width: 100%;height: 1px; background-color: #E6E9ED;margin-block: 12px;"></p>
+                              <p style="font-family: 'Inter', sans-serif;color: #555;font-size: 12px;font-weight: 400;margin: 0;text-align: center;">This mail has been sent to you because you are associated with us. <br>
+                                 If you haven’t done any of the actions that this mail asks for, please ignore it in that case.</p>
+                                 <p style="font-family: 'Inter', sans-serif;margin: 0;margin-top:3px;text-align: center;"><a href="{{$unsubscribe_link}}" style="color: #555;font-size: 10px;font-weight: 400;" target="_blank">Unsubscribe</a></p>
+                                 <p style="font-family: 'Inter', sans-serif;color: #A5A5A5;font-size: 10px;font-weight: 400;text-align: center;margin: 12px 0;">Copyright © 2024 Legal Spiel</p>
+                           </td>
+                        </tr>
+                     </table>
+                  </td>
+               </tr>
+            </table>
+         </div>
+      </div>
+   </body>
+</html>

@@ -1,0 +1,444 @@
+body{
+	font-family: 'Poppins', sans-serif;
+}
+:root{
+	--common-clr: #202020;
+	--blue-clr: #006799;
+	--thin-fw: 100;
+  	--extra-light-fw: 200;
+  	--light-fw: 300;
+  	--regular-fw: 400;
+  	--medium-fw: 500;
+  	--semi-bold-fw: 600;
+  	--bold-fw: 700;
+  	--extra-bold-fw: 800;
+  	--black-fw: 900;
+}
+.blue-clr{
+	color: var(--blue-clr);
+}
+/* Different Font Sizes */
+.fs-10 {
+  font-size: 0.625rem;
+}
+
+.fs-12 {
+  font-size: 0.75rem;
+}
+
+.fs-14 {
+  font-size: 0.875rem;
+}
+
+.fs-16 {
+  font-size: 1rem;
+}
+
+.fs-18 {
+  font-size: 1.125rem;
+}
+
+.fs-20 {
+  font-size: 1.25rem;
+}
+
+.fs-22 {
+  font-size: 1.375rem;
+}
+
+.fs-24 {
+  font-size: 1.5rem;
+}
+
+.fs-26 {
+  font-size: 1.625rem;
+}
+
+.fs-28 {
+  font-size: 1.75rem;
+}
+
+.fs-30 {
+  font-size: 1.875rem;
+}
+
+.fs-32 {
+  font-size: 2rem;
+}
+
+.fs-34 {
+  font-size: 2.125rem;
+}
+
+.fs-36 {
+  font-size: 2.25rem;
+}
+
+.fs-38 {
+  font-size: 2.375rem;
+}
+
+.fs-40 {
+  font-size: 2.5rem;
+}
+
+.fs-42 {
+  font-size: 2.625rem;
+}
+
+.fs-44 {
+  font-size: 2.75rem;
+}
+
+.fs-46 {
+  font-size: 2.875rem;
+}
+
+.fs-48 {
+  font-size: 3rem;
+}
+
+.fs-50 {
+  font-size: 3.125rem;
+}
+
+.fs-52 {
+  font-size: 3.25rem;
+}
+
+.fs-54 {
+  font-size: 3.375rem;
+}
+
+.fs-56 {
+  font-size: 3.5rem;
+}
+
+.fs-58 {
+  font-size: 3.625rem;
+}
+
+.fs-60 {
+  font-size: 3.75rem;
+}
+
+/* Different Font Weights */
+.thin-fw {
+  font-weight: var(--thin-fw);
+}
+
+.extra-light-fw {
+  font-weight: var(--extra-light-fw);
+}
+
+.light-fw {
+  font-weight: var(--light-fw);
+}
+
+.regular-fw {
+  font-weight: var(--regular-fw);
+}
+
+.medium-fw {
+  font-weight: var(--medium-fw);
+}
+
+.semi-bold-fw {
+  font-weight: var(--semi-bold-fw);
+}
+
+.bold-fw {
+  font-weight: var(--bold-fw);
+}
+
+.extra-bold-fw {
+  font-weight: var(--extra-bold-fw);
+}
+
+.black-fw {
+  font-weight: var(--black-fw);
+}
+
+/* Margin Styles */
+.mt-30 {
+  margin-top: 1.875rem;
+}
+
+.mt-32 {
+  margin-top: 2rem;
+}
+
+.mt-36 {
+  margin-top: 2.25rem;
+}
+
+.mt-40 {
+  margin-top: 2.5rem;
+}
+
+.mt-42 {
+  margin-top: 2.625rem;
+}
+
+.mt-50 {
+  margin-top: 3.125rem;
+}
+
+.mt-60 {
+  margin-top: 3.75rem;
+}
+
+.mb-30 {
+  margin-bottom: 1.875rem;
+}
+
+.mb-32 {
+  margin-bottom: 2rem;
+}
+
+.mb-36 {
+  margin-bottom: 2.25rem;
+}
+
+.mb-40 {
+  margin-bottom: 2.5rem;
+}
+
+.mb-42 {
+  margin-bottom: 2.625rem;
+}
+
+.mb-50 {
+  margin-bottom: 3.125rem;
+}
+
+.mb-60 {
+  margin-bottom: 3.75rem;
+}
+
+/* Different Text Styles */
+.font-style-italic {
+  font-style: italic;
+}
+
+.text-underline {
+  text-decoration: underline;
+}
+
+/* Media Query Starts */
+/* For Mobile Devices less than 767px */
+@media screen and (max-width: 767px) {
+  .fs-mob-10 {
+    font-size: 0.625rem !important;
+  }
+
+  .fs-mob-12 {
+    font-size: 0.75rem !important;
+  }
+
+  .fs-mob-14 {
+    font-size: 0.875rem !important;
+  }
+
+  .fs-mob-16 {
+    font-size: 1rem !important;
+  }
+
+  .fs-mob-18 {
+    font-size: 1.125rem !important;
+  }
+
+  .fs-mob-20 {
+    font-size: 1.25rem !important;
+  }
+
+  .fs-mob-22 {
+    font-size: 1.375rem !important;
+  }
+
+  .fs-mob-24 {
+    font-size: 1.5rem !important;
+  }
+
+  .fs-mob-26 {
+    font-size: 1.625rem !important;
+  }
+
+  .fs-mob-28 {
+    font-size: 1.75rem !important;
+  }
+
+  .fs-mob-30 {
+    font-size: 1.875rem !important;
+  }
+
+  .fs-mob-32 {
+    font-size: 2rem !important;
+  }
+
+  .fs-mob-34 {
+    font-size: 2.125rem !important;
+  }
+
+  .fs-mob-36 {
+    font-size: 2.25rem !important;
+  }
+
+  .fs-mob-38 {
+    font-size: 2.375rem !important;
+  }
+
+  .fs-mob-40 {
+    font-size: 2.5rem !important;
+  }
+
+  .fs-mob-42 {
+    font-size: 2.625rem !important;
+  }
+
+  .fs-mob-44 {
+    font-size: 2.75rem !important;
+  }
+
+  .fs-mob-46 {
+    font-size: 2.875rem !important;
+  }
+
+  .fs-mob-48 {
+    font-size: 3rem !important;
+  }
+
+  .fs-mob-50 {
+    font-size: 3.125rem !important;
+  }
+
+  .fs-mob-52 {
+    font-size: 3.25rem !important;
+  }
+
+  .fs-mob-54 {
+    font-size: 3.375rem !important;
+  }
+
+  .fs-mob-56 {
+    font-size: 3.5rem !important;
+  }
+
+  .fs-mob-58 {
+    font-size: 3.625rem !important;
+  }
+
+  .fs-mob-60 {
+    font-size: 3.75rem !important;
+  }
+
+  .mt-mob-30 {
+    margin-top: 1.875rem;
+  }
+
+  .mt-mob-32 {
+    margin-top: 2rem;
+  }
+
+  .mt-mob-36 {
+    margin-top: 2.25rem;
+  }
+
+  .mt-mob-40 {
+    margin-top: 2.5rem;
+  }
+
+  .mt-mob-42 {
+    margin-top: 2.625rem;
+  }
+
+  .mt-mob-50 {
+    margin-top: 3.125rem;
+  }
+
+  .mt-mob-60 {
+    margin-top: 3.75rem;
+  }
+
+  .mb-mob-30 {
+    margin-bottom: 1.875rem;
+  }
+
+  .mb-mob-32 {
+    margin-bottom: 2rem;
+  }
+
+  .mb-mob-36 {
+    margin-bottom: 2.25rem;
+  }
+
+  .mb-mob-40 {
+    margin-bottom: 2.5rem;
+  }
+
+  .mb-mob-42 {
+    margin-bottom: 2.625rem;
+  }
+
+  .mb-mob-50 {
+    margin-bottom: 3.125rem;
+  }
+
+  .mb-mob-60 {
+    margin-bottom: 3.75rem;
+  }
+}
+
+
+/* Product Comparison Table */
+.product-comparison-table-div{
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	overflow: hidden;
+}
+.product-comparison-table{
+	color: var(--common-clr);
+}
+.product-comparison-table th, .product-comparison-table td{
+	vertical-align: middle;
+	padding: .75rem 1.25rem;
+	min-height: 60px;
+}
+.product-comparison-table th{
+	background-color: #EBEFFF;
+	color: var(--blue-clr);
+	font-weight: var(--semi-bold-fw);
+}
+.product-comparison-table thead tr th:not(:first-child){
+	text-align: center;
+}
+.product-comparison-table tbody tr td:nth-child(1){
+	background-color: #F1F4F5;
+	border-bottom: 1px solid #CEE5F0;
+	font-weight: var(--semi-bold-fw);
+	white-space: nowrap;
+}
+.product-comparison-table tbody tr td:not(:first-child){
+	text-align: center;
+	font-size: 14px;
+	border-right: 1px solid #ddd;
+	border-bottom: 1px solid #ddd;
+}
+
+@media screen and (max-width: 767px){
+	.product-comparison-table tr th:not(:first-child), .product-comparison-table tr td:not(:first-child){
+		min-width: 250px;
+	}
+}
+@media screen and (min-width: 1200px){
+	.product-comparison-table tr th:first-child, .product-comparison-table tr td:first-child{
+		min-width: 250px;
+	}	
+}
+@media screen and (min-width: 1400px){
+	.product-comparison-table tr th:first-child, .product-comparison-table tr td:first-child{
+		min-width: 265px;
+	}	
+}
+
+/* End of Product Comparison Table */

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Status</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Dashboard Area Start -->
+    <section class="dashboard-main-section">
+        <div class="dashboard-left-part" id="left-div">
+            <a href="user-dashboard.html">
+                <div class="top-logo-div">
+                    <img src="images/logo/small-logo.svg" alt="Logo">
+                    <img src="images/logo/logo2.png" alt="Logo">
+                </div>
+            </a>
+
+            <div class="all-dashboard-links">
+                <a href="javasript:void(0)" class="active">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+                        <g clip-path="url(#clip0_183_516)">
+                            <path
+                                d="M12.9126 7.60082L12.9226 7.58982M16.9126 9.60082L16.9226 9.58982M8.91261 9.60082L8.92261 9.58982M18.9126 13.6008L18.9226 13.5898M6.91261 13.6008L6.92261 13.5898M17.9126 17.6008L17.9226 17.5898M7.91261 17.6008L7.92261 17.5898M12.9126 17.5908L13.9126 11.5908M9.41261 20.5918H4.91261C3.61132 18.8621 2.9092 16.7554 2.91261 14.5908C2.91261 9.06782 7.38961 4.59082 12.9126 4.59082C18.4356 4.59082 22.9126 9.06782 22.9126 14.5908C22.9126 16.8428 22.1686 18.9208 20.9126 20.5918L16.4126 20.5908"
+                                stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M12.9126 23.5908C13.7082 23.5908 14.4713 23.2748 15.0339 22.7121C15.5965 22.1495 15.9126 21.3865 15.9126 20.5908C15.9126 19.7952 15.5965 19.0321 15.0339 18.4695C14.4713 17.9069 13.7082 17.5908 12.9126 17.5908C12.1169 17.5908 11.3539 17.9069 10.7913 18.4695C10.2287 19.0321 9.9126 19.7952 9.9126 20.5908C9.9126 21.3865 10.2287 22.1495 10.7913 22.7121C11.3539 23.2748 12.1169 23.5908 12.9126 23.5908Z"
+                                stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_183_516">
+                                <rect width="24" height="24" fill="white" transform="translate(0.912598 0.59082)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    Dashboard</a>
+                <a href="payment-list.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+                        <g clip-path="url(#clip0_183_523)">
+                            <path
+                                d="M12.8349 1.50394C12.9742 1.32966 13.1466 1.18473 13.3423 1.07755C13.538 0.970371 13.7529 0.903065 13.9748 0.87953C14.1967 0.855996 14.421 0.876698 14.6348 0.940441C14.8486 1.00418 15.0476 1.1097 15.2204 1.25088L20.7235 5.74519C21.0262 5.99229 21.2337 6.33678 21.3106 6.71984C21.3875 7.1029 21.3291 7.50079 21.1453 7.84557C20.6642 7.69852 20.1638 7.62404 19.6607 7.62457H19.1546L19.6573 7.05097L16.759 4.68403L14.3684 7.62625H12.1938L15.4515 3.61782L14.1525 2.55666L10.1069 7.62457H7.94748L12.8349 1.50394ZM17.1301 16.0598C16.9064 16.0598 16.6918 16.1487 16.5336 16.3069C16.3755 16.4651 16.2866 16.6796 16.2866 16.9034C16.2866 17.1271 16.3755 17.3416 16.5336 17.4998C16.6918 17.658 16.9064 17.7469 17.1301 17.7469H18.8172C19.0409 17.7469 19.2554 17.658 19.4136 17.4998C19.5718 17.3416 19.6607 17.1271 19.6607 16.9034C19.6607 16.6796 19.5718 16.4651 19.4136 16.3069C19.2554 16.1487 19.0409 16.0598 18.8172 16.0598H17.1301ZM4.47721 8.46809C4.47721 8.24438 4.56608 8.02982 4.72428 7.87163C4.88247 7.71344 5.09702 7.62457 5.32074 7.62457H6.26212L7.60332 5.93751H5.32074C4.64959 5.93751 4.00593 6.20413 3.53135 6.6787C3.05677 7.15328 2.79016 7.79694 2.79016 8.46809V18.5904C2.79016 19.709 3.23452 20.7818 4.02548 21.5727C4.81644 22.3637 5.88921 22.808 7.00779 22.808H19.6607C20.5556 22.808 21.4138 22.4526 22.0465 21.8198C22.6793 21.187 23.0348 20.3288 23.0348 19.4339V12.6857C23.0348 11.7909 22.6793 10.9326 22.0465 10.2999C21.4138 9.6671 20.5556 9.31162 19.6607 9.31162H5.32074C5.09702 9.31162 4.88247 9.22275 4.72428 9.06456C4.56608 8.90636 4.47721 8.69181 4.47721 8.46809ZM4.47721 18.5904V10.8553C4.74039 10.9481 5.02551 10.9987 5.32074 10.9987H19.6607C20.1081 10.9987 20.5372 11.1764 20.8536 11.4928C21.17 11.8092 21.3477 12.2383 21.3477 12.6857V19.4339C21.3477 19.8814 21.17 20.3105 20.8536 20.6269C20.5372 20.9432 20.1081 21.121 19.6607 21.121H7.00779C6.33664 21.121 5.69298 20.8544 5.2184 20.3798C4.74383 19.9052 4.47721 19.2616 4.47721 18.5904Z"
+                                fill="white" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_183_523">
+                                <rect width="23.7624" height="24" fill="white"
+                                    transform="translate(0.635376 0.591309)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    Payments
+                </a>
+                <a href="user-profile.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+                        <g clip-path="url(#clip0_183_528)">
+                            <path
+                                d="M12.9125 12.9786C11.7641 12.9786 10.6414 12.6381 9.68658 12.0001C8.73172 11.362 7.98749 10.4552 7.54801 9.39421C7.10854 8.33322 6.99355 7.16574 7.21759 6.03939C7.44164 4.91305 7.99465 3.87844 8.80669 3.0664C9.61874 2.25435 10.6534 1.70134 11.7797 1.47729C12.906 1.25325 14.0735 1.36824 15.1345 1.80772C16.1955 2.24719 17.1023 2.99142 17.7404 3.94629C18.3784 4.90115 18.7189 6.02377 18.7189 7.17218C18.7189 8.71214 18.1072 10.189 17.0183 11.278C15.9293 12.3669 14.4524 12.9786 12.9125 12.9786ZM12.9125 3.68831C12.2234 3.68831 11.5499 3.89263 10.9769 4.27544C10.404 4.65826 9.95748 5.20236 9.6938 5.83896C9.43011 6.47555 9.36112 7.17604 9.49555 7.85185C9.62997 8.52765 9.96178 9.14842 10.449 9.63564C10.9362 10.1229 11.557 10.4547 12.2328 10.5891C12.9086 10.7235 13.6091 10.6545 14.2457 10.3909C14.8823 10.1272 15.4264 9.68063 15.8092 9.10771C16.192 8.53479 16.3963 7.86122 16.3963 7.17218C16.3963 6.2482 16.0293 5.36206 15.3759 4.70871C14.7226 4.05536 13.8365 3.68831 12.9125 3.68831ZM23.7512 23.8173C23.4444 23.8133 23.1514 23.6897 22.9345 23.4728C22.7175 23.2558 22.5939 22.9628 22.5899 22.656C22.5899 19.6367 20.9486 17.6238 12.9125 17.6238C4.87635 17.6238 3.23506 19.6367 3.23506 22.656C3.23506 22.964 3.11271 23.2594 2.89492 23.4772C2.67714 23.695 2.38176 23.8173 2.07377 23.8173C1.76577 23.8173 1.47039 23.695 1.25261 23.4772C1.03483 23.2594 0.912476 22.964 0.912476 22.656C0.912476 15.3012 9.32022 15.3012 12.9125 15.3012C16.5047 15.3012 24.9125 15.3012 24.9125 22.656C24.9085 22.9628 24.7848 23.2558 24.5679 23.4728C24.351 23.6897 24.0579 23.8133 23.7512 23.8173Z"
+                                fill="white" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_183_528">
+                                <rect width="23.7624" height="24" fill="white"
+                                    transform="translate(0.635376 0.591309)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    Profile</a>
+            </div>
+            <div class="bottom-logout-div">
+                <a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                        viewBox="0 0 25 25" fill="none">
+                        <path
+                            d="M12.9085 3.13672H3.91248V21.1367H12.9125M17.4125 16.6367L21.9125 12.1367L17.4125 7.63672M8.91248 12.1327H21.9125"
+                            stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Logout
+                </a>
+            </div>
+        </div>
+        <div class="dashboard-right-part">
+            <!-- Navbar Area Start -->
+            <nav class="dashboard-nav-main">
+                <div class="container common-dashboard-container">
+                    <div class="navbar-inner-div">
+                        <div class="left-div">
+                            <svg onclick="document.getElementById('left-div').classList.toggle('hide')"
+                                xmlns="http://www.w3.org/2000/svg" width="26" height="20" viewBox="0 0 26 20"
+                                fill="none">
+                                <path d="M2 18.3571H24.2222M2 1.69043H24.2222H2ZM2 10.0238H13.1111H2Z" stroke="#3F3D56"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="right-div">
+                            <div class="user-img-name-div">
+                                <div class="nav-pro-img-div">
+                                    <img src="images/user.png" class="img-fluid" width="185" height="58">
+                                </div>
+                                <span>Michael Jordon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- Navbar Area End -->
+
+            <!-- Dashboard Middle Area Start -->
+            <section class="dashboard-middle-main-section">
+                <div class="container common-dashboard-container">
+                    <div class="head-area-div">
+                        <h1>Trip #1541541/ Aug 5, 2023</h1>
+
+                        <button onclick="history.back()" class="back-btn btn"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="24"
+                                viewBox="0 0 34 24" fill="none">
+                                <path
+                                    d="M0.906917 13.0665C0.321133 12.4807 0.321133 11.531 0.906918 10.9452L10.4529 1.39926C11.0386 0.813469 11.9884 0.813469 12.5742 1.39926C13.16 1.98504 13.16 2.93479 12.5742 3.52058L4.0889 12.0059L12.5742 20.4911C13.16 21.0769 13.16 22.0267 12.5742 22.6125C11.9884 23.1982 11.0386 23.1982 10.4529 22.6125L0.906917 13.0665ZM33.6611 13.5059L1.96758 13.5059L1.96758 10.5059L33.6611 10.5059L33.6611 13.5059Z"
+                                    fill="#5B5B5B" />
+                            </svg> Back</button>
+                    </div>
+
+                    <div class="all-details-main-div">
+                        <div class="container-fluid px-0">
+                            <div class="row">
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Pick-up </label>
+                                    <p>Lafia Building, Lagos </p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Drop-off Location</label>
+                                    <p>Bauchi Road, Yelwa</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Pick-up Date & Time</label>
+                                    <p>Aug 5, 2023 10:15 AM</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Merchant</label>
+                                    <p class="fw-500">KPL Logistics Pvt. LTd.</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Driver</label>
+                                    <p class="fw-500">Michael Klark</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Truck</label>
+                                    <p class="fw-500">APP-456CV</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Cost </label>
+                                    <p class="fw-500">10000 NGN</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Clocked-In / Clocked-out</label>
+                                    <p class="fw-500">Aug 5, 2023 10:57 AM / NA</p>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Trip Status</label>
+                                    <p class="running">Running</p>
+                                </div>
+                                <div class="col-md-4 each-detail-div">
+                                    <label>Payment Status</label>
+                                    <p class="na">N/A</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pay-now-and-noty-div">
+                            <a href="javascript:void(0)" class="pay-now-btn /*active*/">
+                                PAY NOW
+                                <svg xmlns="http://www.w3.org/2000/svg" width="34" height="23" viewBox="0 0 34 23"
+                                    fill="none">
+                                    <path
+                                        d="M33.3641 12.693C33.9499 12.1072 33.9499 11.1574 33.3641 10.5717L23.8181 1.02572C23.2323 0.439934 22.2826 0.439934 21.6968 1.02572C21.111 1.61151 21.111 2.56125 21.6968 3.14704L30.1821 11.6323L21.6968 20.1176C21.111 20.7034 21.111 21.6531 21.6968 22.2389C22.2826 22.8247 23.2324 22.8247 23.8181 22.2389L33.3641 12.693ZM0.609863 13.1323L32.3034 13.1323L32.3034 10.1323L0.609863 10.1323L0.609863 13.1323Z"
+                                        fill="#212121" />
+                                </svg>
+                            </a>
+
+                            <p class="info-para"><span><img src="images/icons/info.svg" alt="Info"></span>Payment will be raised once the trip is clocked-out by the driver.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!-- Dashboard Middle Area End -->
+            <!-- Footer area Start -->
+            <div class="container common-dashboard-container dashboard-footer-main-div">
+                <footer class="dashboard-footer">
+                    <p>fleetNG. Copyright 2023. All Rights Reserved.</p>
+                </footer>
+            </div>
+            <!-- Footer Area End -->
+        </div>
+    </section>
+    <!-- Dashboard Area End -->
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

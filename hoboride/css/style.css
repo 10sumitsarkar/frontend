@@ -1,0 +1,3791 @@
+:root {
+    --blue-clr: #053F5E;
+    --orange-clr: #FF7A00;
+    --light-green-clr: #4DDA64;
+    --dark-green-clr: #007B23;
+    --yellow-clr: #FFD700;
+    --black-clr1: #000000;
+    --black-clr2: #333333;
+    --black-clr3: #8B8A90;
+    --white-clr: #ffffff;
+}
+@font-face {
+    font-family: montserrat-extrabold;
+    src: url('../Font/Montserrat-ExtraBold.ttf');
+}
+@font-face {
+    font-family: montserrat-bold;
+    src: url('../Font/Montserrat-Bold.ttf');
+}
+@font-face {
+    font-family: montserrat-semibold;
+    src: url('../Font/Montserrat-SemiBold.ttf');
+}
+@font-face {
+    font-family: montserrat-medium;
+    src: url('../Font/Montserrat-Medium.ttf');
+}
+@font-face {
+    font-family: montserrat-regular;
+    src: url('../Font/Montserrat-Regular.ttf');
+}
+body {
+    font-family: montserrat-regular;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+}
+/* Auth nav area start */
+.searchCab2{
+    display: none;
+}
+.navBellIcon{
+    cursor: pointer;
+}
+.authTopDiv {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 3.125rem 2rem 4rem;
+}
+.authTopDiv p {
+    text-align: center;
+    margin: 0;
+    color: var(--white-clr);
+}
+.authTopDiv .authHelloPara {
+    font-family: montserrat-bold;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+.authTopDiv .authNavBottomPara {
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 25px;
+}
+.authTopDiv span {
+    font-family: montserrat-bold;
+    color: var(--yellow-clr);
+}
+.navBgImage {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.authBottomPara a {
+    color: var(--orange-clr);
+    text-decoration: none;
+}
+.notLogedInNotice {
+    background: rgba(255, 0, 0, 0.15);
+    border-radius: 5px;
+    padding: 6px;
+    width: 100%;
+    text-align: center;
+    font-family: montserrat-medium;
+    color: #FF0000;
+    font-size: 12px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+}
+/* Auth nav area end */
+/* Auth Middle div start */
+
+.dateInputField input::-webkit-calendar-picker-indicator {
+    position:absolute;
+    width:2.5rem;
+    height:100%;
+    top:0;
+    left:0;
+    bottom:0;  
+    opacity:0;
+    cursor:pointer;
+   
+  }  
+.backBtnDiv {
+    display: flex;
+    justify-content: center;
+    z-index: 6;
+}
+.backBtnDiv a {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 122, 0, 0.15);
+    border: 1px solid #FF7A00;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: var(--black-clr2);
+    font-size: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-family: montserrat-bold;
+}
+.backBtnDiv a:hover {
+    background: rgba(255, 122, 0, 0.2);
+}
+.authMiddlePara {
+    margin: 0;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--black-clr2);
+    font-family: montserrat-semibold;
+    text-transform: uppercase;
+}
+.allMiddleSection {
+    padding: 0 25px;
+}
+.authInputMainDiv {
+    position: relative;
+    width: 100%;
+    height: 45px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    overflow: hidden;
+}
+.authInputMainDiv input {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    padding-left: 48px;
+    padding-right: 41px;
+}
+.authInputMainDiv .inputLeftImg {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.inputCrossImg {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.allAuthBtn {
+    display: block;
+    background: var(--yellow-clr);
+    width: 100%;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr1);
+    text-decoration: none;
+    margin-top: 25px;
+}
+.allAuthBtn:hover {
+    border: 1px solid var(--yellow-clr);
+    background: var(--white-clr);
+    color: var(--yellow-clr);
+}
+.authBottomPara {
+    margin: 0;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-family: montserrat-medium;
+}
+.all-inputs-div {
+    max-width: 370px;
+    margin: 0 auto;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.all-inputs-div input {
+    width: 100%;
+    border: 1px solid #0044ff;
+    border-radius: 50px;
+    height: 50px;
+    padding: 0 0.5rem;
+    font-size: 18px;
+    color: #333333;
+    text-align: center;
+    margin-left: 0.5rem;
+}
+.all-inputs-div input::placeholder {
+    color: rgb(241, 240, 240);
+}
+.all-inputs-div input:first-child {
+    margin-left: 0;
+}
+.all-inputs-div input:focus {
+    outline: none;
+    box-shadow: none;
+}
+.modalBodyDiv {
+    padding: 35px 25px;
+    border-radius: 15px !important;
+}
+.modalInnerDiv {
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.modalBigTick {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85px;
+    height: 85px;
+    left: 121.13px;
+    background: #4DDA64;
+    border: 1px solid #4DDA64;
+    border-radius: 50px;
+    margin: 0 auto;
+}
+.otpSuccessPara {
+    font-size: 20px;
+    color: var(--black-clr1);
+    text-align: center;
+    margin: 0;
+    margin-top: 25px;
+    font-family: montserrat-semibold;
+}
+/* Home Page CSS Start */
+.allNavDiv {
+    position: relative;
+    background: var(--blue-clr);
+    padding: 40px 15px 25px;
+    margin: 0;
+    width: 100%;
+}
+.allNavMiddleDiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.heroMainDiv {
+    position: relative;
+    width: 100%;
+    min-height: 214px;
+    margin: 0;
+}
+.heroMainDiv img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+.sharedFormMainSec {
+    position: relative;
+    margin: 0 12px;
+    height: 340px;
+}
+.rentalFormMainSec {
+    position: relative;
+    margin: 0 12px;
+    height: 340px;
+    display: none;
+}
+.heroMiddleButtonsDiv {
+    display: flex;
+    justify-content: center;
+    padding-top: 45px;
+    z-index: 4;
+}
+.heroSharedBtnDiv {
+    z-index: 4;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-right: 15px;
+}
+.heroMiddleButtonsDiv .heroSharedBtn {
+    background: #FFFFFF;
+    border: 2px solid #115173;
+    border-radius: 100px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 auto;
+}
+.heroMiddleButtonsDiv .heroSharedBtn:hover {
+    background: #115173;
+    border: 2px solid var(--white-clr);
+}
+.heroMiddleButtonsDiv .heroSharedBtn:hover svg path {
+    fill: var(--white-clr);
+}
+.heroMiddleButtonsDiv .heroSharedBtnDiv.active .heroSharedBtn {
+    background: #115173;
+    border: 2px solid var(--white-clr);
+}
+.heroMiddleButtonsDiv .heroSharedBtnDiv.active .heroSharedBtn svg path {
+    fill: var(--white-clr);
+}
+.heroMiddleButtonsDiv .heroRentalBtnDiv.active .heroSharedBtn {
+    background: #115173;
+    border: 2px solid var(--white-clr);
+}
+.heroMiddleButtonsDiv .heroRentalBtnDiv.active .heroSharedBtn svg path {
+    fill: var(--white-clr);
+}
+.heroSharedBtnDiv p {
+    color: var(--white-clr);
+    text-align: center;
+    margin: 0;
+    margin-top: 10px;
+    font-family: montserrat-bold;
+    font-size: 16px;
+}
+.heroRentalBtnDiv {
+    z-index: 4;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 15px;
+}
+.heroRentalBtnDiv p {
+    color: var(--white-clr);
+    text-align: center;
+    margin: 0;
+    margin-top: 10px;
+    font-family: montserrat-bold;
+    font-size: 16px;
+}
+.sharedRentalFormMainDiv {
+    position: absolute;
+    background: var(--white-clr);
+    border: 1px solid var(--yellow-clr);
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 25px 15px;
+    top: -3.5rem;
+    width: 100%;
+    left: 0;
+}
+.sharedFormTopPara {
+    margin: 0;
+    margin-bottom: 12px;
+    text-align: center;
+    font-family: montserrat-semibold;
+    font-size: 18px;
+    color: var(--blue-clr);
+}
+.FormLocationInput {
+    position: relative;
+}
+.swapLocIconDiv {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background: #E9E9E9;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+    cursor: pointer;
+}
+.swapLocIconDiv:hover {
+    background: #bfc4c6;
+}
+.homeInputField {
+    position: relative;
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+.homeInputField img {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.homeInputField input {
+    width: 100%;
+    height: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    padding-left: 48px;
+    padding-right: 15px;
+}
+.homeInputField input::placeholder {
+    color: var(--black-clr3);
+}
+.homeDepartureTime {
+    margin-top: 5px;
+}
+.homeDepartureTime .DepartureTime {
+    font-size: 14px;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 5px;
+    font-family: montserrat-medium;
+}
+.howToBookMainDiv {
+    background: rgba(255, 204, 0, 0.12);
+    padding: 50px 15px;
+}
+.howToBookHeading {
+    position: relative;
+    text-align: center;
+    font-family: montserrat-medium;
+    font-size: 12px;
+    color: var(--black-clr3);
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    z-index: 2;
+}
+.howToBookHeading span {
+    font-family: montserrat-bold;
+    font-size: 18px;
+    color: var(--black-clr1);
+}
+.howToBookHeading .headingBlue {
+    color: var(--blue-clr);
+}
+.howToBookHeading .headingDesignImg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+.howToBookProcess {
+    text-align: center;
+}
+.howToBookProcess {
+    margin-top: 30px;
+}
+.howToBookMainDiv .howToBookProcess:first-child {
+    margin-top: 0;
+}
+.howToBookProcess div {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+.howToBookProcess p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--black-clr2);
+    text-transform: uppercase;
+    padding-top: 5px;
+}
+.howToBookProcess p span {
+    font-family: montserrat-bold;
+    font-size: 14px;
+}
+.howToBookProcess.process1 div {
+    background: rgba(238, 62, 37, 0.15);
+}
+.howToBookProcess.process1 p span {
+    color: #EE3E25;
+}
+.howToBookProcess.process2 div {
+    background: rgba(77, 218, 100, 0.15);
+}
+.howToBookProcess.process2 p span {
+    color: var(--light-green-clr);
+}
+.howToBookProcess.process3 div {
+    background: rgba(17, 81, 115, 0.15);
+}
+.howToBookProcess.process3 p span {
+    color: var(--blue-clr);
+}
+.howToBookProcess.process4 div {
+    background: rgba(255, 122, 0, 0.15);
+}
+.howToBookProcess.process4 p span {
+    color: var(--orange-clr);
+}
+.faqMainDiv {
+    padding: 50px 15px;
+}
+.allFaqButton:not(.collapsed) {
+    background: none;
+}
+.allFaqButton:focus {
+    border-bottom: none;
+    box-shadow: none;
+    outline: none;
+}
+.allFaqButton::after {
+    content: "";
+    background-image: url('../images/icons/faq-arrow.svg');
+    background-repeat: no-repeat;
+    background-size: 1.25rem;
+    transform: rotate(180deg);
+}
+.allFaqButton:not(.collapsed)::after {
+    background-image: url('../images/icons/faq-arrow.svg');
+    transform: rotate(-360deg);
+}
+.allFaqMainDiv .allFaqButton:not(.collapsed) {
+    border-bottom: 1px solid #DDDDDD;
+    box-shadow: none;
+}
+.allFaqMainDiv {
+    border: 1px solid #DDDDDD;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.allFaqMainDiv:not(:first-of-type) {
+    border-top: 1px solid #DDDDDD;
+}
+.allFaqButton {
+    color: var(--blue-clr) !important;
+    font-family: montserrat-medium;
+    font-size: 12px;
+}
+.accordion-body {
+    font-size: 10px;
+    color: var(--black-clr2);
+}
+.faqSectionMain {
+    margin-bottom: 5rem;
+}
+/* Home Page CSS Start */
+/* Footer CSS Start */
+.footerSection {
+    position: fixed;
+    bottom: 0;
+    width: inherit;
+    background: #FFFFFF;
+    box-shadow: 0px -1px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 15px 15px 0px 0px;
+    z-index: 5;
+    overflow-x: auto;
+}
+.footerAllTab {
+    display: flex;
+    justify-content: space-between;
+}
+.footerAllTab a {
+    text-decoration: none;
+    color: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.footerEachTab {
+    width: 100%;
+    height: 100%;
+    padding: 14px 14px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.footerEachTab.active {
+    background: rgba(5, 63, 94, 0.15);
+}
+.footerEachTab:hover {
+    background: rgba(5, 63, 94, 0.15);
+}
+.footerEachTab:hover svg path {
+    fill: var(--blue-clr);
+}
+.footerEachTab:hover .footerDealDiv svg path {
+    stroke: var(--blue-clr);
+    fill: transparent;
+}
+.footerEachTab:hover .upcommingIcon path {
+    fill: var(--blue-clr) !important;
+    stroke: none !important;
+}
+.footerEachTab:hover p {
+    color: var(--blue-clr);
+}
+.footerEachTab div p {
+    font-size: 14px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr2);
+    margin: 0;
+    margin-top: 8px;
+}
+.footerEachTab.active svg path {
+    fill: var(--blue-clr);
+}
+.footerEachTab.active .footerDealDiv svg path {
+    stroke: var(--blue-clr);
+    fill: transparent;
+}
+.footerEachTab.active .upcommingIcon path {
+    fill: var(--blue-clr) !important;
+    stroke: none !important;
+}
+.footerEachTab.active p {
+    color: var(--blue-clr);
+}
+/* Footer CSS End */
+/* Notification offcanvas start */
+.offcanvasMainDiv {
+    width: 283px;
+    background: var(--yellow-clr);
+    padding: 0;
+    border: none;
+}
+.offcanvasCloseBtnDiv {
+    position: absolute;
+    width: 44px;
+    height: 38px;
+    left: -44px;
+    top: 104px;
+    background: var(--yellow-clr);
+    box-shadow: -4px 0px 5px rgba(0, 0, 0, 0.25);
+    border-radius: 50px 0px 0px 50px;
+    display: flex;
+    align-items: center;
+}
+.offcanvasCloseBtnDiv img {
+    margin-left: 4px;
+    cursor: pointer;
+}
+.offcanvasHeading {
+    background: var(--blue-clr);
+    margin: 0;
+    padding: 12px 0;
+    font-family: montserrat-bold;
+    font-size: 16px;
+    color: var(--white-clr);
+    text-align: center;
+}
+.offcanvasContentBody {
+    padding: 30px 15px;
+}
+.offcanvarEachNitice {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 15px;
+}
+.offcanvasContentBody .offcanvarEachNitice:first-child {
+    margin-top: 0;
+}
+.ofcanvasNoticeLeftImg div {
+    width: 45px;
+    height: 45px;
+    left: 15px;
+    background: var(--white-clr);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ofcanvasNoticeRightPara {
+    margin-left: 15px;
+}
+.ofcanvasNoticeRightPara .rightTopPara {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: #6A6A6A;
+    vertical-align: middle;
+}
+.ofcanvasNoticeRightPara .rightTopPara img {
+    margin-right: 0.2rem;
+}
+.ofcanvasNoticeRightPara .rightLastPara {
+    margin: 0;
+    margin-top: 5px;
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    color: var(--black-clr1);
+    vertical-align: middle;
+}
+/* Notification offcanvas end */
+/* Search result start */
+.navMiddlePart {
+    text-align: center;
+}
+.navMiddlePart img {
+    margin: 0 auto;
+}
+.navMiddlePart .navpara18font {
+    margin: 0;
+    margin-top: 2px;
+    font-size: 18px;
+    color: var(--white-clr);
+    font-family: montserrat-semibold;
+}
+.navMiddlePart .navpara24font {
+    margin: 0;
+    margin-top: 2px;
+    font-size: 24px;
+    color: var(--white-clr);
+    font-family: montserrat-semibold;
+    text-transform: uppercase;
+}
+.navMiddlePart .navpara12font {
+    margin: 0;
+    margin-top: 5px;
+    font-size: 12px;
+    color: var(--white-clr);
+    font-family: montserrat-medium;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.navRightButton,
+.navBackButton {
+    cursor: pointer;
+}
+.eachSearchResult {
+    background: rgba(255, 215, 0, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 10px;
+    width: 100%;
+}
+.middleSectionCommon {
+    padding: 30px 12px 60px 12px;
+}
+.cardLeftImgDiv {
+    position: relative;
+    min-width: 135px;
+    background: #FFFFFF;
+    border: 1px solid #E6E6E6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.cardLeftImgDiv div {
+    width: 100%;
+    height: 100%;
+}
+.cardLeftImgDiv div div {
+    width: 100%;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cardLeftImgDiv div div img {
+    max-width: 100%;
+}
+.cardLeftImgDiv p {
+    width: 100%;
+    font-size: 10px;
+    font-family: montserrat-medium;
+    text-align: center;
+    background: var(--yellow-clr);
+    color: var(--black-clr1);
+    position: absolute;
+    bottom: 0;
+    margin: 0;
+}
+.eachSearchResult {
+    display: flex;
+}
+.SearchResultRightPart {
+    margin-left: 10px;
+    width: 100%;
+}
+.searchCarName {
+    font-size: 16px;
+    font-family: montserrat-semibold;
+    margin: 0;
+    color: var(--black-clr2S);
+}
+.searchCarType {
+    font-size: 12px;
+    font-family: montserrat-semibold;
+    margin: 0;
+    color: var(--blue-clr);
+    margin-top: 2px;
+}
+.searchCarType span {
+    color: var(--dark-green-clr);
+}
+.searchCarRateSeat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.searchCarRateSeat p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    text-decoration: none;
+    margin: 0;
+}
+.searchCarRateSeat p img {
+    margin: 0;
+    margin-right: 5px;
+}
+.searchCarRateSeat p:first-child {
+    background: #FFFFFF;
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 50px;
+    padding: 4px 12px;
+    color: var(--blue-clr);
+    font-family: montserrat-semibold;
+}
+.searchCarRateSeat p:last-child {
+    background: rgba(255, 204, 0, 0.15);
+    border: 1px solid #FFCC00;
+    border-radius: 50px;
+    padding: 4px 12px;
+    font-family: montserrat-medium;
+}
+.SearchResultBottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 14px;
+}
+.searchCarAcManual {
+    display: flex;
+}
+.searchCarAcManual p {
+    text-align: center;
+    font-size: 12px;
+    color: var(--black-clr3);
+    font-family: montserrat-semibold;
+    margin: 0;
+    line-height: 25px;
+}
+.searchCarAcManual p:last-child {
+    margin-left: 15px;
+}
+.searchCardOffPrice {
+    text-align: right;
+}
+.searchCardOffPrice .discountPercent {
+    font-size: 12px;
+    color: #FF0000;
+    font-family: montserrat-semibold;
+    margin: 0;
+}
+.searchCardOffPrice .discount {
+    font-size: 10px;
+    color: var(--black-clr3);
+    font-family: montserrat-medium;
+    text-decoration: line-through;
+    margin: 0;
+    margin-top: 6px;
+}
+.searchCardOffPrice .price {
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-medium;
+    margin: 0;
+    margin-top: 1px;
+}
+.offcanvasHead {
+    font-size: 16px;
+    text-transform: uppercase;
+    color: var(--blue-clr);
+    font-family: montserrat-semibold;
+}
+/* Search result start */
+/* Filter Offcanvas start */
+.offcanvasLabelsDiv {
+    margin-bottom: 30px;
+}
+.offcanvasLabelsDiv label label {
+    border: 2px solid #FF7A00;
+    border-radius: 50px;
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+.offcanvasLabelsDiv div span {
+    font-size: 14px;
+    font-family: montserrat-medium;
+    color: var(--black-clr1);
+}
+.offcanvasLabelsDiv label input:checked~label {
+    border: 5px solid #FF7A00;
+}
+.offcanvasTransmissions {
+    margin-bottom: 30px;
+}
+.offcanvasTransmissions label {
+    width: 78px;
+    min-height: 80px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.offcanvasTransmissions label label {
+    background: rgba(255, 122, 0, 0.25);
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.offcanvasTransmissions label label p {
+    margin: 0;
+    font-size: 11px;
+    color: var(--black-clr1);
+    font-family: montserrat-semibold;
+}
+.offcanvasTransmissions label input:checked~label {
+    background: #FF7A00;
+}
+.offcanvasTransmissions label input:checked~label p {
+    color: var(--white-clr);
+}
+.offcanvasTransmissions label input:checked~label p svg path {
+    fill: var(--white-clr);
+}
+.offcanvasTransmissions label input:checked~label p .autoSvg path {
+    stroke: var(--white-clr);
+    fill: none !important;
+}
+.offcanvasCarFacilitis {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Filter Offcanvas start */
+/* Car detail modal start */
+.carDetailModalHeader {
+    background: var(--yellow-clr);
+}
+.carDetailModalHeader div p:first-child {
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-semibold;
+    margin: 0;
+}
+.carDetailModalHeader div p:last-child {
+    font-size: 12px;
+    color: var(--blue-clr);
+    font-family: montserrat-semibold;
+    margin: 0;
+}
+.carDetailModalHeader div p:last-child span {
+    color: var(--dark-green-clr);
+}
+.carDetailModalHeader a {
+    width: 28px;
+    height: 28px;
+    background: var(--blue-clr);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+}
+.modal-content {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.modalBodyArea {
+    padding: 30px 15px;
+}
+.headingParaModal {
+    font-size: 14px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.journeyDateInputModalDiv {
+    display: flex;
+    align-items: center;
+}
+.journeyDateInputModalDiv input {
+    width: 100%;
+    margin-left: 10px;
+    height: 30px;
+    overflow: hidden;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 2px;
+    border: 0;
+    padding: 0 15px;
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr1);
+}
+.journeyDateInputModalDiv input:focus {
+    outline: none;
+}
+.pickUpPointDivModal {
+    background: rgba(5, 63, 94, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.blueLocationIconDiv {
+    width: 35px;
+    height: 35px;
+    background: rgba(5, 63, 94, 0.15);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pickUpPointDivModalLoc {
+    margin: 0 12px;
+}
+.pickUpPointDivModalLoc .mainLocation {
+    margin: 0;
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr1);
+}
+.pickUpPointDivModalLoc .subLocation {
+    margin: 0;
+    font-size: 8px;
+    color: var(--black-clr3);
+}
+.pickUpPointDivModalTime {
+    border-left: 1px solid #CACACA;
+    min-width: 38px;
+}
+.pickUpPointDivModalTime p {
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    margin: 0;
+    text-align: right;
+}
+.totalDistanceDivModal {
+    background: rgba(5, 63, 94, 0.05);
+    border-radius: 5px;
+    padding: 8px 12px;
+    max-width: 205px;
+}
+.totalDistanceDivModal p:first-child {
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.totalDistanceDivModal p:last-child {
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: #DF0000;
+    margin: 0;
+    margin-top: 8px;
+}
+.equipmentDivModal {
+    display: flex;
+    flex-wrap: wrap;
+}
+.eachEquipmentDiv {
+    background: rgba(17, 81, 115, 0.05);
+    border-radius: 5px;
+    text-align: center;
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0.5rem;
+    margin-right: 10px;
+}
+.eachEquipmentDiv p {
+    margin: 0;
+    margin-top: 5px;
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: var(--black-clr2);
+}
+.techFeaturesDivModal {
+    background: rgba(5, 63, 94, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.techFeaturesDivModal div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.techFeaturesDivModal div:nth-child(even) {
+    background: rgba(5, 63, 94, 0.1);
+}
+.techFeaturesDivModal div p:first-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: var(--black-clr3);
+}
+.techFeaturesDivModal div p:last-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: var(--black-clr1);
+}
+.descriptionParaModal {
+    font-size: 10px;
+    color: var(--black-clr1)
+}
+.cancellationPolicyDivModal {
+    background: rgba(5, 63, 94, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.cancellationPolicyDivModal div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.cancellationPolicyDivModal div:nth-child(odd) {
+    background: rgba(5, 63, 94, 0.1);
+}
+.cancellationPolicyDivModal div:first-child {
+    background: rgba(5, 63, 94, 0.75);
+}
+.cancellationPolicyDivModal div p:first-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: var(--black-clr3);
+}
+.cancellationPolicyDivModal div p:last-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: var(--black-clr1);
+}
+.cancellationPolicyDivModal div:first-child p {
+    color: var(--white-clr);
+}
+.passenerReviewDivModal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.passenerTotalRatinModal {
+    background: #FFD700;
+    border: 1px solid #FFD700;
+    border-radius: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100px;
+    height: 100px;
+}
+.passenerTotalRatinModal p:first-child {
+    margin: 0;
+    font-family: montserrat-bold;
+    font-size: 32px;
+    color: var(--black-clr1);
+}
+.passenerTotalRatinModal p:last-child {
+    margin: 0;
+    font-family: montserrat-bold;
+    font-size: 16px;
+    color: var(--black-clr2);
+}
+.ratinProresbardivmodal {
+    display: flex;
+    align-items: center;
+}
+.ratinProresbardivmodal .totalStar {
+    font-family: montserrat-medium;
+    font-size: 10px;
+    color: var(--black-clr2);
+    margin: 0;
+}
+.ratinProresbardivmodal .percentValue {
+    font-family: montserrat-medium;
+    font-size: 10px;
+    color: var(--blue-clr);
+    margin: 0;
+}
+.ratinProresbardivmodal .ProressBar {
+    width: 123px;
+    background: #E6E6E6;
+    border-radius: 50px;
+    height: 8px;
+    margin: 0;
+    overflow: hidden;
+}
+.ratinProresbardivmodal .ProressBar p {
+    background: var(--yellow-clr);
+    margin: 0;
+    height: 100%;
+}
+.hr-border-div {
+    display: flex;
+    justify-content: center;
+}
+.hr-border-div hr {
+    width: 80%;
+    color: #E6E6E6;
+}
+.modalBottomBtnDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.modalBottomBtnDiv p {
+    margin: 0;
+    line-height: 18px;
+}
+.modalBottomBtnDiv p .total {
+    color: var(--black-clr3);
+    font-size: 16px;
+}
+.modalBottomBtnDiv p .totalValue {
+    color: var(--black-clr1);
+    font-size: 16px;
+    font-family: montserrat-semibold;
+}
+.modalBottomBtnDiv p .prePayOnline {
+    color: var(--black-clr1);
+    font-size: 10px;
+    font-family: montserrat-semibold;
+}
+.modalBottomBtnDiv a {
+    width: 160px;
+    height: 45px;
+    background: var(--yellow-clr);
+    border: 1px solid var(--yellow-clr);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-family: montserrat-semibold;
+    text-align: center;
+    color: var(--black-clr1);
+    text-decoration: none;
+}
+.modalBottomBtnDiv a:hover {
+    background: var(--white-clr);
+    border: 1px solid var(--yellow-clr);
+    color: var(--yellow-clr);
+    ;
+}
+.offCanvasBottomDIv {
+    background: #053F5E;
+    padding: 18px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.canvasResetButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #EE3E25;
+    border: 1px solid #EE3E25;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white-clr);
+    width: 121px;
+    height: 35px;
+    text-decoration: none;
+}
+.canvasResetButton:hover {
+    background: transparent;
+    border: 1px solid #EE3E25;
+    color: #EE3E25;
+}
+.canvasApplyButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--yellow-clr);
+    border: 1px solid var(--yellow-clr);
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    text-align: center;
+    color: var(--black-clr1);
+    width: 121px;
+    height: 35px;
+    text-decoration: none;
+}
+.canvasApplyButton:hover {
+    background: transparent;
+    border: 1px solid var(--yellow-clr);
+    color: var(--yellow-clr);
+}
+/* Car detail modal end */
+/* Passener details sart */
+.userTravelDetailsDiv {
+    background: rgba(5, 63, 94, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 15px;
+}
+.carTypeAndModelDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.carTypeAndModelDiv p:first-child {
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.carTypeAndModelDiv p:last-child {
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    color: var(--blue-clr);
+    margin: 0;
+}
+.carTypeAndModelDiv p:last-child span {
+    color: var(--dark-green-clr);
+}
+.destinationMainDiv {
+    position: relative;
+    margin-top: 25px;
+}
+.eachLocationMainDiv {
+    display: flex;
+    margin-top: 2.15rem;
+}
+.locationParaDiv {
+    margin-left: 5px;
+}
+.locationParaDiv p:nth-child(1) {
+    font-family: montserrat-semibold;
+    color: var(--black-clr1);
+    margin: 0;
+    font-size: 14px;
+}
+.locationParaDiv p:nth-child(2) {
+    font-family: montserrat-medium;
+    color: var(--black-clr2);
+    margin: 0;
+    font-size: 10px;
+}
+.locationParaDiv p:nth-child(3) {
+    font-family: montserrat-medium;
+    color: var(--black-clr3);
+    margin: 0;
+    font-size: 10px;
+}
+.locationIconDiv {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+.locationDotIcon1 {
+    position: absolute;
+    top: 28px;
+    left: 8px;
+}
+.locationDotIcon2 {
+    position: absolute;
+    left: 0;
+    bottom: 28px;
+    left: 8px;
+}
+.passengerDetailsMainDiv {
+    background: var(--white-clr);
+    border: 1px solid #E6E6E6;
+    border-radius: 5px;
+    padding: 10px;
+}
+.passengerNameAgeDiv {
+    border-bottom: 1px solid #E6E6E6;
+}
+.passengerDetailsMainDiv .passengerNameAgeDiv:last-child {
+    border-bottom: none;
+}
+.passengerNameAgeDiv .nameArea {
+    font-family: montserrat-bold;
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.passengerNameAgeDiv .ageArea {
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.dOjMainDiv {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.dOjMainDiv div {
+    background: linear-gradient(94.09deg, #053F5E 0%, #0277B6 53.45%, #053F5E 100%);
+    border-radius: 5px;
+    padding: 12px;
+}
+.dOjMainDiv div .dOjheadingPara {
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    text-align: center;
+    color: var(--white-clr);
+    margin: 0;
+}
+.dOjMainDiv div .dOjDatePara {
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    text-align: center;
+    color: var(--white-clr);
+    margin: 0;
+    margin-top: 5px;
+}
+.fareBreakUpDiv {
+    background: rgba(5, 63, 94, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.fareBreakUpDiv div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.fareBreakUpDiv div:nth-child(even) {
+    background: rgba(5, 63, 94, 0.1);
+}
+.fareBreakUpDiv div p:first-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    color: var(--black-clr1);
+}
+.fareBreakUpDiv div p:last-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: var(--black-clr2);
+}
+.totalPaybleDiv {
+    background: #115173;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.totalPaybleDiv p:first-child {
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: var(--white-clr);
+    margin: 0;
+}
+.totalPaybleDiv p:last-child {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--white-clr);
+    margin: 0;
+}
+.eachSaveCard {
+    display: flex;
+    align-items: center;
+}
+.eachSaveCard>label {
+    margin: 0;
+    padding: 0;
+    display: inline-flex !important;
+}
+.eachSaveCard label label {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--black-clr2);
+    border-radius: 50%;
+}
+.eachSaveCard label input:checked~label {
+    border: 5px solid var(--black-clr2);
+}
+.savedCardDetails {
+    border: 1px solid #E6E6E6;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 12px;
+    width: 100%;
+}
+.savedCardDetails p:first-child {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.savedCardDetails p:last-child {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr2);
+    margin: 0;
+}
+.paymentButtomDiv {
+    position: fixed;
+    bottom: 0;
+    width: inherit;
+    background: #053F5E;
+    box-shadow: 0px -1px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 25px 25px 0px 0px;
+    z-index: 5;
+    overflow: hidden;
+    padding: 20px 15px;
+}
+.buttomVerticleBorder {
+    border-left: 1px solid #9C9C9C;
+    height: 35px;
+    width: 5px;
+    padding: 0;
+    margin: 0;
+}
+.ticketSendEmail {
+    font-size: 10px;
+    color: var(--black-clr3);
+}
+.inputsLabels {
+    font-size: 14px;
+    font-weight: medium;
+    font-family: montserrat-medium;
+}
+.paymentMethodsDiv {
+    background: #F9F9F9;
+}
+/* Payment end */
+/* Passenger details start */
+.passengerDetailsInputsDIv {
+    background: rgba(5, 63, 94, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.passengerInputsHeading {
+    padding: 14px;
+    background: rgba(5, 63, 94, 0.15);
+    font-family: montserrat-semibold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.passengerInputsHeading p {
+    margin: 0;
+}
+.passengerAllInputs {
+    padding: 18px 10px 10px 10px;
+}
+.genderRadioInputsDiv {
+    display: flex;
+    width: 100%;
+}
+.genderRadioInputsDiv {
+    background: var(--white-clr);
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    padding: 4px;
+}
+.genderRadioInputsDiv label {
+    width: 100%;
+}
+.genderRadioInputsDiv label label {
+    background: var(--white-clr);
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+.genderRadioInputsDiv label input:checked~label {
+    background: var(--light-green-clr);
+}
+.processToPayBtn {
+    width: unset !important;
+    padding: 0 1.5rem;
+}
+.addMorePassengerBtn {
+    border: 1px solid var(--orange-clr);
+    border-radius: 50px;
+    color: var(--orange-clr);
+    text-decoration: none;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 175px;
+    height: 30px;
+    font-size: 12px;
+    font-family: montserrat-medium;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+}
+.addMorePassengerBtn span {
+    font-size: 24px;
+}
+.addMorePassengerBtn:hover {
+    text-decoration: none;
+    background: var(--orange-clr);
+    color: var(--white-clr);
+}
+/* Passenger details end */
+/* Trips Detail Start */
+.tripsRadioInputsDiv {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+.tripsRadioInputsDiv {
+    background: var(--white-clr);
+    border: 1px solid #E8E8E8;
+    border-radius: 50px;
+    width: 100%;
+    height: 35px;
+    display: flex;
+}
+.tripsRadioInputsDiv.nav {
+    display: flex;
+    flex-wrap: unset;
+    padding-left: unset;
+    margin-bottom: unset;
+    list-style: unset;
+}
+.tripsRadioInputsDiv label {
+    background: var(--white-clr);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: var(--black-clr2);
+    font-family: montserrat-semibold;
+    cursor: pointer;
+}
+.tripsRadioInputsDiv label.active {
+    background: var(--yellow-clr);
+}
+.allTripDiv {
+    position: relative;
+    background: rgba(255, 215, 0, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+.allTripDiv .TripCardImg {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    background: var(--white-clr);
+    border: 1px solid #E6E6E6;
+    border-radius: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.allTripDiv .TripCardAddress {
+    margin-left: 5px;
+}
+.allTripDiv .TripCardAddress label {
+    margin: 0;
+    font-size: 12px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr1);
+}
+.allTripDiv .TripCardAddress .tripFromLoc {
+    margin: 0;
+    font-size: 10px;
+    font-family: montserrat-medium;
+    color: var(--black-clr2);
+}
+.allTripDiv .TripCardAddress .tripDojPara {
+    margin: 0;
+    font-size: 10px;
+    font-family: montserrat-medium;
+    color: #8B8A90;
+}
+.allTripDiv .TripCardDetailBtn {
+    border-left: 1px solid #CACACA;
+    min-width: 40px;
+    margin-left: auto;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.allTripDiv .TripCardDetailBtn a {
+    text-decoration: none;
+}
+.allTripDiv .TripCardDetailBtn p {
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    margin: 0;
+    text-align: right;
+    font-family: montserrat-semibold;
+}
+.allTripDiv .carTypeAbsolute {
+    position: absolute;
+    background: #4DDA64;
+    transform: rotate(-45deg);
+    padding: 2px 25px;
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    left: -25px;
+    top: 8px;
+    margin: 0;
+}
+/* ------Previous Trip------- */
+.previousTrip .allTripDiv {
+    background: rgba(221, 221, 221, 0.15);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+}
+.previousTrip .allTripDiv .TripCardImg {
+    background: var(--white-clr);
+    border: 1px solid #E6E6E6;
+}
+.previousTrip .allTripDiv .TripCardImg {
+    filter: grayscale(100%);
+}
+.previousTrip .allTripDiv .TripCardDetailBtn p {
+    color: var(--black-clr3);
+}
+.cancelledTrip .allTripDiv .carTypeAbsolute {
+    background: #94989B;
+}
+/* ---------Cancelled Trip----------- */
+.cancelledTrip .allTripDiv {
+    pointer-events: none;
+    background: rgba(221, 221, 221, 0.15);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+}
+.cancelledTrip .allTripDiv::after {
+    content: 'Cancelled';
+    position: absolute;
+    background: rgba(148, 152, 155, 0.65);
+    border-radius: 5px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 192px;
+    text-align: center;
+    font-size: 14px;
+    font-family: montserrat-bold;
+    color: var(--white-clr);
+    padding: 0.2rem;
+}
+.cancelledTrip .allTripDiv .TripCardImg {
+    background: var(--white-clr);
+    border: 1px solid #E6E6E6;
+}
+.cancelledTrip .allTripDiv .TripCardImg {
+    filter: grayscale(100%);
+}
+.cancelledTrip .allTripDiv .TripCardDetailBtn p {
+    color: var(--black-clr3);
+}
+.cancelledTrip .allTripDiv .carTypeAbsolute {
+    background: #94989B;
+}
+.tripDetailsMainDiv {
+    background: rgba(255, 215, 0, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 12px;
+}
+.tripDetailsHeading {
+    text-align: center;
+    font-size: 14px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr2);
+    padding-bottom: 10px;
+    border-bottom: 0.5px solid #E7E7E7;
+}
+.tripDetailsHeading span {
+    color: var(--blue-clr);
+}
+.tripDetailsNameStatus {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.tripDetailsNameStatus .carNameDetail {
+    font-size: 16px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr2);
+    margin: 0;
+}
+.tripDetailsNameStatus .carTypeDetail {
+    font-size: 12px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    margin: 0;
+}
+.tripDetailsNameStatus .carTypeDetail span {
+    color: var(--dark-green-clr);
+}
+.tripDetailsNameStatus .bookingStatus {
+    font-size: 12px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    margin: 0;
+    text-align: right;
+}
+.tripDetailsNameStatus .bookingStatus span {
+    font-family: montserrat-medium;
+    color: var(--orange-clr);
+}
+.tripPassengerDetails {
+    background: rgba(255, 215, 0, 0.1);
+    border: 1px solid #FFD700;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 25px;
+}
+.tripPassengerNameAge {
+    border-bottom: 1px solid #E7E7E7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+.tripPassengerDetails .tripPassengerNameAge:first-child {
+    padding-top: 0;
+}
+.tripPassengerDetails .tripPassengerNameAge:last-child {
+    border-bottom: none;
+}
+.tripPassengerNameAge .nameArea {
+    font-family: montserrat-bold;
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.tripPassengerNameAge .ageArea {
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.ticketDOjMainDiv {
+    background: linear-gradient(94.09deg, #053F5E 0%, #0277B6 53.45%, #053F5E 100%);
+    border-radius: 5px;
+    padding: 12px;
+    width: 190px;
+    margin: 0 auto;
+}
+.ticketDOjMainDiv .dOjheadingPara {
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    text-align: center;
+    color: var(--white-clr);
+    margin: 0;
+}
+.ticketDOjMainDiv .dOjDatePara {
+    font-family: montserrat-semibold;
+    font-size: 10px;
+    text-align: center;
+    color: #D5D4DB;
+    margin: 0;
+    margin-top: 5px;
+}
+.passengerNumber p {
+    display: flex;
+    align-items: center;
+    font-family: montserrat-medium;
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+    background: rgba(255, 204, 0, 0.15);
+    border: 1px solid #FFE972;
+    border-radius: 50px;
+    padding: 3px 8px;
+}
+.viewTicketBtn {
+    display: block;
+    margin: 25px auto;
+    background: var(--orange-clr);
+    width: 110px;
+    height: 30px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: var(--white-clr);
+}
+.viewTicketBtn:hover svg path {
+    fill: var(--orange-clr);
+}
+.viewTicketBtn:hover {
+    background: transparent;
+    border: 1px solid var(--orange-clr);
+    color: var(--orange-clr);
+}
+.tripDetailsCancelPrice {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    border-top: 1px solid #E6E6E6;
+    padding-top: 15px;
+}
+.cancelRideBtn {
+    display: block;
+    background: rgba(255, 0, 0, 0.15);
+    border: 1px solid #FF0000;
+    border-radius: 50px;
+    width: 125px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #FF0000;
+    font-size: 12px;
+    font-family: montserrat-semibold;
+}
+.cancelRideBtn:hover {
+    background: rgba(255, 0, 0, 0.45);
+    color: #FF0000;
+}
+.bookingPrice {
+    color: #FF0000;
+    font-family: montserrat-medium;
+    font-size: 12px;
+    text-align: right;
+}
+.bookingPrice span {
+    color: var(--black-clr1);
+    font-family: montserrat-semibold;
+    font-size: 14px;
+}
+.rateRide {
+    display: block;
+    background: var(--yellow-clr);
+    border: 1px solid #D1B000;
+    border-radius: 50px;
+    width: 125px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: var(--black-clr1);
+    font-size: 12px;
+    font-family: montserrat-semibold;
+}
+.rateRide:hover {
+    background: transparent;
+    color: var(--yellow-clr);
+    border: 1px solid var(--yellow-clr);
+}
+.rateUsHead {
+    color: var(--black-clr1);
+    font-size: 16px;
+    font-family: montserrat-semibold;
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+.rateUsPara {
+    color: var(--black-clr3);
+    font-size: 14px;
+    font-family: montserrat-medium;
+    margin: 0;
+    margin-top: 5px;
+    text-align: center;
+}
+.rateEmojiDiv {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.rateEmojiDiv .rateEmojiLAbel {
+    text-align: center;
+    margin-left: 12px;
+    cursor: pointer;
+}
+.rateEmojiDiv .rateEmojiLAbel:first-child {
+    margin-left: 0;
+}
+.rateEmojiDiv label {
+    color: rgba(5, 63, 94, 0.25);
+    font-size: 10px;
+    font-family: montserrat-semibold;
+}
+.rateEmojiDiv input:checked~svg path {
+    fill: var(--yellow-clr);
+    fill-opacity: 1;
+}
+.rateEmojiDiv input:checked~label {
+    color: var(--blue-clr);
+}
+.skipBtn {
+    color: var(--light-green-clr);
+    font-size: 10px;
+    font-family: montserrat-semibold;
+    text-align: center;
+    margin: 0;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.cancelHead {
+    font-family: montserrat-semibold;
+    font-size: 23px;
+    text-align: center;
+    color: var(--black-clr1);
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.cancelPara {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    text-align: center;
+    color: var(--black-clr2);
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.successModalBtn {
+    display: block;
+    background: var(--yellow-clr);
+    width: 200px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr1);
+    text-decoration: none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.successModalBtn:hover {
+    border: 1px solid var(--yellow-clr);
+    background: var(--white-clr);
+    color: var(--yellow-clr);
+}
+/* Trips Details End */
+/* E-reciept Details Start */
+.eRecieptId {
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: var(--black-clr2);
+}
+.eRecieptId span {
+    color: var(--blue-clr);
+}
+.eRecieptMainDIv {
+    background: rgba(17, 81, 115, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+.eCardImg {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background: #FFFFFF;
+    border: 1px solid #E6E6E6;
+    border-radius: 10px;
+    padding-left: 2px;
+    padding-right: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.eRecieptRate {
+    background: var(--white-clr);
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    color: var(--blue-clr);
+    width: 59px;
+    height: 23px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+.eRecieptRate img {
+    margin-right: 5px;
+}
+.eRecieptParaDiv {
+    margin-left: 10px;
+}
+.eRecieptParaDiv p:first-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr2);
+}
+.eRecieptParaDiv p:last-child {
+    margin: 0;
+    font-family: montserrat-semibold;
+    font-size: 12px;
+    color: var(--blue-clr);
+}
+.eRecieptParaDiv p:last-child span {
+    color: var(--dark-green-clr);
+}
+.eRecieptPassDetails {
+    background: rgba(17, 81, 115, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 25px;
+}
+.eRecieptPassengerNameAge {
+    border-bottom: 1px solid #E7E7E7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+.eRecieptPassDetails .eRecieptPassengerNameAge:first-child {
+    padding-top: 0;
+}
+.eRecieptPassDetails .eRecieptPassengerNameAge:last-child {
+    border-bottom: none;
+}
+.eRecieptPassengerNameAge .nameArea {
+    font-family: montserrat-bold;
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.eRecieptPassengerNameAge .ageArea {
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: var(--black-clr1);
+    margin: 0;
+}
+.eRecieptPassengerNumber p {
+    display: flex;
+    align-items: center;
+    font-family: montserrat-medium;
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+    background: rgba(5, 63, 94, 0.15);
+    border: 1px solid rgba(5, 63, 94, 0.15);
+    border-radius: 50px;
+    padding: 3px 8px;
+}
+.amountGstTotalDiv {
+    background: rgba(17, 81, 115, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 25px;
+}
+.detailBothPara {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.detailBothPara p:first-child {
+    font-family: montserrat-bold;
+    font-size: 12px;
+    color: var(--black-clr2);
+    text-align: left;
+    margin: 0;
+}
+.detailBothPara p:last-child {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr2);
+    text-align: right;
+    margin: 0;
+}
+.hrLine {
+    border-bottom: 0.5px solid #E7E7E7;
+    margin: 0;
+}
+.amountGstTotalDiv .detailBothPara:last-child {
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+.detailBothPara .statusBtn {
+    background: #FFD700;
+    border-radius: 10px;
+    width: 50px;
+    height: 18px;
+    font-family: montserrat-medium;
+    font-size: 10px;
+    color: var(--black-clr2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copy-icon-para {
+    display: flex;
+    align-items: center;
+}
+.copy-icon-para img {
+    cursor: pointer;
+}
+/* E-reciept Details End */
+/* Prifile Start */
+.navUserImageDiv {
+    position: relative;
+    background: #FFFFFF;
+    border: 2px solid #FF7A00;
+    border-radius: 100px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 0.2rem;
+}
+.navUserImageDiv .proImageShowing {
+    width: 100%;
+    height: auto;
+}
+.uploadIcon {
+    position: absolute;
+    right: -3px;
+    bottom: 1px;
+    background: #FFFFFF;
+    border: 1px solid #FF7A00;
+    border-radius: 50px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.proDetailCardDiv {
+    background: rgba(249, 249, 249, 0.05);
+    border: 1px solid #E6E6E6;
+    border-radius: 5px;
+    padding: 10px;
+}
+.proDetailCardDiv .protabsLabel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.proDetailCardDiv .protabsLabel p {
+    margin: 0;
+    color: var(--blue-clr);
+    font-family: montserrat-semibold;
+}
+.profileTabContent {
+    margin-top: 10px;
+    border-top: 1px solid rgba(177, 177, 177, 0.15);
+    padding: 10px 0;
+    display: none;
+    transition: all 0.3s;
+}
+.proDetailCardDiv input:checked~.protabsLabel img {
+    transform: rotate(180deg);
+    transition: all 0.3s;
+}
+.proDetailCardDiv input:not(checked)~.protabsLabel img {
+    transform: rotate(-360deg);
+    transition: all 0.3s;
+}
+.proDetailCardDiv input:checked~.profileTabContent {
+    display: block;
+    transition: all 0.3s;
+}
+.proDetailCardDiv input:not(checked)~.profileTabContent {
+    display: none;
+    transition: all 0.3s;
+}
+.profileEditBtn {
+    background: #053F5E;
+    border-radius: 50px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+.proDetailsShowing {
+    position: relative;
+    margin-top: 12px;
+}
+.proDetailsShowing img {
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 27px;
+    height: 27px;
+}
+.proDetailsShowing input {
+    width: 100%;
+    height: 35px;
+    background: rgba(5, 63, 94, 0.05);
+    border: 1px solid #DDDDDD;
+    border-radius: 50px;
+    outline: none;
+    box-shadow: none;
+    padding-left: 38px;
+    padding-right: 5px;
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-medium;
+}
+.profileTabContent .eachSavedCard {
+    position: relative;
+    background: rgba(5, 63, 94, 0.05);
+    border: 1px solid #F2F2F2;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    margin-top: 25px;
+}
+.eachSavedCard .cardNo {
+    text-shadow: 0px 1px 1px rgba(0, 0, 0, 0.25);
+    letter-spacing: 0.15em;
+    margin: 0;
+    margin-left: 10px;
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: #211B02;
+}
+.eachSavedCard .carExpiryDate {
+    margin: 0;
+    margin-left: auto;
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: #211B02;
+    text-shadow: 0px 1px 1px rgba(0, 0, 0, 0.25);
+}
+.cardDeleteDiv {
+    position: absolute;
+    background: #FFFFFF;
+    border: 1px solid #FF0000;
+    border-radius: 50px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: -9px;
+    top: -9px;
+    cursor: pointer;
+}
+.upiIdSaved .upiIdNumber {
+    margin: 0;
+    margin-left: 10px;
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: #211B02;
+    text-shadow: 0px 1px 1px rgba(0, 0, 0, 0.25);
+}
+.proDetailCardDiv~a {
+    text-decoration: none;
+}
+.profileLogoutBtn {
+    width: 100px;
+    height: 66.67px;
+    background: rgba(238, 62, 37, 0.06);
+    border: 1px solid #EE3E25;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: #EE3E25;
+    margin: 30px auto;
+}
+.deleteCardModalPara {
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-medium;
+    text-align: center;
+    margin: 0;
+    margin-top: 10px;
+}
+.warningYesNoModalBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.warningYesNoModalBtn .yesBtnModal {
+    width: 140px;
+    height: 35px;
+    background: #FF002E;
+    border: 1px solid #FF002E;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--white-clr);
+    font-family: montserrat-semibold;
+    margin-right: 4px;
+    text-decoration: none;
+}
+.warningYesNoModalBtn .noBtnModal {
+    width: 140px;
+    height: 35px;
+    background: var(--white-clr);
+    border: 1px solid var(--black-clr2);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--black-clr2);
+    font-family: montserrat-semibold;
+    margin-left: 4px;
+    text-decoration: none;
+}
+.modalEditHeading {
+    font-family: montserrat-bold;
+    font-size: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #053F5E;
+    margin: 15px 0 5px 0;
+}
+.proDetailsEdit {
+    position: relative;
+    margin-top: 12px;
+}
+.proDetailsEdit img {
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 34px;
+}
+.proDetailsEdit input {
+    width: 100%;
+    height: 45px;
+    background: rgba(5, 63, 94, 0.05);
+    border: 1px solid #DDDDDD;
+    border-radius: 50px;
+    outline: none;
+    box-shadow: none;
+    padding-left: 44px;
+    padding-right: 5px;
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-medium;
+}
+.proDetailsEdit input::placeholder {
+    color: var(--black-clr3);
+}
+.proDetailsEdit select {
+    width: 100%;
+    height: 42px;
+    background: rgba(5, 63, 94, 0.05);
+    border: 1px solid #DDDDDD;
+    border-radius: 50px;
+    outline: none;
+    box-shadow: none;
+    padding-left: 44px;
+    padding-right: 5px;
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-medium;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    text-indent: 1px;
+    background-image: url('../images/icons/select-dropdown.svg');
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+}
+/* Prifile End */
+/* Privacy Policy start */
+.privacyMainDiv h4 {
+    font-family: montserrat-bold;
+    font-size: 14px;
+    color: var(--black-clr1);
+    margin: 0;
+    margin-bottom: 10px;
+}
+.privacyMainDiv p {
+    font-size: 12px;
+    color: var(--black-clr1);
+    margin: 0;
+    margin-bottom: 20px;
+}
+/* Privacy Policy end */
+/* Help center start */
+.helpCenterTabs.nav {
+    display: flex;
+    flex-wrap: unset;
+    padding-left: unset;
+    margin-bottom: unset;
+    list-style: unset;
+}
+.helpCenterTabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px !important;
+}
+.helpCenterTabs div {
+    border-bottom: 3px solid rgba(139, 138, 144, 0.45);
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    color: rgba(139, 138, 144, 0.45);
+    font-family: montserrat-semibold;
+    cursor: pointer;
+}
+.helpCenterTabs div.active {
+    border-bottom: 3px solid #FFD700;
+    width: 100%;
+    text-align: center;
+    color: var(--black-clr2);
+}
+
+.chatBox-mainDiv {
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid #F0F0F0;
+    height: calc(100vh - 240px);
+    overflow: hidden;
+    z-index: 3;
+    border-radius: 5px;
+}
+.chatBox-head {
+    background: #6C63FF;
+    border: 1px solid #6C63FF;
+    border-radius: 0px;
+    padding: 0.5rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.chatBox-head span {
+    color: white;
+    font-size: 20px;
+}
+.chatClsBtn {
+    cursor: pointer;
+}
+.chatboxChatDiv {
+    overflow-y: auto;
+    height: calc(100vh - 300px);
+}
+.chatboxChatDiv::-webkit-scrollbar {
+    width: 8px;
+}
+.chatboxChatDiv::-webkit-scrollbar-thumb {
+    box-shadow: inset 0 0 2px #EDEDED;
+    background: #EDEDED;
+    border-radius: 10px;
+}
+.chatboxMsgDate {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0;
+}
+.chatboxMsgDate::before {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background: #F0F0F0;
+    position: absolute;
+    display: flex;
+    align-items: center;
+}
+.dateDiv {
+    background: #F0F0F0;
+    border-radius: 5px;
+    color: #616161;
+    font-size: 10px;
+    padding: 0.5rem 1rem;
+    z-index: 1;
+}
+.selfMsg {
+    display: flex;
+    align-items: end;
+    margin: 1.5rem 0;
+}
+.selfMsg p {
+    font-size: 14px;
+    max-width: 75%;
+    background: rgba(255, 204, 0, 0.15);
+    border-radius: 5px 5px 0px 5px;
+    margin: 0;
+    padding: 1rem;
+    word-break: break-all;
+}
+.selfMsg span {
+    font-size: 10px;
+    color: #616161;
+    margin: 0;
+    margin-top: auto;
+    margin-left: 0.5rem;
+}
+/*  */
+.otherMsg {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    margin: 1.5rem 0;
+}
+.otherMsg p {
+    font-size: 14px;
+    max-width: 75%;
+    background: #F3F3F3;
+    border-radius: 5px 5px 5px 0px;
+    margin: 0;
+    padding: 1rem;
+    word-break: break-all;
+}
+.otherMsg span {
+    font-size: 10px;
+    color: #616161;
+    margin: 0;
+    padding: 0;
+    margin-top: auto;
+    margin-right: 0.5rem;
+}
+.chatBox-typingInput {
+    background: white;
+}
+.chatbox-send-btn {
+    display: flex;
+    align-items: center;
+    background: #F3F3F3;
+    border-radius: 5px;
+    padding: 0 0.3rem;
+}
+.chatbox-send-btn input {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: none;
+}
+.chatbox-send-btn input:focus {
+    outline: none;
+    box-shadow: none;
+    background: none;
+}
+.chatbox-send-btn input::placeholder {
+    font-size: 14px;
+    color: #A3A3A3;
+}
+.chatbox-send-btn img {
+    cursor: pointer;
+}
+.eachPaymentOption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.eachPaymentOption .radioBtn {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--black-clr2);
+    border-radius: 50%;
+    display: inline-flex !important;
+    align-items: center;
+}
+.userTravelDetailsDiv input:checked~.eachPaymentOption div .radioBtn {
+    border: 5px solid var(--black-clr2);
+}
+.eachPaymentOption div {
+    display: flex;
+    align-items: center;
+}
+.radioBtnRightPara {
+    font-size: 14px;
+    font-family: montserrat-semibold;
+    color: var(--blue-clr);
+    text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.paymentFormDiv {
+    padding: 10px;
+    border-top: 1px solid #E6E6E6;
+    display: none;
+    margin-top: 10px;
+}
+.userTravelDetailsDiv input:checked~.paymentFormDiv {
+    display: block;
+}
+.paymentFormDiv label {
+    font-size: 14px;
+    color: #333333;
+    font-family: montserrat-medium;
+}
+.paymentFormDiv input {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #E6E6E6;
+    background: transparent;
+    border-radius: 50px;
+    box-shadow: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 14px;
+    color: #333333;
+    font-family: montserrat-medium;
+}
+/* Help center end */
+/********************************
+Driver portal css start from here 
+********************************/
+/* upload details page */
+.progresShowingBar {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    margin: 50px 0 35px 0;
+}
+.progresShowingBar li {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+}
+.progresShowingBar li .stepNumber {
+    width: 35px;
+    height: 35px;
+    background: #f9f9f9;
+    border: 1px solid #A8A8A8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 15px;
+    color: #B0B0B0;
+    margin: 0;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.progresShowingBar li .stepPara {
+    margin: 0;
+    font-weight: 700;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 5px;
+    color: #B0B0B0;
+}
+.progresShowingBar li .needStatement {
+    font-weight: 500;
+    font-size: 13px;
+    text-align: center;
+    color: #D13852;
+}
+.progresShowingBar li:first-child:after {
+    content: '';
+    position: absolute;
+    width: 50% !important;
+    height: 1px;
+    background: var(--black-clr2);
+    top: 17.5px;
+    z-index: -1;
+}
+.progresShowingBar li::before {
+    content: '';
+    position: absolute;
+    width: 100% !important;
+    height: 1px;
+    background: var(--black-clr2);
+    left: 0;
+    top: 17.5px;
+    z-index: -1;
+}
+.progresShowingBar li:last-child:before {
+    content: '';
+    width: 50% !important;
+}
+.progresShowingBar li:first-child:before {
+    display: none;
+}
+.progresShowingBar li:last-child:after {
+    content: '';
+    display: none;
+}
+.progresShowingBar li.active .stepNumber {
+    background: var(--black-clr2);
+    border: 1px solid var(--black-clr2);
+    color: var(--white-clr);
+}
+.progresShowingBar li.active .stepPara {
+    color: #222222;
+}
+.uploadFormHeading {
+    position: relative;
+    font-size: 16px;
+    color: var(--blue-clr);
+    font-family: montserrat-bold;
+    text-transform: uppercase;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.uploadFormHeading::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: var(--blue-clr);
+    bottom: 0;
+    left: 0;
+}
+.personalDetailsForm label {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr2);
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.personalDetailsForm input {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr1);
+    width: 100%;
+    height: 45px;
+    border: 1px solid #E6E6E6;
+    outline: none;
+    box-shadow: none;
+    border-radius: 50px;
+    padding: 0 15px;
+}
+.personalDetailsForm input::placeholder {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: #DDDDDD;
+}
+.personalDetailsForm select {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr1);
+    width: 100%;
+    height: 45px;
+    border: 1px solid #E6E6E6;
+    outline: none;
+    box-shadow: none;
+    border-radius: 50px;
+    padding: 0 15px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    text-indent: 1px;
+    background-image: url('../images/icons/select-dropdown.svg');
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+}
+.upiInput {
+    display: flex;
+    align-items: center;
+}
+.upiInput .imgDiv {
+    margin-right: 8px;
+}
+.upiInput .imgDiv div {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+/* .upiInput .imgDiv div img:nth-child(1){
+        animation-delay:0s;
+}
+.upiInput .imgDiv div img:nth-child(2){
+    animation-delay: 4s;
+}
+.upiInput .imgDiv div img:nth-child(3){
+    animation-delay:8s;
+}
+.upiInput .imgDiv div img:nth-child(4){
+animation-delay: 12s;
+}
+.upiInput .imgDiv div img:nth-child(5){
+    animation-delay:26s;
+}
+.upiInput .imgDiv div img {
+    position: absolute;
+    animation: 20s autoplay2 infinite ease-in-out}
+    @keyframes autoplay2 {
+        0% {top: 100%}
+        4% {top: -100%}
+        33.33% {top: 0%}
+        37.33% {top: -100%}
+        100% {top: -100%}
+      } */
+/* upload details page */
+.uploadDocumentInnerDiv {
+    position: relative;
+    width: 150px;
+    height: 94.19px;
+    border: 1px solid #8B8A90;
+    border-radius: 10px;
+    margin: 3rem auto 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+.uploadBtn {
+    position: absolute;
+    background: #00A52E;
+    border-radius: 50px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: -14px;
+    top: -24px;
+    cursor: pointer;
+}
+.uploadBtn:hover {
+    background: var(--light-green-clr);
+}
+.uploadDocumentInnerDiv .uploadText p:first-child {
+    margin: 0;
+    color: var(--black-clr2);
+    font-size: 12px;
+    font-family: montserrat-medium;
+    text-align: center;
+}
+.uploadDocumentInnerDiv .uploadText p:last-child {
+    margin: 0;
+    color: #FF0000;
+    font-size: 8px;
+    font-family: montserrat-medium;
+    text-align: center;
+}
+.uploadDocumentMainDiv label {
+    color: var(--black-clr1);
+    font-size: 14px;
+    font-family: montserrat-semibold;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+.uploadDocumentMainDiv input {
+    color: var(--black-clr1);
+    font-size: 14px;
+    margin: 5px auto 0 auto;
+    width: 100%;
+    height: 45px;
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    padding: 0 15px;
+    font-family: montserrat-medium;
+    outline: none;
+    box-shadow: none;
+}
+.uploadDocumentMainDiv input::placeholder {
+    color: #DDDDDD;
+    font-size: 14px;
+    font-family: montserrat-medium;
+}
+.minimumMedatory {
+    font-family: montserrat-medium;
+    font-size: 12px;
+    color: #FF0000;
+}
+.carUploadDocumentMainDiv {
+    border: 1px solid #8B8A90;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 1rem;
+    width: 100%;
+    height: 82px;
+    padding: 10px;
+}
+.CarUploadBtn {
+    background: #00A52E;
+    border-radius: 50px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: -14px;
+    top: -14px;
+    cursor: pointer;
+    margin: 0 auto;
+}
+.carUploadText p {
+    margin: 0;
+    margin-top: 5px;
+    color: var(--black-clr1);
+    font-size: 12px;
+    font-family: montserrat-medium;
+    text-align: center;
+}
+.imageBtmDelDiv {
+    position: absolute;
+    border: 1px solid #FF0000;
+    background: var(--white-clr);
+    height: 21px;
+    width: 21px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    right: -10.5px;
+    top: -10.5px;
+}
+.driverHeroPara {
+    margin: 0;
+    margin-top: 5px;
+    color: var(--white-clr);
+    font-size: 12px;
+    font-family: montserrat-medium;
+    text-align: center;
+    margin-top: 50px;
+}
+.driverHeroParaDiv {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.driverHeroParaDiv p {
+    font-family: montserrat-bold;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.driverHeroParaDiv p span {
+    font-family: montserrat-medium;
+    font-size: 12px;
+}
+.driverHeroParaDiv .driverSubPara {
+    font-size: 10px;
+    line-height: 12px;
+    text-align: center;
+    color: #FFD700;
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.joinNowBtn {
+    border: 1px solid var(--light-green-clr);
+    border-radius: 50px;
+    width: 130px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--light-green-clr);
+    text-decoration: none;
+    margin: 10px auto 50px auto;
+    font-size: 14px;
+    font-family: montserrat-medium;
+    color: var(--light-green-clr);
+}
+.joinNowBtn:hover {
+    color: var(--black-clr2);
+    background: var(--light-green-clr);
+}
+.whyHoboRideDiv {
+    padding: 50px 15px;
+}
+.docReqMainDiv .docDivHead1 .docReqEachDiv img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.docDivHead1 .docReqEachDiv {
+    position: relative;
+    border: 1px solid #4DDA64;
+    border-radius: 5px;
+    height: 100px;
+    width: calc(100% - 16px);
+    margin-left: auto;
+}
+.docDivHead1 .docReqEachDiv .docNumber {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background: #4DDA64;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat-bold;
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #000000;
+    left: -16px;
+    top: -16px;
+}
+.docDivHead1 .documentName {
+    font-size: 14px;
+    color: var(--light-green-clr);
+    font-family: montserrat-bold;
+    margin: 0;
+    margin-top: 5px;
+    text-align: center;
+    margin-left: 16px;
+}
+.docReqMainDiv .docDivHead2 .docReqEachDiv img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.docDivHead2 .docReqEachDiv {
+    position: relative;
+    border: 1px solid #FF6776;
+    border-radius: 5px;
+    height: 100px;
+    width: calc(100% - 16px);
+    margin-left: auto;
+}
+.docDivHead2 .docReqEachDiv .docNumber {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background: #FF6776;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat-bold;
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #000000;
+    left: -16px;
+    top: -16px;
+}
+.docDivHead2 .documentName {
+    font-size: 14px;
+    color: #FF0019;
+    font-family: montserrat-bold;
+    margin: 0;
+    margin-top: 5px;
+    text-align: center;
+    margin-left: 16px;
+}
+.docReqMainDiv .docDivHead3 .docReqEachDiv img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.docDivHead3 .docReqEachDiv {
+    position: relative;
+    border: 1px solid #00A9F6;
+    border-radius: 5px;
+    height: 100px;
+    width: calc(100% - 16px);
+    margin-left: auto;
+}
+.docDivHead3 .docReqEachDiv .docNumber {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background: #00A9F6;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat-bold;
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #000000;
+    left: -16px;
+    top: -16px;
+}
+.docDivHead3 .documentName {
+    font-size: 14px;
+    color: #005A83;
+    font-family: montserrat-bold;
+    margin: 0;
+    margin-top: 5px;
+    text-align: center;
+    margin-left: 16px;
+}
+.docReqMainDiv .docDivHead4 .docReqEachDiv img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.docDivHead4 .docReqEachDiv {
+    position: relative;
+    border: 1px solid #FF30AC;
+    border-radius: 5px;
+    height: 100px;
+    width: calc(100% - 16px);
+    margin-left: auto;
+}
+.docDivHead4 .docReqEachDiv .docNumber {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background: #FF30AC;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat-bold;
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #000000;
+    left: -16px;
+    top: -16px;
+}
+.docDivHead4 .documentName {
+    font-size: 14px;
+    color: #FF0099;
+    font-family: montserrat-bold;
+    margin: 0;
+    margin-top: 5px;
+    text-align: center;
+    margin-left: 16px;
+}
+.homeLoginBtn {
+    display: block;
+    width: 175px !important;
+    height: 45px;
+    background: var(--yellow-clr);
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    text-align: center;
+    color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto !important;
+}
+.homeLoginBtn:hover {
+    background: transparent;
+    border: 1px solid var(--yellow-clr);
+    color: var(--yellow-clr);
+}
+.acceptTermDiv {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+.acceptTermDiv .checkBocLabel {
+    border: 1px solid var(--light-green-clr);
+    border-radius: 2px;
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+    position: relative;
+    display: block;
+    cursor: pointer;
+}
+.acceptTermDiv .checkBocLabel::before {
+    position: absolute;
+    content: '\2714';
+    font-size: 18px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+.acceptTermDiv input:checked~.checkBocLabel {
+    background: var(--light-green-clr);
+}
+.acceptTermDiv .checkTextLabel {
+    color: var(--black-clr1);
+    font-size: 14px;
+    font-family: montserrat-medium;
+}
+.acceptTermDiv .checkTextLabel a {
+    color: var(--blue-clr);
+}
+.acceptBookingBtn {
+    display: block;
+    width: 199px;
+    height: 45px;
+    background: var(--yellow-clr);
+    border: 1px solid var(--yellow-clr);
+    border-radius: 50px;
+    margin: 25px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-semibold;
+    text-decoration: none;
+}
+.acceptBookingBtn:hover {
+    background: transparent;
+    border: 1px solid var(--yellow-clr);
+    color: var(--yellow-clr);
+}
+.rideChargeFormDiv {
+    background: #F9F9F9;
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 15px;
+}
+.rideChargeFormDiv label {
+    font-family: montserrat-medium;
+    font-size: 14px;
+    color: var(--black-clr2);
+}
+.rideChargeFormDiv label span {
+    color: #FF0000;
+}
+.rideChargeFormDiv input {
+    width: 100%;
+    height: 45px;
+    background: #FFFFFF;
+    border: 1px solid #E6E6E6;
+    border-radius: 50px;
+    padding: 0 15px;
+    outline: none;
+    box-shadow: none;
+}
+.rideChargeFormDiv input::placeholder {
+    color: var(--black-clr3);
+}
+.platformChargeHead {
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: #053F5E;
+    margin: 0;
+    margin-top: 12px;
+    text-align: center;
+}
+.platformChargePrice {
+    width: 158px;
+    height: 30px;
+    background: #E9E9E9;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 5px auto 0 auto;
+    font-size: 14px;
+    color: var(--black-clr1);
+    font-family: montserrat-semibold;
+}
+.passengerNumberPara {
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--orange-clr);
+    margin: 0 0 10px 0;
+}
+.callNowBtn {
+    text-decoration: none;
+    font-family: montserrat-medium;
+    font-size: 10px;
+    color: var(--black-clr1);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.callNowBtn img {
+    margin-right: 5px;
+}
+.callNowBtn:hover {
+    color: var(--blue-clr);
+}
+.cancelModalBtn {
+    display: block;
+    background: var(--yellow-clr);
+    width: 200px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr1);
+    text-decoration: none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.cancelModalBtn:hover {
+    border: 1px solid var(--yellow-clr);
+    background: var(--white-clr);
+    color: var(--yellow-clr);
+}
+.cancelModalBtnDeactive {
+    display: block;
+    background: #E6E1CB;
+    border: 1px solid #E5E1CB;
+    width: 200px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: #8B8A90;
+    text-decoration: none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.cancelModalBtnDeactive:hover {
+    color: #8B8A90;
+}
+
+
+
+
+.paymentSwitch {
+    position: relative;
+    display: inline-block;
+    width: 36px;
+    height: 21px;
+}
+.paymentSwitch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.paymentSlider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s cubic-bezier(0, 1, 0.5, 1);
+    border-radius: 50px;
+}
+.paymentSlider:before {
+    position: absolute;
+    content: "";
+    height: 15px;
+    width: 15px;
+    left: 3px;
+    bottom: 2.7px;
+    background-color: var(--white-clr);
+    -webkit-transition: .4s;
+    transition: .4s cubic-bezier(0, 1, 0.5, 1);
+    border-radius: 50%;
+}
+.paymentSwitch input:checked+.paymentSlider {
+    background-color: var(--light-green-clr);
+}
+
+.paymentSwitch :checked+.paymentSlider:before {
+    -webkit-transform: translateX(15px);
+    -ms-transform: translateX(15px);
+    transform: translateX(15px);
+}
+.areUAvailableDiv {
+    background: linear-gradient(89.93deg, rgba(255, 215, 0, 0.2) 0.02%, rgba(5, 63, 94, 0.016) 99.9%);
+    border: 1px solid var(--yellow-clr);
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.areUAvailableDiv p {
+    margin: 0;
+    filter: drop-shadow(0px 3px 3px rgba(0, 0, 0, 0.25));
+    font-family: montserrat-bold;
+    font-size: 14px;
+    color: var(--blue-clr);
+}
+/* Settlement Csss Start */
+.settlementMainDiv {
+    background: #FFFFFF;
+    border: 1px solid rgba(17, 81, 115, 0.15);
+    box-shadow: 2px 2px 10px #EFEFEF;
+    border-radius: 5px;
+}
+.settlementHeadingDiv {
+    padding: 10px 15px;
+    border-bottom: 1px solid #CACACA;
+}
+.settlementHeadingDiv p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--blue-clr);
+    font-family: montserrat-bold;
+}
+.settlementHeadingDiv p span {
+    color: var(--orange-clr);
+}
+.settlementInnerDiv {
+    padding: 10px 15px;
+}
+.settlementInnerDiv p {
+    font-family: montserrat-semibold;
+    font-size: 14px;
+    color: var(--black-clr1);
+    margin: 0;
+    margin-bottom: 10px;
+}
+.settlementInnerDiv p span {
+    color: var(--black-clr2);
+}
+.settlementInnerDiv p .redText {
+    color: #9D3E17;
+}
+.settlementInnerDiv p .greenTxt {
+    color: var(--dark-green-clr);
+}
+.settlementContDiv {
+    margin: 25px auto;
+}
+.settlementContDiv .needToPay {
+    font-size: 12px;
+    font-family: montserrat-semibold;
+    color: var(--black-clr2);
+    margin: 0;
+    text-align: center;
+}
+.settlementContDiv .totalCostTopay {
+    font-size: 16px;
+    font-family: montserrat-bold;
+    color: var(--white-clr);
+    background: rgba(17, 81, 115, 0.74);
+    border-radius: 5px;
+    width: 219px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px auto;
+}
+.settlementContDiv .settlementNotice {
+    font-family: montserrat-medium;
+    font-size: 8px;
+    color: #FF002E;
+    text-align: center;
+}
+.settlementPayBtn {
+    display: block;
+    background: var(--yellow-clr);
+    width: 200px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr1);
+    text-decoration: none;
+    margin-top: 25px;
+    margin: 0 auto;
+}
+.settlementPayBtn:hover {
+    border: 1px solid var(--yellow-clr);
+    background: var(--white-clr);
+    color: var(--yellow-clr);
+}
+.alreadyPaidBtn {
+    display: block;
+    width: 200px;
+    height: 45px;
+    background: #4DDA64;
+    border: 1px solid #4DDA64;
+    border-radius: 50px;
+    font-family: montserrat-semibold;
+    font-size: 16px;
+    color: var(--black-clr1);
+    text-decoration: none;
+    margin-top: 25px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    pointer-events: none;
+}
+/* Settlement Css End */
+/* Ride Details Css start */
+.rideDetailsMainDiv.upcoming {
+    background: rgba(255, 215, 0, 0.05);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 15px;
+}
+.rideDetailsMainDiv.previous {
+    background: rgba(202, 202, 202, 0.15);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+
+
+.rideDetailsMainDiv.previous .eRecieptId {
+    color: var(--black-clr1);
+}
+.rideDetailsMainDiv.previous .eRecieptId span {
+    color: var(--black-clr3);
+}
+.rideDetailsMainDiv.previous .carTypeAndModelDiv p:last-child span {
+    color: var(--black-clr3);
+}
+
+.rideDetailsMainDiv.previous .locationParaDiv p:nth-child(2) {
+    color: var(--black-clr2);
+}
+.rideDetailsMainDiv.previous .locationParaDiv p:nth-child(3) {
+    color: var(--black-clr3);
+}
+
+.rideDetailsMainDiv.previous .dOjMainDiv div {
+    background: linear-gradient(94.09deg, #8B8A90 0%, #CACACA 53.45%, #8B8A90 100%);
+}
+.rideDetailsMainDiv.previous img {
+    filter: grayscale(100%);
+}
+.rideDetailsMainDiv.previous .passengerNumberPara {
+    color: var(--black-clr3);
+}
+.rideDetailsMainDiv.previous .cancelModalBtn {
+    background: #CACACA;
+    color: var(--black-clr3);
+    border: 1px solid #CACACA;
+}
+
+
+
+
+
+
+
+.rideDetailsMainDiv.cancelled {
+    position: relative;
+    background: rgba(202, 202, 202, 0.15);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    padding: 15px;
+    pointer-events: none;
+    user-select: none;
+}
+
+
+
+.rideDetailsMainDiv.cancelled .eRecieptId {
+    color: var(--black-clr1);
+}
+.rideDetailsMainDiv.cancelled .eRecieptId span {
+    color: var(--black-clr3);
+}
+.rideDetailsMainDiv.cancelled .carTypeAndModelDiv p:last-child span {
+    color: var(--black-clr3);
+}
+
+.rideDetailsMainDiv.cancelled .locationParaDiv p:nth-child(2) {
+    color: var(--black-clr2);
+}
+.rideDetailsMainDiv.cancelled .locationParaDiv p:nth-child(3) {
+    color: var(--black-clr3);
+}
+
+.rideDetailsMainDiv.cancelled .dOjMainDiv div {
+    background: linear-gradient(94.09deg, #8B8A90 0%, #CACACA 53.45%, #8B8A90 100%);
+}
+.rideDetailsMainDiv.cancelled img {
+    filter: grayscale(100%);
+}
+.rideDetailsMainDiv.cancelled .passengerNumberPara {
+    color: var(--black-clr3);
+}
+.rideDetailsMainDiv.cancelled .cancelModalBtn {
+    background: #CACACA;
+    color: var(--black-clr3);
+    border: 1px solid #CACACA;
+}
+.rideDetailsMainDiv.cancelled::after {
+    content: 'Cancelled';
+    position: absolute;
+    background: rgba(148, 152, 155, 0.65);
+    border-radius: 5px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 192px;
+    text-align: center;
+    font-size: 14px;
+    font-family: montserrat-bold;
+    color: var(--white-clr);
+    padding: 0.2rem;
+}
+/* Ride Details Css end */
+/********************************
+Driver portal css end here 
+********************************/
+
+

@@ -1,0 +1,112 @@
+@media (max-width: 767px) {
+    .common-container {
+        padding-inline: 35px;
+    }
+    .steps-div {
+        flex-wrap: wrap;
+        gap: 15px;
+
+        span {
+            height: 10px;
+        }
+        & .each-steps {
+            align-items: center;
+            flex-direction: column;
+            .step-text {
+                align-items: center;
+                label {
+                    text-align: center;
+                }
+                p {
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .common-container {
+        padding-inline: 15px;
+    }
+    .common-inner-section {
+        .form-button-div {
+            flex-direction: column-reverse;
+            gap: 15px;
+
+            .invisible {
+                display: none;
+            }
+        }
+
+        .steps-div {
+            flex-wrap: wrap;
+            gap: 15px;
+
+            span {
+                height: 10px;
+            }
+            & .each-steps {
+                align-items: center;
+                flex-direction: column;
+                .icon-div {
+                    width: 42px;
+                    height: 42px;
+                }
+                .step-text {
+                    align-items: center;
+                    label {
+                        font-size: 12px;
+                        text-align: center;
+                    }
+                    p {
+                        font-size: 14px;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+
+    .successfull-section {
+        h1 {
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+    }
+}
+
+@media (max-width: 350px) {
+    .common-inner-section {
+        .steps-div {
+            flex-wrap: wrap;
+            gap: 15px;
+
+            span {
+                height: 10px;
+            }
+            & .each-steps {
+                align-items: center;
+                flex-direction: column;
+                .icon-div {
+                    width: 36px;
+                    height: 36px;
+                }
+                .step-text {
+                    align-items: center;
+                    label {
+                        font-size: 10px;
+                        text-align: center;
+                    }
+                    p {
+                        font-size: 12px;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Login</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0">
+                <!-- Auth nav area start -->
+                <section>
+                    <div class="authTopDiv">
+                        <img src="../images/icons/navbar-bg.png" alt="Nav Background" class="navBgImage">
+                        <p class="authHelloPara">HELLO!</p>
+                        <p class="authNavBottomPara">Partner Login <br> <span>hoboride.com</span></p>
+                    </div>
+                </section>
+                <!-- Auth nav area end -->
+
+                <!-- Auth nav area start -->
+                <section class="allMiddleSection">
+                    <div class="backBtnDiv">
+                        <a href="javascript:void(0)" class="commonBackButton"><img src="../images/icons/back-arrow.svg" alt="Back Icon">Back</a>
+                    </div>
+                    <!-- If user not login when booking start -->
+                    <p class="notLogedInNotice d-none">Login or Signup to continue</p>
+                    <!-- If user not login when booking End -->
+                    <p class="authMiddlePara">Enter your mobile number <br> to login or register</p>
+                    <div class="authInputMainDiv">                      
+                        <input type="type" placeholder="Phone Number">
+                        <img src="../images/icons/call.svg" alt="Call" class="inputLeftImg">
+                        <img src="../images/icons/input-cross.svg" alt="Call" class="inputCrossImg">
+                    </div>
+                    <a href="otp-verification.html" class="allAuthBtn">Submit</a>
+                    <p class="authBottomPara">By creating an account, you agree to our <br>
+                        <a href="javascript:void(0)">term of service</a> and <a href="javascript:void(0)">privacy policy</a>
+                    </p>
+                </section>
+                <!-- Auth nav area end -->
+            </div>
+        </div>
+    </div>
+    <script src="../js/custom.js"></script>
+    <script>
+        // clear each inputs
+        var clearAllInputs = document.querySelectorAll('.inputCrossImg');
+        clearAllInputs.forEach(function (clearEachInputs) {
+            clearEachInputs.addEventListener('click', function (e) {
+                this.parentElement.firstElementChild.value = "";
+            })
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+.dark-mode {
+    .each-cards {
+        &.card1 {
+            background: #00c7a8;
+            border-color: #00c7a8;
+        }
+        &.card2 {
+            background: #7d60fa;
+            border-color: #7d60fa;
+        }
+        &.card3 {
+            background: #f39e50;
+            border-color: #f39e50;
+        }
+        &.card4 {
+            background: #1e9ff3;
+            border-color: #1e9ff3;
+        }
+        & .progress {
+            background-color: #ffffff54;
+            p {
+                background-color: #fff;
+            }
+        }
+    }
+    .dashboard-right-part .header-noty-div .close-btn svg path {
+        stroke: #fff;
+    }
+    .mode-button {
+        img:first-child {
+            display: block;
+        }
+        img:last-child {
+            display: none;
+        }
+    }
+    .units img,
+    .topics img,
+    .unit img,
+    .topic img {
+        filter: invert(1);
+    }
+    .course-details-div .accordion-item {
+        .accordion-button,
+        .accordion-body {
+            &::after {
+                filter: invert(1);
+            }
+            &::before {
+                background: #4f4f4f;
+            }
+        }
+    }
+
+    .course-details-div .step-icon {
+        background-color: #000;
+        border-color: #000;
+    }
+    .not-attemped .exam-status {
+        border-color: #fff;
+        background-color: transparent;
+        color: #fff;
+    }
+    .not-qualified .exam-status {
+        background-color: transparent;
+        color: #ff5d5d;
+    }
+    .qualified .exam-status {
+        background-color: transparent;
+        color: #5dff75;
+    }
+
+    .each-details-div {
+        background-color: #555 !important;
+    }
+
+    .form-control:disabled {
+        background: #666;
+        border-color: #666;
+        color: #c2c2c2;
+    }
+    .form-control {
+        background-color: #333;
+        border-color: #333;
+        color: #fff;
+    }
+    .custom-date-input:disabled ~ #formattedDate {
+        background: #666;
+        border-color: #666;
+        color: #c2c2c2;
+    }
+    .custom-date-input ~ #formattedDate {
+        background-color: #333;
+        border-color: #333;
+        color: #c2c2c2;
+    }
+    .custom-date-input ~ #formattedDate.selected {
+        color: #fff;
+    }
+    input[type="date"]:before {
+        content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M3.125 10.4165V20.8335C3.125 21.1097 3.23473 21.3746 3.43005 21.5699C3.62537 21.7653 3.89028 21.875 4.1665 21.875H20.8335C21.1097 21.875 21.3746 21.7653 21.57 21.5699C21.7653 21.3746 21.875 21.1097 21.875 20.8335V10.4165M3.125 10.4165H21.875M3.125 10.4165V6.25C3.125 5.97377 3.23473 5.70886 3.43005 5.51354C3.62537 5.31823 3.89028 5.2085 4.1665 5.2085H20.8335C21.1097 5.2085 21.3746 5.31823 21.57 5.51354C21.7653 5.70886 21.875 5.97377 21.875 6.25V10.4165" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.6665 3.125V7.2915M8.3335 3.125V7.2915" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    }
+
+    .interests-container.disabled .interests-input {
+        background: #666;
+        border-color: #666;
+        color: #c2c2c2;
+    }
+    .interests-container .interests-input {
+        background: #333;
+        border-color: #333;
+        color: #fff;
+    }
+    .interests-input .interest-placeholder {
+        color: #c2c2c2;
+    }
+    .interests-dropdown {
+        background: #333;
+        border-color: #333;
+    }
+    #dropdown-search {
+        color: #fff;
+        border-color: #555;
+    }
+    .interest-options {
+        background: #555;
+    }
+    .interest-options.selected {
+        background-color: #4298f4;
+    }
+    #more-tags {
+        color: #fff;
+    }
+    .individual-course-detail-box .inner-div {
+        border: #3c3c3c;
+    }
+    
+    .icon-right img{
+        filter: invert(1);
+    }
+    .form-control:disabled ~ .icon-right img{
+        opacity: 0.2;
+    }
+
+    .mcq-result-noty-para.passed {
+        background: transparent;
+        color: #0fff57;
+        border: 1px solid #0fff57;
+    }
+    .mcq-result-noty-para.failed {
+        background: transparent;
+        color: #ff0f0f;
+        border: 1px solid #ff0f0f;
+    }
+    .profile-area-div .left-part .img-div{
+        .img{
+            background-color: #242424;
+        }
+        label{
+         
+           background-color: #242424;
+        }
+    } 
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travisora | Time to Travel</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/daterangepicker.css" />
+    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="css/responsive.min.css" />
+  </head>
+  <body>
+    <main class="main d-flex flex-column">
+      <nav class="navbar">
+        <div class="container">
+          <a class="nav-link" href="index.html"
+            ><img
+              src="images/travisora.svg"
+              class="img-fluid"
+              width="135"
+              alt="Travisora Logo"
+          /></a>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <button onclick="openNav()" class="btn px-0">
+                <svg width="39" height="35" viewBox="0 0 39 35" fill="none">
+                  <path
+                    d="M37.3045 27.0195C37.3045 28.0151 36.513 28.8206 35.5387 28.8206H21.3233C20.855 28.8206 20.4058 28.6309 20.0747 28.2931C19.7435 27.9553 19.5575 27.4972 19.5575 27.0195C19.5575 26.5418 19.7435 26.0836 20.0747 25.7459C20.4058 25.4081 20.855 25.2183 21.3233 25.2183H35.5387C36.5148 25.2183 37.3045 26.0239 37.3045 27.0195ZM37.3045 17.8529C37.3045 18.8485 36.513 19.6541 35.5387 19.6541H3.57626C3.10793 19.6541 2.65878 19.4643 2.32763 19.1265C1.99647 18.7888 1.81042 18.3306 1.81042 17.8529C1.81042 17.3752 1.99647 16.9171 2.32763 16.5793C2.65878 16.2416 3.10793 16.0518 3.57626 16.0518H35.5387C36.5148 16.0518 37.3045 16.8591 37.3045 17.8529ZM35.5387 10.4876C36.007 10.4876 36.4562 10.2978 36.7873 9.96001C37.1185 9.62223 37.3045 9.1641 37.3045 8.6864C37.3045 8.20871 37.1185 7.75058 36.7873 7.4128C36.4562 7.07502 36.007 6.88525 35.5387 6.88525H14.2245C13.9926 6.88525 13.763 6.93184 13.5487 7.02236C13.3345 7.11287 13.1398 7.24555 12.9759 7.4128C12.8119 7.58005 12.6818 7.77861 12.5931 7.99713C12.5043 8.21566 12.4587 8.44987 12.4587 8.6864C12.4587 8.92293 12.5043 9.15715 12.5931 9.37567C12.6818 9.5942 12.8119 9.79276 12.9759 9.96001C13.1398 10.1273 13.3345 10.2599 13.5487 10.3504C13.763 10.441 13.9926 10.4876 14.2245 10.4876H35.5387Z"
+                    fill="white"
+                  />
+                </svg>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <section
+        class="middle-section d-flex justify-content-center align-items-center"
+      >
+        <div class="middle-div text-center text-white">
+          <h1 class="main-heading font-700">
+            Easy Platform to <br />
+            schedule your Travels
+          </h1>
+          <p class="main-para font-500">
+            Get an online dashboard to keep record of all your travel details
+          </p>
+          <form autocomplete="off" action="trip-details.html">
+            <div class="input-div d-flex flex-column flex-md-row column-gap-2">
+              <div class="flex-1 autocomplete position-relative">
+                  <input
+                    id="dateRange"
+                    type="text"
+                    class="form-control input-custom"
+                    placeholder="Choose the time period for travel"
+                  />
+                  <i>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M17 13.75C17.2652 13.75 17.5196 13.6446 17.7071 13.4571C17.8946 13.2696 18 13.0152 18 12.75C18 12.4848 17.8946 12.2304 17.7071 12.0429C17.5196 11.8554 17.2652 11.75 17 11.75C16.7348 11.75 16.4804 11.8554 16.2929 12.0429C16.1054 12.2304 16 12.4848 16 12.75C16 13.0152 16.1054 13.2696 16.2929 13.4571C16.4804 13.6446 16.7348 13.75 17 13.75ZM17 17.75C17.2652 17.75 17.5196 17.6446 17.7071 17.4571C17.8946 17.2696 18 17.0152 18 16.75C18 16.4848 17.8946 16.2304 17.7071 16.0429C17.5196 15.8554 17.2652 15.75 17 15.75C16.7348 15.75 16.4804 15.8554 16.2929 16.0429C16.1054 16.2304 16 16.4848 16 16.75C16 17.0152 16.1054 17.2696 16.2929 17.4571C16.4804 17.6446 16.7348 17.75 17 17.75ZM13 12.75C13 13.0152 12.8946 13.2696 12.7071 13.4571C12.5196 13.6446 12.2652 13.75 12 13.75C11.7348 13.75 11.4804 13.6446 11.2929 13.4571C11.1054 13.2696 11 13.0152 11 12.75C11 12.4848 11.1054 12.2304 11.2929 12.0429C11.4804 11.8554 11.7348 11.75 12 11.75C12.2652 11.75 12.5196 11.8554 12.7071 12.0429C12.8946 12.2304 13 12.4848 13 12.75ZM13 16.75C13 17.0152 12.8946 17.2696 12.7071 17.4571C12.5196 17.6446 12.2652 17.75 12 17.75C11.7348 17.75 11.4804 17.6446 11.2929 17.4571C11.1054 17.2696 11 17.0152 11 16.75C11 16.4848 11.1054 16.2304 11.2929 16.0429C11.4804 15.8554 11.7348 15.75 12 15.75C12.2652 15.75 12.5196 15.8554 12.7071 16.0429C12.8946 16.2304 13 16.4848 13 16.75ZM7 13.75C7.26522 13.75 7.51957 13.6446 7.70711 13.4571C7.89464 13.2696 8 13.0152 8 12.75C8 12.4848 7.89464 12.2304 7.70711 12.0429C7.51957 11.8554 7.26522 11.75 7 11.75C6.73478 11.75 6.48043 11.8554 6.29289 12.0429C6.10536 12.2304 6 12.4848 6 12.75C6 13.0152 6.10536 13.2696 6.29289 13.4571C6.48043 13.6446 6.73478 13.75 7 13.75ZM7 17.75C7.26522 17.75 7.51957 17.6446 7.70711 17.4571C7.89464 17.2696 8 17.0152 8 16.75C8 16.4848 7.89464 16.2304 7.70711 16.0429C7.51957 15.8554 7.26522 15.75 7 15.75C6.73478 15.75 6.48043 15.8554 6.29289 16.0429C6.10536 16.2304 6 16.4848 6 16.75C6 17.0152 6.10536 17.2696 6.29289 17.4571C6.48043 17.6446 6.73478 17.75 7 17.75Z"
+                        fill="#999999"
+                      />
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M7 1.5C7.19891 1.5 7.38968 1.57902 7.53033 1.71967C7.67098 1.86032 7.75 2.05109 7.75 2.25V3.013C8.412 3 9.141 3 9.943 3H14.056C14.859 3 15.588 3 16.25 3.013V2.25C16.25 2.05109 16.329 1.86032 16.4697 1.71967C16.6103 1.57902 16.8011 1.5 17 1.5C17.1989 1.5 17.3897 1.57902 17.5303 1.71967C17.671 1.86032 17.75 2.05109 17.75 2.25V3.077C18.01 3.097 18.256 3.122 18.489 3.153C19.661 3.311 20.61 3.643 21.359 4.391C22.107 5.14 22.439 6.089 22.597 7.261C22.75 8.401 22.75 9.856 22.75 11.694V13.806C22.75 15.644 22.75 17.1 22.597 18.239C22.439 19.411 22.107 20.36 21.359 21.109C20.61 21.857 19.661 22.189 18.489 22.347C17.349 22.5 15.894 22.5 14.056 22.5H9.944C8.106 22.5 6.65 22.5 5.511 22.347C4.339 22.189 3.39 21.857 2.641 21.109C1.893 20.36 1.561 19.411 1.403 18.239C1.25 17.099 1.25 15.644 1.25 13.806V11.694C1.25 9.856 1.25 8.4 1.403 7.261C1.561 6.089 1.893 5.14 2.641 4.391C3.39 3.643 4.339 3.311 5.511 3.153C5.744 3.122 5.991 3.097 6.25 3.077V2.25C6.25 2.05109 6.32902 1.86032 6.46967 1.71967C6.61032 1.57902 6.80109 1.5 7 1.5ZM5.71 4.64C4.705 4.775 4.125 5.029 3.702 5.452C3.279 5.875 3.025 6.455 2.89 7.461C2.867 7.631 2.848 7.811 2.832 8H21.168C21.152 7.81 21.133 7.631 21.11 7.46C20.975 6.455 20.721 5.875 20.298 5.452C19.875 5.029 19.295 4.775 18.289 4.64C17.262 4.502 15.907 4.5 14 4.5H10C8.093 4.5 6.739 4.502 5.71 4.64ZM2.75 11.75C2.75 10.896 2.75 10.153 2.763 9.5H21.237C21.25 10.153 21.25 10.896 21.25 11.75V13.75C21.25 15.657 21.248 17.012 21.11 18.04C20.975 19.045 20.721 19.625 20.298 20.048C19.875 20.471 19.295 20.725 18.289 20.86C17.262 20.998 15.907 21 14 21H10C8.093 21 6.739 20.998 5.71 20.86C4.705 20.725 4.125 20.471 3.702 20.048C3.279 19.625 3.025 19.045 2.89 18.039C2.752 17.012 2.75 15.657 2.75 13.75V11.75Z"
+                        fill="#999999"
+                      />
+                    </svg>
+                  </i>
+                </div>
+                <button class="btn blue-btn mt-3 mt-md-0">
+                  <span>Explore</span>
+                </button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <footer class="mt-auto">
+        <div class="container">
+          <ul class="nav justify-content-between text-white flex-column flex-md-row align-items-center">
+            <li class="nav-item">
+              <a
+                href="javascript:void(0)"
+                class="nav-link fs-13 text-white px-0"
+                >Terms & Conditions</a
+              >
+            </li>
+            <li class="nav-item order-3-mob">
+              <label class="nav-link fs-13 text-white"
+                >&copy; 2023 Travisora. All Rights Reserved.</label
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="javascript:void(0)"
+                class="nav-link fs-13 text-white px-0"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </main>
+
+    <div id="pageNav" class="overlay">
+      <div class="container">
+        <div
+          class="d-flex align-items-center justify-content-between border-bottom-custom"
+        >
+          <a class="nav-link" href="javascript:void(0)"
+            ><img
+              src="images/travisora.svg"
+              class="img-fluid"
+              alt="Travisora Logo"
+          /></a>
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()"
+            >&times;</a
+          >
+        </div>
+        <div class="overlay-content pt-3">
+          <div class="mb-3">
+            <a href="#">About</a>
+          </div>
+          <div class="mb-3">
+            <a href="#">Services</a>
+          </div>
+          <div class="mb-3">
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/moment.min.js"></script>
+    <script src="js/daterangepicker.js"></script>
+    <script>
+      function openNav() {
+        document.getElementById("pageNav").style.width = "100%";
+      }
+
+      function closeNav() {
+        document.getElementById("pageNav").style.width = "0%";
+      }
+    </script>
+    <script>
+      $(function () {
+        $("#dateRange").daterangepicker({
+          minDate: new Date(),
+          startDate: new Date(),
+          drops: "up",
+        });
+      });
+    </script>
+  </body>
+</html>

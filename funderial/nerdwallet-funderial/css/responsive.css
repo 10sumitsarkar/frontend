@@ -1,0 +1,206 @@
+@media (min-width: 1400px) {
+  .nav-main-section .navbar-links-ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+}
+@media (min-width:991.99px) {
+    .container-common {
+        max-width: 85%;
+    }
+    .offering-heading1 {
+        padding: 0 11rem;
+    }
+    .chat-area-div-first{
+        position: relative;
+        right: -3rem;
+    }
+}
+@media (min-width:767.99px) and (max-width:991.99px) {
+        .container-common {
+        max-width: 95%;
+    }
+    .typed-cursor {
+        font-size: 32px;
+    }
+    .hero-left-para1 {
+        font-size: 32px;
+    }
+    .hero-left-para2 {
+        font-size: 32px;
+    }
+    .hero-left-para3 {
+        font-size: 32px;
+    }
+    .hero-left-para3 span {
+        font-size: 32px;
+    }
+    .hero-left-para4 {
+        font-size: 16px;
+    }
+    .hero-form-main-div {
+        padding: 0 20px;
+    }
+    .hero-arrow-img {
+        display: none;
+    }
+}
+@media (min-width:767.99px) {
+    .hero-form-div {
+        animation-name: heroFormAni;
+        animation-duration: 2s;
+        opacity: 1;
+    }
+    @keyframes heroFormAni {
+        from {
+            right: -15rem;
+            opacity: 0;
+        }
+        to {
+            right: 0;
+            opacity: 1;
+        }
+    }
+}
+@media (max-width:767.99px) {
+    .container-common {
+        max-width: 98%;
+    }
+    .section-pad-Y {
+        padding: 50px 0;
+    }
+    .typed-cursor {
+        font-size: 32px;
+    }
+    .hero-left-para1 {
+        font-size: 32px;
+    }
+    .hero-left-para2 {
+        font-size: 32px;
+    }
+    .hero-left-para3 {
+        font-size: 32px;
+    }
+    .hero-left-para3 span {
+        font-size: 32px;
+    }
+    .hero-left-para4 {
+        font-size: 20px;
+    }
+    .hero-middle-container {
+        margin-top: 50px;
+        text-align: center;
+    }
+    .hero-input-div {
+        margin-top: 22px;
+    }
+    .hero-main-section {
+        background-image: none;
+        background: linear-gradient(180deg, #226498 50%, #226498 80%);
+    }
+    .bankrate-heading{
+        font-size: 28px;
+    }
+    .hero-arrow-img {
+        display: none;
+    }
+    .hero-form-main-div {
+        padding: 0;
+    }
+    .apply-now-btn {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+        height: 52px;
+    }
+    .hero-left-para4 {
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+    .hero-right-part {
+        margin-top: 3rem;
+        margin-bottom: 1rem;
+    }
+    .hero-form-div {
+        padding: 30px 20px;
+    }
+    .hero-form-bottom-div {
+        display: block;
+    }
+    .hero-form-bottom-div img {
+        display: block;
+        margin: 0 auto;
+        margin-top: 1rem;
+    }
+    .hero-form-heading {
+        font-size: 20px;
+    }
+    .hero-form-button {
+        font-size: 16px;
+        height: 52px;
+    }
+    .offering-row-div {
+        margin-top: 30px;
+    }
+    .offers-card-div {
+        text-align: center;
+    }
+    .best-finance-row-div {
+        margin-top: 30px;
+    }
+    .call-to-action-para1 {
+        font-size: 28px;
+    }
+    .call-to-action-para2 {
+        font-size: 16px;
+    }
+    .chat-main-div {
+        display: block;
+    }
+    .chat-area-div {
+        margin-top: 1.5rem;
+    }
+    .footer-top {
+        text-align: center;
+    }
+    .cerificate-main-div {
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+    .cerificate-main-div img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 1.5rem;
+    }
+    .cerificate-two {
+        margin-left: 0 !important;
+    }
+    .footer-contact-links li {
+        display: block;
+    }
+    .footer-social-media-section {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .obligation-financing-div{
+        padding-top: 0;
+    }
+    .video-play-button, .video-pause-button {
+        width: 50px;
+        height: 50px;
+    }
+    .offering-heading1{
+        font-size: 24px;
+    }
+    .offering-heading2{
+        font-size: 28px;
+    }
+}
+@media (min-width:548px) and (max-width:767.99px) {
+    .right-circle-img {
+        display: none;
+    }
+}

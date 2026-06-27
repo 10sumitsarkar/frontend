@@ -1,0 +1,178 @@
+@media (max-width: 1200px) {
+  .common-heading::before {
+    content: "";
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .common-heading::after {
+    content: "";
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 1199.99px) and (min-width: 767.99px) {
+  .footer-main-section .row {
+    display: flex;
+  }
+  .footer-main-section .row .foter-logo-div,
+  .footer-main-section .row .foter-links-div,
+  .footer-main-section .row .foter-contact-div {
+    width: 50%;
+  }
+  .footer-main-section .row .foter-links-div,
+  .footer-main-section .row .foter-contact-div {
+    margin-top: 3rem;
+  }
+}
+@media (max-width: 768px) {
+  .achievement-main-section .achievement-inner-div {
+    display: block;
+  }
+  .achievement-main-section .achievement-inner-div div {
+    margin-bottom: 45px;
+  }
+  .achievement-main-section .achievement-inner-div div:last-child {
+    margin-bottom: 0;
+  }
+  .testimonial-main-section .testimonial-main-div .testimonial-message {
+    text-align: center;
+  }
+  .testimonial-main-section .testimonial-main-div .testimonial-image {
+    position: static;
+    display: block;
+    margin: 0 auto 15px auto;
+  }
+  .footer-main-section {
+    text-align: center;
+  }
+  .footer-main-section .foter-logo-div p {
+    margin-inline: auto;
+    width: 100%;
+  }
+  .footer-main-section .foter-links-div,
+  .footer-main-section .foter-contact-div {
+    margin-top: 2.5rem;
+  }
+  .footer-main-section .social-icons {
+    display: flex;
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+  .py-100 {
+    padding-block: 75px;
+  }
+  .hero-main-section {
+    padding-block: 25px;
+  }
+  .hero-main-section .heading {
+    font-size: 46px;
+  }
+  .hero-main-section .after-head-para {
+    font-size: 22px;
+  }
+  .common-hero-main-div .hero-text-div h1 {
+    font-size: 46px;
+  }
+  .testimonial-main-section .testimonial-main-div {
+    padding: 45px 10px;
+  }
+  .testimonial-main-section .testimonial-main-div .testimonial-details {
+    max-width: 275px;
+  }
+  .testimonial-main-section .testimonial-main-div .testimonial-message {
+    text-align: center;
+  }
+  .testimonial-main-section .testimonial-main-div .testimonial-image {
+    position: static;
+    display: block;
+    margin: 0 auto 15px auto;
+  }
+}
+@media (max-width: 420px) {
+  .common-heading {
+    font-size: 32px;
+  }
+  .common-sub-heading {
+    font-size: 18px;
+  }
+  .hero-main-section {
+    padding-block: 25px;
+  }
+  .hero-main-section .heading {
+    font-size: 40px;
+  }
+  .hero-main-section .after-head-para {
+    font-size: 20px;
+  }
+  .common-hero-main-div .hero-text-div h1 {
+    font-size: 40px;
+  }
+  .our-service-main-section .head {
+    font-size: 28px;
+  }
+  .our-service-main-section .para {
+    font-size: 20px;
+  }
+  .about-specialize-main-div .para {
+    font-size: 20px;
+  }
+}
+@media (max-width: 360px) {
+  .common-heading {
+    font-size: 30px;
+  }
+  .hero-main-section {
+    padding-block: 25px;
+  }
+  .hero-main-section .heading {
+    font-size: 34px;
+  }
+  .hero-main-section .after-head-para {
+    font-size: 18px;
+  }
+  .common-hero-main-div .hero-text-div h1 {
+    font-size: 34px;
+  }
+  .our-service-main-section .head {
+    font-size: 24px;
+  }
+  .our-service-main-section .para {
+    font-size: 16px;
+  }
+  .cta-main-section {
+    padding-block: 50px;
+  }
+  .cta-main-section h4 {
+    font-size: 24px;
+  }
+  .cta-main-section p {
+    font-size: 18px;
+  }
+  .cta-main-section a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    background: #fff;
+    width: fit-content;
+    padding: 15px 30px 15px 30px;
+    box-shadow: 0px 2px 4px #d1d8fe;
+    color: #101820;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .cta-main-section a:hover {
+    box-shadow: 0px 2px 4px #b5c0fc;
+  }
+  .our-process-main-section .each-processes h3 {
+    font-size: 24px;
+  }
+  .our-process-main-section .each-processes p {
+    font-size: 18px;
+  }
+  .about-specialize-main-div .para {
+    font-size: 18px;
+  }
+}/*# sourceMappingURL=responsive.css.map */

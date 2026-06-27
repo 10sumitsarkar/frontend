@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Search</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+
+    <body>
+        <main>
+            <!-- Navbar start -->
+            <nav>
+                <a href="index.html"><img src="assets/images/logo/logo.svg" width="94" height="50" class="img-fluid" alt="Logo"></a>
+                <div class="profile-btn-div">
+                    <div class="profile-image-div">
+                        <img src="assets/images/icons/user.svg" class="profile-img d-none" alt="Users">
+                        <img src="assets/images/icons/user.svg" width="36" height="36" class="default-img" alt="Users">
+                    </div>
+                    <button class="btn"><img src="assets/images/icons/close-btn.svg" alt="Close"></button>
+                </div>
+            </nav>
+            <!-- Navbar end -->
+
+            <!-- Nav tab start -->
+            <section class="nav-all-tabs">
+                <div class="user-list-card follow">
+                    <div class="left-part">
+                        <div class="user-img-div">
+                            <img src="assets/images/user-1.png" alt="User">
+                        </div>
+                        <div>
+                            <p class="name">John Malziano</p>
+                            <p class="location">(San Diego, CA)</p>
+                        </div>
+                    </div>
+                    <div class="right-part">
+                        <a href="" class="view-profile-btn">View Profile</a>
+                    </div>
+                </div>
+            </section>
+            <!-- Nav tab end -->
+
+            <!-- Contents start -->
+            <div class="main-content">
+                <div class="all-chats-main-div">
+                    <div class="others-messages">
+                        <div>
+                            <div class="img-div">
+                                <img src="assets/images/user-1.png" alt="User">
+                            </div>
+                        </div>
+                        <div class="w-100">
+                            <div class="msg-div">
+                                What’s going on? This is an awesome new site!! Love it.
+                            </div>
+                            <span class="msg-timing">2/16/2024 at 3:12pm</span>
+                        </div>
+                    </div>
+                    <div class="own-messages">
+                        <div class="msg-div">
+                            Yeah it is.
+                        </div>
+                        <span class="msg-timing">2/16/2024 at 3:12pm</span>
+                    </div>
+                    <div class="others-messages">
+                        <div>
+                            <div class="img-div">
+                                <img src="assets/images/user-1.png" alt="User">
+                            </div>
+                        </div>
+                        <div class="w-100">
+                            <div class="msg-div">
+                                How did you find out about it?
+                            </div>
+                            <span class="msg-timing">2/16/2024 at 3:12pm</span>
+                        </div>
+                    </div>
+                    <div class="own-messages">
+                        <div class="msg-div">
+                            Yeah it is.
+                        </div>
+                        <span class="msg-timing">2/16/2024 at 3:12pm</span>
+                    </div>
+                </div>
+
+                <div class="chat-input-full-div">
+                    <div class="message-input-div">
+                        <div class="left-div">
+                            <input type="text" class="msg-inp" placeholder="Leave a message ...">
+                            <div class="icon-camera-div">
+                                <button class="btn">
+                                    <img src="assets/images/icons/smile.svg" alt="Smile">
+                                </button>
+                                <!-- <label>
+                                    <input type="file" hidden="">
+                                    <img src="assets/images/icons/camera.svg" alt="Camera">
+                                </label> -->
+                            </div>
+                        </div>
+                    </div>
+                    <button class="send-btn form-control">Send Message</button>
+                </div>
+            </div>
+            <!-- Contents end -->
+
+            <!-- Carefull noty start -->
+            <div class="carefull-noty-div */green-noty*">
+                <a href="javascript:void(0)">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                        <g clip-path="url(#clip0_6655_22321)">
+                            <path d="M13 0C5.8143 0 0 5.81481 0 13C0 20.1857 5.81481 26 13 26C20.1857 26 26 20.1852 26 13C26 5.8143 20.1852 0 13 0ZM13 23.9688C6.93707 23.9688 2.03125 19.0625 2.03125 13C2.03125 6.93707 6.93748 2.03125 13 2.03125C19.0629 2.03125 23.9688 6.93748 23.9688 13C23.9688 19.0629 19.0625 23.9688 13 23.9688Z" fill="#FFAE92"></path>
+                            <path d="M13 6.54688C12.4391 6.54688 11.9844 7.00157 11.9844 7.5625V14.1028C11.9844 14.6637 12.4391 15.1184 13 15.1184C13.5609 15.1184 14.0156 14.6637 14.0156 14.1028V7.5625C14.0156 7.00157 13.5609 6.54688 13 6.54688Z" fill="#FFAE92"></path>
+                            <path d="M13 19.1016C13.7572 19.1016 14.3711 18.4877 14.3711 17.7305C14.3711 16.9732 13.7572 16.3594 13 16.3594C12.2428 16.3594 11.6289 16.9732 11.6289 17.7305C11.6289 18.4877 12.2428 19.1016 13 19.1016Z" fill="#FFAE92"></path>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_6655_22321">
+                                <rect width="26" height="26" fill="white"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    Be careful when receiving messages from public users, and never share your private information.
+    
+                    <button class="close-btn" onclick="this.closest('.carefull-noty-div').remove()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 9 9" fill="none">
+                            <g clip-path="url(#clip0_6655_22332)">
+                                <path d="M5.32454 4.50779L8.82897 1.00326C9.05703 0.775306 9.05703 0.406734 8.82897 0.178779C8.60101 -0.0491763 8.23244 -0.0491763 8.00449 0.178779L4.49995 3.68331L0.995529 0.178779C0.767467 -0.0491763 0.399002 -0.0491763 0.171047 0.178779C-0.0570155 0.406734 -0.0570155 0.775306 0.171047 1.00326L3.67547 4.50779L0.171047 8.01232C-0.0570155 8.24027 -0.0570155 8.60885 0.171047 8.8368C0.28465 8.95051 0.434023 9.00763 0.583288 9.00763C0.732553 9.00763 0.881818 8.95051 0.995529 8.8368L4.49995 5.33227L8.00449 8.8368C8.1182 8.95051 8.26746 9.00763 8.41673 9.00763C8.56599 9.00763 8.71526 8.95051 8.82897 8.8368C9.05703 8.60885 9.05703 8.24027 8.82897 8.01232L5.32454 4.50779Z" fill="#FFAE92"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6655_22332">
+                                    <rect width="9" height="9" fill="white"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </button>
+                </a>
+            </div>
+            <!-- Carefull noty end -->
+        </main>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.min.js"></script>\
+        <script>
+            // Send button hide if no message type
+            $('.message-input-div .msg-inp').on('input', function () {
+                if ($('.message-input-div .msg-inp').val() == '') {
+                    $(this).closest('.chat-input-full-div').children('.send-btn').fadeOut('slow')
+                }
+                else {
+                    $(this).closest('.chat-input-full-div').children('.send-btn').fadeIn('slow')
+                }
+            });
+
+
+        </script>
+    </body>
+</html>

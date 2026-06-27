@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logos/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery.min.js"></script>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font CDN -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>Steel And Plastic</title>
+</head>
+
+<body>
+    <!-- --------------------------------
+              Navbar area start
+    --------------------------------- -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/mobile-logo.png"
+                    class="mobile-logo d-block d-lg-none d-md-block" alt="logo" width="35px"> </a>
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/white-logo.png"
+                    class="desktop-logo d-none d-lg-block" alt="logo"> </a>
+            <div class="d-block d-lg-none d-md-block" id="nav-mobile-extra-icon">
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9.39 18.78C4.21 18.78 0 14.57 0 9.39C0 4.21 4.21 0 9.39 0C14.57 0 18.78 4.21 18.78 9.39C18.78 14.57 14.57 18.78 9.39 18.78ZM9.39 3.13C5.94 3.13 3.13 5.94 3.13 9.39C3.13 12.84 5.94 15.65 9.39 15.65C12.84 15.65 15.65 12.84 15.65 9.39C15.65 5.94 12.84 3.13 9.39 3.13Z"
+                            fill="#03ABE3" />
+                        <path
+                            d="M22.43 23.9998C22.03 23.9998 21.63 23.8498 21.32 23.5398L13.81 16.0298C13.2 15.4198 13.2 14.4298 13.81 13.8198C14.42 13.2098 15.41 13.2098 16.02 13.8198L23.53 21.3298C24.14 21.9398 24.14 22.9298 23.53 23.5398C23.24 23.8498 22.84 23.9998 22.43 23.9998Z"
+                            fill="#03ABE3" />
+                    </svg>
+                </button>
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                        <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                        <path
+                            d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                            fill="white" />
+                    </svg>
+                </button>
+                <button data-bs-toggle="offcanvas" data-bs-target="#notificationoffcanvas">
+                    <svg width="26" height="30" viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" /></svg>
+                </button>
+            </div>
+            <button class="btn navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                <i class="fas fa-bars nav-collapse-button" data-bs-target="#offcanvasExample"></i>
+            </button>
+            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="selling-car.html"><button class="nav-btn">Sell a Car</button></a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <form action="#">
+                            <div class="nav-search-div dropdown"> <button class="fas fa-search"></button>
+                                <input type="search" class="form-control dropdown-toggle" id="dropdownMenuButton1"
+                                    data-bs-toggle="dropdown" aria-expanded="false" placeholder="Search" autocomplete="off">
+
+                                <div class="dropdown-menu SearchDropDownList" aria-labelledby="dropdownMenuButton1">
+                                    <div class="row w-100">
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M3</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Metallic</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button>
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                                    <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                                    <path
+                                        d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                                        fill="white" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavnotificationModal">
+                                <svg width="28" height="30" viewBox="0 0 26 30" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon-last">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavprofileModal">
+                                <svg width="50" height="50" viewBox="0 0 50 49" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M31.27 41.1806C40.1452 37.7043 44.5219 27.6914 41.0456 18.8161C37.5692 9.94091 27.5563 5.56422 18.6811 9.04054C9.80588 12.5169 5.42919 22.5298 8.90551 31.405C12.3818 40.2802 22.3947 44.6569 31.27 41.1806Z"
+                                        fill="#E9EAEB" />
+                                    <path
+                                        d="M44.2872 39.7125C43.9161 39.4277 43.8385 38.9099 44.106 38.5216C46.9451 34.4484 48.3863 29.6504 48.2655 24.628C47.9807 12.8054 38.5917 2.90727 26.795 2.01842C13.1516 0.991497 1.72606 11.7957 1.72606 25.2234C1.72606 30.0301 3.1672 34.6038 5.89415 38.513C6.16167 38.9013 6.09263 39.4191 5.71293 39.7038C5.3246 39.9973 4.76367 39.9196 4.48752 39.5226C1.56209 35.3373 0.0173959 30.4443 0.00013673 25.3097C-0.0430112 12.3222 10.1313 1.26764 23.0757 0.2925C37.7287 -0.812088 50 10.8033 50 25.2234C50 30.3925 48.4467 35.32 45.5126 39.5226C45.2365 39.9196 44.6755 39.9973 44.2872 39.7125Z"
+                                        fill="#07AAE2" />
+                                    <path
+                                        d="M24.9741 30.2892C26.9503 30.2892 30.5315 27.6485 31.0148 26.8373C31.498 26.0261 31.6879 25.2322 31.8777 24.2484C31.9209 24.0154 32.594 22.721 32.7407 22.5225C33.5519 21.4438 33.6037 18.2077 33.6037 18.2077L32.7407 17.3448C32.7407 17.3448 32.5336 14.6351 32.4128 13.3061C31.9123 9.4228 29.2457 6.98926 24.9741 6.98926C20.7111 6.98926 18.0359 9.4228 17.5354 13.3061C17.4146 14.6351 17.2074 17.3448 17.2074 17.3448L16.3445 18.2077C16.3445 18.2077 16.3963 21.4438 17.2074 22.5225C17.3541 22.721 18.0273 24.0154 18.0704 24.2484C18.2603 25.2322 18.4501 26.0261 18.9334 26.8373C19.4252 27.6399 22.9979 30.2892 24.9741 30.2892Z"
+                                        fill="white" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path
+                                        d="M24.9742 47.5479C31.0149 47.5479 36.5292 45.4509 40.5075 41.5072V38.0554C40.0242 36.3294 38.6435 35.4406 37.0556 34.6035L31.0149 32.0146C31.0149 32.0146 27.9082 34.6035 24.9742 34.6035C22.0401 34.6035 19.7964 32.0146 19.7964 32.0146L12.8928 34.6035C11.3049 35.4406 9.92418 36.3294 9.44092 38.0554V41.5072C13.4192 45.4423 18.9335 47.5479 24.9742 47.5479Z"
+                                        fill="#07AAE2" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path d="M19.7964 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                    <path d="M30.1519 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- mobile profile slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in">
+            <a href=""><img src="images/logos/blue-logo.png" alt="" width="202" height="50"></a>
+            <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                aria-label="Close"><img src="images/icons/slider-close-white.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas">
+            <div class="mobile-slider-body-div1">
+                <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                <p class="mobile-slider-body-div1-para">Parug Demircioğlu</p>
+            </div>
+             <div class="mobile-slider-body-div2">
+                <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                <a href="sell-a-car.html">
+                    <p class="mobile-slider-body-div2-para">Sell a Car</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/message.png" width="48" height="48" alt="">
+                <a href="my-message.html">
+                    <p class="mobile-slider-body-div2-para">My Messages</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                <a href="my-listing.html">
+                    <p class="mobile-slider-body-div2-para">My Listings</p>
+                </a>
+            </div>
+            <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime1">
+                                <div class="white-part"><span id="mobilecarouselhours1">00</span>:<span
+                                        id="mobilecarouselmins1">00</span>:<span id="mobilecarouselseconds1">00</span></div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime2">
+                                <div class="white-part"><span id="mobilecarouselhours2">00</span>:<span
+                                        id="mobilecarouselmins2">00</span>:<span id="mobilecarouselseconds2">00</span></div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime3">
+                                <div class="white-part"><span id="mobilecarouselhours3">00</span>:<span
+                                        id="mobilecarouselmins3">00</span>:<span id="mobilecarouselseconds3">00</span></div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div class="mobile-slider-body-div3">
+                <p class="mobile-slider-body-div3-para">1986 Porsche 911</p>
+            </div>
+            <div class="mobile-slider-body-div4">
+                <img src="images/icons/logout.png" width="48" height="48" alt="">
+                <a href="#">
+                    <p class="mobile-slider-body-div4-para">Log Out</p>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- mobile profile slider end -->
+    <!-- desktop profile model start -->
+    <div class="modal fade" id="NavprofileModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog profile-model-innerdiv">
+            <div class="modal-content profile-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="profile-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body profiles-modal-divs">
+                    <div class="modal-body-div1">
+                        <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                        <p class="modal-body-div1-para">Parug Demircioğlu</p>
+                    </div>
+                    <div class="modal-body-div2">
+                        <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                        <a href="#">
+                            <p class="modal-body-div2-para">Sell a Car</p>
+                        </a>
+                    </div>
+                   <div class="modal-body-div3">
+                        <img src="images/icons/message.png" width="48" height="48" alt="">
+                        <a href="my-message.html">
+                            <p class="modal-body-div3-para">My Messages</p>
+                        </a>
+                    </div>
+                    <div class="modal-body-div4">
+                        <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                        <a href="my-listing.html">
+                            <p class="modal-body-div4-para">My Listings</p>
+                        </a>
+                    </div>
+                    <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;"
+                        data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+<div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime1">
+                                        <div class="white-part"><span id="carouselhours1">00</span>:<span
+                                                id="carouselmins1">00</span>:<span id="carouselseconds1">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+<div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime2">
+                                        <div class="white-part"><span id="carouselhours2">00</span>:<span
+                                                id="carouselmins2">00</span>:<span id="carouselseconds2">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+<div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime3">
+                                        <div class="white-part"><span id="carouselhours3">00</span>:<span
+                                                id="carouselmins3">00</span>:<span id="carouselseconds3">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="prev">
+                            <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="next">
+                            <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    <div class="modal-body-div5">
+                        <p class="modal-body-div5-para">1986 Porsche 911</p>
+                    </div>
+                    <div class="modal-body-div6">
+                        <img src="images/icons/logout.png" width="48" height="48" alt="">
+                        <a href="#">
+                            <p class="modal-body-div6-para">Log Out</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop Profile model end -->
+    <!-- mobile notification slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="notificationoffcanvas"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in-notification">
+            <a href=""><img src="images/icons/notification-logo.png" alt="" width="202" height="35"></a>
+            <button type="button" class="btn nav-close-button" data-bs-dismiss="offcanvas" aria-label="Close"><img
+                    src="images/icons/slider-close-blue.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas-notification">
+
+            <ul class="login-canvas-notifiation-list">
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+            </ul>
+        </div>
+    </div>
+    <!-- mobile notification slider end -->
+    <!-- desktop notification modal start -->
+    <div class="modal fade" id="NavnotificationModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog notification-model-innerdiv">
+            <div class="modal-content notification-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="notification-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="notification-modal-body-div1">
+                        <img src="images/icons/notification-logo-desktop.png" alt="" width="147" height="32">
+                        <a href="javascript:void(0)">
+                            <p class="notification-modal-body-div1-para">Mark as all read</p>
+                        </a>
+                    </div>
+                    <div class="all-notificationdiv">
+                        <ul class="desktop-login-modal-notifiation-list">
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop notification modal start -->
+    <!-- --------------------------------
+              Navbar area end
+    --------------------------------- -->
+    <!-- --------------------------------
+              Middle area end
+   --------------------------------- -->
+    <section class="NewCarListingMainSection py-3">
+        <div class="container">
+            <div class="d-flex justify-content-center">
+                <div><img src="images/icons/thankYou.png" alt=""></div>
+            </div>
+            <div class="d-flex justify-content-center">
+                <div class="CarAcceptHead1">
+                    <p>Your car has been accepted!</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center">
+                <div class="CarAcceptHead2">
+                    <p>Congratulations, we’d love to have your car on Steel & Plastic! To prepare your auction listing, we need to collect some additional information from you. </p>
+                </div>
+            </div>
+            <div class="CarAcceptHead3 my-3"><p>But first, we have to ask: Is this car for sale elsewhere?</p></div>
+            <div class="d-flex justify-content-center pb-4">
+                <div class="CarAcceptHeadButtonDiv d-none d-lg-flex d-md-flex">
+                    <div class="CarAcceptHeadButtonDiv1"><a href="javascript:void(0)"><button>Yes</button></a></div>
+                    <div class="CarAcceptHeadButtonDiv2"><a href="javascript:void(0)"><button class="btn">No</button></a></div>
+                </div>
+                <div class="CarAcceptHeadButtonDiv d-block d-lg-none d-md-none w-100">
+                    <div class="CarAcceptHeadButtonDiv2"><a href="javascript:void(0)"><button class="btn">No</button></a></div>
+                    <div class="CarAcceptHeadButtonDiv1"><a href="javascript:void(0)"><button>Yes</button></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- --------------------------------
+            Middle area end
+ --------------------------------- -->
+    
+    <!-- --------------------------------
+              Footer area start
+    --------------------------------- -->
+    <footer class="footer-area">
+        <div class="container footer-container">
+            <div class="row">
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>ABOUT US</P>
+                        <a href="javascript:void(0)">
+                            <li>Buying a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Selling a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Finalizing the Sale</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>FAQs</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>HELPFUL LINKS</P>
+                        <a href="javascript:void(0)">
+                            <li>Support</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Shop S&P Merch</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-2 col-md-2">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <P>HOW IT WORK</P>
+                        <a href="javascript:void(0)">
+                            <li>Submit Your Car </li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Photograpy Guide</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-6 col-md-6 ">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <div
+                            class="footer-social-icon-main-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <div class="footer-social-icon-div">
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-youtube"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-twitter"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-facebook-f"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-instagram"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="copyright-text-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <li>Copyright 2022 Steel and Plastic LLC Terms of Use Privacy Policy</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- --------------------------------
+              Footer area end
+    --------------------------------- -->
+
+      <!-- --------------------------------
+            js code start here
+    --------------------------------- -->
+    <script src="js/script.js"></script>
+    <!-- --------------------------------
+            js code start here
+    --------------------------------- -->
+</body>
+
+</html>

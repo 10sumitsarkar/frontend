@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.error-main-div{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+.error-inner-img{
+    display: block;
+    margin: 0 auto;
+    max-width:100% ;
+}
+.error-inner-div{
+    max-width: 840px;
+background: #FFFFFF;
+box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.2);
+border-radius: 14px;
+padding: 65px 116px;
+}
+.error-para1{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+font-size: 24px;
+text-align: center;
+color: #555555;
+margin:25px 0 10px 0;
+}
+
+.error-para2{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #555555;
+margin: 0;
+}
+.error-back-btn{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 229px;
+height: 45px;
+border: 1px solid #0E6651;
+background: #0E6651;
+border-radius: 1000px;
+font-weight: 600;
+font-size: 14px;
+text-align: center;
+color: #FFFFFF;
+text-decoration: none;
+margin: 30px auto 10px auto;
+}
+.error-back-btn:hover{
+background: transparent;
+color: #0E6651;
+}
+
+.error-back-btn:hover svg rect{
+   fill:#0E6651 ;
+}
+.error-dashboard-btn{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 229px;
+height: 45px;
+background: transparent;
+border: 1px solid #DFDFDF;
+border-radius: 1000px;
+font-weight: 600;
+font-size: 14px;
+text-align: center;
+color: #000000;
+text-decoration: none;
+margin: 30px auto 10px auto;
+}
+.error-dashboard-btn:hover{
+    border:1px solid #000000;
+}
+@media (max-width:768px) {
+    .error-inner-div{
+        padding:50px;
+    }
+}
+
+@media (max-width:375px) {
+    .error-inner-div{
+        padding:35px 25px;
+    }
+}

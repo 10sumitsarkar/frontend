@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+  <link rel="stylesheet"
+    href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <title>User Profile</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-main navbar-expand-md nav-main-section2">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/logo/logo.png" alt="Logo" class="img-fluid" width="60"
+          height="60"></a>
+      <div class="mob-bar-and-pro-img-div">
+        <button class="navbar-toggler mob-nav-bar-btn" type="button">
+          <svg id="mobBars" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 21V17H22V21H13ZM9 7V3H22L22 7L9 7ZM3 14V10L22 10V14L3 14Z" fill="#fff" />
+          </svg>
+        </button>
+        <button class="btn mob-nav-pro navbar-toggler">
+          <div class="nav-pro-img">
+            <img src="images/user-image.png" alt="Profile Image">
+          </div>
+          <div class="nav-dropdown-main-div">
+            <div class="nav-dropdown-inner-div">
+              <ul>
+                <li>
+                  <p>Hi, Allen Pikazi!</p>
+                </li>
+
+                <li><a href="user-profile.html"><img src="images/icons/nav-jov-appiled.svg" alt="Job Applied">Jobs
+                    Applied
+                  </a></li>
+
+                <li><a href="posted-jobs.html"><img src="images/icons/nav-posted-jobs.svg" alt="Job Applied">Jobs
+                    Posted
+                  </a></li>
+
+                <li><a href="change-password.html"><img src="images/icons/change-password.svg"
+                      alt="Change Password">Change Password
+                  </a></li>
+
+                <li><a href="my-profile.html"><img src="images/icons/edit-profile.svg" alt="Change Password">Edit
+                    Profile
+                  </a></li>
+
+                <li><a href="index.html"><img src="images/icons/logout.svg" alt="Change Password">Logout
+                  </a></li>
+              </ul>
+            </div>
+          </div>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"> Jobs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html">Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Courses</a>
+          </li>
+
+          <li class="nav-item nav-pro-li">
+            <div class="nav-pro-img">
+              <img src="images/user-image.png" alt="Profile Image">
+            </div>
+            <div class="nav-user-name">
+              Allen
+              <img src="images/icons/nav-dropdown.svg" alt="Arrow" class="img-fluid">
+            </div>
+
+            <div class="nav-dropdown-main-div">
+              <div class="nav-dropdown-inner-div">
+                <ul>
+                  <li>
+                    <p>Hi, Allen Pikazi!</p>
+                  </li>
+
+                  <li><a href="user-profile.html"><img src="images/icons/nav-jov-appiled.svg" alt="Job Applied">Jobs
+                      Applied
+                    </a></li>
+
+                  <li><a href="posted-jobs.html"><img src="images/icons/nav-posted-jobs.svg" alt="Job Applied">Jobs
+                      Posted
+                    </a></li>
+
+                  <li><a href="change-password.html"><img src="images/icons/change-password.svg"
+                        alt="Change Password">Change Password
+                    </a></li>
+
+                  <li><a href="my-profile.html"><img src="images/icons/edit-profile.svg" alt="Change Password">Edit
+                      Profile
+                    </a></li>
+
+                  <li><a href="index.html"><img src="images/icons/logout.svg" alt="Change Password">Logout
+                    </a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- mobile menu start -->
+  <div class="mob-navbar" id="mobNavbar">
+    <div class="mob-navbar-top">
+      <a target="_blank" href="javascript:void(0)" class="navbar-brand p-0">
+        <img src="images/logo/logo.png" class="img-fluid" alt="Logo">
+      </a>
+      <img src="images/icons/nav-close.svg" alt="Close" id="closeNavbar">
+    </div>
+
+    <ul class="navbar-nav mob-navbar-ul">
+      <li class="nav-item"><a target="_blank" href="index.html" class="nav-link">Jobs</a></li>
+      <li class="nav-item"><a target="_blank" href="events.html" class="nav-link">Events</a></li>
+      <li class="nav-item"><a target="_blank" href="courses.html" class="nav-link">Courses</a></li>
+    </ul>
+  </div>
+  <!-- mobile menu end -->
+
+  <section class="applied-job-main-section">
+    <div class="container">
+      <div class="posted-tabs-main-div">
+        <a href="post-job.html">
+          <div class="">
+            <img src="images/icons/post-job.svg" alt="Post Job">
+            Post Job
+          </div>
+        </a>
+        <a href="post-event.html">
+          <div>
+            <img src="images/icons/post-event.svg" alt="Post Event">
+            Post Event
+          </div>
+        </a>
+        <a href="post-course.html">
+          <div>
+            <img src="images/icons/post-course.svg" alt="Post Course">
+            Post Course
+          </div>
+        </a>
+      </div>
+      <div class="row mt-5">
+        <div class="col-md-8">
+          <p class="applied-job-heading">Jobs Applied (3)</p>
+
+          <div class="each-applied-job">
+            <div class="heading-div">
+              <h3>Sales Manager</h3>
+              <label>On Site</label>
+            </div>
+            <div class="all-details">
+              <span><img src="images/icons/company.svg" alt="company">Austin Tile Suppliers Pvt. Ltd.</span>
+              <span><img src="images/icons/time-period.svg" alt="TIme">1-2 Years</span>
+              <span><img src="images/icons/gross-sale.svg" alt="Sale">15k-20k per year</span>
+              <span><img src="images/icons/job-type.svg" alt="Job Type">Full Time</span>
+              <span><img src="images/icons/location.svg" alt="Job Type">Galway</span>
+            </div>
+            <div class="button-with-applied-date">
+              <a href="single-job.html">View Job Description</a> <span>Applied on Aug 24, 2023</span>
+            </div>
+          </div>
+          <div class="each-applied-job">
+            <div class="heading-div">
+              <h3>Sales Executive</h3>
+              <label>On Site</label>
+            </div>
+            <div class="all-details">
+              <span><img src="images/icons/company.svg" alt="company">Austin Tile Suppliers Pvt. Ltd.</span>
+              <span><img src="images/icons/time-period.svg" alt="TIme">1-2 Years</span>
+              <span><img src="images/icons/gross-sale.svg" alt="Sale">15k-20k per year</span>
+              <span><img src="images/icons/job-type.svg" alt="Job Type">Full Time</span>
+              <span><img src="images/icons/location.svg" alt="Job Type">Galway</span>
+            </div>
+            <div class="button-with-applied-date">
+              <a href="single-job.html">View Job Description</a> <span>Applied on Aug 24, 2023</span>
+            </div>
+          </div>
+          <div class="each-applied-job">
+            <div class="heading-div">
+              <h3>Experienced Sales Representative</h3>
+              <label>On Site</label>
+            </div>
+            <div class="all-details">
+              <span><img src="images/icons/company.svg" alt="company">Austin Tile Suppliers Pvt. Ltd.</span>
+              <span><img src="images/icons/time-period.svg" alt="TIme">1-2 Years</span>
+              <span><img src="images/icons/gross-sale.svg" alt="Sale">15k-20k per year</span>
+              <span><img src="images/icons/job-type.svg" alt="Job Type">Full Time</span>
+              <span><img src="images/icons/location.svg" alt="Job Type">Galway</span>
+            </div>
+            <div class="button-with-applied-date">
+              <a href="single-job.html">View Job Description</a> <span>Applied on Aug 24, 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="user-dashboard-footer">
+    <div class="container">
+      <p> Copyright © 2023 Legal Spiel</p>
+    </div>
+  </footer>
+
+  <script src='js/jquery.min.js'></script>
+  <script src='js/owl-carousel.min.js'></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>

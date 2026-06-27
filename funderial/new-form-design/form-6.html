@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Upload Document</title>
+
+        <!-- Linked CSS Start -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.0/themes/base/jquery-ui.css">
+        <!-- Linked CSS End -->
+    </head>
+
+    <body>
+        <nav class="common-container flex-column flex-lg-row gap-2">
+            <a href="form-1.html"> <img src="assets/image/logo/logo.svg" class="img-fluid" width="225" height="55" alt="Logo"></a>
+            <div class="header-right-part">
+                <div>
+                    <img src="assets/image/icons/user.svg" alt="User">
+                    John Smith
+                </div>
+                <span>|</span>
+                <a href="tel: (888) 555-5555">
+                    <img src="assets/image/icons/phone.svg" alt="User">
+                    (888) 555-5555
+                </a>
+                <span class="d-none d-lg-block">|</span>
+                <a href="mailto:sales@smartyapp.io" class="d-none d-lg-block">
+                    <img src="assets/image/icons/mail.svg" alt="User">
+                    sales@smartyapp.io
+                </a>
+            </div>
+        </nav>
+
+
+        <main class="main common-container mt-5">
+            <div class="common-inner-section">
+                <div class="steps-div">
+                    <div class="each-steps completed">
+                        <div class="icon-div">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M12.4999 15.94C13.2107 16.1462 13.9472 16.2505 14.6874 16.25C15.8778 16.2528 17.0529 15.9814 18.1215 15.4567C18.1237 15.4089 18.1249 15.3608 18.1249 15.3125C18.1249 14.5774 17.8893 13.8617 17.4527 13.2703C17.016 12.6789 16.4013 12.2431 15.6988 12.0269C14.9962 11.8106 14.2428 11.8252 13.5492 12.0686C12.8556 12.312 12.2582 12.7713 11.8449 13.3792M12.4999 15.94V15.9375C12.4999 15.01 12.2624 14.1375 11.8449 13.3792M12.4999 15.94V16.0283C10.8964 16.995 9.0588 17.5039 7.18652 17.5C5.24402 17.5 3.42652 16.9625 1.87486 16.0283L1.87402 15.9375C1.87338 14.7579 2.26537 13.6116 2.98818 12.6794C3.71098 11.7472 4.7235 11.082 5.8661 10.7888C7.00869 10.4956 8.21638 10.5911 9.29874 11.0601C10.3811 11.5291 11.2774 12.345 11.8449 13.3792M9.99986 5.3125C9.99986 6.05842 9.70354 6.77379 9.1761 7.30124C8.64865 7.82868 7.93328 8.125 7.18736 8.125C6.44144 8.125 5.72607 7.82868 5.19862 7.30124C4.67117 6.77379 4.37486 6.05842 4.37486 5.3125C4.37486 4.56658 4.67117 3.85121 5.19862 3.32376C5.72607 2.79632 6.44144 2.5 7.18736 2.5C7.93328 2.5 8.64865 2.79632 9.1761 3.32376C9.70354 3.85121 9.99986 4.56658 9.99986 5.3125ZM16.8749 7.1875C16.8749 7.76766 16.6444 8.32406 16.2342 8.7343C15.8239 9.14453 15.2675 9.375 14.6874 9.375C14.1072 9.375 13.5508 9.14453 13.1406 8.7343C12.7303 8.32406 12.4999 7.76766 12.4999 7.1875C12.4999 6.60734 12.7303 6.05094 13.1406 5.6407C13.5508 5.23047 14.1072 5 14.6874 5C15.2675 5 15.8239 5.23047 16.2342 5.6407C16.6444 6.05094 16.8749 6.60734 16.8749 7.1875Z" stroke="#1C6899" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="step-text">
+                            <label>Step 1/4</label>
+                            <p>Owner</p>
+                        </div>
+                    </div>
+                    <span></span>
+                    <div class="each-steps completed">
+                        <div class="icon-div">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <g clip-path="url(#clip0_8626_6528)">
+                                    <path d="M5.41623 7.50033H4.58289M8.74956 7.50033H7.91623M5.41623 5.00033H4.58289M8.74956 5.00033H7.91623M15.4162 12.5003H14.5829M15.4162 9.16699H14.5829M11.6662 6.66699V18.3337H14.9996C16.5712 18.3337 17.3562 18.3337 17.8446 17.8453C18.3329 17.357 18.3329 16.572 18.3329 15.0003V10.0003C18.3329 8.42866 18.3329 7.64366 17.8446 7.15533C17.3562 6.66699 16.5712 6.66699 14.9996 6.66699H11.6662ZM11.6662 6.66699C11.6662 4.31033 11.6662 3.13116 10.9337 2.39949C10.2021 1.66699 9.02289 1.66699 6.66623 1.66699C4.30956 1.66699 3.13039 1.66699 2.39873 2.39949C1.66623 3.13116 1.66623 4.31033 1.66623 6.66699V9.16699M5.09206 11.0462C5.24623 10.9045 5.32289 10.8337 5.41623 10.8337C5.50956 10.8337 5.58623 10.9045 5.74039 11.0462L6.33456 11.5937C6.40623 11.6595 6.44206 11.6928 6.48623 11.7087C6.53123 11.7253 6.57956 11.7237 6.67789 11.7195L7.47956 11.6878C7.68623 11.6795 7.78956 11.6762 7.86039 11.7353C7.93123 11.7945 7.94539 11.897 7.97289 12.102L8.08289 12.9237C8.09623 13.0187 8.10206 13.0653 8.12539 13.107C8.14873 13.147 8.18623 13.1762 8.26123 13.2353L8.90789 13.7437C9.06789 13.8703 9.14789 13.9328 9.16373 14.0228C9.17956 14.1128 9.12539 14.1995 9.01789 14.3728L8.58039 15.0787C8.53039 15.1595 8.50539 15.2003 8.49706 15.2453C8.48873 15.2903 8.49873 15.3378 8.51873 15.4312L8.69206 16.2462C8.73539 16.4462 8.75623 16.5462 8.71039 16.6262C8.66456 16.7062 8.56706 16.7378 8.37289 16.8012L7.60123 17.052C7.50956 17.082 7.46373 17.097 7.42706 17.127C7.39123 17.1578 7.36873 17.2012 7.32456 17.287L6.94789 18.0128C6.85206 18.1987 6.80373 18.2912 6.71623 18.3228C6.62873 18.3545 6.53289 18.3145 6.33956 18.2345L5.59956 17.9278C5.50873 17.8903 5.46373 17.8712 5.41623 17.8712C5.36873 17.8712 5.32373 17.8903 5.23289 17.9278L4.49289 18.2345C4.29956 18.3145 4.20373 18.3545 4.11623 18.3228C4.02873 18.2912 3.98039 18.1978 3.88456 18.0128L3.50789 17.287C3.46289 17.2012 3.44123 17.1578 3.40539 17.1278C3.36956 17.0978 3.32289 17.082 3.23123 17.0528L2.45956 16.8012C2.26539 16.7378 2.16789 16.7062 2.12206 16.6262C2.07623 16.5462 2.09706 16.447 2.14039 16.2462L2.31373 15.4312C2.33373 15.3378 2.34373 15.2912 2.33539 15.2462C2.31831 15.1859 2.29004 15.1293 2.25206 15.0795L1.81373 14.3728C1.70706 14.1995 1.65289 14.1128 1.66873 14.0228C1.68456 13.9328 1.76456 13.8703 1.92456 13.7445L2.57123 13.2362C2.64623 13.1762 2.68373 13.147 2.70706 13.1062C2.73039 13.0653 2.73623 13.0187 2.74873 12.9228L2.85956 12.102C2.88706 11.8978 2.90123 11.7945 2.97206 11.7353C3.04289 11.6762 3.14623 11.6795 3.35289 11.6878L4.15539 11.7195C4.25289 11.7237 4.30123 11.7253 4.34623 11.7087C4.39039 11.692 4.42623 11.6595 4.49789 11.5937L5.09206 11.0462Z" stroke="#1C6899" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_8626_6528">
+                                        <rect width="20" height="20" fill="white" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="step-text">
+                            <label>Step 2/4</label>
+                            <p>Business</p>
+                        </div>
+                    </div>
+                    <span></span>
+                    <div class="each-steps completed">
+                        <div class="icon-div">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 12V9.5L19.5 2L22 4.5L14.5 12H12Z" stroke="#1C6899" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M8 12H4.5C3.83696 12 3.20107 12.2634 2.73223 12.7322C2.26339 13.2011 2 13.837 2 14.5C2 15.163 2.26339 15.7989 2.73223 16.2678C3.20107 16.7366 3.83696 17 4.5 17H19.5C20.163 17 20.7989 17.2634 21.2678 17.7322C21.7366 18.2011 22 18.837 22 19.5C22 20.163 21.7366 20.7989 21.2678 21.2678C20.7989 21.7366 20.163 22 19.5 22H9" stroke="#1C6899" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="step-text">
+                            <label>Step 3/4</label>
+                            <p>E-Sign</p>
+                        </div>
+                    </div>
+                    <span></span>
+                    <div class="each-steps active">
+                        <div class="icon-div">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M7.42829 12H13.1426M7.42829 14.2857H15.4283M7.42829 16.5714H10.8569M18.8569 17.7143V9.71429L13.1426 4H7.42829C6.82208 4 6.2407 4.24082 5.81205 4.66947C5.38339 5.09812 5.14258 5.67951 5.14258 6.28571V17.7143C5.14258 18.3205 5.38339 18.9019 5.81205 19.3305C6.2407 19.7592 6.82208 20 7.42829 20H16.5711C17.1774 20 17.7587 19.7592 18.1874 19.3305C18.616 18.9019 18.8569 18.3205 18.8569 17.7143Z" stroke="#1C6899" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M13.1426 4V7.42857C13.1426 8.03478 13.3834 8.61616 13.812 9.04482C14.2407 9.47347 14.8221 9.71429 15.4283 9.71429H18.8569" stroke="#1C6899" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="step-text">
+                            <label>Step 4/4</label>
+                            <p>Documents</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="document-section">
+                    <h1>Bank Statements:</h1>
+                    <p class="sub-para">Last 3 Months</p>
+
+                    <label class="document-upload-label mt-5">
+                        <input type="file" name="bank-statement" id="file-upload" hidden required>
+                        <p>Drag and Drop your Bank Statement here or Click to upload</p>
+                        <img src="assets/image/icons/upload-doc.svg" alt="Upload Document">
+                        <span id="file-name" class="file-name"></span> <!-- Span to show file name -->
+                    </label>
+
+
+                </div>
+
+
+                <div class="form-button-div mt-5">
+                    <a href="form-5.html" class="back-btn">Back</a>
+                    <a href="successfull.html" class="next-btn">Submit</a>
+                </div>
+            </div>
+        </main>
+
+        <footer class="common-container">
+            <a href="javascript:void(0)">Privacy Policy</a>
+        </footer>
+
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="https://code.jquery.com/ui/1.14.0/jquery-ui.js"></script>
+
+        <script>
+
+            // Select box Start
+            const selectBox = document.querySelectorAll('.custom-select');
+            selectBox.forEach((eachSelectBox) => {
+                eachSelectBox.addEventListener('change', function () {
+                    if (this.value) {
+                        this.classList.add('selected'); // Add class when an option is selected
+                    } else {
+                        this.classList.remove('selected'); // Remove class when no option is selected
+                    }
+                });
+            })
+            // Select box End
+
+            // File selected Start
+
+            // File input change event
+            const fileInput = document.getElementById('file-upload');
+            const fileNameDisplay = document.getElementById('file-name');
+
+            fileInput.addEventListener('change', function () {
+                if (this.files.length > 0) {
+                    // Get the file name and display it
+                    const fileName = this.files[0].name;
+                    fileNameDisplay.style.display='block'
+                    fileNameDisplay.textContent = `${fileName}`;
+                } else {
+                    fileNameDisplay.textContent = ''; // Clear if no file is selected
+                    fileNameDisplay.style.display='none'
+                }
+            });
+            // File Selected End
+        </script>
+    </body>
+</html>

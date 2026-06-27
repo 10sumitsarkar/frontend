@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+.certificate-div{
+    background: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.certificate-table {
+    max-width: 800px;    
+    height: calc(800px * 2550 / 3300);
+    aspect-ratio: 3300 / 2550;
+    background: #fff;
+    border-collapse: collapse;
+}
+@media print {
+    .certificate-table {
+      width: 11in;
+      height: 8.5in;
+      page-break-inside: avoid
+    }
+  }
+.design-cell {
+    position: relative;
+    max-width: 150px;
+}
+
+.table-design {
+    position: absolute;
+    max-width: 100%;
+}
+
+.design-top-left {
+    top: 0;
+    left: 0;
+}
+
+.design-top-right {
+    top: 0;
+    right: 0;
+}
+
+.design-bottom-left {
+    bottom: 0;
+    left: 0;
+}
+
+.design-bottom-right {
+    bottom: 0;
+    right: 0;
+}
+.certificate-id {
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+    z-index: 1;
+}
+
+.certificate-top-details {
+    position: relative;
+    padding-block: 80px 30px;
+    z-index: 2;
+    & .logo {
+        display: block;
+        margin-inline: auto;
+    }
+
+    & .certificate-head {
+        color: #202020;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-size: 3.125rem;
+        font-weight: 900;
+        letter-spacing: 3px;
+        margin-block: 15px 0;
+        line-height: 1.2;
+    }
+    & .of-completation {
+        color: #314e85;
+        text-align: center;
+        font-size: 1.375rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        margin: 0;
+    }
+
+    & .proudly {
+        color: #000;
+        text-align: center;
+        font-size: 1rem;
+        font-weight: 400;
+        margin-block: 20px;
+    }
+
+    & .student-name {
+        color: #3fa800;
+        text-align: center;
+        font-size: 2.625rem;
+        font-weight: 600;
+        border-bottom: 1px solid #314e85;
+        width: calc(100% - 23%);
+        margin-inline: auto;
+        padding-bottom: 10px;
+    }
+    & .certificate-course-details {
+        color: #000;
+        text-align: center;
+        font-size: 1rem;
+        font-weight: 400;
+        width: calc(100% - 30%);
+        margin-inline: auto;
+        margin-top: 10px;
+    }
+}
+
+.signature-cell {
+    width: 50%;
+    position: relative;
+    z-index: 2;
+    .inner-div {
+        text-align: center;
+        max-width: 205px;
+        margin-inline: auto;
+        padding-bottom: 70px;
+    }
+    img {
+        display: block;
+        margin-inline: auto;
+    }
+
+    hr {
+        margin-top: 5px;
+    }
+    .instructor-ceo-name {
+        color: #000;
+        text-align: center;
+        font-size: 1.25rem;
+        font-weight: 500;
+        margin-block: 5px 0;
+    }
+    .instructor-ceo {
+        color: #000;
+        text-align: center;
+        font-size: 0.875rem;
+        font-weight: 400;
+        margin-block: 0;
+    }
+}
+
+
+.footer-cell {
+    text-align: center;
+    position: relative;
+    padding-top: 10px;
+    z-index: 1;
+
+    
+.issue-date {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+}
+}

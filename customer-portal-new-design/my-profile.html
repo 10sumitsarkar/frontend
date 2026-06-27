@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Profile</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+
+    </head>
+
+    <body>
+
+        <!-- Navbar area start -->
+        <nav class="navbar">
+            <div class="container-fluid custom-container">
+                <a href="index.html">
+                    <img src="assets/icons/logo-light.svg" width="180" height="35" class="img-fluid logo-light" alt="Logo" />
+                    <img src="assets/icons/logo-dark.svg" width="180" height="35" class="img-fluid logo-dark" alt="Logo" />
+
+                </a>
+
+                <button class="mode-toogle-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M32.6642 22.8162C31.7651 28.2762 26.8826 32.4546 21 32.4546C14.4808 32.4546 9.1875 27.3217 9.1875 21.0001C9.1875 15.2957 13.4964 10.5612 19.1271 9.68934C19.7374 9.59516 20.3621 9.54552 21 9.54552C27.5192 9.54552 32.8125 14.6784 32.8125 21.0001C32.8125 21.6186 32.7613 22.2244 32.6642 22.8162ZM15.7854 13.6653C13.3862 15.2741 11.8125 17.9608 11.8125 21.0001C11.8125 25.9166 15.9298 29.9091 21 29.9091C24.1343 29.9091 26.9036 28.3844 28.5613 26.0592C27.4404 26.4906 26.2172 26.7273 24.9375 26.7273C19.5051 26.7273 15.0938 22.4497 15.0938 17.1819C15.0938 15.941 15.3379 14.7561 15.7854 13.6653ZM19.6875 4.45461C19.6875 3.75207 20.2755 3.18188 21 3.18188C21.7245 3.18188 22.3125 3.75207 22.3125 4.45461V7.00007C22.3125 7.70261 21.7245 8.27279 21 8.27279C20.2755 8.27279 19.6875 7.70261 19.6875 7.00007V4.45461ZM32.1366 8.40134C32.6498 7.9037 33.4806 7.9037 33.9924 8.40134C34.5056 8.8977 34.5056 9.70334 33.9924 10.201L32.1366 12.0006C31.6247 12.497 30.7926 12.497 30.2807 12.0006C29.7688 11.5042 29.7688 10.6973 30.2807 10.201L32.1366 8.40134ZM38.0625 19.7273C38.787 19.7273 39.375 20.2975 39.375 21.0001C39.375 21.7026 38.787 22.2728 38.0625 22.2728H35.4375C34.713 22.2728 34.125 21.7026 34.125 21.0001C34.125 20.2975 34.713 19.7273 35.4375 19.7273H38.0625ZM33.9924 31.7992C34.5056 32.2968 34.5056 33.1024 33.9924 33.5988C33.4806 34.0964 32.6498 34.0964 32.1366 33.5988L30.2807 31.7992C29.7688 31.3028 29.7688 30.4959 30.2807 29.9995C30.7926 29.5031 31.6247 29.5031 32.1366 29.9995L33.9924 31.7992ZM22.3125 37.5455C22.3125 38.2481 21.7245 38.8182 21 38.8182C20.2755 38.8182 19.6875 38.2481 19.6875 37.5455V35.0001C19.6875 34.2975 20.2755 33.7273 21 33.7273C21.7245 33.7273 22.3125 34.2975 22.3125 35.0001V37.5455ZM9.86344 33.5988C9.35025 34.0964 8.51944 34.0964 8.00756 33.5988C7.49437 33.1024 7.49437 32.2968 8.00756 31.7992L9.86344 29.9995C10.3753 29.5031 11.2074 29.5031 11.7193 29.9995C12.2312 30.4959 12.2312 31.3028 11.7193 31.7992L9.86344 33.5988ZM3.9375 22.2728C3.213 22.2728 2.625 21.7026 2.625 21.0001C2.625 20.2975 3.213 19.7273 3.9375 19.7273H6.5625C7.287 19.7273 7.875 20.2975 7.875 21.0001C7.875 21.7026 7.287 22.2728 6.5625 22.2728H3.9375ZM8.00756 10.201C7.49437 9.70334 7.49437 8.8977 8.00756 8.40134C8.51944 7.9037 9.35025 7.9037 9.86344 8.40134L11.7193 10.201C12.2312 10.6973 12.2312 11.5042 11.7193 12.0006C11.2074 12.497 10.3753 12.497 9.86344 12.0006L8.00756 10.201Z" fill="#151618" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- navbar area end -->
+
+        <!-- Left Aside area start  -->
+        <aside class="left-aside d-none d-md-block">
+            <a href="index.html" class="aside-logo-part">
+                <img src="assets/icons/logo-light.svg" width="180" height="35" class="img-fluid logo-light" alt="Logo" />
+                <img src="assets/icons/logo-dark.svg" width="180" height="35" class="img-fluid logo-dark" alt="Logo" />
+            </a>
+
+            <div class="inner-part">
+                <div class="menu-items">
+                    <a href="index.html" class="funding-button active">
+                        <img src="assets/icons/button-funding-icon.svg" alt="My Fundings">
+                        My Fundings
+                    </a>
+                    <a href="my-profile.html" class="account-button">
+                        <img src="assets/icons/button-account-icon.svg" alt="My Account">
+                        My Account
+                    </a>
+                    <a href="funding-for.html" class="new-application-button">
+                        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="30" height="30" rx="15" fill="#B2C5FF" />
+                            <path d="M13.96 15.8333H8.75168C8.45654 15.8333 8.20932 15.7333 8.01001 15.5333C7.8107 15.3333 7.7107 15.0861 7.71001 14.7917C7.70932 14.4972 7.80932 14.25 8.01001 14.05C8.2107 13.85 8.45793 13.75 8.75168 13.75H13.96V8.54167C13.96 8.24653 14.06 7.99931 14.26 7.8C14.46 7.6007 14.7072 7.5007 15.0017 7.5C15.2961 7.49931 15.5437 7.59931 15.7444 7.8C15.9451 8.0007 16.0447 8.24792 16.0433 8.54167V13.75H21.2517C21.5468 13.75 21.7944 13.85 21.9944 14.05C22.1944 14.25 22.294 14.4972 22.2933 14.7917C22.2926 15.0861 22.1926 15.3337 21.9933 15.5344C21.794 15.7351 21.5468 15.8347 21.2517 15.8333H16.0433V21.0417C16.0433 21.3368 15.9433 21.5844 15.7433 21.7844C15.5433 21.9844 15.2961 22.084 15.0017 22.0833C14.7072 22.0826 14.46 21.9826 14.26 21.7833C14.06 21.584 13.96 21.3368 13.96 21.0417V15.8333Z" fill="#433A25" />
+                        </svg>
+                        New Application
+                    </a>
+                </div>
+
+                <div class="footer-item">
+                    <button class="logout-btn">
+                        <img src="assets/icons/logout-icon.svg" alt="Logout">
+                        Logout
+                    </button>
+                </div>
+
+            </div>
+        </aside>
+        <!-- Left Aside area end  -->
+
+        <!-- Mobile bottom nav start -->
+        <div class="mob-bottom-nav d-md-none">
+            <a href="index.html" class="funding-button">
+                <img src="assets/icons/button-funding-icon.svg" alt="My Fundings">
+                My Fundings
+            </a>
+            <a href="my-profile.html" class="account-button">
+                <img src="assets/icons/button-account-icon.svg" alt="My Account">
+                My Account
+            </a>
+            <a href="funding-for.html" class="new-application-button">
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="30" height="30" rx="15" fill="#B2C5FF" />
+                    <path d="M13.96 15.8333H8.75168C8.45654 15.8333 8.20932 15.7333 8.01001 15.5333C7.8107 15.3333 7.7107 15.0861 7.71001 14.7917C7.70932 14.4972 7.80932 14.25 8.01001 14.05C8.2107 13.85 8.45793 13.75 8.75168 13.75H13.96V8.54167C13.96 8.24653 14.06 7.99931 14.26 7.8C14.46 7.6007 14.7072 7.5007 15.0017 7.5C15.2961 7.49931 15.5437 7.59931 15.7444 7.8C15.9451 8.0007 16.0447 8.24792 16.0433 8.54167V13.75H21.2517C21.5468 13.75 21.7944 13.85 21.9944 14.05C22.1944 14.25 22.294 14.4972 22.2933 14.7917C22.2926 15.0861 22.1926 15.3337 21.9933 15.5344C21.794 15.7351 21.5468 15.8347 21.2517 15.8333H16.0433V21.0417C16.0433 21.3368 15.9433 21.5844 15.7433 21.7844C15.5433 21.9844 15.2961 22.084 15.0017 22.0833C14.7072 22.0826 14.46 21.9826 14.26 21.7833C14.06 21.584 13.96 21.3368 13.96 21.0417V15.8333Z" fill="#433A25" />
+                </svg>
+            </a>
+        </div>
+        <!-- Mobile buttom nav end -->
+
+        <!-- Main content area start -->
+        <div class="main-content">
+            <div class="inner-div">
+                <!-- Different Content -->
+                <div class="my-profile z-1 position-relative pb-4">
+                    <div class="head-with-back">
+                        <h1>My Profile</h1>
+
+                        <button class="back-btn" onclick="history.back()">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 16 16" fill="none">
+                                <path d="M2.66667 6.66697L2.19533 7.1383L1.724 6.66697L2.19533 6.19564L2.66667 6.66697ZM14 12.0003C14 12.1771 13.9298 12.3467 13.8047 12.4717C13.6797 12.5967 13.5101 12.667 13.3333 12.667C13.1565 12.667 12.987 12.5967 12.8619 12.4717C12.7369 12.3467 12.6667 12.1771 12.6667 12.0003H14ZM5.52867 10.4716L2.19533 7.1383L3.138 6.19564L6.47133 9.52897L5.52867 10.4716ZM2.19533 6.19564L5.52867 2.8623L6.47133 3.80497L3.138 7.1383L2.19533 6.19564ZM2.66667 6.0003H9.33333V7.33364H2.66667V6.0003ZM14 10.667V12.0003H12.6667V10.667H14ZM9.33333 6.0003C10.571 6.0003 11.758 6.49197 12.6332 7.36714C13.5083 8.24231 14 9.42929 14 10.667H12.6667C12.6667 9.78291 12.3155 8.93507 11.6904 8.30995C11.0652 7.68483 10.2174 7.33364 9.33333 7.33364V6.0003Z" fill="#002A61" />
+                            </svg>
+                            Back
+                        </button>
+                    </div>
+                    <form action="#">
+                        <div class="container p-0">
+                            <div class="row gy-3 mt-3">
+                                <div class="col-md-6">
+                                    <label for="fname" class="form-label">First Name</label>
+                                    <input type="text" class="form-input" value="John" placeholder="First Name" disabled>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lname" class="form-label">Last Name</label>
+                                    <input type="text" class="form-input" value="Doe" placeholder="Last Name" disabled>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="businessName" class="form-label">Business Name</label>
+                                    <input type="text" class="form-input" value="DAN’S PIZZA TEST" placeholder="Business Name" disabled>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="businessAddress" class="form-label">Business Address</label>
+                                    <input type="text" class="form-input" value="2227  Gladys Ave, Rosewood, 91770" placeholder="Business Address" disabled>
+                                </div>
+                                <div class="col-md-6 position-relative">
+                                    <label for="emailAddress" class="form-label">Email Address</label>
+
+                                    <input type="text" class="form-input" id="emailAddress" value="johndoe@gmail.com" placeholder="Email Address" disabled>
+                                    <button class="edit-inp-btn" id="editInpBtn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                            <path d="M4.5 17.207V19C4.5 19.1326 4.55268 19.2598 4.64645 19.3535C4.74021 19.4473 4.86739 19.5 5 19.5H6.793C6.92535 19.4999 7.05229 19.4474 7.146 19.354L15.646 10.854L13.146 8.35397L4.646 16.854C4.55253 16.9477 4.50003 17.0746 4.5 17.207ZM15.09 6.40997L17.59 8.90997L18.793 7.70697C18.9805 7.51944 19.0858 7.26514 19.0858 6.99997C19.0858 6.73481 18.9805 6.4805 18.793 6.29297L17.707 5.20697C17.5195 5.0195 17.2652 4.91418 17 4.91418C16.7348 4.91418 16.4805 5.0195 16.293 5.20697L15.09 6.40997Z" stroke="#004069" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phoneNumber" class="form-label">Phone Number</label>
+                                    <input type="text" class="form-input border-0" value="(884) 086-0841" placeholder="Phone Number" disabled>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="dob" class="form-label">Date of Birth</label>
+                                    <input type="text" class="form-input border-0" value="1975-06-01" placeholder="Date of Birth" disabled>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+
+                    <button class="mobile-logout-btn mt-5">
+                        <img src="/assets/icons/logout-icon.svg" alt="Logout">
+                        Logout
+                    </button>
+                </div>
+                <!-- Mobile representative details -->
+                <div class="mobile-representative-details d-block d-lg-none">
+                    <div class="head-part">
+                        <img src="assets/icons/representaive-logo.svg" width="42" height="42" class="img-fluid" alt="Logo">
+                        <div>
+                            <p class="type">Funding Representative</p>
+                            <p class="name">Danny Eaker</p>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <a href="mailto:dan@funderial.com" class="email-div">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="10" viewBox="0 0 18 14" fill="none">
+                                    <path d="M15.75 0H2.25C1.65346 0.000631681 1.08153 0.235493 0.659715 0.653051C0.237896 1.07061 0.000638126 1.63676 0 2.22727V11.7727C0.000638126 12.3632 0.237896 12.9294 0.659715 13.3469C1.08153 13.7645 1.65346 13.9994 2.25 14H15.75C16.3465 13.9994 16.9185 13.7645 17.3403 13.3469C17.7621 12.9294 17.9994 12.3632 18 11.7727V2.22727C17.9994 1.63676 17.7621 1.07061 17.3403 0.653051C16.9185 0.235493 16.3465 0.000631681 15.75 0ZM15.1803 3.68415L9.39455 8.13869C9.28173 8.22551 9.1429 8.27265 9 8.27265C8.8571 8.27265 8.71827 8.22551 8.60545 8.13869L2.81973 3.68415C2.75176 3.63333 2.69466 3.56965 2.65176 3.4968C2.60886 3.42395 2.58102 3.34339 2.56984 3.2598C2.55867 3.1762 2.56439 3.09125 2.58667 3.00986C2.60895 2.92847 2.64735 2.85228 2.69964 2.78571C2.75192 2.71915 2.81705 2.66353 2.89124 2.62209C2.96543 2.58066 3.0472 2.55423 3.13179 2.54434C3.21639 2.53446 3.30212 2.54132 3.38402 2.56452C3.46591 2.58772 3.54233 2.6268 3.60884 2.67949L9 6.83017L14.3912 2.67949C14.526 2.57871 14.6954 2.53451 14.8629 2.55645C15.0304 2.57839 15.1824 2.66469 15.2861 2.79671C15.3898 2.92872 15.4368 3.09583 15.417 3.2619C15.3972 3.42798 15.3122 3.57966 15.1803 3.68415Z" fill="#0037DC" />
+                                </svg>
+                            </div>
+                            dan@funderial.com
+                        </a>
+                        <div class="seperator"></div>
+                        <a href="tel:(646) 747-7320" class="phone-div">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 18 18" fill="none">
+                                    <path d="M16.2364 12.2748L13.6912 11.9842C13.392 11.949 13.0886 11.9822 12.804 12.0811C12.5194 12.18 12.2609 12.3422 12.0479 12.5553L10.2042 14.3991C7.35988 12.9521 5.0479 10.6401 3.60092 7.79573L5.45465 5.94199C5.88552 5.51112 6.09594 4.90991 6.0258 4.29868L5.73522 1.77358C5.67862 1.28468 5.4441 0.833708 5.07635 0.506618C4.70861 0.179528 4.23336 -0.000801689 3.7412 2.67936e-06H2.00771C0.875436 2.67936e-06 -0.0664603 0.941903 0.00368089 2.07419C0.53475 10.6315 7.37853 17.4652 15.9257 17.9963C17.058 18.0665 17.9999 17.1246 17.9999 15.9923V14.2588C18.0099 13.2467 17.2484 12.395 16.2364 12.2748Z" fill="#06B632" />
+                                </svg>
+                            </div>
+                            (646) 747-7320
+                        </a>
+                    </div>
+                </div>
+                <!-- Footer -->
+                <footer class="footer d-none d-md-block">
+                    © 2010-2026 Funderial®, LLC. ALL RIGHTS RESERVED
+                </footer>
+            </div>
+            <div class="mobile-secure-text d-block d-md-none">
+                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                <p class="head">Secure Client Portal</p>
+                <p class="para">Your information is encrypted and securely stored.</p>
+            </div>
+        </div>
+        <!-- Main content area end -->
+
+        <!-- Right Aside area start  -->
+        <aside class="right-aside d-none d-lg-block">
+            <div class="right-scroll-div">
+                <div class="head-part text-center">
+                    <p class="head">Funding Support</p>
+                    <div class="seperator-design">
+                        <div class="circle"></div>
+                    </div>
+
+                    <img src="assets/icons/representaive-logo.svg" class="img-fluid mt-3" alt="Logo">
+                    <p class="name">Danny Eaker</p>
+                    <p class="type">Funding Representative</p>
+                </div>
+
+                <div class="contact-details">
+                    <a href="mailto:dan@funderial.com" class="email-div">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="14" viewBox="0 0 18 14" fill="none">
+                                <path d="M15.75 0H2.25C1.65346 0.000631681 1.08153 0.235493 0.659715 0.653051C0.237896 1.07061 0.000638126 1.63676 0 2.22727V11.7727C0.000638126 12.3632 0.237896 12.9294 0.659715 13.3469C1.08153 13.7645 1.65346 13.9994 2.25 14H15.75C16.3465 13.9994 16.9185 13.7645 17.3403 13.3469C17.7621 12.9294 17.9994 12.3632 18 11.7727V2.22727C17.9994 1.63676 17.7621 1.07061 17.3403 0.653051C16.9185 0.235493 16.3465 0.000631681 15.75 0ZM15.1803 3.68415L9.39455 8.13869C9.28173 8.22551 9.1429 8.27265 9 8.27265C8.8571 8.27265 8.71827 8.22551 8.60545 8.13869L2.81973 3.68415C2.75176 3.63333 2.69466 3.56965 2.65176 3.4968C2.60886 3.42395 2.58102 3.34339 2.56984 3.2598C2.55867 3.1762 2.56439 3.09125 2.58667 3.00986C2.60895 2.92847 2.64735 2.85228 2.69964 2.78571C2.75192 2.71915 2.81705 2.66353 2.89124 2.62209C2.96543 2.58066 3.0472 2.55423 3.13179 2.54434C3.21639 2.53446 3.30212 2.54132 3.38402 2.56452C3.46591 2.58772 3.54233 2.6268 3.60884 2.67949L9 6.83017L14.3912 2.67949C14.526 2.57871 14.6954 2.53451 14.8629 2.55645C15.0304 2.57839 15.1824 2.66469 15.2861 2.79671C15.3898 2.92872 15.4368 3.09583 15.417 3.2619C15.3972 3.42798 15.3122 3.57966 15.1803 3.68415Z" fill="#0037DC" />
+                            </svg>
+                        </div>
+                        dan@funderial.com
+                    </a>
+                    <div class="seperator"></div>
+                    <a href="tel:(646) 747-7320" class="phone-div">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M16.2364 12.2748L13.6912 11.9842C13.392 11.949 13.0886 11.9822 12.804 12.0811C12.5194 12.18 12.2609 12.3422 12.0479 12.5553L10.2042 14.3991C7.35988 12.9521 5.0479 10.6401 3.60092 7.79573L5.45465 5.94199C5.88552 5.51112 6.09594 4.90991 6.0258 4.29868L5.73522 1.77358C5.67862 1.28468 5.4441 0.833708 5.07635 0.506618C4.70861 0.179528 4.23336 -0.000801689 3.7412 2.67936e-06H2.00771C0.875436 2.67936e-06 -0.0664603 0.941903 0.00368089 2.07419C0.53475 10.6315 7.37853 17.4652 15.9257 17.9963C17.058 18.0665 17.9999 17.1246 17.9999 15.9923V14.2588C18.0099 13.2467 17.2484 12.395 16.2364 12.2748Z" fill="#06B632" />
+                            </svg>
+                        </div>
+                        (646) 747-7320
+                    </a>
+                </div>
+            </div>
+
+            <div class="desktop-secure-text d-none d-md-block">
+                <img src="assets/icons/secure-icon.svg" alt="Secure">
+                <p class="head">Secure Client Portal</p>
+                <p class="para">Your information is encrypted and securely stored.</p>
+            </div>
+
+        </aside>
+        <!-- Right Aside area end  -->
+
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/mode.js"></script>
+
+        <script>
+            // Swipper js
+            const swiper = new Swiper(".mySwiper", {
+                slidesPerView: 1.1,     // mobile peek
+                spaceBetween: 15,
+                loop: false,             // infinite
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                breakpoints: {
+                    576: {
+                        slidesPerView: 2.1,
+                    },
+                    768: {
+                        slidesPerView: 1.1,
+                    },
+                    1200: {
+                        slidesPerView: 2.1,
+                    },
+                    1400: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+
+            // Edit btn
+            document.addEventListener("DOMContentLoaded", function () {
+                const input = document.getElementById("emailAddress");
+                const button = document.getElementById("editInpBtn");
+
+                const pencilSVG = button.innerHTML;
+
+                const tickSVG = `
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13L9 17L19 7" stroke="#28a745" stroke-width="2"/>
+        </svg>
+    `;
+
+                const loaderSVG = `
+        <svg width="22" height="22" viewBox="0 0 50 50">
+            <circle cx="25" cy="25" r="20" stroke="#004069" stroke-width="4" fill="none"
+                stroke-linecap="round"
+                stroke-dasharray="31.4 31.4">
+                <animateTransform 
+                    attributeName="transform" 
+                    type="rotate" 
+                    repeatCount="indefinite" 
+                    dur="0.7s" 
+                    values="0 25 25;360 25 25"/>
+            </circle>
+        </svg>
+    `;
+
+                let isEditing = false;
+
+                button.addEventListener("click", function () {
+
+                    if (!isEditing) {
+                        // Enable editing
+                        input.removeAttribute("disabled");
+                        input.focus();
+                        button.innerHTML = tickSVG;
+                        isEditing = true;
+                    } else {
+
+                        // Show loader
+                        button.innerHTML = loaderSVG;
+
+                        setTimeout(() => {
+                            input.setAttribute("disabled", true);
+                            button.innerHTML = pencilSVG;
+                            isEditing = false;
+                        }, 1200);
+
+                    }
+
+                });
+
+            });
+        </script>
+
+    </body>
+</html>

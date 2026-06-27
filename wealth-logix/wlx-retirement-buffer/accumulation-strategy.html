@@ -1,0 +1,858 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="assets/images/logo/favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accumulation Strategy</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/old-css.css">
+    <link rel="stylesheet" href="assets/css/light-blue.css">
+    <link rel="stylesheet" href="assets/css/dark-green.css">
+    <link rel="stylesheet" href="assets/css/dark-blue.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="light-green">
+    <nav class="navbar navbar-expand-lg fixed-top top-navbar report-top-navbar">
+        <div class="container-fluid px-0">
+            <a href="index.html" class="navbar-brand green"><img src="assets/images/logo/wlx-logo-green.png"
+                    class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+            <a href="index.html" class="navbar-brand blue"><img src="assets/images/logo/wlx-logo-blue.png"
+                    class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+            <a href="index.html" class="navbar-brand dark"><img src="assets/images/logo/wlx-logo-dark.png"
+                    class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+            <div class="collapse navbar-collapse overWriteNavCollapse show" id="navbar">
+                <div class="dropdown theme-btn-dropdown"><button class="btn theme-btn dropdown-toggle no-after"
+                        role="button" id="newDropdownBtn1" data-bs-toggle="dropdown"
+                        aria-label="false"><span>Theme</span></button>
+                    <ul class="dropdown-menu theme-dropdown-responsive" aria-labelledby="newDropdownBtn2">
+                        <li><label for="light-green"
+                                class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                                onclick="themDrop('light-green')" data-mode="light-green">
+                                <label for="light-green" data-mode="light-green">Light Mode Green</label>
+                                <div class="round ms-2 light-mode-green">
+                                    <input type="radio" name="modeRadio" id="light-green">
+                                    <label for="light-green"></label>
+                                </div>
+                            </label></li>
+                        <li><label for="light-blue"
+                                class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                                onclick="themDrop('light-blue')" data-mode="light-blue">
+                                <label for="light-blue" data-mode="light-blue">Light Mode Blue</label>
+                                <div class="round ms-2 light-mode-blue">
+                                    <input type="radio" name="modeRadio" id="light-blue">
+                                    <label for="light-blue"></label>
+                                </div>
+                            </label></li>
+                        <li><label for="dark-green"
+                                class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                                onclick="themDrop('dark-green')" data-mode="dark-green">
+                                <label for="dark-green" data-mode="dark-green">Dark Mode Green</label>
+                                <div class="round ms-2 dark-mode-green">
+                                    <input type="radio" name="modeRadio" id="dark-green">
+                                    <label for="dark-green"></label>
+                                </div>
+                            </label></li>
+                        <li><label for="dark-blue"
+                                class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                                onclick="themDrop('dark-blue')" data-mode="dark-blue">
+                                <label for="dark-blue" data-mode="dark-blue">Dark Mode Blue</label>
+                                <div class="round ms-2 dark-mode-blue">
+                                    <input type="radio" name="modeRadio" id="dark-blue">
+                                    <label for="dark-blue"></label>
+                                </div>
+                            </label></li>
+                    </ul>
+                </div>
+                <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                    <li class="nav-item dropdown top-user-dropdown ms-4"><a class="nav-link dropdown-toggle no-after"
+                            href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false"><span><img
+                                    src="https://wlxpy.bizbybot.com/media/files/profile/ocean-3605547_1280_QlynZm4.jpg"
+                                    class="img-fluid" alt="User"></span></a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                            <li><a href="javascript:void(0)" class="dropdown-item">Profile</a></li>
+                            <li><a class="dropdown-item cursor-pointer">Logout</a></li>
+                        </ul>
+                    </li>
+                </ul><button id="menuBtn" class="btn menu-btn d-block d-md-none"><svg xmlns="http://www.w3.org/2000/svg"
+                        width="28" height="28" fill="#b1b0b0" class="menu-icon bi bi-list" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z">
+                        </path>
+                    </svg><svg class="close-icon d-none bi bi-x-lg" xmlns="http://www.w3.org/2000/svg" width="26"
+                        height="26" fill="#b1b0b0" viewBox="0 0 16 16">
+                        <path
+                            d="M1.293 1.293a1 1 0 0 1 1.414 0L8 6.586l5.293-5.293a1 1 0 1 1 1.414 1.414L9.414 8l5.293 5.293a1 1 0 0 1-1.414 1.414L8 9.414l-5.293 5.293a1 1 0 0 1-1.414-1.414L6.586 8 1.293 2.707a1 1 0 0 1 0-1.414z">
+                        </path>
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+    <section class="main-section">
+        <div class="inner-section">
+            <div class="sidebar indexSidebar false">
+                <div class="position-sticky h-100 sidebar-inner extra">
+                    <div class="mb-20">
+                        <h3 class="fs-26 bold-fw text-white hi-username"> Hi, Hariom</h3><label
+                            class="sidebar-username-label mx-auto" data-bs-toggle="tooltip" data-bs-placement="right"
+                            title="" data-bs-original-title="Hariom"><span>H</span></label>
+                    </div>
+                    <ul class="nav flex-column flex-nowrap sidebar-nav">
+                        <li class="nav-item"><a aria-current="page" href="javascript:void(0)"
+                                class="router-link-active router-link-exact-active nav-link" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title="" data-bs-original-title="Comparative Analysis"><label
+                                    class="cursor-pointer otherModecls"><svg width="18" height="19" viewBox="0 0 18 19"
+                                        fill="none">
+                                        <path
+                                            d="M2.7998 1.90405C2.7998 1.35177 2.35209 0.904053 1.7998 0.904053C1.24752 0.904053 0.799805 1.35177 0.799805 1.90405V17.9041C0.799805 18.4563 1.24752 18.9041 1.7998 18.9041C2.35209 18.9041 2.7998 18.4563 2.7998 17.9041V1.90405Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M17.7998 1.90405C17.7998 1.35177 17.3521 0.904053 16.7998 0.904053C16.2475 0.904053 15.7998 1.35177 15.7998 1.90405V17.9041C15.7998 18.4563 16.2475 18.9041 16.7998 18.9041C17.3521 18.9041 17.7998 18.4563 17.7998 17.9041V1.90405Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M16.7998 5.90405C17.3521 5.90405 17.7998 5.45634 17.7998 4.90405C17.7998 4.35177 17.3521 3.90405 16.7998 3.90405L1.7998 3.90405C1.24752 3.90405 0.799805 4.35177 0.799805 4.90405C0.799805 5.45634 1.24752 5.90405 1.7998 5.90405L16.7998 5.90405Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M16.7998 10.9041C17.3521 10.9041 17.7998 10.4563 17.7998 9.90405C17.7998 9.35177 17.3521 8.90405 16.7998 8.90405L1.7998 8.90405C1.24752 8.90405 0.799805 9.35177 0.799805 9.90405C0.799805 10.4563 1.24752 10.9041 1.7998 10.9041H16.7998Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M16.7998 15.9041C17.3521 15.9041 17.7998 15.4563 17.7998 14.9041C17.7998 14.3518 17.3521 13.9041 16.7998 13.9041L1.7998 13.9041C1.24752 13.9041 0.799805 14.3518 0.799805 14.9041C0.799805 15.4563 1.24752 15.9041 1.7998 15.9041H16.7998Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M6.7998 6.90405C7.90437 6.90405 8.7998 6.00862 8.7998 4.90405C8.7998 3.79948 7.90437 2.90405 6.7998 2.90405C5.69524 2.90405 4.7998 3.79948 4.7998 4.90405C4.7998 6.00862 5.69524 6.90405 6.7998 6.90405Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M6.7998 16.9041C7.90437 16.9041 8.7998 16.0086 8.7998 14.9041C8.7998 13.7995 7.90437 12.9041 6.7998 12.9041C5.69524 12.9041 4.7998 13.7995 4.7998 14.9041C4.7998 16.0086 5.69524 16.9041 6.7998 16.9041Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M11.7998 11.9041C12.9044 11.9041 13.7998 11.0086 13.7998 9.90405C13.7998 8.79948 12.9044 7.90405 11.7998 7.90405C10.6952 7.90405 9.7998 8.79948 9.7998 9.90405C9.7998 11.0086 10.6952 11.9041 11.7998 11.9041Z"
+                                            fill="black"></path>
+                                    </svg><span>Comparative Analysis</span></label><!----></a></li>
+                        <li class="nav-item"><a href="javascript:void(0)" class="nav-link" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title=""
+                                data-bs-original-title="Historical Simulations"><label
+                                    class="cursor-pointer otherModecls"><svg width="20" height="20" viewBox="0 0 20 20"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_2334_214)">
+                                            <path
+                                                d="M14.4205 12.3329C14.6028 12.4371 14.835 12.3741 14.9392 12.1908C15.0433 12.0074 14.9815 11.7763 14.8003 11.671L11.4962 9.7537V5.53929C11.4962 5.32879 11.3259 5.15735 11.1165 5.15735C10.906 5.15735 10.7356 5.32879 10.7356 5.53929V10.1953L14.4205 12.3329Z"
+                                                fill="#3CB79A"></path>
+                                            <path
+                                                d="M6.88802 10.026H4.33377C4.33377 6.23588 7.39149 3.16297 11.1632 3.16297C14.9338 3.16297 17.9915 6.23588 17.9915 10.026C17.9915 13.8162 14.9338 16.888 11.1632 16.888C10.408 16.888 9.65712 16.7632 8.94206 16.5147C8.53407 16.3737 8.08811 16.5918 7.94705 17.0041C7.80707 17.4132 8.02517 17.8624 8.43316 18.0035C12.8179 19.5182 17.5944 17.1745 19.1016 12.7691C20.6087 8.36262 18.278 3.56444 13.8943 2.04751C9.50955 0.532757 4.73307 2.87651 3.22591 7.28297C2.92426 8.16514 2.7691 9.09178 2.7691 10.026H0.214844C0.0954861 10.026 0 10.1215 0 10.242C0 10.2962 0.0206163 10.3483 0.0575086 10.3884L3.3941 14.0071C3.47439 14.095 3.61111 14.1005 3.69792 14.018C3.70226 14.0147 3.70551 14.0115 3.70877 14.0071L7.04644 10.3884C7.12782 10.3016 7.1224 10.1638 7.03559 10.0835C6.99544 10.0466 6.94336 10.026 6.88802 10.026Z"
+                                                fill="#3CB79A"></path>
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_2334_214">
+                                                <rect width="20" height="20" fill="white"></rect>
+                                            </clipPath>
+                                        </defs>
+                                    </svg><span>Historical Simulations</span></label></a></li>
+                        <li class="nav-item"><a href="javascript:void(0)" class="nav-link"
+                                data-bs-toggle="tooltip" data-bs-placement="right" title=""
+                                data-bs-original-title="Index Strategy Calculator"><label
+                                    class="cursor-pointer otherModecls"><svg width="16" height="18" viewBox="0 0 16 18"
+                                        fill="none">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M13.4286 1.5H2C1.72386 1.5 1.5 1.72386 1.5 2V16C1.5 16.2761 1.72386 16.5 2 16.5H13.4286C13.7047 16.5 13.9286 16.2761 13.9286 16V2C13.9286 1.72386 13.7047 1.5 13.4286 1.5ZM2 0C0.895431 0 0 0.89543 0 2V16C0 17.1046 0.895432 18 2 18H13.4286C14.5331 18 15.4286 17.1046 15.4286 16V2C15.4286 0.895431 14.5331 0 13.4286 0H2Z"
+                                            fill="black"></path>
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M4.28571 2.57141C3.57563 2.57141 3 3.07998 3 3.70734C3 4.3347 3.57564 4.84327 4.28572 4.84327H11.1429C11.8529 4.84327 12.4286 4.3347 12.4286 3.70734C12.4286 3.07998 11.8529 2.57141 11.1429 2.57141H4.28571Z"
+                                            fill="black"></path>
+                                        <rect x="6.42871" y="6" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="6.42871" y="9.42859" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="6.42871" y="12.8572" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="9.85742" y="6" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="9.85742" y="9.42859" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="9.85742" y="12.8572" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="3" y="6" width="2.57143" height="2.57143" rx="1.28571" fill="#282627">
+                                        </rect>
+                                        <rect x="3" y="9.42859" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                        <rect x="3" y="12.8572" width="2.57143" height="2.57143" rx="1.28571"
+                                            fill="#282627"></rect>
+                                    </svg><span>Index Strategy Calculator</span></label></a></li>
+                        <li class="nav-item"><a href="javascript:void(0)" class="nav-link" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title="" data-bs-original-title="Tax Scorecard"><label
+                                    class="cursor-pointer otherModecls"><svg width="21" height="21" viewBox="0 0 21 21"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M20.3651 16.9746L12.0982 1.01363C11.7968 0.430909 11.2803 0.0830078 10.7168 0.0830078C10.1532 0.0830078 9.63677 0.430909 9.33552 1.01363L1.06844 16.9746C0.743438 17.6026 0.724479 18.3662 1.01802 19.0174C1.31031 19.6646 1.84552 20.0512 2.44969 20.0512H18.9839C19.5882 20.0512 20.1232 19.6646 20.4153 19.0171C20.7091 18.3662 20.6901 17.6026 20.3651 16.9746ZM17.7764 17.8013C17.5293 18.3234 17.1245 18.6226 16.6661 18.6226H4.76719C4.30885 18.6226 3.90427 18.3231 3.65698 17.8013C3.37323 17.202 3.37219 16.4573 3.6549 15.8578L9.60427 3.25462C9.84844 2.73684 10.2643 2.4279 10.7166 2.4279C11.1689 2.4279 11.5847 2.73684 11.8289 3.25462L17.7782 15.8578C18.0609 16.4573 18.0603 17.202 17.7764 17.8013Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M11.2539 5.60938H9.88765C9.73578 5.60938 9.59119 5.68909 9.49078 5.82841C9.38973 5.96848 9.34307 6.15466 9.36286 6.34491L10.2766 13.6358C10.2997 13.8177 10.4208 13.9447 10.5708 13.945C10.5708 13.945 10.5708 13.945 10.571 13.945C10.721 13.945 10.842 13.8179 10.8656 13.6358C10.8656 13.6356 10.8656 13.6353 10.8656 13.635L11.7795 6.34007C11.7987 6.15491 11.752 5.96848 11.651 5.82866C11.5504 5.68909 11.4058 5.60938 11.2539 5.60938Z"
+                                            fill="black"></path>
+                                        <path
+                                            d="M10.5703 14.5215C10.083 14.5215 9.68652 15.0079 9.68652 15.6059C9.68652 16.2032 10.083 16.6891 10.5703 16.6891C11.0582 16.6891 11.4555 16.2032 11.4555 15.6059C11.4555 15.0079 11.0582 14.5215 10.5703 14.5215Z"
+                                            fill="black"></path>
+                                    </svg><span>Tax Scorecard</span></label></a></li>
+                        <li class="nav-item"><a class="nav-link p-relative soon" href="javascript:void(0)" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title="" data-bs-original-title="Policy Comparison">
+                                <div class="coming-soon-icon-div"><img src="assets/images/coming-soon.svg"
+                                        class="img-fluid" alt="Coming Soon"></div><label
+                                    class="cursor-pointer otherModecls"><svg width="25" height="16" viewBox="0 0 25 16"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M16.2964 14.4541C20.1335 14.4541 23.0947 11.5706 23.0947 8.19165C23.0947 4.81272 20.1335 1.9292 16.2964 1.9292C12.4592 1.9292 9.49805 4.81272 9.49805 8.19165C9.49805 11.5706 12.4592 14.4541 16.2964 14.4541ZM16.2964 15.7041C20.7414 15.7041 24.3447 12.3407 24.3447 8.19165C24.3447 4.04264 20.7414 0.679199 16.2964 0.679199C11.8514 0.679199 8.24805 4.04264 8.24805 8.19165C8.24805 12.3407 11.8514 15.7041 16.2964 15.7041Z"
+                                            fill="#3CB79A"></path>
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M8.57471 14.4541C12.4118 14.4541 15.373 11.5706 15.373 8.19165C15.373 4.81272 12.4118 1.9292 8.57471 1.9292C4.73757 1.9292 1.77637 4.81272 1.77637 8.19165C1.77637 11.5706 4.73757 14.4541 8.57471 14.4541ZM8.57471 15.7041C13.0197 15.7041 16.623 12.3407 16.623 8.19165C16.623 4.04264 13.0197 0.679199 8.57471 0.679199C4.12973 0.679199 0.526367 4.04264 0.526367 8.19165C0.526367 12.3407 4.12973 15.7041 8.57471 15.7041Z"
+                                            fill="#3CB79A"></path>
+                                        <path
+                                            d="M16.1873 8.19165C16.1873 11.2745 14.5076 13.7737 12.4357 13.7737C10.3637 13.7737 8.68408 11.2745 8.68408 8.19165C8.68408 5.10878 10.3637 2.60962 12.4357 2.60962C14.5076 2.60962 16.1873 5.10878 16.1873 8.19165Z"
+                                            fill="#3CB79A"></path>
+                                    </svg><span>Policy Comparison</span></label>
+                            </a></li>
+                        <li class="nav-item"><a class="nav-link p-relative soon" href="javascript:void(0)" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title="" data-bs-original-title="Roth Conversion Alternative">
+                                <div class="coming-soon-icon-div"><img src="assets/images/coming-soon.svg"
+                                        class="img-fluid" alt="Coming Soon"></div><label
+                                    class="cursor-pointer otherModecls"><svg width="20" height="20" viewBox="0 0 20 20"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_2334_223)">
+                                            <path
+                                                d="M18.4614 15.2908C18.4614 17.0454 17.0324 18.4733 15.2789 18.4733H4.71251C2.95687 18.4733 1.52892 17.0454 1.52892 15.2908V4.7244C1.52892 2.96876 2.95687 1.54189 4.71251 1.54189H15.2789C17.0324 1.54189 18.4614 2.96876 18.4614 4.7244V15.2908ZM5.92996 7.10613C5.50353 7.10613 5.16065 7.45118 5.16065 7.87653V15.6478C5.16065 16.0731 5.50353 16.4171 5.92996 16.4171C6.35531 16.4171 6.69819 16.0731 6.69819 15.6478V7.87653C6.69819 7.45118 6.35531 7.10613 5.92996 7.10613ZM14.0615 7.10613C13.6361 7.10613 13.2911 7.45118 13.2911 7.87653V15.6478C13.2911 16.0731 13.6361 16.4171 14.0615 16.4171C14.4879 16.4171 14.8319 16.0731 14.8319 15.6478V7.87653C14.8319 7.45118 14.4879 7.10613 14.0615 7.10613ZM9.99354 3.59701C9.57362 3.59701 9.22857 3.94098 9.22857 4.36741V15.6478C9.22857 16.0731 9.57362 16.4171 9.99354 16.4171C10.42 16.4171 10.765 16.0731 10.765 15.6478V4.36741C10.765 3.94098 10.42 3.59701 9.99354 3.59701ZM15.2789 0.00543213H4.71251C2.11051 0.00543213 -0.00537109 2.1224 -0.00537109 4.7244V15.2908C-0.00537109 17.8917 2.11051 20.0076 4.71251 20.0076H15.2789C17.882 20.0076 19.9979 17.8917 19.9979 15.2908V4.7244C19.9979 2.1224 17.882 0.00543213 15.2789 0.00543213Z"
+                                                fill="#3CB79A"></path>
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_2334_223">
+                                                <rect width="20" height="20" fill="white"></rect>
+                                            </clipPath>
+                                        </defs>
+                                    </svg><span>Roth Conversion Alternative</span></label>
+                            </a></li>
+                        <li class="nav-item"><a class="nav-link p-relative" href="index.html" data-bs-toggle="tooltip"
+                                data-bs-placement="right" title=""
+                                data-bs-original-title="Roth Conversion Alternative"><label
+                                    class="cursor-pointer otherModecls"><svg width="21" height="27" viewBox="0 0 21 27"
+                                        fill="none">
+                                        <g clip-path="url(#clip0_1335_3)">
+                                            <mask id="mask0_1335_3" style="mask-type:luminance;"
+                                                maskUnits="userSpaceOnUse" x="0" y="0" width="21" height="27">
+                                                <path d="M0.404297 0.877884H20.3855V26.3813H0.404297V0.877884Z"
+                                                    fill="white"></path>
+                                            </mask>
+                                            <g mask="url(#mask0_1335_3)">
+                                                <path
+                                                    d="M0.404297 0.890045C3.38406 3.24602 7.41513 3.24602 10.3949 0.890045C13.3747 3.24602 17.4057 3.24602 20.3855 0.890045V10.0264C20.3855 17.3884 16.2584 23.697 10.3949 26.3472C4.53113 23.697 0.404297 17.3884 0.404297 10.0264V0.890045ZM1.77529 10.0289C1.77529 13.2882 2.65959 16.4299 4.33467 19.1126C5.14128 20.408 6.11491 21.5658 7.22758 22.5567C8.19873 23.4225 9.26366 24.1464 10.3971 24.7152C11.5306 24.1464 12.5933 23.4225 13.5667 22.5567C14.6796 21.5658 15.653 20.408 16.4596 19.1126C18.1324 16.4299 19.019 13.2882 19.019 10.0289V3.40815C17.8741 3.9021 16.6516 4.15691 15.3946 4.15691C13.6216 4.15691 11.9121 3.64756 10.3993 2.67939C8.88658 3.65026 7.17736 4.15691 5.40405 4.15691C4.14737 4.15691 2.92483 3.9021 1.77999 3.40815V10.0289H1.77529Z"
+                                                    fill="#3CB79A"></path>
+                                            </g>
+                                            <path
+                                                d="M15.3901 5.40447C16.2333 5.40447 17.0627 5.30233 17.8718 5.10021V10.0313C17.8718 13.0409 17.056 15.9384 15.5111 18.4138C14.7663 19.6092 13.8682 20.6774 12.8399 21.5934C12.0813 22.267 11.2608 22.851 10.3926 23.3328V4.09935C11.935 4.95538 13.6487 5.40447 15.3901 5.40447Z"
+                                                fill="#3CB79A"></path>
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_1335_3">
+                                                <rect width="20" height="25.5253" fill="white"
+                                                    transform="translate(0.402344 0.867889)"></rect>
+                                            </clipPath>
+                                        </defs>
+                                    </svg><span>Retirement Buffer</span></label>
+                            </a></li>
+                    </ul>
+                </div><button class="sidebar-arrow-1"><svg class="sidebarArrowImgJs1" width="7" height="11"
+                        viewBox="0 0 7 11" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        style="transform: rotate(360deg);">
+                        <rect x="0.25" y="5.45312" width="7" height="1.5" rx="0.75" transform="rotate(-45 0.25 5.45312)"
+                            fill="#23669E"></rect>
+                        <rect x="1.3125" y="4.5" width="7" height="1.5" rx="0.75" transform="rotate(45 1.3125 4.5)"
+                            fill="#23669E"></rect>
+                    </svg></button>
+            </div>
+            <main class="right-area">
+                <div class="right-area-inner">
+                    <div class="right-area-wrapper">
+                        <section class="padding_right_section">
+                            <div class="common_box_div">
+                                <div class="common_heading_div">
+                                    <h1>Retirement Buffer</h1>
+                                </div>
+                                <div class="after_heading_div">
+                                    <div class="accumulation_strategy_div">
+                                        <div class="accumulation_strategy_box">
+                                            <div class="accumulation_strategy_box_head">
+                                                <h2>Accumulation Strategy</h2>
+                                                <img src="assets/images/icons/analytics.svg" alt="Analytics">
+                                            </div>
+                                            <div class="accumulation_strategy_inner_box">
+                                                <p class="form_section_para">Account Details</p>
+                                                <div class="form_section_input_row">
+                                                    <div class="form_section_each_inputs width25">
+                                                        <div class="form_section_label_div">
+                                                            <label for="total-balance" class="main_label">Total
+                                                                Balance</label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Total Balance"
+                                                                class="dollar_inp" id="total-balance">
+                                                            <span class="dollar">$</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width25">
+                                                        <div class="form_section_label_div">
+                                                            <label for="account-type" class="main_label">Account
+                                                                Type</label>
+                                                        </div>
+                                                        <div class="select-menu accumulation_select_menu">
+                                                            <div class="select-btn">
+                                                                <input type="text" class="sBtn-text" value="Taxable"
+                                                                    readonly="true" id="account-type">
+                                                                <i><img src="assets/images/icons/select-chevron.svg"
+                                                                        alt="Chevron"></i>
+                                                            </div>
+                                                            <ul class="options">
+                                                                <li class="option active">
+                                                                    <span class="option-text">Taxable</span>
+                                                                </li>
+                                                                <li class="option">
+                                                                    <span class="option-text">Pre-tax</span>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width25">
+                                                        <div class="form_section_label_div">
+                                                            <label for="annual-ditribution" class="main_label">Annual
+                                                                Distribution</label>
+                                                            <div class="label-right-div">
+                                                                <label for="selectDollar" class="label_checkbox">
+                                                                    <input type="radio" name="annual-ditribution"
+                                                                        checkBoxAttr="1" id="selectDollar" hidden
+                                                                        checked>
+                                                                    <label for="selectDollar"></label>
+                                                                    <span>$</span>
+                                                                </label>
+                                                                <label for="selectPercent" class="label_checkbox">
+                                                                    <input type="radio" name="annual-ditribution"
+                                                                        checkBoxAttr="2" id="selectPercent" hidden>
+                                                                    <label for="selectPercent"></label>
+                                                                    <span>%</span>
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Total Balance"
+                                                                class="dollar_inp multiTypeInp_1"
+                                                                id="annual-ditribution">
+                                                            <span class="dollar">$</span>
+                                                        </div>
+                                                        <div class="form_section_input_div d-none">
+                                                            <input type="number" placeholder="Total Balance"
+                                                                class="percent_inp multiTypeInp_2">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width25">
+                                                        <div class="form_section_label_div">
+                                                            <label for="tax-rate" class="main_label">Tax Rate <span
+                                                                    class="optional">(optional)</span></label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="number" placeholder="Total Balance"
+                                                                class="percent_inp" id="tax-rate">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <p class="form_section_para mt-3">Allocation</p>
+                                                <div class="form_section_input_row">
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="market-account-value" class="main_label">Market
+                                                                Account Value</label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Total Balance"
+                                                                class="dollar_inp" id="market-account-value">
+                                                            <span class="dollar">$</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="slider_main split p-relative">
+                                                        <div id="split_left" class="split_left"><span class="left_span" id="left_span">50</span>%</div>
+                                                        <!-- <div class="split_bar"> -->
+                                                            <div id="split_bar" class="split_bar">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none">
+                                                                    <rect width="6.58344" height="1.88288" rx="0.941442" transform="matrix(-0.707042 -0.707171 0.707043 -0.70717 4.67578 9.70801)" fill="white"/>
+                                                                    <rect width="6.58479" height="1.88055" rx="0.940273" transform="matrix(0.706849 -0.707364 0.706848 0.707365 0.0117188 4.948)" fill="white"/>
+                                                                  </svg>
+            
+                                                                  <svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none">
+                                                                    <rect width="6.58344" height="1.88288" rx="0.941442" transform="matrix(0.706848 0.707365 -0.706849 0.707365 1.32617 0)" fill="white"/>
+                                                                    <rect width="6.58479" height="1.88055" rx="0.940273" transform="matrix(-0.706849 0.707365 -0.706848 -0.707365 5.99023 4.76001)" fill="white"/>
+                                                                  </svg>
+                                                                  
+                                                            <!-- </div> -->
+                                                        </div>
+                                                        <div id="split_right" class="split_right"><span class="right_span" id="right_span">50</span>%</div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="buffer-account-value" class="main_label">Buffer
+                                                                Account Value</label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Total Balance"
+                                                                class="dollar_inp" id="buffer-account-value">
+                                                            <span class="dollar">$</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <p class="form_section_para mt-3">Buffer Account</p>
+                                                <div class="form_section_input_row">
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="cap-rate" class="main_label">Cap Rate <span><svg
+                                                                        class="label-common-tooltip-svg" width="13"
+                                                                        height="13" viewBox="0 0 13 13" fill="none"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <g id="Group 1968">
+                                                                            <circle id="Ellipse 190" cx="6.5" cy="6.5"
+                                                                                r="6.5" fill="#D0D0D0"></circle>
+                                                                            <circle id="Ellipse 191" cx="6.5" cy="3.5"
+                                                                                r="1" fill="white"></circle>
+                                                                            <rect id="Rectangle 753" x="5.75" y="5.5"
+                                                                                width="1.5" height="5" rx="0.75"
+                                                                                fill="white"></rect>
+                                                                        </g>
+                                                                    </svg><span>What is the buffer account’s cap rate?
+                                                                        If none, leave blank.</span></span></label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Cap Rate"
+                                                                class="percent_inp" id="cap-rate">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="margin" class="main_label">Margin <span><svg
+                                                                        class="label-common-tooltip-svg" width="13"
+                                                                        height="13" viewBox="0 0 13 13" fill="none"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <g id="Group 1968">
+                                                                            <circle id="Ellipse 190" cx="6.5" cy="6.5"
+                                                                                r="6.5" fill="#D0D0D0"></circle>
+                                                                            <circle id="Ellipse 191" cx="6.5" cy="3.5"
+                                                                                r="1" fill="white"></circle>
+                                                                            <rect id="Rectangle 753" x="5.75" y="5.5"
+                                                                                width="1.5" height="5" rx="0.75"
+                                                                                fill="white"></rect>
+                                                                        </g>
+                                                                    </svg><span>If your buffer account uses a margin or
+                                                                        spread, enter it here. If none, leave
+                                                                        blank.</span></span></label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Cap Rate"
+                                                                class="percent_inp" id="margin">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="per-rate" class="main_label">Par Rate</label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Cap Rate"
+                                                                class="percent_inp" id="per-rate">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="floor" class="main_label">Floor</label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="text" placeholder="Cap Rate"
+                                                                class="percent_inp" id="floor" value="0">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form_section_each_inputs width20">
+                                                        <div class="form_section_label_div">
+                                                            <label for="premium-bonus" class="main_label">Premium Bonus
+                                                                <span class="optional">optional</span><span><svg
+                                                                        class="label-common-tooltip-svg" width="13"
+                                                                        height="13" viewBox="0 0 13 13" fill="none"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <g id="Group 1968">
+                                                                            <circle id="Ellipse 190" cx="6.5" cy="6.5"
+                                                                                r="6.5" fill="#D0D0D0"></circle>
+                                                                            <circle id="Ellipse 191" cx="6.5" cy="3.5"
+                                                                                r="1" fill="white"></circle>
+                                                                            <rect id="Rectangle 753" x="5.75" y="5.5"
+                                                                                width="1.5" height="5" rx="0.75"
+                                                                                fill="white"></rect>
+                                                                        </g>
+                                                                    </svg><span>If your buffer account offers a an
+                                                                        upfront premium bonus, enter that amount
+                                                                        here.</span></span>
+                                                            </label>
+                                                        </div>
+                                                        <div class="form_section_input_div">
+                                                            <input type="number" placeholder="Total Balance"
+                                                                class="percent_inp" id="premium-bonus">
+                                                            <span class="percent">%</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button class="run_btn /*disable*/" onclick="location.href = 'retirement-buffer.html'">Run</button>
+                                        <button class="reset_btn">reset</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/mode-switch.js"></script>
+
+<script>
+  // Make the DIV element draggable:
+  let leftSpan = document.getElementById("left_span");
+  let rightSpan = document.getElementById("right_span");
+  let totalBalanceInput = document.getElementById("total-balance");
+  let maInput = document.getElementById("market-account-value");
+  let bfInput = document.getElementById("buffer-account-value");
+
+  let totalWidth = document.querySelector(".slider_main").offsetWidth;
+  let splitBar = document.getElementById("split_bar");
+  let wid = splitBar.offsetWidth;
+  let widHalf = wid / 2;
+  splitBar.style.left = (totalWidth / 2 - widHalf) + "px";
+
+  window.onresize = () => {
+    totalWidth = document.querySelector(".slider_main").offsetWidth;
+    splitBar.style.left = (totalWidth * +leftSpan.textContent / 100 - widHalf) + "px";
+  }
+
+  totalBalanceInput.addEventListener("input", (e) => {
+    let leftSpanValue = Number(leftSpan.textContent);
+    totalBalanceInput.style.borderColor = "#dfdfdf";
+    let val = getNumber(e.target.value);
+    bfInput.value = (val - (val * leftSpanValue / 100).toFixed(0));
+    updateTextView(bfInput);
+    maInput.value = (val * leftSpanValue / 100).toFixed(0);
+    updateTextView(maInput);
+  });
+
+  maInput.addEventListener("input", (e) => {
+    totalBalanceValue = getNumber(totalBalanceInput.value);
+    if(totalBalanceValue <= 0){
+        totalBalanceInput.style.borderColor = "#e81111";
+        return;
+    }else{
+        totalBalanceInput.style.borderColor = "#dfdfdf";
+        let val = getNumber(e.target.value);
+        bfInput.value = (totalBalanceValue - val).toFixed(0);
+        updateTextView(bfInput);
+        let elmnt = document.getElementById("split_bar");
+        let splitLeft = document.getElementById("split_left");
+        let splitRight = document.getElementById("split_right");
+        let percentVal = (val / totalBalanceValue * 100).toFixed(0);
+        
+        if(percentVal < 15){
+            splitLeft.classList.add("left");
+          }else if(percentVal > 85){
+            splitRight.classList.add("right");
+          }else{
+            splitLeft.classList.remove("left");
+            splitRight.classList.remove("right");
+        }
+
+        if(percentVal < 3){
+            elmnt.style.left = 0 + "px";    
+        }else if(percentVal >= 100){
+            elmnt.style.left = (totalWidth - wid) + "px";
+        }else{
+            elmnt.style.left = (totalWidth * percentVal / 100 - widHalf) + "px";
+        }
+        splitLeft.style.width = percentVal + "%";
+        splitRight.style.width = (100 - percentVal) + "%";
+        leftSpan.textContent = percentVal;
+        rightSpan.textContent = 100 - percentVal;
+    }    
+  }); 
+
+  bfInput.addEventListener("input", (e) => {
+    let totalBalanceValue = getNumber(totalBalanceInput.value);
+    if(totalBalanceValue <= 0){
+        totalBalanceInput.style.borderColor = "#e81111";
+        return;
+    }else{
+        totalBalanceInput.style.borderColor = "#dfdfdf";
+        let val = getNumber(e.target.value);
+        maInput.value = (totalBalanceValue - val).toFixed(0);
+        updateTextView(maInput);
+        let elmnt = document.getElementById("split_bar");
+        let splitLeft = document.getElementById("split_left");
+        let splitRight = document.getElementById("split_right");
+        let percentVal = (val / totalBalanceValue * 100).toFixed(0);
+
+        if(percentVal < 15){
+            splitRight.classList.add("right");
+          }else if(percentVal > 85){
+            splitLeft.classList.add("left");
+          }else{
+            splitLeft.classList.remove("left");
+            splitRight.classList.remove("right");
+        }        
+        if(percentVal < 3){
+            elmnt.style.left = (totalWidth - wid) + "px";
+        }else if(percentVal >= 100){
+            elmnt.style.left = (totalWidth - wid) + "px";
+        }else{
+            elmnt.style.left = (totalWidth * ((100 - percentVal) / 100) - widHalf) + "px";
+        }
+        splitLeft.style.width = (100 - percentVal) + "%";
+        splitRight.style.width = percentVal + "%";
+        leftSpan.textContent = (100 - percentVal);
+        rightSpan.textContent = percentVal;
+    }    
+  });  
+
+  function dragElement(elmnt) {
+    var pos1 = 0,
+      pos2 = 0,
+      pos3 = 0,
+      pos4 = 0;
+      elmnt.onmousedown = dragMouseDown;
+  }
+
+  function dragMouseDown(e) {
+    if(getNumber(totalBalanceInput.value) <= 0){
+        totalBalanceInput.style.borderColor = "#e81111";
+        return;
+    }
+    e = e || window.event;
+    e.preventDefault();
+    // get the mouse cursor position at startup:
+    pos3 = e.clientX;
+    pos4 = e.clientY;
+    document.onmouseup = closeDragElement;
+    // call a function whenever the cursor moves:
+    document.onmousemove = elementDrag;
+}
+
+    function elementDrag(e) {
+      let elmnt = document.getElementById("split_bar");
+      let splitLeft = document.getElementById("split_left");
+      let splitRight = document.getElementById("split_right");
+      e = e || window.event;
+      e.preventDefault();
+      
+      // calculate the new cursor position:
+      pos1 = pos3 - e.clientX;
+      pos2 = pos4 - e.clientY;
+      pos3 = e.clientX;
+      pos4 = e.clientY;
+      actualWidth = totalWidth - wid;
+
+      // Drag the element only left and right
+      elmnt.style.top = "11px"; // fixed value for vertical position
+      elmnt.style.left = (elmnt.offsetLeft - pos1) + "px";
+
+      let percentVal = (elmnt.offsetLeft / actualWidth * 100).toFixed(0);
+      splitLeft.style.width = percentVal + "%";
+      splitRight.style.width = (100 - percentVal) + "%";
+      if(percentVal < 15){
+        splitLeft.classList.add("left");
+      }else if(percentVal > 85){
+        splitRight.classList.add("right");
+      }else{
+        splitLeft.classList.remove("left");
+        splitRight.classList.remove("right");
+      }
+      leftSpan.textContent = percentVal;
+      rightSpan.textContent = (100 - percentVal);
+      maInput.value = (getNumber(totalBalanceInput.value) * percentVal / 100).toFixed(0);
+      updateTextView(maInput);
+      bfInput.value = (getNumber(totalBalanceInput.value) * (100 - percentVal) / 100).toFixed(0);
+      updateTextView(bfInput);
+      
+      if(elmnt.offsetLeft > (totalWidth - 42)){
+        elmnt.style.left = (totalWidth - 42) + "px";
+      }else if(elmnt.offsetLeft < 0){
+        elmnt.style.left = 0 + "px";
+      }
+    }
+
+    function closeDragElement() {
+      // stop moving when mouse button is released:
+      document.onmouseup = null;
+      document.onmousemove = null;
+    }
+
+    dragElement(document.getElementById("split_bar"));
+</script>
+
+<script>
+    const sideArrow = document.querySelector(".sidebar-arrow-1");
+    const indexSidebar = document.querySelector(".indexSidebar");
+    const rightArea = document.querySelector(".right-area");
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    sideArrow.addEventListener("click", () => {
+        indexSidebar.classList.toggle("collapsed");
+        rightArea.classList.toggle("wider");
+        totalWidth = document.querySelector(".slider_main").offsetWidth;
+        splitBar.style.left = (totalWidth * +leftSpan.textContent / 100 - widHalf) + "px";
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            if (indexSidebar.classList.contains("collapsed")) {
+                return new bootstrap.Tooltip(tooltipTriggerEl)
+            }
+            if (!indexSidebar.classList.contains("collapsed")) {
+                return new bootstrap.Tooltip(tooltipTriggerEl).disable();
+            }
+        })
+    });
+
+    if (window.innerWidth > 767 && window.innerWidth < 1200) {
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    }
+</script>
+
+<script>
+    const accumulationCard = document.querySelectorAll('.accumulation_each_card');
+    accumulationCard.forEach(function (eachAccumulationCard) {
+        eachAccumulationCard.addEventListener('mouseenter', function () {
+            for (var i = 1; i <= accumulationCard.length; i++) {
+                document.getElementById('accum_' + i).classList.add('disabled')
+            }
+            const currentElement = event.target.getAttribute("id");
+            document.getElementById(currentElement).classList.remove('disabled')
+        })
+        eachAccumulationCard.addEventListener('mouseleave', function () {
+            for (var i = 1; i <= accumulationCard.length; i++) {
+                document.getElementById('accum_' + i).classList.remove('disabled')
+            }
+        })
+    })
+
+    // Add Comma after 3 digit
+    function updateTextView(_obj) {
+        var num = getNumber(_obj.value);
+        if (num == 0) {
+            _obj.value = "";
+        } else {
+            _obj.value = num.toLocaleString();
+        }
+    }
+    function getNumber(_str) {
+        var arr = _str.split('');
+        var out = new Array();
+        for (var cnt = 0; cnt < arr.length; cnt++) {
+            if (isNaN(arr[cnt]) == false) {
+                out.push(arr[cnt]);
+            }
+        }
+        return Number(out.join(''));
+    }
+    document.querySelectorAll('.dollar_inp').forEach(function (eachDollarInp) {
+        eachDollarInp.addEventListener('input', function () {
+            updateTextView(event.target)
+            var key = event.keyCode;
+            // Only allow numbers to be entered
+            if (key < 48 || key > 57) {
+                event.preventDefault();
+            }
+        })
+    })
+
+    // Select dropdown
+    selectBtn = document.querySelectorAll(".select-btn");
+    selectBtn.forEach((showHide) => {
+        showHide.addEventListener("click", () =>
+            showHide.closest('.select-menu').classList.toggle("active")
+        );
+        var allOptions = showHide.closest('.select-menu').querySelector('.options').querySelectorAll('.option');
+        allOptions.forEach((option) => {
+            option.addEventListener("click", (e) => {
+                e.stopPropagation();
+                let items = e.target.closest('ul').querySelectorAll('li');
+                items.forEach(element => {
+                    element.classList.remove('active');
+                });
+                e.target.closest('li').classList.add('active');
+                let selectedOption = option.querySelector(".option-text").innerText;
+                option.parentElement.parentElement.querySelector('.select-btn').querySelector('.sBtn-text').value = selectedOption;
+                option.parentElement.parentElement.classList.remove("active");
+            });
+        });
+    });
+
+    let dropdowns = document.querySelectorAll('.select-menu');
+    dropdowns.forEach(element => {
+        element.addEventListener('click', (e) => {
+            dropdowns.forEach((item) => {
+                if (item.className.includes('active')) {
+                    item.classList.remove('active')
+                }
+            });
+            e.target.closest('.select-menu').classList.add('active')
+        })
+    });
+
+    // Close when click outside
+    window.onclick = function (event) {
+        if (!event.target.matches('.select-menu')) {
+
+            var sharedowns = document.getElementsByClassName("select-menu");
+            var i;
+            for (i = 0; i < sharedowns.length; i++) {
+                var openSelectdropdown = sharedowns[i];
+                if (openSelectdropdown.classList.contains('active')) {
+                    openSelectdropdown.classList.remove('active');
+                }
+            }
+        }
+    }
+    var allSelectMenus = document.querySelectorAll(".select-menu");
+    allSelectMenus.forEach((eachSelectMenus) => {
+        eachSelectMenus.addEventListener('click', function (event) {
+            event.stopPropagation();
+        });
+    })
+
+    // Swip input field from percent to dollar
+    var labelCheckbox = document.querySelectorAll('.label_checkbox input');
+    labelCheckbox.forEach(function (eachLAbelCheck) {
+        eachLAbelCheck.addEventListener('change', function () {
+            for (var i = 1; i <= 2; i++) {
+                document.querySelector('.multiTypeInp_' + i).parentElement.classList.add('d-none');
+            }
+            var attrGet = event.target.getAttribute('checkBoxAttr');
+            document.querySelector('.multiTypeInp_' + attrGet).parentElement.classList.remove('d-none');
+        })
+    })
+    // If percent field value greter than 100%
+    var percentInput = document.querySelectorAll('.form_section_each_inputs input.percent_inp');
+    percentInput.forEach(function (eachPercentInput) {
+        eachPercentInput.addEventListener('input', function () {
+
+            if (event.target.value > 100) {
+                event.target.value = 100;
+                event.preventDefault();
+            }
+
+        })
+    })
+</script>
+</body>
+</html>

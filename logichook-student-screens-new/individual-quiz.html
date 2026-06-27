@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Quiz Questions</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+         <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/dark-style.css">
+    </head>
+
+    <body>
+                <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <div class="d-flex align-items-center gap-4">
+                        <div class="user d-flex align-items-center gap-2">
+                            <label class="user-circle fw-semibold fs-20">JD</label>
+                            <div>
+                                <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                                <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                            </div>
+                        </div>
+                        <button class="btn mode-button px-1" id="mode-button">
+                            <img src="images/icons/icon-dark-light-white.svg" width="32" height="32" alt="Light Mode" loading="lazy">
+                            <img src="images/icons/icon-dark-light.svg" width="32" height="32" alt="Dark Mode" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <section class="individual-quize-detail-box mt-4">
+            <div class="inner-div">
+                <div class="left-part">
+                    <img src="images/icons/html.svg" alt="HTML">
+                    <div>
+                        <h1 class="topic">HTML Beginner Quiz</h1>
+                        <p class="level beginner">Beginner</p>
+                    </div>
+                </div>
+                <div class="right-part">
+                    <div class="progress-count-div">
+                        <p class="que-attemped-count">Questions attempted <span>1/20</span></p>
+                        <div class="progress">
+                            <p style="width: 75%;"></p>
+                        </div>
+                    </div>
+                    <div class="timer-div">
+                        <p class="timer-head">Time ends after</p>
+                        <p class="timer-count" id="timer">15:00</p>
+                    </div>
+                    <button class="quiz-end-btn" data-bs-toggle="modal" data-bs-target="#warningModal">End Quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="questions-section mt-4 mb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-11 mx-auto">
+                        <div class="question-section">
+                            <p class="question-count">Question 2 out of 20</p>
+                            <div class="each-question">
+                                <h2 class="questions">Which attribute is used to specify an alternate text for an image, if the image cannot be displayed?</h2>
+
+                                <div class="quiz-options">
+
+                                </div>
+                            </div>
+
+                            <div class="buttons-div mt-5">
+                                <div class="left-btns">
+                                    <button class="prev-btn" id="previous">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="12" viewBox="0 0 26 12" fill="none">
+                                            <g clip-path="url(#clip0_9507_1504)">
+                                                <path d="M22.5003 6.02305C22.5003 6.25804 22.4213 6.48341 22.2806 6.64958C22.14 6.81574 21.9492 6.90909 21.7503 6.90909L10.8103 6.90909L12.7803 9.23643C12.9128 9.40439 12.9849 9.62655 12.9815 9.8561C12.9781 10.0856 12.8994 10.3047 12.7619 10.467C12.6245 10.6293 12.4391 10.7223 12.2448 10.7264C12.0505 10.7304 11.8625 10.6452 11.7203 10.4887L8.47032 6.64919C8.32987 6.48305 8.25098 6.25785 8.25098 6.02305C8.25098 5.78825 8.32987 5.56305 8.47032 5.39691L11.7203 1.5574C11.789 1.47035 11.8718 1.40052 11.9638 1.35209C12.0558 1.30367 12.1551 1.27763 12.2558 1.27553C12.3565 1.27343 12.4565 1.29531 12.5499 1.33988C12.6433 1.38444 12.7281 1.45077 12.7994 1.53491C12.8706 1.61904 12.9267 1.71927 12.9644 1.82959C13.0022 1.93992 13.0207 2.05809 13.0189 2.17706C13.0171 2.29603 12.9951 2.41336 12.9541 2.52205C12.9131 2.63073 12.854 2.72855 12.7803 2.80967L10.8103 5.13701L21.7503 5.13701C22.1643 5.13701 22.5003 5.53396 22.5003 6.02305Z" fill="white" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_9507_1504">
+                                                    <rect width="12" height="25" fill="white" transform="matrix(4.37114e-08 1 1 -4.37114e-08 0.5 0)" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        Previous</button>
+                                </div>
+                                <div class="right-btns">
+                                    <button class="skip-btn">Skip
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none">
+                                            <path d="M8.24108 4.26007C8.17411 4.18784 8.12202 4.10313 8.08778 4.01077C8.05354 3.91841 8.03783 3.82021 8.04155 3.72178C8.04526 3.62335 8.06833 3.52662 8.10943 3.4371C8.15053 3.34759 8.20886 3.26704 8.28108 3.20007C8.35331 3.13309 8.43802 3.081 8.53038 3.04676C8.62274 3.01253 8.72094 2.99682 8.81937 3.00053C9.01816 3.00804 9.20582 3.0942 9.34108 3.24007L13.3411 7.49007C13.4697 7.62875 13.5412 7.81092 13.5412 8.00007C13.5412 8.18922 13.4697 8.37138 13.3411 8.51007L9.34108 12.7601C9.20582 12.9059 9.01816 12.9921 8.81937 12.9996C8.62058 13.0071 8.42695 12.9353 8.28108 12.8001C8.13521 12.6648 8.04905 12.4771 8.04155 12.2784C8.03405 12.0796 8.10582 11.8859 8.24108 11.7401L11.7671 8.00007L8.24108 4.26007ZM4.24108 4.26007C4.17411 4.18784 4.12202 4.10313 4.08778 4.01077C4.05354 3.91841 4.03783 3.82021 4.04155 3.72178C4.04905 3.52299 4.13521 3.33533 4.28108 3.20007C4.42695 3.06481 4.62058 2.99303 4.81937 3.00053C5.01815 3.00804 5.20582 3.0942 5.34108 3.24007L9.34108 7.49007C9.4697 7.62875 9.54117 7.81092 9.54117 8.00007C9.54117 8.18922 9.4697 8.37138 9.34108 8.51007L5.34108 12.7601C5.27411 12.8323 5.19356 12.8906 5.10405 12.9317C5.01453 12.9728 4.9178 12.9959 4.81937 12.9996C4.72094 13.0033 4.62274 12.9876 4.53038 12.9534C4.43802 12.9191 4.35331 12.867 4.28108 12.8001C4.20886 12.7331 4.15053 12.6525 4.10943 12.563C4.06833 12.4735 4.04526 12.3768 4.04155 12.2784C4.03783 12.1799 4.05354 12.0817 4.08778 11.9894C4.12202 11.897 4.17411 11.8123 4.24108 11.7401L7.76808 8.00007L4.24108 4.26007Z" fill="black" />
+                                        </svg>
+                                    </button>
+                                    <button class="save-next-btn" id="save-next" disabled>Save and Next
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="12" viewBox="0 0 25 12" fill="none">
+                                            <g clip-path="url(#clip0_9507_1515)">
+                                                <path d="M2.99968 6.02305C2.99968 6.25804 3.0787 6.48341 3.21935 6.64958C3.36001 6.81574 3.55077 6.90909 3.74968 6.90909L14.6897 6.90909L12.7197 9.23643C12.5872 9.40439 12.5151 9.62655 12.5185 9.8561C12.5219 10.0856 12.6006 10.3047 12.7381 10.467C12.8755 10.6293 13.0609 10.7223 13.2552 10.7264C13.4495 10.7304 13.6375 10.6452 13.7797 10.4887L17.0297 6.64919C17.1701 6.48305 17.249 6.25785 17.249 6.02305C17.249 5.78825 17.1701 5.56305 17.0297 5.39691L13.7797 1.5574C13.711 1.47035 13.6282 1.40052 13.5362 1.35209C13.4442 1.30367 13.3449 1.27763 13.2442 1.27553C13.1435 1.27343 13.0435 1.29531 12.9501 1.33988C12.8567 1.38444 12.7719 1.45077 12.7006 1.53491C12.6294 1.61904 12.5733 1.71927 12.5356 1.82959C12.4978 1.93992 12.4793 2.05809 12.4811 2.17706C12.4829 2.29603 12.5049 2.41336 12.5459 2.52205C12.5869 2.63073 12.646 2.72855 12.7197 2.80967L14.6897 5.13701L3.74968 5.13701C3.33568 5.13701 2.99968 5.53396 2.99968 6.02305Z" fill="white" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_9507_1515">
+                                                    <rect width="12" height="25" fill="white" transform="translate(25) rotate(90)" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rules Modal Popup Start -->
+        <div class="modal fade rules-modal" id="rulesModal" tabindex="-1" data-bs-backdrop='static' aria-labelledby="rulesModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <img src="images/icons/info.svg" width="50" height="50" class="info-img" alt="Info">
+                        <p class="head">Before you begin: Important Rules </p>
+                        <ul class="rules-list mt-4">
+                            <li>Do not copy paste anything on the screen during the quiz or exam.</li>
+                            <li>Do not switch tabs or windows during the test.</li>
+                            <li>Try your best and do it on your own.</li>
+                        </ul>
+                        <button class="btn enter-test-btn" data-bs-dismiss="modal">ENTER TEST</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Rules Modal Popup End -->
+
+        <!-- End Quiz Warning Modal Popup Start -->
+        <div class="modal fade warning-modal" id="warningModal" tabindex="-1" data-bs-backdrop='static' aria-labelledby="rulesModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <img src="images/icons/warning.svg" width="50" height="50" class="info-img" alt="Info">
+                        <p class="head">Confirm End Quiz </p>
+                        <p class="warning-para">Are you sure you want to end the quiz? Your current progress will be submitted, and you won't be able to make further changes.</p>
+                        <div class="actions-btns">
+                            <a href="quiz.html" class="btn yes-btn">Yes, End Quiz</a>
+                            <button class="btn cancel-btn" data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Quiz Warning Modal Popup End -->
+
+        <!-- TimeUp Modal Modal Popup Start -->
+        <div class="modal fade warning-modal" id="timeUpModal" tabindex="-1" data-bs-backdrop='static' aria-labelledby="rulesModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <img src="images/icons/time-up.svg" width="50" height="50" class="info-img" alt="Info">
+                        <p class="head">Time's Up!</p>
+                        <p class="warning-para">Your quiz time has ended. All answers submitted so far will be saved and evaluated. Unfortunately, you won't be able to make any further changes.</p><br>
+                        <p class="warning-para">Please stay on this page for a moment as we redirect you to the results summary where you can review your performance.</p>
+                        <div class="actions-btns">
+                            <a href="individual-quiz-result" class="btn yes-btn">Go to Results</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- TimeUp Modal Modal Popup End -->
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/bootstrap-datepicker.min.js"></script>
+        <script src="js/mode.js"></script>
+
+        <script>
+            window.addEventListener("load", function () {
+                const modal = new bootstrap.Modal(document.getElementById("rulesModal"));
+                modal.show();
+            });
+
+        </script>
+        <script>
+            $(document).ready(function () {
+                // Difficulty filter
+                $('#difficulty-tabs button').on('click', function () {
+                    const difficulty = $(this).data('filter');
+                    $('#difficulty-tabs button').removeClass('active');
+                    $(this).addClass('active');
+
+                    if (difficulty === 'all') {
+                        $('.filter').show();
+                    } else {
+                        $('.filter').hide();
+                        $('.' + difficulty).show();
+                    }
+                });
+
+                // Course filter
+                $('#quizFilter').on('change', function () {
+                    const course = $(this).val();
+                    const activeDifficulty = $('#difficulty-tabs .active').data('filter') || 'all';
+
+                    $('.filter').hide();
+
+                    if (course === 'all' && activeDifficulty === 'all') {
+                        $('.filter').show();
+                    } else if (course === 'all') {
+                        $('.' + activeDifficulty).show();
+                    } else if (activeDifficulty === 'all') {
+                        $('.' + course).show();
+                    } else {
+                        $('.' + course + '.' + activeDifficulty).show();
+                    }
+                });
+            });
+
+        </script>
+        <script>
+            // Timer
+            let timeLeft = 900; // 15 minutes in seconds
+            const timerElement = document.getElementById('timer');
+
+            function startTimer() {
+                const timerInterval = setInterval(() => {
+                    let minutes = Math.floor(timeLeft / 60);
+                    let seconds = timeLeft % 60;
+                    seconds = seconds < 10 ? '0' + seconds : seconds;
+                    timerElement.textContent = `${minutes}:${seconds}`;
+
+                    if (timeLeft <= 0) {
+                        clearInterval(timerInterval);
+                        let timeUpModal = new bootstrap.Modal(document.getElementById('timeUpModal'));
+                        timeUpModal.show();
+                        setTimeout(() => {
+                            window.location.href = 'individual-quiz-result.html';
+                        }, 10000);
+                        document.getElementById('save-next').disabled = true;
+                    }
+
+                    timeLeft--;
+                }, 1000);
+            }
+
+            startTimer();
+
+            // Enable "Save and Next" button on selecting an option
+            const options = document.querySelectorAll('input[name="answer"]');
+            const saveNextButton = document.getElementById('save-next');
+
+            options.forEach(option => {
+                option.addEventListener('change', () => {
+                    saveNextButton.disabled = false;
+                });
+            });
+
+        </script>
+        <script>
+            // Select all the radio inputs and labels
+            const radioInputs = document.querySelectorAll('input[name="answer"]');
+            const labels = document.querySelectorAll('.quiz-options label');
+
+            radioInputs.forEach((radio) => {
+                radio.addEventListener('change', function () {
+                    // Remove 'selected' class from all labels
+                    labels.forEach((label) => label.classList.remove('selected'));
+
+                    // Add 'selected' class to the closest label of the checked input
+                    if (radio.checked) {
+                        radio.closest('label').classList.add('selected');
+                    }
+                });
+            });
+
+        </script>
+
+        <script>
+            // quiz wue ans and corect ans
+            const questions = [
+                {
+                    "question": "Which HTML element is used to define the title of a document?",
+                    "options": ["head", "title", "meta", "body"],
+                    "correct": "title"
+                },
+                {
+                    "question": "Which HTML tag is used to create a hyperlink?",
+                    "options": ["link", "a", "href", "url"],
+                    "correct": "a"
+                },
+                {
+                    "question": "Which attribute is used to specify the character encoding for an HTML document?",
+                    "options": ["charset", "encoding", "type", "format"],
+                    "correct": "charset"
+                },
+                {
+                    "question": "Which tag is used to define a list item in an ordered list?",
+                    "options": ["li", "ol", "ul", "item"],
+                    "correct": "li"
+                },
+                {
+                    "question": "Which element is used to display a thematic break in an HTML document?",
+                    "options": ["br", "hr", "p", "div"],
+                    "correct": "hr"
+                },
+                {
+                    "question": "Which attribute is used to specify inline CSS styles for an element?",
+                    "options": ["style", "class", "id", "css"],
+                    "correct": "style"
+                }
+            ];
+
+            let currentQuestionIndex = 0;
+            const selectedAnswers = []; // Selected Ans
+
+            function updateProgress() {
+                const totalQuestions = questions.length;
+                const attemptedCount = selectedAnswers.filter(answer => answer !== undefined).length;
+
+                // Update progres and count
+                document.querySelector('.que-attemped-count span').innerText = `${attemptedCount}/${totalQuestions}`;
+                const progressBar = document.querySelector('.progress p');
+                const progressPercentage = (attemptedCount / totalQuestions) * 100;
+                progressBar.style.width = `${progressPercentage}%`;
+            }
+
+            function updateQuestion() {
+                const questionElement = document.querySelector('.questions');
+                const optionsContainer = document.querySelector('.quiz-options');
+                const nextButton = document.querySelector('.save-next-btn');
+                const previousButton = document.getElementById('previous');
+                const skipButton = document.querySelector('.skip-btn');
+
+                // Question text
+                questionElement.innerText = questions[currentQuestionIndex].question;
+
+                // Question count display
+                document.querySelector('.question-count').innerText = `Question ${currentQuestionIndex + 1} out of ${questions.length}`;
+
+                // Clear previous options
+                optionsContainer.innerHTML = '';
+
+                // Add options for questions
+                questions[currentQuestionIndex].options.forEach((option, index) => {
+                    const label = document.createElement('label');
+                    label.innerHTML = `
+            <input type="radio" name="answer" value="${option}" hidden>
+            <p><span>${String.fromCharCode(65 + index)}</span> ${option}</p>
+        `;
+
+                    // Select previously selected answer if exists
+                    if (selectedAnswers[currentQuestionIndex] && selectedAnswers[currentQuestionIndex].selectedOption === option) {
+                        const input = label.querySelector('input');
+                        input.checked = true; // Check the rdio button
+                        label.classList.add('selected'); // Add selected class
+                    }
+
+                    // Add or remove selected class to answer label
+                    const input = label.querySelector('input');
+                    input.addEventListener('change', () => {
+                        const allLabels = optionsContainer.querySelectorAll('label');
+                        allLabels.forEach(lbl => lbl.classList.remove('selected'));
+                        if (input.checked) {
+                            label.classList.add('selected');
+                            nextButton.disabled = false;
+
+                            // Store the selected answer with the question in the array
+                            selectedAnswers[currentQuestionIndex] = {
+                                question: questions[currentQuestionIndex].question,
+                                selectedOption: option,
+                                correct: questions[currentQuestionIndex].correct,
+                            };
+
+                            // Get selected answer, question & correct
+                            console.log(selectedAnswers); //get all selected data
+
+                            // Top Progress count and bar
+                            updateProgress();
+                        }
+                    });
+
+                    optionsContainer.appendChild(label);
+                });
+                // Set button text and actions
+                if (currentQuestionIndex === questions.length - 1) {
+                    nextButton.textContent = "Submit Quiz";
+                } else {
+                    nextButton.innerHTML = `Save and Next <svg xmlns="http://www.w3.org/2000/svg" width="25" height="12" viewBox="0 0 25 12" fill="none"><g clip-path="url(#clip0_9507_1515)"><path d="M2.99968 6.02305C2.99968 6.25804 3.0787 6.48341 3.21935 6.64958C3.36001 6.81574 3.55077 6.90909 3.74968 6.90909L14.6897 6.90909L12.7197 9.23643C12.5872 9.40439 12.5151 9.62655 12.5185 9.8561C12.5219 10.0856 12.6006 10.3047 12.7381 10.467C12.8755 10.6293 13.0609 10.7223 13.2552 10.7264C13.4495 10.7304 13.6375 10.6452 13.7797 10.4887L17.0297 6.64919C17.1701 6.48305 17.249 6.25785 17.249 6.02305C17.249 5.78825 17.1701 5.56305 17.0297 5.39691L13.7797 1.5574C13.711 1.47035 13.6282 1.40052 13.5362 1.35209C13.4442 1.30367 13.3449 1.27763 13.2442 1.27553C13.1435 1.27343 13.0435 1.29531 12.9501 1.33988C12.8567 1.38444 12.7719 1.45077 12.7006 1.53491C12.6294 1.61904 12.5733 1.71927 12.5356 1.82959C12.4978 1.93992 12.4793 2.05809 12.4811 2.17706C12.4829 2.29603 12.5049 2.41336 12.5459 2.52205C12.5869 2.63073 12.646 2.72855 12.7197 2.80967L14.6897 5.13701L3.74968 5.13701C3.33568 5.13701 2.99968 5.53396 2.99968 6.02305Z" fill="white" /></g><defs><clipPath id="clip0_9507_1515"><rect width="12" height="25" fill="white" transform="translate(25) rotate(90)" /></clipPath></defs></svg>`; // Reset to "Next"
+                }
+                // Next btn disable when ans not selected
+                nextButton.disabled = !selectedAnswers[currentQuestionIndex];
+                //In last ques button is active
+                if (currentQuestionIndex === questions.length - 1) {
+                    nextButton.disabled = false;
+                };
+                // Disable when first que
+                previousButton.disabled = currentQuestionIndex === 0;
+
+                // Hide skip button at last que
+                skipButton.style.display = currentQuestionIndex === questions.length - 1 ? 'none' : 'inline-block';
+            }
+            function handleNavigation(action) {
+                if (action === 'previous' && currentQuestionIndex > 0) {
+                    currentQuestionIndex--;
+                    updateQuestion();
+                } else if (action === 'next' && currentQuestionIndex < questions.length - 1) {
+                    currentQuestionIndex++;
+                    updateQuestion();
+                } else if (action === 'skip' && currentQuestionIndex < questions.length - 1) {
+                    currentQuestionIndex++;
+                    updateQuestion();
+                }
+            }
+
+            function submitQuiz() {
+                console.log("Selected Answers:", selectedAnswers);
+                // Redirect at last
+                window.location.href = 'individual-quiz-result.html';
+            }
+
+            // Question load
+            document.addEventListener('DOMContentLoaded', () => {
+                // Show total question count at page load
+                document.querySelector('.que-attemped-count span').innerText = `0/${questions.length}`;
+                updateProgress();
+                updateQuestion();
+            });
+
+
+            document.getElementById('previous').addEventListener('click', () => handleNavigation('previous'));
+
+            // For last ques
+            const nextButton = document.querySelector('.save-next-btn');
+            nextButton.addEventListener('click', () => {
+                if (currentQuestionIndex === questions.length - 1) {
+                    submitQuiz();
+                } else {
+                    handleNavigation('next');
+                }
+            });
+
+            document.querySelector('.skip-btn').addEventListener('click', () => handleNavigation('skip'));
+
+
+        </script>
+
+    </body>
+</html>

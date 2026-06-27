@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Certificate</title>
+        <link rel="stylesheet" href="assets/style.css">
+    </head>
+
+    <body>
+        <div class="certificate-div">
+            <img src="assets/images/design-1.svg" class="design-1" alt="Design">
+            <img src="assets/images/design-2.svg" class="design-2" alt="Design">
+            <img src="assets/images/design-3.svg" class="design-3" alt="Design">
+            <img src="assets/images/design-4.svg" class="design-4" alt="Design">
+
+            <p class="certificate-id">ID: aB7hGu8J9Hgg67M2erTPdf</p>
+
+            <div class="inner-div">
+                <img src="assets/images/logo.svg" class="logo" alt="Logo">
+                <p class="certificate-head">CERTIFICATE</p>
+                <p class="of-completation">OF COMPLETION</p>
+                <p class="proudly">PROUDLY PRESENTED TO</p>
+
+                <p class="student-name">Sumit Sarkar</p>
+                <p class="certificate-course-details">for completing Full Stack Developer Training Program specializing in ReactJS, PHP, and Laravel, held from September 20, 2024, to December 31, 2024.</p>
+
+                <div class="signatures-div">
+                    <div class="left-part">
+                        <img src="assets/images/signature-1.svg" alt="Signature">
+                        <hr>
+                        <p class="instructor-ceo-name">John Doe</p>
+                        <p class="instructor-ceo">(Instructor)</p>
+                    </div>
+
+                    <div class="right-part">
+                        <img src="assets/images/signature-2.svg" alt="Signature">
+                        <hr>
+                        <p class="instructor-ceo-name">Allen Pelle</p>
+                        <p class="instructor-ceo">(Founder & CEO)</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="issue-date">Date: Nov 25, 2024</p>
+        </div>
+
+        <button id="generate-pdf" style="margin-top: 35px;">Generate PDF</button>
+
+        <script>
+            document.getElementById('generate-pdf').addEventListener('click', async () => {
+                const certificateHTML = document.querySelector('.certificate-div').outerHTML;
+
+                const apiKey = '1425f207979a5388ed5c34436923bc4c';
+                const apiUrl = 'https://api.pdflayer.com/api/convert';
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            access_key: apiKey,
+                            document_html: certificateHTML,
+                            document_name: 'certificate.pdf',
+                            page_size: 'A4',
+                            orientation: 'portrait',
+                            margin_top: 10,
+                            margin_bottom: 10,
+                            margin_left: 10,
+                            margin_right: 10,
+                        }),
+                    });
+
+                    if (!response.ok) {
+                        const errorText = await response.text();
+                        console.error('Error Response:', errorText);
+                        throw new Error('Failed to generate PDF');
+                    }
+
+                    const blob = await response.blob();
+                    const downloadUrl = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = downloadUrl;
+                    link.download = 'certificate.pdf';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                } catch (error) {
+                    console.error('Error:', error);
+                    alert('An error occurred while generating the PDF. Check the console for details.');
+                }
+            });
+
+        </script>
+    </body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+  <link rel="stylesheet" href="css/telnput.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,400&display=swap"
+    rel="stylesheet">
+  <title>Login wih phone</title>
+</head>
+
+<body>
+
+  <section class="auth-main-section">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-6 auth-left-main-div">
+          <div class="circle-design"></div>
+          <div class="square-design"></div>
+          <div class="rectangle-design"></div>
+          <div class="rectangle-design2"></div>
+          <div class="auth-left-inner-div">
+            <p class="auth-welcome-para">Welcome back</p>
+            <p class="auth-welcome-para2">Lorem ipsum dolor sit amet, consectetur <br>
+              adipiscing elit, sed do eiusmod tempor incididunt <br> ut labore et
+              dolore magna aliqua.</p>
+            <!-- <a href="javascript:void(0)" onclick="history.back()"><img src="images/icons/back.svg" alt="Back">Back</a> -->
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="auth-right-main-div">
+            <div class="row h-100">
+              <div class="col-sm-10 offset-sm-1 col-lg-8 offset-lg-2">
+                <div class="auth-right-inner-div">
+                  <div class="auth-after-inner-div">
+                    <!-- <a href="javascript:void(0)" onclick="history.back()" class="mobile-back-btn">
+                      <div><img src="images/icons/gradient-back.svg" alt="Back"><span>Back</span></div>
+                    </a> -->
+                    <img src="images/logo/logo.svg" alt="Logo" class="img-fluid auth-logo">
+                    <h1>Hello!</h1>
+                    <p class="auth-right-desc">Sign in to your account</p>
+  
+                    <form action="javascript:void(0)">
+                      <!-- Error Showing Start-->
+                      <p class="error text-center d-none">We don't recognize that number</p>
+                      <!-- Error Showing End-->
+                      <label for="email" class="auth-label mt-3">
+                        <input id="phone" type="tel" class="form-control" placeholder="Phone Number">
+                      </label>
+                      <p id="valid-msg" class="hide phoneStaus">Valid</p>
+                      <p id="error-msg" class="hide phoneStaus">Invalid number</p>
+
+                      <a href="otp.html" type="submit" class="btn auth-btn">Send OTP</a>
+                      <p class="auth-or-para">or</p>
+  
+                      <a href="javascript:void(0)">
+                        <div class="login-with-other google">
+                          <img src="images/icons/google.svg" alt="Google">Continue with Google
+                        </div>
+                      </a>
+  
+                    </form>
+  
+                    <div class="auth-mobile-bottom-div">
+                      <p class="auth-welcome-para">Welcome back</p>
+                      <p class="auth-welcome-para2">Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                        dolore magna aliqua.</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/intlTelInput.js"></script>
+  
+  <script>
+    //    Country code input
+    var telInput = $("#phone"),
+        errorMsg = $("#error-msg"),
+        validMsg = $("#valid-msg");
+    // initialise plugin
+    telInput.intlTelInput({
+
+        allowExtensions: true,
+        formatOnDisplay: true,
+        autoFormat: true,
+        autoHideDialCode: true,
+        autoPlaceholder: true,
+        defaultCountry: "auto",
+        ipinfoToken: "yolo",
+
+        nationalMode: false,
+        numberType: "MOBILE",
+        //onlyCountries: ['us', 'gb', 'ch', 'ca', 'do'],
+        preferredCountries: ['sa', 'ae', 'qa', 'om', 'bh', 'kw', 'ma'],
+        preventInvalidNumbers: true,
+        separateDialCode: true,
+        initialCountry: "in",
+        geoIpLookup: function (callback) {
+            $.get("http://ipinfo.io", function () { }, "jsonp").always(function (resp) {
+                var countryCode = (resp && resp.country) ? resp.country : "";
+                callback(countryCode);
+            });
+        },
+        utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/11.0.9/js/utils.js"
+    });
+
+    var reset = function () {
+        telInput.removeClass("error");
+        errorMsg.addClass("hide");
+        validMsg.addClass("hide");
+    };
+
+    // on blur: validate
+    telInput.blur(function () {
+        reset();
+        if ($.trim(telInput.val())) {
+            if (telInput.intlTelInput("isValidNumber")) {
+                validMsg.removeClass("hide");
+            } else {
+                telInput.addClass("error");
+                errorMsg.removeClass("hide");
+            }
+        }
+    });
+
+    // on keyup / change flag: reset
+    telInput.on("keyup change", reset);
+</script>
+
+</body>
+
+</html>

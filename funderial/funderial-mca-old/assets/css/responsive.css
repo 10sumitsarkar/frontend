@@ -1,0 +1,133 @@
+@media (max-width: 1199.99px) {
+    .mca-hero-section .hero-buttons-div {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .mca-hero-section .hero-buttons-div a {
+        width: 100%;
+    }
+    .mca-hero-section .left-text {
+        margin-block: 35px;
+    }
+    .mca-hero-section .left-text .hero-heading {
+        font-size: 40px;
+    }
+    .mca-hero-section .left-text .hero-para-1 {
+        font-size: 28px;
+    }
+    .faq-heading h2{
+        min-width: 600px;
+        white-space:unset;
+    }
+}
+@media (max-width: 1260px) {
+    .did-you-know-carousel .carousel-control-prev {
+        width: 65px;
+        height: 65px;
+        left: -20px;
+    }
+    .did-you-know-carousel .carousel-control-next {
+        width: 65px;
+        height: 65px;
+        right: -20px;
+    }
+    .did-you-know-carousel .carousel-control-prev svg,
+    .did-you-know-carousel .carousel-control-next svg {
+        width: 32px;
+    }
+}
+@media (max-width: 767.99px) {
+    nav .nav-logo {
+        max-width: 200px;
+        width: 100%;
+        height: auto;
+    }
+
+    nav .nav-phone img {
+        max-width: 36px;
+        width: 100%;
+        height: auto;
+    }
+
+    .range-and-data-div {
+        display: block;
+    }
+    .mca-explore-rate-inner .selector-label {
+        margin-top: 45px;
+    }
+    .range-and-data-div .range-value-inp {
+        margin-top: 15px;
+    }
+
+    .faq-heading div {
+        display: none;
+    }
+    .faq-heading h2 {
+        min-width: unset;
+    }
+
+    .mca-hero-section .ps-mob-3 {
+        padding-left: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .custom-container {
+        padding-inline: 15px;
+    }
+
+    .mca-hero-section .custom-container {
+        padding-left: 15px;
+    }
+    .mca-hero-section .height-funding {
+        padding: 25px 20px;
+    }
+
+    .preferred-payment {
+        gap: 10px;
+    }
+    .did-you-know-carousel .carousel-control-prev {
+        width: 45px;
+        height: 45px;
+        left: -10px;
+    }
+    .did-you-know-carousel .carousel-control-next {
+        width: 45px;
+        height: 45px;
+        right: -10px;
+    }
+    .did-you-know-carousel .carousel-control-prev svg,
+    .did-you-know-carousel .carousel-control-next svg {
+        width: 32px;
+    }
+
+    .faq-heading h2 {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+    .explore-bottom-large-para {
+        font-size: 24px;
+    }
+    .explore-case-tab-btn div {
+        width: 100%;
+        padding-inline: 20px;
+    }
+    .explore-case-study-inner .case-study-head {
+        font-size: 28px;
+    }
+    .mca-cta-inner2 .cta-para {
+        font-size: 28px;
+    }
+    .why-choose-heading {
+        font-size: 36px;
+    }
+    .mca-hero-section .left-text .hero-para-1 {
+        font-size: 24px;
+    }
+    .mca-cta-inner .cta-para {
+        font-size: 28px;
+    }
+    .section-py {
+        padding-block: 35px;
+    }
+}

@@ -1,0 +1,2823 @@
+@import "mixin";
+@import "variables";
+
+.dark-mode-active {
+    background: $dark_body_bg;
+
+    .heading-common {
+        color: $white_color;
+
+        span {
+            background: rgba(247, 148, 50, 0.7);
+        }
+    }
+
+    .back-button-ancor {
+        color: $main_orange_clr;
+
+        .back-button-main-div {
+            background: #3C3C3C;
+
+            div {
+                background: $main_orange_clr;
+            }
+
+            &:hover div {
+                background: #FFE2C6;
+            }
+
+            span {
+                color: $main_orange_clr;
+            }
+        }
+    }
+
+    .auth-main-section {
+        background: $dark_body_bg;
+
+        .auth-image-side {
+            .dark-login-image {
+                display: block !important;
+            }
+
+            .light-login-image {
+                display: none;
+            }
+        }
+
+        .auth-form-side {
+            h1 {
+                color: $white_color;
+            }
+
+            p {
+                color: $white_color;
+            }
+
+            .auth-Form-input-div {
+                label {
+                    color: $white_color_2;
+
+                    .num-edit {
+                        color: $main_orange_clr;
+                    }
+                }
+
+                input {
+                    border-bottom: .0625rem solid $placeholder_clr;
+                    background: transparent;
+                    color: $white_color;
+
+                    &::placeholder {
+                        color: $dark_placeholder_clr;
+                    }
+                }
+
+                .phoneStaus {
+                    color: $error_color;
+                }
+
+                .intl-tel-input.allow-dropdown .flag-container .selected-flag {
+                    background: none !important;
+
+                    .selected-dial-code {
+                        color: $white_color_2;
+                    }
+                }
+            }
+
+            button.btn {
+                @include buttonProp(20.625rem, 2.8125rem, $white_color, 500, 1rem, .3125rem);
+                background: $main_orange_clr;
+                border: .0625rem solid $main_orange_clr;
+            }
+
+            button.btn:hover {
+                @include hoverButtonProp;
+            }
+
+            .auth-form-bottom-para {
+                color: $white_color;
+
+                a {
+                    color: $white_color;
+                }
+            }
+
+            .auth-Form-input-div .all-inputs-div {
+                input {
+                    border-bottom: .0625rem solid $placeholder_clr;
+                    color: $white_color;
+
+                    &::placeholder {
+                        color: $dark_placeholder_clr;
+                    }
+
+                    &:focus {
+                        border-bottom: .0625rem solid $main_orange_clr;
+                    }
+
+                    &:valid {
+                        border-bottom: .0625rem solid $main_orange_clr;
+                    }
+                }
+            }
+
+            .resendOtpLink {
+                color: $main_orange_clr;
+            }
+        }
+    }
+
+    .top-header-main-section {
+
+        .top-header-main-div {
+
+
+            .top-header-after-loged-div {
+
+
+                .top-header-after-loged-noty-pro {
+
+                    .notification-nav-main-div {
+
+                        .noty {
+                            background: #F6AE67;
+
+                        }
+
+                        .nav-noty-dropdown {
+                            background: $light_card_clr;
+
+                            a {
+                                border-bottom: .0625rem solid $black_clr3;
+
+                                .noty-heading {
+                                    color: $white_color;
+                                }
+
+                                .noty-desc {
+                                    color: $white_color_2;
+                                }
+
+                                .noty-date {
+                                    color: $white_color;
+                                }
+                            }
+                        }
+
+                        &:hover .nav-noty-dropdown {
+                            opacity: 1;
+                            visibility: visible;
+                            top: 2.3rem;
+                            transition: all 0.25s;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+    .navbar-main-section {
+        background-color: $black_clr2;
+        border-bottom: .0625rem solid $black_clr3;
+
+        nav .container {
+            .nav-search-list-div {
+                .nav-search-div {
+                    border: .0625rem solid $black_clr3;
+
+                    input {
+                        color: $white_color;
+
+                        &::placeholder {
+                            color: $dark_placeholder_clr;
+                        }
+                    }
+
+                    a {
+                        background: $light_card_clr;
+
+                        &:hover {
+                            background: #f5d5b8;
+                        }
+                    }
+
+                    &:has(> input:focus) {
+                        border: .0625rem solid $main_orange_clr
+                    }
+                }
+
+                ul {
+                    list-style-type: none;
+
+                    .nav-link {
+                        color: $white_color;
+
+                        &::after {
+                            position: absolute;
+                            content: '';
+                            background: $main_orange_clr;
+                        }
+
+                        &:hover::after {
+                            position: absolute;
+                            content: '';
+                            background: $main_orange_clr;
+                        }
+
+                        &.active::after {
+                            position: absolute;
+                            content: '';
+                            background: $main_orange_clr;
+                        }
+
+                        a {
+                            color: $white_color;
+
+                            &:hover {
+                                color: $main_orange_clr
+                            }
+                        }
+
+                        .nav-store-btn {
+                            border: 1px solid $main_orange_clr;
+                            color: $main_orange_clr;
+                            bottom: none !important;
+                        }
+
+                    }
+                }
+
+                .mobile-bar-button-div {
+                    background: $light_card_clr;
+                }
+
+                .nav-store-dropdown {
+                    background: $light_card_clr;
+
+                    a {
+                        border-bottom: .0625rem solid $black_clr3;
+                        color: $black_clr1;
+                    }
+                }
+            }
+        }
+    }
+
+    .nav-offcanvas {
+        background: $light_card_clr;
+
+        .offcanvas-header {
+            .btn-close {
+                color: $white_color !important;
+                background: transparent url('../images/icons/white-close-btn.svg') center/1em auto no-repeat;
+            }
+        }
+
+        .offcanvas-nav-image-div {
+            border: 2px solid $main_orange_clr;
+        }
+
+        .offcanvas-nav-user-name {
+            color: $white_color;
+        }
+
+        .offcanvas-nav-user-phone {
+            color: $white_color;
+        }
+
+        .each-links-div {
+            border-bottom: .0625rem solid $white_color_2;
+
+            span {
+                color: $white_color;
+            }
+
+            &:hover svg path {
+                fill: $main_orange_clr;
+            }
+
+            &:hover span {
+                color: $main_orange_clr;
+            }
+
+            .mob-nav-store-dropdown {
+                a {
+                    border-bottom: .0625rem solid $white_color_2;
+                    color: $white_color;
+                }
+
+                & a:last-child {
+                    border: none;
+                }
+            }
+        }
+
+        .mob-canvas-contact-div {
+
+            div {
+                background: $main_orange_clr;
+            }
+
+            span {
+                color: $white_color;
+            }
+        }
+    }
+
+    .home-hero-main-section {
+        background: none;
+
+        .home-hero-bg-img {
+            display: none;
+        }
+
+        .dark-home-hero-bg-img {
+            display: block !important;
+        }
+
+        .home-hero-left {
+
+            h1 {
+                color: $white_color;
+            }
+
+            p {
+                color: $white_color;
+            }
+
+            a {
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+                color: $white_color;
+
+                &:hover {
+                    background: none;
+                    color: $main_orange_clr;
+                }
+
+                &:hover svg path {
+                    fill: $main_orange_clr;
+                }
+            }
+        }
+
+        .home-hero-right {
+            .light-hero-img {
+                display: none;
+            }
+
+            .dark-hero-img {
+                display: block !important;
+            }
+        }
+    }
+
+    .how-to-work-main-section {
+        .head-top-para {
+            color: $white_color_2;
+        }
+
+        .process-wrap {
+            width: 100%;
+            margin: 100px auto 0 auto;
+        }
+
+        .how-work-each-col {
+            width: 25%;
+            position: relative;
+        }
+
+        .process-main .how-work-each-col .connected-line {
+            display: block;
+            position: absolute;
+            width: calc(100% - 85px);
+            top: 0;
+            left: calc(-50% + 2rem);
+            right: 0;
+            -o-transition: .4s;
+            -ms-transition: .4s;
+            -moz-transition: .4s;
+            -webkit-transition: .4s;
+            transition: .4s;
+        }
+
+        .process-main .how-work-each-col .connected-line2 {
+            display: block;
+            position: absolute;
+            width: calc(100% - 85px);
+            bottom: 3.2rem;
+            left: calc(-50% + 2rem);
+            right: 0;
+            -o-transition: .4s;
+            -ms-transition: .4s;
+            -moz-transition: .4s;
+            -webkit-transition: .4s;
+            transition: .4s;
+        }
+
+        .process-step-cont {
+            text-align: center;
+
+            div {
+                svg path {
+                    fill: $dark_body_bg;
+                }
+            }
+        }
+
+        .process-label {
+            color: $white_color;
+        }
+
+        .process-step-cont div {
+            background: $main_orange_clr;
+            ;
+        }
+    }
+
+    .header-with-button-div {
+
+        a {
+            border: 1px solid $main_orange_clr;
+            color: $main_orange_clr;
+
+            &:hover {
+                background: $light_card_clr;
+            }
+        }
+    }
+
+    .our-all-astro-div {
+        .our-astro-each-main-div {
+            background: $light_card_clr;
+
+            .our-astro-stars {
+                background: $main_orange_clr;
+                color: $white_color;
+            }
+
+            .our-astro-image-dot-div {
+                border: 2px dashed $main_orange_clr;
+            }
+
+            h5 {
+                color: $white_color;
+            }
+
+            .language {
+                color: $white_color_2;
+            }
+
+            .our-astro-exp-price {
+
+                p {
+                    color: $main_orange_clr;
+                }
+
+                p:first-child {
+                    background: $dark_body_bg;
+                    color: $main_orange_clr;
+                }
+
+                p:last-child {
+                    background: $dark_body_bg;
+                    color: $green_clr1;
+                }
+            }
+
+            h6 {
+                color: $white_color_2;
+            }
+
+            .our-astro-waiting-notice {
+
+                p {
+                    background: $dark_body_bg;
+                    color: #FF1500;
+                }
+            }
+
+            .our-astro-call-message {
+
+                a {
+                    color: $white_color;
+
+                    svg path {
+                        fill: $white_color;
+                    }
+                }
+
+                a:first-child {
+                    background: $black_clr2;
+
+                    &:hover {
+                        background: $black_clr1;
+                    }
+                }
+
+                a:last-child {
+                    background: $black_clr2;
+
+                    &:hover {
+                        background: $black_clr1;
+                    }
+                }
+
+                a.disabled {
+                    pointer-events: none;
+                    opacity: 0.5;
+                }
+            }
+        }
+    }
+
+    .live-astro-main-section {
+        .head-top-para {
+            color: $white_color_2;
+        }
+
+        .live-astro-div {
+            .live-astro-each-main-div {
+                background: linear-gradient(136.49deg, #FC7D00 0.98%, #FFA469 100%);
+
+                .live-astro-share-btn {
+                    background: $black_clr2;
+                    color: $white_color;
+
+                    svg path {
+                        fill: $white_color;
+                    }
+                }
+
+                .live-astro-image-dot-div {
+                    border: 2px dashed $main_orange_clr;
+
+                    .live-status-div {
+                        color: #EB4335;
+                        background: $black_clr2;
+                        color: #EB4335;
+                    }
+                }
+
+                h5 {
+                    color: $dark_body_bg;
+                }
+
+                .language {
+                    color: $dark_body_bg;
+                }
+
+                .live-astro-join-now {
+
+                    a {
+                        background: #C26100;
+                        color: $white_color;
+
+                        &::after {
+                            content: '';
+                            position: absolute;
+                            background: $black_clr2;
+                        }
+
+
+                        &:hover {
+                            color: #C26100;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+    .call-to-action-main-section {
+        .call-to-action-main-div {
+            background: linear-gradient(93.22deg, #DE6E00 0%, $main_orange_clr 47.4%, #DE6E00 100%);
+
+            .call-to-action-counter-div {
+                .call-to-action-paras {
+                    .count-para {
+                        color: $dark_body_bg;
+                    }
+
+                    .count-text-para {
+                        color: $dark_body_bg;
+
+                    }
+                }
+
+                .call-to-action-line {
+                    background: $dark_body_bg;
+                }
+            }
+
+            .call-to-action-circle1 {
+                background: $dark_body_bg;
+            }
+
+            .call-to-action-circle2 {
+                background: $dark_body_bg;
+            }
+
+            .call-to-action-large-line {
+                background: $dark_body_bg;
+            }
+        }
+    }
+
+    .testimonial-main-section {
+        .head-top-para {
+            color: $white_color_2;
+        }
+
+        .testimonial-each-div {
+            background: #FBBC05;
+        }
+
+        .testimonial-design {
+            border: .125rem solid $main_orange_clr;
+        }
+
+        .testimonial-user-details {
+            .testimonial-image-div {
+                border: 3px solid $black_clr1;
+            }
+
+            .testimonial-details-div {
+                p:first-child {
+                    color: $black_clr1;
+                }
+
+                p:last-child {
+                    color: $black_clr3;
+                }
+            }
+        }
+
+        .testimonial-comments-para {
+            color: $black_clr1;
+        }
+
+        .testimonial-carousel-btn {
+
+            button.btn {
+                border: 2px solid $main_orange_clr;
+
+                &:hover {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+
+    .footer-main {
+        border-top: 1px solid $black_clr3;
+        background: $black_clr2;
+
+
+        .footer-links-main-div {
+
+            .footer-each-links-div {
+                p {
+                    color: $white_color;
+                }
+
+                ul {
+
+                    li {
+                        color: $white_color;
+
+                        a {
+                            color: $white_color;
+
+                            &:hover {
+                                color: $main_orange_clr
+                            }
+                        }
+                    }
+                }
+            }
+
+
+
+            .footer-social-list {
+
+                li {
+                    a {
+                        background: $dark_body_bg;
+                    }
+                }
+
+                & li:nth-child(1) a {
+                    border: 2px solid #3B5998;
+                }
+
+                & li:nth-child(2) a {
+                    border: 2px solid #1DA1F2;
+                }
+
+                & li:nth-child(3) a {
+                    border: 2px solid #C32AA3;
+                }
+
+                & li:nth-child(4) a {
+                    border: 2px solid #00E676;
+                }
+
+                & li:nth-child(1):hover a {
+                    background: #3B5998;
+                }
+
+                & li:nth-child(2):hover a {
+                    background: #1DA1F2;
+                }
+
+                & li:nth-child(3):hover a {
+                    background: #C32AA3;
+                }
+
+                & li:nth-child(4):hover a {
+                    background: #00E676;
+                }
+
+
+                & li:nth-child(1):hover a svg path {
+                    fill: $white_color;
+                }
+
+                & li:nth-child(2):hover a svg path {
+                    fill: $white_color;
+                }
+
+                & li:nth-child(3):hover a svg path {
+                    fill: $white_color;
+                }
+
+                & li:nth-child(4):hover a svg path {
+                    fill: $white_color;
+                }
+            }
+        }
+
+        .footer-newslater-main-div {
+            background: #afafaf10;
+            mix-blend-mode: normal;
+            color: $white_color;
+
+            .footer-newslater-signup-form {
+                background: $main_orange_clr;
+
+                input {
+                    background: transparent;
+                    color: $white_color;
+                    color: $white_color;
+
+                    &::placeholder {
+                        color: $white_color;
+                    }
+                }
+
+                a {
+                    background: #242424;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        width: 1rem;
+                        height: 2.5rem;
+                        background: $main_orange_clr;
+                        left: -1rem;
+                        transition: all 0.45s;
+                        opacity: 0.5;
+                    }
+
+                    &:hover::before {
+                        left: 7.8125rem;
+                    }
+                }
+            }
+
+        }
+
+        .footer-bottom-para {
+            color: $white_color_2;
+        }
+    }
+
+    .recharge-modal-main-div {
+        .recharge-modal-close-btn {
+            background: $main_orange_clr;
+            border: 5px solid $light_card_clr;
+            z-index: 1;
+        }
+
+        .recharge-modal-body {
+            background: $light_card_clr;
+
+            .recharge-modal-para1 {
+                color: $white_color;
+            }
+
+            .recharge-modal-para2 {
+                color: $white_color_2;
+            }
+
+        }
+    }
+
+
+
+
+    .offline-modal-main-div {
+
+        .offline-modal-img {
+            background: $main_orange_clr;
+            border: 1px solid $main_orange_clr;
+        }
+
+        .modal-content {
+            background: $light_card_clr;
+
+            .offline-modal-close-btn {
+                background: $main_orange_clr;
+                border: 5px solid $light_card_clr;
+                z-index: 1;
+
+            }
+
+            .offline-modal-body {
+                background: $light_card_clr;
+
+                .offline-modal-para1 {
+                    color: $white_color;
+                }
+
+                .offline-modal-para2 {
+                    color: $white_color_2;
+                }
+
+
+            }
+        }
+    }
+
+    .chat-modal-main-div {
+        .chat-modal-close-btn {
+            background: $main_orange_clr;
+            border: 5px solid $light_card_clr;
+            z-index: 1;
+        }
+
+        .chat-modal-body {
+            background: $light_card_clr;
+
+            .chat-modal-para1 {
+                color: $white_color;
+            }
+
+            .chat-modal-para2 {
+                color: $white_color_2;
+            }
+
+        }
+    }
+
+    .share-modal-main-div {
+        .share-modal-close-btn {
+            background: $main_orange_clr;
+            border: 5px solid $light_card_clr;
+            z-index: 1;
+        }
+
+        .share-modal-body {
+            background: $light_card_clr;
+
+            .share-modal-para1 {
+                color: $white_color;
+            }
+
+            .share-modal-para2 {
+                color: $white_color_2;
+            }
+
+        }
+
+        .share-link-input {
+            background: $black_clr4;
+            border: 1px dashed $main_orange_clr;
+
+            input {
+                background: transparent;
+                color: $white_color_2;
+                font-weight: $fw500;
+            }
+
+        }
+    }
+
+    .upcoming-astro-main-section {
+        .head-top-para {
+            color: $white_color_2;
+        }
+
+        .upcoming-astro-waiting-notice {
+
+            p {
+                background: $dark_body_bg;
+                color: $main_orange_clr;
+            }
+        }
+
+        .upcomming-astro-call-message {
+
+            a {
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+                color: $white_color;
+
+                &.notified {
+                    color: transparent;
+                }
+
+                &.notified::before {
+                    position: absolute;
+                    content: '\2714Notified';
+                    color: $white_color;
+                }
+
+                &.notified:hover::before {
+                    color: $main_orange_clr;
+                }
+            }
+        }
+    }
+
+    .ads-main-section {
+
+        .ads-right-div {
+            .ads-right-img {
+                object-fit: 100%;
+                float: right;
+                height: 100%;
+                display: none;
+            }
+
+            .dark-ads-right-img {
+                display: block !important;
+            }
+        }
+
+    }
+
+    .profile-main-section {
+        .profile-left-main-div {
+
+            .profile-left-inner-div {
+                background: $light_card_clr;
+
+                .profile-image-div {
+                    .pro-img-div {
+                        border: 2px solid $main_orange_clr;
+                    }
+
+                    label {
+                        background: $dark_body_bg;
+                        border: 2px solid $main_orange_clr;
+                    }
+                }
+
+                .profile-name {
+                    color: $white_color;
+                }
+
+                .profile-phone {
+                    color: $white_color;
+                }
+
+                .profile-links-main-div {
+                    a {
+                        color: $white_color;
+                        border-bottom: 1px solid $black_clr3;
+
+                        .profile-balance-showing {
+                            background: #B3315F;
+                            color: $white_color;
+                        }
+
+                        svg rect {
+                            stroke: $white_color;
+                        }
+
+                        svg path {
+                            fill: $white_color;
+                        }
+
+                        svg circle {
+                            fill: $white_color;
+                        }
+                    }
+
+
+                    a.active {
+                        background: $main_orange_clr;
+                        color: $white_color;
+                    }
+
+                    a.active svg path {
+                        fill: $white_color;
+                    }
+
+                    a.active svg rect {
+                        stroke: $white_color;
+                    }
+
+                    a.active svg circle {
+                        fill: $white_color;
+                    }
+
+                    a:hover {
+                        background: $main_orange_clr;
+                        color: $white_color;
+                    }
+
+                    a:hover svg path {
+                        fill: $white_color;
+                    }
+
+                    a:hover svg rect {
+                        stroke: $white_color;
+                    }
+
+                    a:hover svg circle {
+                        fill: $white_color;
+                    }
+                }
+
+                .profile-social-main-div {
+                    .profile-social-inner-div {
+
+                        a {
+                            background: $dark_body_bg;
+                        }
+
+                        & a:nth-child(1) {
+                            border: 1px solid #34A853;
+                        }
+
+                        & a:nth-child(2) {
+                            border: 1px solid #4285F4;
+                        }
+
+                        & a:nth-child(3) {
+                            border: 1px solid #B3315F;
+                        }
+
+                        & a:nth-child(4) {
+                            border: 1px solid #EB4335;
+                        }
+                    }
+
+                    p {
+                        color: $white_color_2;
+
+                    }
+                }
+            }
+        }
+
+        .profile-right-main-div {
+            background: $light_card_clr;
+            ;
+
+            h1 {
+                color: #FF7F00;
+            }
+        }
+
+        .my-profile-form-field {
+            label {
+                color: $white_color_2;
+            }
+
+            input {
+                border: 1px solid $dark_input_border_clr;
+                background: $black_clr2;
+                color: $white_color;
+
+                &:focus {
+                    border: 1px solid $main_orange_clr;
+                }
+
+                &::placeholder {
+                    font-weight: $fw500;
+                    font-size: $fs16;
+                    color: $dark_placeholder_clr;
+                }
+
+            }
+
+            .my-profile-gender-input {
+
+                label {
+                    background: $black_clr2;
+                    border: 1px solid $main_orange_clr !important;
+                    color: $main_orange_clr;
+                }
+
+                & input:checked+label {
+                    background: $main_orange_clr;
+                    color: $white_color;
+                }
+            }
+
+            .my-pro-submit-btn {
+                @include buttonProp (16.5625rem, 3.4375rem, $white_color, $fs24, $fw500, 3.125rem);
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+
+                &:hover {
+                    background: $black_clr2;
+                    color: $main_orange_clr;
+                }
+            }
+        }
+
+        .refer-earn-main-div {
+            .refer-earn-inner-div {
+                background: $black_clr2;
+
+                h3 {
+                    color: $white_color;
+                }
+
+                p {
+                    color: $white_color_2;
+                }
+
+                label {
+                    color: $white_color;
+                }
+
+                .refer-earn-input {
+                    background: transparent;
+                    border: 1px dashed $main_orange_clr;
+
+                    input {
+                        background: transparent;
+                        color: $dark_input_border_clr;
+
+                        &::placeholder {
+                            color: $placeholder_clr;
+                            font-weight: $fw500;
+                        }
+
+                    }
+
+
+
+                }
+
+                .refer-earn-or-txt {
+                    color: $white_color;
+                }
+
+                .refer-earn-social-inner-div {
+
+                    a {
+                        background: $black_clr2;
+                    }
+
+                    & a:nth-child(1) {
+                        border: 2px solid #60D669;
+                    }
+
+                    & a:nth-child(2) {
+                        border: 2px solid #0091FF;
+                    }
+
+                    & a:nth-child(3) {
+                        border: 2px solid #EA4335;
+                    }
+
+                    & a:nth-child(4) {
+                        border: 2px solid #D34082;
+                    }
+
+                }
+            }
+
+            .refer-earn-how-word-div {
+
+                p {
+                    color: $white_color;
+                }
+
+                .refer-how-work-list {
+
+                    .refer-each-list {
+                        div {
+                            background: $black_clr2;
+                            border: 1px dashed $main_orange_clr;
+                            color: $main_orange_clr;
+
+                        }
+
+                        p {
+                            color: $white_color_2;
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .wallet-balance-div {
+            background: $dark_body_bg;
+
+            & p:first-child {
+                color: $white_color;
+            }
+
+            & p:last-child {
+                color: $white_color_2;
+            }
+        }
+
+        .wallet-heading {
+            color: $white_color;
+        }
+
+        .wallet-pricing-div {
+
+            .wallet-pricing-heading {
+                color: $main_orange_clr;
+            }
+
+            .wallet-each-pricing {
+                background: $black_clr2;
+                border: 1px solid #FBBC05;
+
+                .wallet-recomended-div {
+                    background: $main_orange_clr;
+                    color: $white_color;
+                }
+
+                &.recomended {
+                    background: $black_clr2;
+                }
+
+                .wallet-price {
+                    color: $white_color;
+                }
+
+                .wallet-offer {
+                    color: $white_color_2;
+                }
+
+                a {
+                    border: 1px solid $main_orange_clr;
+                    background: $main_orange_clr;
+                    color: $white_color;
+
+                    &:hover {
+                        border: 1px solid $main_orange_clr;
+                        background: transparent;
+                        color: $main_orange_clr;
+                    }
+                }
+
+            }
+
+            .wallet-recharge-para {
+                color: $white_color_2;
+            }
+        }
+
+        .no-order-history-main-div {
+            background: $black_clr2;
+
+            p {
+                color: $white_color;
+
+            }
+        }
+
+        .transaction-main-div {
+            .transaction-date-filter {
+
+                .trans-month-div {
+
+                    a {
+                        border: 1px solid $main_orange_clr;
+                        color: $main_orange_clr;
+
+                        &:hover {
+                            background: $main_orange_clr;
+                            color: $white_color
+                        }
+                    }
+                }
+
+                .transaction-filter {
+                    color: $main_orange_clr;
+
+                    span {
+                        background: $main_orange_clr;
+                        border: 1px solid $main_orange_clr;
+                    }
+                }
+
+            }
+
+            .transaction-date-heding {
+                background: $black_clr4;
+                color: $white_color;
+            }
+
+            .each-transaction-details {
+                background: $black_clr2;
+
+                .each-transaction-left-div {
+                    div .astro-name {
+                        color: $white_color;
+                    }
+
+                    div .astro-call-timing {
+                        color: $white_color_2;
+                    }
+
+                    div .astro-payment-method {
+                        background: $light_card_clr;
+                    }
+                }
+
+                .transaction-amount {
+                    color: $white_color;
+                }
+            }
+        }
+
+        .send-feedback-main-div {
+            .send-feedback-inner-div {
+                background: $black_clr2;
+
+                .send-feedback-icon-div {
+                    background: $black_clr2;
+                    border: 2px solid $main_orange_clr;
+
+                    .dark-changes {
+                        fill: $black_clr2;
+                    }
+                }
+
+                .send-feedback-head-para {
+                    color: $white_color;
+                }
+
+                .send-feedback-para {
+                    color: $white_color_2;
+                }
+
+                .send-feedback-imoji-div {
+
+                    label {
+                        svg path {
+                            fill: rgba(255, 212, 169, 0.5);
+                        }
+
+                        p {
+                            color: rgba(255, 212, 169, 0.5);
+                        }
+
+                        & input:checked~p {
+                            color: $main_orange_clr;
+                        }
+
+                        & input:checked~svg path {
+                            fill: $main_orange_clr;
+                        }
+                    }
+                }
+
+                .send-feedback-text-area-div {
+                    textarea {
+                        background: $black_clr2;
+                        border: 1px solid $dark_input_border_clr;
+                        color: $white_color;
+
+                        &::placeholder {
+                            color: $dark_placeholder_clr;
+                        }
+                    }
+                }
+
+            }
+
+            .send-feedback-successfull {
+                background: $dark_body_bg;
+                color: $white_color;
+
+                svg path {
+                    fill: #00E676;
+                }
+            }
+
+        }
+
+        .customer-support-main-div {
+            .customer-support-head {
+                color: $white_color;
+            }
+
+            .customer-support-sub-para {
+                color: $white_color_2;
+            }
+
+            .customer-support-each-div {
+                background: $black_clr2;
+
+
+                .customer-support-icon.phone {
+                    background: #41479B;
+                }
+
+                .customer-support-icon.email {
+                    background: #EB4335;
+                }
+
+                .customer-support-icon.whatsapp {
+                    background: #34A853;
+                }
+
+                .customer-support-icon.custom {
+                    background: #D34082;
+                    margin-bottom: 5px;
+                }
+
+                .support-type-para {
+                    color: $white_color;
+                }
+
+                .support-time-para {
+                    color: $white_color_2;
+                }
+
+                .support-detail-para {
+                    &.phone {
+                        color: #41479B;
+                    }
+
+                    &.email {
+                        color: #EB4335;
+                    }
+
+                    &.whatsapp {
+                        color: #34A853;
+                    }
+
+                    &.custom {
+                        color: $main_orange_clr;
+                    }
+                }
+            }
+
+            .no-customer-div {
+                background: $black_clr2;
+
+                p {
+                    color: $white_color;
+
+                }
+            }
+        }
+
+    }
+
+
+    .payment-main-section {
+        .payment-left-div {
+            background: $light_card_clr;
+
+            .payment-heading {
+                color: #FF7F00;
+            }
+
+            .payment-left-inner-div {
+                .payment-otions-div {
+                    div {
+
+                        a {
+                            background: $black_clr2;
+                        }
+
+                    }
+                }
+
+                .payment-form-div {
+                    border: 1px solid $dark_input_border_clr;
+
+                    .payment-form-main-heading-div {
+                        color: $white_color;
+                    }
+
+                    .payment-card-no-main-div {
+                        label {
+                            color: $white_color_2;
+                        }
+
+                        p {
+                            color: $white_color_2;
+                        }
+
+                        .payment-card-number {
+
+
+
+                            input {
+                                background: $black_clr2;
+                                border: 1px solid $dark_input_border_clr;
+                                color: $white_color_2;
+
+                                &::placeholder {
+                                    font-weight: 400;
+                                    font-size: 18px;
+                                    color: $placeholder_clr;
+                                }
+
+                                &:focus {
+                                    border: 1px solid $main_orange_clr;
+                                }
+                            }
+                        }
+                    }
+
+                    .payment-form-remainig-details {
+
+                        .payment-form-label {
+                            color: $white_color;
+                        }
+
+                        .payment-form-label-para {
+                            color: $white_color_2;
+                        }
+
+                        .expiry-date-inputs {
+                            color: $white_color;
+
+                            input {
+                                background: transparent;
+                                border: 1px solid $dark_input_border_clr;
+                                color: $white_color;
+
+                                &::placeholder {
+                                    color: $dark_placeholder_clr;
+                                }
+
+                                &:focus {
+                                    border: 1px solid $main_orange_clr;
+                                }
+                            }
+                        }
+
+                        .cvv-number-inputs {
+
+                            input {
+                                background: transparent;
+                                width: 100%;
+                                height: 36px;
+                                border: 1px solid $dark_input_border_clr;
+                                color: $white_color;
+
+                                &::placeholder {
+                                    color: $dark_placeholder_clr;
+                                }
+
+                                &:focus {
+                                    border: 1px solid $main_orange_clr !important;
+                                }
+                            }
+
+                        }
+                    }
+
+                    .paynow-btn {
+                        @include flexProp;
+                        width: 100%;
+                        height: 45px;
+                        background: $main_orange_clr;
+                        border: 1px solid $main_orange_clr;
+                        border-radius: 50px;
+                        font-weight: 600;
+                        font-size: 20px;
+                        color: #FFFFFF;
+                        text-decoration: none;
+                        margin-top: 35px;
+
+                        &:hover {
+                            background: transparent;
+                            color: $main_orange_clr;
+                        }
+                    }
+                }
+            }
+
+        }
+
+
+        .payment-right-div {
+            background: $light_card_clr;
+
+            .payment-amount-for {
+
+                .for {
+                    color: $white_color_2;
+                }
+
+                .price {
+                    color: $white_color;
+                }
+
+                &.total-price {
+                    background: $black_clr4;
+                    border-radius: 5px;
+                }
+            }
+
+            .payment-offer-benifit-para {
+                color: $white_color;
+            }
+
+            .payment-offer-benifit-input {
+                background: $black_clr2;
+                border: 1px solid $main_orange_clr;
+
+                input {
+                    background: transparent;
+                    color: $white_color_2;
+
+                    &::placeholder {
+                        color: $dark_placeholder_clr;
+                        font-weight: $fw500;
+                    }
+
+                }
+
+                button {
+                    background: $main_orange_clr;
+                    border: 1px solid $main_orange_clr;
+                    color: $white_color;
+
+                    &:hover {
+                        background: transparent;
+                        color: $main_orange_clr;
+                    }
+
+                }
+
+            }
+        }
+    }
+
+    .store-main-section {
+        .store-category-each-div {
+            background: $light_card_clr;
+
+            .store-each-detail-div {
+
+                h2 {
+                    color: $white_color;
+                }
+
+                p {
+                    color: $white_color_2;
+                }
+
+                a {
+                    background: $main_orange_clr;
+                    border: 1px solid $main_orange_clr;
+                    color: $white_color;
+
+                    &:hover {
+                        background: transparent;
+                        color: $main_orange_clr;
+                    }
+
+                    &:hover svg path {
+                        fill: $main_orange_clr;
+                    }
+                }
+            }
+
+        }
+
+        .store-right-part-more-item {
+            border: 1px solid $dark_input_border_clr;
+            background: $light_card_clr;
+
+            p {
+                color: $main_orange_clr;
+                background: $light_card_clr;
+                border-bottom: 1px solid $dark_input_border_clr;
+            }
+
+            ul {
+                li {
+
+                    &::before {
+                        content: url('../images/icons/more-item-hand.svg');
+                    }
+
+                    &:hover::before {
+                        content: url('../images/icons/more-item-hand-hover.svg');
+                    }
+
+                    a {
+                        color: $white_color;
+                    }
+                }
+            }
+        }
+    }
+
+    .product-detail-main-section {
+        .product-image-details-div {
+            background: $light_card_clr;
+
+            .product-details-div {
+                background: $light_card_clr;
+
+                h2 {
+                    color: $white_color;
+                }
+
+                p {
+                    color: $white_color_2;
+                }
+
+                a {
+                    background: $main_orange_clr;
+                    border: 1px solid $main_orange_clr;
+                    color: $white_color;
+
+                    &:hover {
+                        background: transparent;
+                        color: $main_orange_clr;
+                    }
+
+                    &:hover svg path {
+                        fill: $main_orange_clr;
+                    }
+                }
+            }
+
+        }
+
+        .product-full-details {
+
+            h3 {
+                color: $white_color;
+            }
+
+            p {
+                color: $white_color_2;
+            }
+
+            a {
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+                color: $white_color;
+
+                &:hover {
+                    background: transparent;
+                    color: $main_orange_clr;
+                }
+            }
+        }
+
+        .top-question-main-div {
+
+            h4 {
+                color: $main_orange_clr;
+            }
+
+            .accordion {
+                .accordion-item {
+                    border-bottom: 1px solid $black_clr3;
+
+                    .accordion-button:not(.collapsed) {
+                        background: $black_clr3;
+                    }
+
+                    h2 {
+                        color: $white_color;
+
+                        button {
+                            color: $white_color;
+
+                            &:not(.collapsed)::after {
+                                content: '';
+                                background-image: url('../images/icons/top-question-arrow.svg');
+                                transform: rotate(-90deg);
+                            }
+
+                            &::after {
+                                content: "";
+                                background-image: url('../images/icons/top-question-arrow.svg');
+                            }
+                        }
+                    }
+
+                    .accordion-body {
+                        color: $white_color_2;
+                    }
+                }
+            }
+        }
+    }
+
+    .choose-expert-main-section {
+
+        .choose-expert-exp-para {
+            background: $black_clr2;
+            color: $main_orange_clr;
+        }
+
+        .choose-expert-consult-fee {
+            background: $black_clr2;
+
+            .actual-fee {
+                font-size: 18px;
+                text-decoration-line: line-through;
+                color: #FF1500;
+                font-weight: 600;
+            }
+
+            .discounted-fee {
+                font-weight: 600;
+                font-size: 18px;
+                color: $white_color_2;
+            }
+
+        }
+
+        .choose-expert-select {
+            a {
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+                color: #FFFFFF;
+
+                &:hover {
+                    background: none;
+                    color: $main_orange_clr;
+                }
+            }
+        }
+    }
+
+    .free-main-section {
+
+        .more-tools-each-div {
+            background: $light_card_clr;
+            border: 1px solid transparent;
+
+            &:hover {
+                border: 1px solid $main_orange_clr;
+                box-shadow: 0px 0px 23px rgba(0, 0, 0, 0);
+            }
+
+            .more-tools-img-div {
+                border: 2px solid $main_orange_clr;
+            }
+
+            p {
+                color: $white_color_2;
+            }
+        }
+    }
+
+    .blog-main-section {
+        .each-blog-main-div {
+            background: $light_card_clr;
+            border: 1px solid transparent;
+
+            &:hover {
+                border: 1px solid $main_orange_clr;
+            }
+        }
+
+        .blog-card-content {
+
+            h3 {
+                color: $main_orange_clr;
+            }
+
+            label {
+                color: $white_color_2;
+            }
+
+            p {
+                color: $white_color;
+            }
+        }
+
+        .blog-card-bottom-div {
+            background: $black_clr3;
+
+            div {
+                color: $white_color;
+            }
+        }
+    }
+
+
+    .get-janam-kundli-maindiv {
+
+        .get-your-kundli-head {
+            color: $white_color;
+        }
+
+        .get-your-kundli-para {
+            color: $white_color_2;
+        }
+
+        .free-kundli-form-main-div {
+            background: $light_card_clr;
+            border: 1px solid $dark_input_border_clr;
+
+            label {
+                color: $white_color_2;
+            }
+
+            input {
+                border: 1px solid $dark_input_border_clr;
+                background: $black_clr2;
+                color: $white_color_2;
+
+                &:focus {
+                    border: 1px solid $main_orange_clr;
+                }
+
+                &::placeholder {
+                    color: $dark_placeholder_clr;
+                }
+
+                &:valid {
+                    border: 1px solid $main_orange_clr;
+                }
+
+            }
+
+            .free-kundli-gender-input {
+                label {
+                    border: 1px solid $main_orange_clr !important;
+                    color: $main_orange_clr;
+                    background: $black_clr2;
+                }
+
+                & input:checked+label {
+                    background: $main_orange_clr;
+                    color: $white_color;
+                }
+            }
+
+        }
+
+
+
+
+        .progresShowingBar li .male-female {
+            background: $dark_body_bg;
+            border: 2px solid #A0A0A0;
+        }
+
+        .progresShowingBar li .stepPara {
+            color: #A0A0A0;
+        }
+
+        .progresShowingBar li .needStatement {
+            color: #D13852;
+        }
+
+
+        .progresShowingBar li.active .male-female {
+            border: 2px solid $main_orange_clr;
+            color: $main_orange_clr;
+        }
+
+        .progresShowingBar li.active .stepPara {
+            color: $main_orange_clr;
+        }
+
+        .progresShowingBar li.active .male-female svg path {
+            fill: $main_orange_clr;
+        }
+    }
+
+
+    .panchang-content-main-div {
+        .panchang-search-filter-div {
+
+            .panchang-search-div {
+                .pamchang-input-btn-div {
+                    border: 1px solid $dark_input_border_clr;
+                    border-radius: 50px;
+
+                    input {
+                        color: $white_color_2;
+                    }
+
+                    a {
+                        background: $main_orange_clr;
+                    }
+
+                    .autocomplete-items {
+                        filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.15));
+
+                        div {
+                            background-color: $light_card_clr;
+                            border: 1px solid $black_clr3;
+                            color: $white_color;
+                        }
+                    }
+
+                    /*when hovering an item:*/
+                    .autocomplete-items div:hover {
+                        background-color: $black_clr2;
+                    }
+
+                    .autocomplete-items div:last-child {
+                        border-bottom: 1px solid transparent;
+                    }
+
+                    &:has(> input:focus) {
+                        border: .0625rem solid $main_orange_clr;
+                    }
+                }
+
+            }
+
+            .panchang-filter-btn-div {
+                a {
+                    border: 1px solid $white_color;
+                    color: $white_color;
+
+                    span {
+                        color: $white_color_2;
+                    }
+
+                    &:hover {
+                        border-color: $main_orange_clr;
+                        color: $main_orange_clr;
+                    }
+
+                    &:hover span {
+                        color: $main_orange_clr;
+                    }
+                }
+            }
+        }
+
+        .panchang-content-bg {
+            background: $light_card_clr;
+            border: 1px solid $dark_input_border_clr;
+
+            .panchang-common-head {
+                color: $white_color;
+            }
+
+            .panchang-each-main-card {
+
+                .panchang-each-card {
+                    background: $black_clr2;
+
+                    &:hover {
+                        border: 1px solid $main_orange_clr;
+                    }
+
+                    p {
+                        color: $white_color;
+                    }
+                }
+
+                p {
+                    color: $white_color;
+                }
+            }
+
+            .panchang-tables {
+                .row {
+                    background: $black_clr2;
+
+                    div {
+                        color: $white_color;
+
+                        .panchang-table-th {
+                            color: $main_orange_clr;
+                        }
+                    }
+
+                    &:hover {
+                        border: 1px solid $main_orange_clr;
+                    }
+                }
+
+            }
+        }
+    }
+
+    .theme-converter {
+        #night-button {
+            background-color: #1f1f1f;
+        }
+
+        .sun-svg {
+            display: inline-block !important;
+        }
+
+        .moon-svg {
+            display: none;
+        }
+    }
+
+    .all-pravacy-pages-main-div {
+        p {
+            color: $white_color_2;
+        }
+
+        h3 {
+            color: $white_color;
+        }
+
+        ul {
+            li {
+                color: $white_color_2;
+
+                & span.mini-bold {
+                    font-weight: $fw500;
+                }
+            }
+        }
+    }
+
+    .who-we-are-main-section {
+        p {
+            font-weight: 400;
+            font-size: 18px;
+            color: $white_color_2;
+        }
+    }
+
+    .pagination-buttons-main-div {
+
+        div {
+            background: transparent;
+            border: 1px solid $dark_input_border_clr;
+            color: $white_color;
+
+            &.arrow-btn {
+                background: $light_card_clr;
+
+                &:hover {
+                    background: $main_orange_clr;
+                }
+            }
+
+            &:hover {
+                border: 1px solid $main_orange_clr;
+                color: $main_orange_clr;
+            }
+
+            &.active {
+                border: 1px solid $main_orange_clr;
+                color: $main_orange_clr;
+            }
+        }
+    }
+
+
+    .blog-details-main-div {
+        h1 {
+            color: $white_color;
+        }
+
+        p {
+            color: $white_color_2;
+        }
+
+        h3 {
+            color: $white_color;
+        }
+
+        .blog-all-details-main-div {
+            background: $light_card_clr;
+
+            .blog-details-inner-div-1 {
+                div {
+                    color: $white_color_2;
+                }
+            }
+
+            .blog-details-inner-div-2 {
+                div {
+                    color: $white_color_2;
+                }
+            }
+        }
+    }
+
+    .error-page-main-section {
+        .light-mode-error-img {
+            display: none;
+        }
+
+        .dark-mode-error-img {
+            display: block !important;
+        }
+
+        .error-page-heading {
+            color: $white_color;
+        }
+
+        .error-page-para {
+            color: $dark_input_border_clr;
+        }
+    }
+
+    .calender-main-section {
+        .calender-search-div {
+            .calender-input-btn-div {
+                border: 1px solid $dark_input_border_clr;
+                border-radius: 50px;
+
+                input {
+                    color: $white_color_2;
+                }
+
+                a {
+                    background: $main_orange_clr;
+                }
+
+                .autocomplete-items {
+                    filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.15));
+
+                    div {
+                        background-color: $light_card_clr;
+                        border: 1px solid $black_clr3;
+                        color: $white_color;
+                    }
+                }
+
+                /*when hovering an item:*/
+                .autocomplete-items div:hover {
+                    background-color: $black_clr2;
+                }
+
+                .autocomplete-items div:last-child {
+                    border-bottom: 1px solid transparent;
+                }
+
+                &:has(> input:focus) {
+                    border: .0625rem solid $main_orange_clr;
+                }
+            }
+
+        }
+
+        .calender-details {
+            .calender-year {
+                color: $white_color;
+            }
+
+            .row {
+                background: $light_card_clr;
+                border: 1px solid $light_card_clr;
+
+                div:first-child {
+                    color: $main_orange_clr;
+                }
+
+                div {
+                    color: $white_color;
+                }
+
+                &:hover {
+                    border: 1px solid $main_orange_clr;
+                }
+            }
+
+            .row.calender-table-head {
+                background: $main_orange_clr;
+                border: 1px solid $main_orange_clr;
+
+                div {
+                    color: #FFFFFF;
+                }
+            }
+        }
+    }
+
+    .zodiac-sign-main-section {
+        .zodiac-sign-heading {
+            color: $white_color;
+        }
+
+        a {
+            text-decoration: none;
+
+            .zodiac-each-main-div {
+
+                div {
+                    background: $light_card_clr;
+                }
+
+                h6 {
+                    color: $white_color_2;
+                }
+
+                p {
+                    color: $white_color_2;
+                }
+
+                &:hover div {
+                    background: $orange_bg1;
+                }
+
+                &:hover h6,
+                &:hover p {
+                    color: $main_orange_clr
+                }
+
+            }
+        }
+    }
+
+    .choose-horoscope-main-section {
+        h1 {
+            color: $white_color;
+        }
+
+        .choose-horoscope-top-para {
+            color: $white_color_2;
+        }
+
+        .choose-horoscope-each-div {
+            border: 1px solid $dark_placeholder_clr;
+            background: $light_card_clr;
+
+            .choose-horoscope-inner-img-div {
+                .choose-horoscope-inner-img {
+                    background: $black_clr2;
+                    border: 2px solid $main_orange_clr;
+                }
+
+                div {
+                    h3 {
+                        color: $white_color;
+                    }
+
+                    p {
+                        color: $white_color_2;
+                    }
+                }
+
+            }
+
+            .choose-horoscope-for {
+
+                li {
+                    background: $black_clr4;
+
+                    &:hover {
+                        background: $black_clr5;
+                    }
+
+                    &:hover a {
+                        color: $black_clr1;
+                    }
+
+                    a {
+                        color: $white_color;
+                    }
+                }
+
+                & li:first-child {
+                    margin: 0;
+                }
+            }
+        }
+    }
+
+
+    .horoscope-details-main-section {
+        .horoscope-details-head-select {
+
+            .horoscope-details-select-div {
+                select {
+                    border: 1px solid $dark_input_border_clr;
+                    background: none;
+                    color: $white_color;
+                    background-image: url('../images/icons/nav-dropdown-arrow.svg');
+                    background-repeat: no-repeat;
+                    background-position: calc(100% - 15px) 50%;
+
+                    option {
+                        background: $light_card_clr;
+                        outline: none;
+                    }
+
+                    &:hover {
+                        border-color: $main_orange_clr;
+                    }
+
+                    &:focus {
+                        border-color: $main_orange_clr;
+                        outline: none;
+                    }
+                }
+
+            }
+        }
+
+        .horoscope-details-heading {
+            color: $main_orange_clr;
+        }
+
+        div {
+            .horoscope-details-category-head {
+                color: $white_color;
+            }
+
+            hr.love {
+                border-top: 2px solid #ff5959;
+            }
+
+            hr.health {
+                border-top: 2px solid #35a4ff;
+            }
+
+            hr.career {
+                border-top: 2px solid #ffa629;
+            }
+
+            hr.emotion {
+                border-top: 2px solid #ffd950;
+            }
+
+            hr.travel {
+                border-bottom: 2px solid #34fb7d;
+                padding: 0;
+                margin: 0;
+            }
+
+            .horoscope-details-category-para {
+                color: $white_color_2;
+            }
+        }
+
+        .lucky-tip-items-head {
+            color: $white_color;
+        }
+
+        .tip-and-lucky-items-each-div {
+            border: 2px solid $main_orange_clr;
+
+            .head {
+                color: $main_orange_clr;
+            }
+
+            .para {
+                color: $white_color;
+            }
+        }
+    }
+
+
+
+
+
+    .kundli-basic-main-section {
+        .kundli-tabs-main-div {
+            border: 1px solid #F79432;
+
+
+            div {
+                background: transparent;
+                border: 1px solid transparent;
+                color: #F79432;
+
+                &.active {
+                    background: #F79432;
+                    border: 1px solid #F79432;
+                    color: $white_color;
+                }
+            }
+        }
+
+
+        .both-detail-table {
+
+            .row {
+                background: $light_card_clr;
+                border: 1px solid transparent;
+
+                div {
+                    color: $white_color;
+
+                    .panchang-table-th {
+                        color: #F79432;
+                    }
+                }
+
+                &:hover {
+                    border: 1px solid $main_orange_clr;
+                }
+            }
+        }
+
+
+        .kundli-planet-div {
+
+            .table-rwd {
+                border: 1px solid $dark_placeholder_clr;
+                color: $white_color;
+            }
+
+            .table-rwd td,
+            .table-rwd th {
+                border-bottom: 1px solid $dark_placeholder_clr;
+            }
+
+            .table-rwd th {
+                background: $main_orange_clr;
+                border-bottom: 1px solid $dark_placeholder_clr;
+                color: $white_color;
+            }
+
+            .table-rwd tr:hover {
+                background-color: rgba(213, 191, 144, 0.2);
+            }
+
+            .table-rwd tr td:nth-child(2n) {
+                background-color: rgba(213, 191, 144, 0.1);
+            }
+        }
+
+        .kundli-dasha-div {
+            h3 {
+                color: $main_orange_clr;
+
+                span {
+                    background: $main_orange_clr;
+                    color: $white_color;
+                }
+            }
+
+            .table-rwd {
+                border: 1px solid $dark_placeholder_clr;
+                color: $white_color;
+            }
+
+            .table-rwd td,
+            .table-rwd th {
+                border-bottom: 1px solid $dark_placeholder_clr;
+            }
+
+            .table-rwd th {
+                background: $main_orange_clr;
+                border-bottom: 1px solid $dark_placeholder_clr;
+                color: $white_color;
+            }
+
+            .table-rwd tr:hover {
+                background-color: rgba(213, 191, 144, 0.2);
+            }
+
+            .table-rwd tr td:nth-child(2n) {
+                background-color: rgba(213, 191, 144, 0.1);
+            }
+        }
+
+
+
+
+
+        .each-divisional-chart {
+            background: $light_card_clr;
+            border: 1px solid $dark_placeholder_clr;
+
+            h3 {
+                color: $white_color;
+            }
+
+            svg g {
+                rect {
+                    fill: $orange_bg1;
+                }
+
+            }
+        }
+
+        .free-roport-tab {
+            p {
+                color: $white_color_2;
+            }
+        }
+    }
+
+
+
+
+
+
+    .banner-ads-main-section {
+    
+        .paddle {
+            background: #1f1f1f;
+            border: none;
+        }
+    
+        .left-paddle {    
+            svg{    
+                path{
+                    fill: $main_orange_clr;
+                }
+            }
+        }
+    
+        .right-paddle {
+            svg{
+                path{
+                    fill: $main_orange_clr;
+                }
+            }
+        }
+        
+    
+        .banner-ads-main-div {    
+            .ads-no1 {
+                background: linear-gradient(90deg, #EB4335 0%, #ECBC8D 100%);
+    
+                .first-time-offer-para {
+                    background: rgba(255, 255, 255, 0.15);
+                    color: $white_color;
+                }
+    
+                .banner-ads-heading {
+                    color: $white_color;
+                }
+    
+                .banner-ads-price-para {
+                    color: $white_color;
+                }
+    
+                a {
+                    background: #FF1400;
+                    border: 1px solid #FF1400;
+                    color: $white_color;    
+                    &:hover {
+                        border: 1px solid #FF1400;
+                        background: $white_color;
+                        color: #FF1400;
+                    }
+                }
+            }
+        }
+    }
+    
+    .astro-details-main-section {
+        .astro-details-left-main-div {    
+            .astro-details-left-inner-div {
+                background: $light_card_clr;
+    
+                .astro-details-image-div {    
+                    .astro-details-img-div {
+                        border: 1px solid $main_orange_clr;    
+                    }
+    
+                    .astro-details-stars {
+                        background: $main_orange_clr;
+                        color: $white_color;
+                    }
+                }
+    
+                .astro-details-name {
+                    color: $white_color;
+                }
+    
+                .astro-details-lang {
+                    color: $white_color_2;
+                }
+    
+                .astro-details-exp {
+                    background: $black_clr2;
+                    color: $main_orange_clr;
+                }
+    
+                .astro-details-call-message {    
+                    a {
+                        font-size: $fs16;
+                        color: $black_clr3;
+
+                        svg path{
+                            fill: $white_color;
+                        }
+                    }
+    
+                    a:first-child {
+                        background: $black_clr2;
+                        color: $white_color;
+    
+                        &:hover {
+                            background: $black_clr1;
+                        }
+                    }
+    
+                    a:last-child {
+                        background: $black_clr2;
+                        color: $white_color;
+    
+                        &:hover {
+                            background: $black_clr1;
+                        }
+                    }
+                }
+    
+                .astro-details-follow {
+                    border: 1px solid $white_color;
+                    color: $white_color;
+                    svg path {
+                        fill: $white_color;
+                    }
+                    &:hover {
+                        background: #ff5892;
+                        color: $white_color;
+                    }
+    
+                    &:hover svg path {
+                        fill: $white_color;
+                    }
+                }
+    
+            }
+    
+        }
+    
+        .astro-details-right-main-div {
+            background: $light_card_clr;    
+            .astro-details-right-head {
+                color: $white_color;
+            }
+            .astro-details-about-para{
+                color: $white_color_2;
+            }
+            .astro-details-consult-fee {
+                background: $black_clr2;
+    
+                .actual-fee {
+                    color: #FF1500;
+                }
+    
+                .discounted-fee {
+                    color: $white_color;
+                }
+            }
+    
+            .astro-details-minuts {
+                background: $black_clr2;
+                color: #108925;
+            }
+    
+            .astro-details-skills {    
+                p {
+                    background: $black_clr2;
+                    color: $white_color;
+                }
+            }
+    
+            .astro-details-about-para.text-ellipsis {
+                color: $white_color_2;
+            }
+    
+            .read-ellipsis-more-btn {
+                color: #a7adff;
+    
+                &.see-less-class {
+                    color: transparent;
+                }
+    
+                &.see-less-class::before {
+                    content: 'See Less';
+                    position: absolute;
+                    color: #a7adff;
+                    font-weight: 500;
+                    font-size: 16px;
+                    left: 0;
+                    $white_color-space: nowrap;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+  <link rel="stylesheet"
+    href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/node_modules/owl.carousel/dist/assets/owl.carousel.min.css" />
+
+  <title>Tools</title>
+</head>
+
+<body>
+  <!--*** Navbar area start ***-->
+  <nav class="navbar navbar-main navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand p-0" href="index.html"><img src="images/logo/logo.svg" alt="Logo" class="img-fluid"
+          width="133" height="50"></a>
+      <button class="navbar-toggler shadow-none" type="button">
+        <svg id="mobBars" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13 21V17H22V21H13ZM9 7V3H22L22 7L9 7ZM3 14V10L22 10V14L3 14Z" fill="#1DA1F2" />
+        </svg>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav align-items-lg-center ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="about.html"> About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="tools.html">Tools</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pricing.html">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="testimonials.html">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link btn shadow-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link login-btn" href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#loginModal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                <path
+                  d="M11.048 6.29916C11.5418 5.80568 12.2114 5.52858 12.9096 5.52883C13.6077 5.52908 14.2772 5.80665 14.7706 6.30048C15.2641 6.79431 15.5412 7.46396 15.541 8.1621C15.5407 8.86023 15.2632 9.52968 14.7693 10.0232C14.5248 10.2675 14.2345 10.4613 13.9151 10.5935C13.5957 10.7257 13.2534 10.7936 12.9077 10.7935C12.2096 10.7933 11.5401 10.5157 11.0466 10.0218C10.5532 9.52801 10.2761 8.85837 10.2763 8.16023C10.2766 7.46209 10.5541 6.79265 11.048 6.29916ZM13.8393 7.23181C13.5928 6.98498 13.2584 6.84618 12.9096 6.84593C12.5607 6.84568 12.2261 6.98401 11.9793 7.23049C11.7325 7.47697 11.5937 7.81141 11.5934 8.16023C11.5932 8.50905 11.7315 8.84369 11.978 9.09052C12.1 9.21273 12.2449 9.30972 12.4045 9.37593C12.564 9.44214 12.735 9.47628 12.9077 9.4764C13.0804 9.47652 13.2515 9.44262 13.4111 9.37664C13.5707 9.31066 13.7158 9.21388 13.838 9.09183C13.9602 8.96979 14.0572 8.82487 14.1234 8.66534C14.1896 8.50582 14.2238 8.33481 14.2239 8.1621C14.224 7.98938 14.1901 7.81832 14.1241 7.65871C14.0581 7.49909 13.9614 7.35403 13.8393 7.23181ZM12.3573 16.9403C11.9888 17.1151 11.5753 17.1716 11.1734 17.102C10.7715 17.0325 10.401 16.8402 10.1127 16.5517L9.31044 15.7495L8.34618 17.3566C8.29475 17.4424 8.22444 17.5154 8.1406 17.57C8.05675 17.6246 7.96157 17.6593 7.86227 17.6717C7.76298 17.684 7.66219 17.6735 7.56754 17.641C7.4729 17.6086 7.38689 17.555 7.31605 17.4843L3.5881 13.7551C3.51738 13.6843 3.4637 13.5984 3.43115 13.5038C3.39859 13.4092 3.388 13.3085 3.40019 13.2092C3.41238 13.1099 3.44702 13.0147 3.50149 12.9308C3.55596 12.8469 3.62883 12.7765 3.71456 12.7249L5.32166 11.7607L4.51811 10.9571C4.22987 10.6689 4.0378 10.2987 3.96823 9.89704C3.89866 9.49543 3.95499 9.08212 4.12951 8.71377L2.65413 7.2384C2.53066 7.11488 2.46129 6.94738 2.46129 6.77273C2.46129 6.59808 2.53066 6.43058 2.65413 6.30707L4.05047 4.91073C4.62804 4.33301 5.3703 3.94826 6.17532 3.80934C6.98033 3.67041 7.80861 3.78412 8.54641 4.13484L9.78203 2.90054C10.8523 1.83004 12.1952 1.07297 13.6651 0.711413C15.135 0.349856 16.6758 0.397612 18.1205 0.849503C19.1217 1.16302 19.9081 1.94813 20.2216 2.95059C20.6737 4.39528 20.7215 5.93616 20.3599 7.40611C19.9984 8.87605 19.2412 10.2189 18.1706 11.2891L16.9363 12.5247C17.2868 13.2626 17.4003 14.091 17.2612 14.896C17.122 15.701 16.737 16.4432 16.1591 17.0206L14.7641 18.417C14.6405 18.5405 14.473 18.6098 14.2984 18.6098C14.1237 18.6098 13.9562 18.5405 13.8327 18.417L12.3573 16.9416V16.9403ZM17.7267 2.10752C16.5116 1.7274 15.2157 1.68714 13.9794 1.9911C12.7431 2.29507 11.6136 2.93166 10.7134 3.83186L9.63845 4.90546L9.64372 4.91073L8.71239 5.84206L8.70712 5.83679L5.91181 8.6321L5.91708 8.63737L5.38621 9.16824C5.29226 9.29504 5.24697 9.45137 5.25857 9.60876C5.27018 9.76615 5.33791 9.91414 5.44944 10.0258L11.0453 15.6204C11.1572 15.732 11.3056 15.7997 11.4632 15.8111C11.6209 15.8225 11.7774 15.7767 11.9042 15.6823L12.4338 15.154L12.4377 15.1593L15.233 12.364L15.2291 12.3587L16.1604 11.4274L16.1643 11.4327L17.2393 10.3578C18.1399 9.45752 18.7769 8.32786 19.0811 7.0913C19.3853 5.85474 19.3451 4.55849 18.9649 3.34315C18.8736 3.05251 18.7133 2.7883 18.4977 2.57312C18.282 2.35794 18.0175 2.19819 17.7267 2.10752ZM13.3704 16.0906L14.2977 17.0193L15.2291 16.088C15.5561 15.7615 15.7915 15.3547 15.9117 14.9085C16.032 14.4622 16.0328 13.9922 15.9141 13.5456L13.3704 16.0906ZM7.52418 5.15707C7.07755 5.03835 6.60756 5.03915 6.16134 5.15938C5.71511 5.2796 5.30833 5.51503 4.9818 5.84206L4.05179 6.77339L4.98048 7.70077L7.52287 5.15838L7.52418 5.15707ZM8.35013 14.7891L6.28197 12.721L5.11485 13.4192L7.65064 15.9563L8.35013 14.7891ZM4.5247 17.4764C4.58999 17.4163 4.64243 17.3435 4.67889 17.2625C4.71534 17.1816 4.73505 17.0941 4.73682 17.0053C4.7386 16.9165 4.72241 16.8283 4.68922 16.746C4.65604 16.6636 4.60654 16.5888 4.54371 16.5261C4.48088 16.4633 4.40602 16.4139 4.32361 16.3809C4.24121 16.3478 4.15297 16.3317 4.0642 16.3336C3.97543 16.3355 3.88796 16.3554 3.80705 16.3919C3.72614 16.4285 3.65345 16.481 3.59337 16.5464L1.26439 18.8754C1.20148 18.9362 1.1513 19.0088 1.11678 19.0892C1.08226 19.1696 1.06409 19.256 1.06333 19.3434C1.06257 19.4309 1.07924 19.5176 1.11236 19.5986C1.14547 19.6795 1.19438 19.7531 1.25622 19.8149C1.31806 19.8767 1.3916 19.9256 1.47255 19.9588C1.55349 19.9919 1.64023 20.0085 1.72768 20.0078C1.81514 20.007 1.90156 19.9889 1.98192 19.9543C2.06228 19.9198 2.13496 19.8696 2.19572 19.8067L4.5247 17.4764ZM2.66072 14.6824C2.7842 14.806 2.85356 14.9735 2.85356 15.1481C2.85356 15.3228 2.7842 15.4903 2.66072 15.6138L1.72544 16.5477C1.60105 16.6676 1.43458 16.7337 1.26188 16.732C1.08918 16.7302 0.924069 16.6607 0.802119 16.5384C0.680168 16.4161 0.611132 16.2508 0.609881 16.0781C0.608629 15.9054 0.675262 15.7391 0.795428 15.6151L1.72939 14.6824C1.85291 14.559 2.02041 14.4896 2.19506 14.4896C2.36971 14.4896 2.53721 14.559 2.66072 14.6824ZM6.38867 19.3417C6.50865 19.2175 6.57504 19.0511 6.57354 18.8784C6.57204 18.7057 6.50277 18.5405 6.38065 18.4184C6.25853 18.2963 6.09333 18.227 5.92064 18.2255C5.74794 18.224 5.58157 18.2904 5.45734 18.4104L4.52338 19.3444C4.46047 19.4051 4.4103 19.4778 4.37578 19.5582C4.34126 19.6385 4.32309 19.7249 4.32233 19.8124C4.32157 19.8999 4.33823 19.9866 4.37135 20.0675C4.40447 20.1485 4.45337 20.222 4.51522 20.2839C4.57706 20.3457 4.6506 20.3946 4.73154 20.4277C4.81249 20.4608 4.89922 20.4775 4.98667 20.4767C5.07413 20.476 5.16056 20.4578 5.24092 20.4233C5.32127 20.3888 5.39395 20.3386 5.45471 20.2757L6.38867 19.3417Z"
+                  fill="white" />
+              </svg>
+              Start Free Trial</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- mobile menu start -->
+  <div class="mob-navbar" id="mobNavbar">
+    <div class="mob-navbar-top">
+      <a target="_blank" href="javascript:void(0)" class="navbar-brand p-0">
+        <img src="images/logo/logo.svg" class="img-fluid" alt="Logo">
+      </a>
+      <img src="images/icons/nav-close.svg" alt="Close" id="closeNavbar">
+    </div>
+
+    <ul class="navbar-nav mob-navbar-ul">
+      <li class="nav-item"><a target="_blank" href="about.html" class="nav-link">About</a></li>
+      <li class="nav-item"><a target="_blank" href="tootls.html" class="nav-link">Tools</a></li>
+      <li class="nav-item"><a target="_blank" href="pricing.html" class="nav-link">Pricing</a></li>
+      <li class="nav-item"><a target="_blank" href="testimonials.html" class="nav-link">Testimonials</a></li>
+    </ul>
+    <div class="mob-nav-btns">
+      <a href="javascript:void(0)" class="mob-login-btn" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Login</a>
+    </div>
+    <div class="mob-nav-btns">
+      <a href="javascript:void(0)" class="mob-trial-btn" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Start Free Trial
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+          <path
+            d="M11.048 6.29916C11.5418 5.80568 12.2114 5.52858 12.9096 5.52883C13.6077 5.52908 14.2772 5.80665 14.7706 6.30048C15.2641 6.79431 15.5412 7.46396 15.541 8.1621C15.5407 8.86023 15.2632 9.52968 14.7693 10.0232C14.5248 10.2675 14.2345 10.4613 13.9151 10.5935C13.5957 10.7257 13.2534 10.7936 12.9077 10.7935C12.2096 10.7933 11.5401 10.5157 11.0466 10.0218C10.5532 9.52801 10.2761 8.85837 10.2763 8.16023C10.2766 7.46209 10.5541 6.79265 11.048 6.29916ZM13.8393 7.23181C13.5928 6.98498 13.2584 6.84618 12.9096 6.84593C12.5607 6.84568 12.2261 6.98401 11.9793 7.23049C11.7325 7.47697 11.5937 7.81141 11.5934 8.16023C11.5932 8.50905 11.7315 8.84369 11.978 9.09052C12.1 9.21273 12.2449 9.30972 12.4045 9.37593C12.564 9.44214 12.735 9.47628 12.9077 9.4764C13.0804 9.47652 13.2515 9.44262 13.4111 9.37664C13.5707 9.31066 13.7158 9.21388 13.838 9.09183C13.9602 8.96979 14.0572 8.82487 14.1234 8.66534C14.1896 8.50582 14.2238 8.33481 14.2239 8.1621C14.224 7.98938 14.1901 7.81832 14.1241 7.65871C14.0581 7.49909 13.9614 7.35403 13.8393 7.23181ZM12.3573 16.9403C11.9888 17.1151 11.5753 17.1716 11.1734 17.102C10.7715 17.0325 10.401 16.8402 10.1127 16.5517L9.31044 15.7495L8.34618 17.3566C8.29475 17.4424 8.22444 17.5154 8.1406 17.57C8.05675 17.6246 7.96157 17.6593 7.86227 17.6717C7.76298 17.684 7.66219 17.6735 7.56754 17.641C7.4729 17.6086 7.38689 17.555 7.31605 17.4843L3.5881 13.7551C3.51738 13.6843 3.4637 13.5984 3.43115 13.5038C3.39859 13.4092 3.388 13.3085 3.40019 13.2092C3.41238 13.1099 3.44702 13.0147 3.50149 12.9308C3.55596 12.8469 3.62883 12.7765 3.71456 12.7249L5.32166 11.7607L4.51811 10.9571C4.22987 10.6689 4.0378 10.2987 3.96823 9.89704C3.89866 9.49543 3.95499 9.08212 4.12951 8.71377L2.65413 7.2384C2.53066 7.11488 2.46129 6.94738 2.46129 6.77273C2.46129 6.59808 2.53066 6.43058 2.65413 6.30707L4.05047 4.91073C4.62804 4.33301 5.3703 3.94826 6.17532 3.80934C6.98033 3.67041 7.80861 3.78412 8.54641 4.13484L9.78203 2.90054C10.8523 1.83004 12.1952 1.07297 13.6651 0.711413C15.135 0.349856 16.6758 0.397612 18.1205 0.849503C19.1217 1.16302 19.9081 1.94813 20.2216 2.95059C20.6737 4.39528 20.7215 5.93616 20.3599 7.40611C19.9984 8.87605 19.2412 10.2189 18.1706 11.2891L16.9363 12.5247C17.2868 13.2626 17.4003 14.091 17.2612 14.896C17.122 15.701 16.737 16.4432 16.1591 17.0206L14.7641 18.417C14.6405 18.5405 14.473 18.6098 14.2984 18.6098C14.1237 18.6098 13.9562 18.5405 13.8327 18.417L12.3573 16.9416V16.9403ZM17.7267 2.10752C16.5116 1.7274 15.2157 1.68714 13.9794 1.9911C12.7431 2.29507 11.6136 2.93166 10.7134 3.83186L9.63845 4.90546L9.64372 4.91073L8.71239 5.84206L8.70712 5.83679L5.91181 8.6321L5.91708 8.63737L5.38621 9.16824C5.29226 9.29504 5.24697 9.45137 5.25857 9.60876C5.27018 9.76615 5.33791 9.91414 5.44944 10.0258L11.0453 15.6204C11.1572 15.732 11.3056 15.7997 11.4632 15.8111C11.6209 15.8225 11.7774 15.7767 11.9042 15.6823L12.4338 15.154L12.4377 15.1593L15.233 12.364L15.2291 12.3587L16.1604 11.4274L16.1643 11.4327L17.2393 10.3578C18.1399 9.45752 18.7769 8.32786 19.0811 7.0913C19.3853 5.85474 19.3451 4.55849 18.9649 3.34315C18.8736 3.05251 18.7133 2.7883 18.4977 2.57312C18.282 2.35794 18.0175 2.19819 17.7267 2.10752ZM13.3704 16.0906L14.2977 17.0193L15.2291 16.088C15.5561 15.7615 15.7915 15.3547 15.9117 14.9085C16.032 14.4622 16.0328 13.9922 15.9141 13.5456L13.3704 16.0906ZM7.52418 5.15707C7.07755 5.03835 6.60756 5.03915 6.16134 5.15938C5.71511 5.2796 5.30833 5.51503 4.9818 5.84206L4.05179 6.77339L4.98048 7.70077L7.52287 5.15838L7.52418 5.15707ZM8.35013 14.7891L6.28197 12.721L5.11485 13.4192L7.65064 15.9563L8.35013 14.7891ZM4.5247 17.4764C4.58999 17.4163 4.64243 17.3435 4.67889 17.2625C4.71534 17.1816 4.73505 17.0941 4.73682 17.0053C4.7386 16.9165 4.72241 16.8283 4.68922 16.746C4.65604 16.6636 4.60654 16.5888 4.54371 16.5261C4.48088 16.4633 4.40602 16.4139 4.32361 16.3809C4.24121 16.3478 4.15297 16.3317 4.0642 16.3336C3.97543 16.3355 3.88796 16.3554 3.80705 16.3919C3.72614 16.4285 3.65345 16.481 3.59337 16.5464L1.26439 18.8754C1.20148 18.9362 1.1513 19.0088 1.11678 19.0892C1.08226 19.1696 1.06409 19.256 1.06333 19.3434C1.06257 19.4309 1.07924 19.5176 1.11236 19.5986C1.14547 19.6795 1.19438 19.7531 1.25622 19.8149C1.31806 19.8767 1.3916 19.9256 1.47255 19.9588C1.55349 19.9919 1.64023 20.0085 1.72768 20.0078C1.81514 20.007 1.90156 19.9889 1.98192 19.9543C2.06228 19.9198 2.13496 19.8696 2.19572 19.8067L4.5247 17.4764ZM2.66072 14.6824C2.7842 14.806 2.85356 14.9735 2.85356 15.1481C2.85356 15.3228 2.7842 15.4903 2.66072 15.6138L1.72544 16.5477C1.60105 16.6676 1.43458 16.7337 1.26188 16.732C1.08918 16.7302 0.924069 16.6607 0.802119 16.5384C0.680168 16.4161 0.611132 16.2508 0.609881 16.0781C0.608629 15.9054 0.675262 15.7391 0.795428 15.6151L1.72939 14.6824C1.85291 14.559 2.02041 14.4896 2.19506 14.4896C2.36971 14.4896 2.53721 14.559 2.66072 14.6824ZM6.38867 19.3417C6.50865 19.2175 6.57504 19.0511 6.57354 18.8784C6.57204 18.7057 6.50277 18.5405 6.38065 18.4184C6.25853 18.2963 6.09333 18.227 5.92064 18.2255C5.74794 18.224 5.58157 18.2904 5.45734 18.4104L4.52338 19.3444C4.46047 19.4051 4.4103 19.4778 4.37578 19.5582C4.34126 19.6385 4.32309 19.7249 4.32233 19.8124C4.32157 19.8999 4.33823 19.9866 4.37135 20.0675C4.40447 20.1485 4.45337 20.222 4.51522 20.2839C4.57706 20.3457 4.6506 20.3946 4.73154 20.4277C4.81249 20.4608 4.89922 20.4775 4.98667 20.4767C5.07413 20.476 5.16056 20.4578 5.24092 20.4233C5.32127 20.3888 5.39395 20.3386 5.45471 20.2757L6.38867 19.3417Z"
+            fill="white" />
+        </svg>
+      </a>
+    </div>
+  </div>
+  <!-- mobile menu end -->
+  <!--*** Navbar area end ***-->
+
+  <!--*** Hero area start ***-->
+  <section class="main-hero-section tools-hero">
+    <div class="container">
+      <h1 class="heading">Grow your business with our awesome analytics tools</h1>
+      <p class="para">Lorem ipsum dolor sit amet consectetur. Semper porttitor vivamus non nec ut urna egestas. Donec
+        eget urna morbi purus sit feugiat sed facilisis. </p>
+      <div class="trial-schedule-btn-div">
+        <a href="javascript:void(0)" class="trial-btn">Start Free Trial</a>
+        <a href="javascript:void(0)" class="schedule-btn">Schedule a Live Demo</a>
+      </div>
+    </div>
+  </section>
+  <!--*** Hero area end ***-->
+
+  <!--*** Create shipping label area start ***-->
+  <section class="analytic-data-main-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="common-heading-div">
+            <p class="heading-para">Creating Labels</p>
+            <h2 class="heading">Create shipping label <span> for your warehouse</span></h2>
+          </div>
+          <p class="common-sub-heading-para">Lorem ipsum dolor sit amet consectetur. Dolor risus donec massa ullamcorper
+            viverra tempor. Leo mattis iaculis quam vivamus arurna orci ipsum.</p>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/our-mission-tick.svg" width="32" height="32" alt="Tick">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Amazon Barcode</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/our-mission-tick.svg" width="32" height="32" alt="Tick">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Custom Printed Labels</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center text-lg-start mt-5 mt-lg-0">
+          <img src="images/icons/creating-labels.svg" class="img-fluid" alt="Creating Labels">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--*** Create shipping label area end ***-->
+
+  <!--*** Reimbursement area start ***-->
+  <section class="analytic-data-main-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 text-center text-lg-start mt-5 mt-lg-0">
+          <img src="images/icons/reimbursement.svg" class="img-fluid" alt="Creating Labels">
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="common-heading-div">
+            <p class="heading-para">Reimbursement</p>
+            <h2 class="heading">Reimbursement <span>for various scenarios</span></h2>
+          </div>
+          <p class="common-sub-heading-para">Lorem ipsum dolor sit amet consectetur. Dolor risus donec massa ullamcorper
+            viverra tempor. Leo mattis iaculis quam vivamus arurna orci ipsum.</p>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/reimbursement-chev.svg" width="15" height="25" alt="Chevrolate">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Lost or damaged inventory</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/reimbursement-chev.svg" width="15" height="25" alt="Chevrolate">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Incorrect refund</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/reimbursement-chev.svg" width="15" height="25" alt="Chevrolate">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Overcharged fees</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--*** Reimbursement area end ***-->
+
+
+  <!--*** Call to action area start ***-->
+  <section class="cta-main-section tools-cta">
+    <img src="images/icons/cta-design1.svg" class="cta-design1" alt="design">
+    <img src="images/icons/cta-design2.svg" class="cta-design2" alt="design">
+    <div class="container">
+      <h6 class="cta-heading">Grab your own dashboard now</h6>
+      <p class="cta-para">Still thinking? Let’s start the 7-Day Free Trial and get to know about our awesome tools and
+        resources.</p>
+      <a class="nav-link cta-btn" href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Start Free Trial
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+          <path
+            d="M11.048 6.29916C11.5418 5.80568 12.2114 5.52858 12.9096 5.52883C13.6077 5.52908 14.2772 5.80665 14.7706 6.30048C15.2641 6.79431 15.5412 7.46396 15.541 8.1621C15.5407 8.86023 15.2632 9.52968 14.7693 10.0232C14.5248 10.2675 14.2345 10.4613 13.9151 10.5935C13.5957 10.7257 13.2534 10.7936 12.9077 10.7935C12.2096 10.7933 11.5401 10.5157 11.0466 10.0218C10.5532 9.52801 10.2761 8.85837 10.2763 8.16023C10.2766 7.46209 10.5541 6.79265 11.048 6.29916ZM13.8393 7.23181C13.5928 6.98498 13.2584 6.84618 12.9096 6.84593C12.5607 6.84568 12.2261 6.98401 11.9793 7.23049C11.7325 7.47697 11.5937 7.81141 11.5934 8.16023C11.5932 8.50905 11.7315 8.84369 11.978 9.09052C12.1 9.21273 12.2449 9.30972 12.4045 9.37593C12.564 9.44214 12.735 9.47628 12.9077 9.4764C13.0804 9.47652 13.2515 9.44262 13.4111 9.37664C13.5707 9.31066 13.7158 9.21388 13.838 9.09183C13.9602 8.96979 14.0572 8.82487 14.1234 8.66534C14.1896 8.50582 14.2238 8.33481 14.2239 8.1621C14.224 7.98938 14.1901 7.81832 14.1241 7.65871C14.0581 7.49909 13.9614 7.35403 13.8393 7.23181ZM12.3573 16.9403C11.9888 17.1151 11.5753 17.1716 11.1734 17.102C10.7715 17.0325 10.401 16.8402 10.1127 16.5517L9.31044 15.7495L8.34618 17.3566C8.29475 17.4424 8.22444 17.5154 8.1406 17.57C8.05675 17.6246 7.96157 17.6593 7.86227 17.6717C7.76298 17.684 7.66219 17.6735 7.56754 17.641C7.4729 17.6086 7.38689 17.555 7.31605 17.4843L3.5881 13.7551C3.51738 13.6843 3.4637 13.5984 3.43115 13.5038C3.39859 13.4092 3.388 13.3085 3.40019 13.2092C3.41238 13.1099 3.44702 13.0147 3.50149 12.9308C3.55596 12.8469 3.62883 12.7765 3.71456 12.7249L5.32166 11.7607L4.51811 10.9571C4.22987 10.6689 4.0378 10.2987 3.96823 9.89704C3.89866 9.49543 3.95499 9.08212 4.12951 8.71377L2.65413 7.2384C2.53066 7.11488 2.46129 6.94738 2.46129 6.77273C2.46129 6.59808 2.53066 6.43058 2.65413 6.30707L4.05047 4.91073C4.62804 4.33301 5.3703 3.94826 6.17532 3.80934C6.98033 3.67041 7.80861 3.78412 8.54641 4.13484L9.78203 2.90054C10.8523 1.83004 12.1952 1.07297 13.6651 0.711413C15.135 0.349856 16.6758 0.397612 18.1205 0.849503C19.1217 1.16302 19.9081 1.94813 20.2216 2.95059C20.6737 4.39528 20.7215 5.93616 20.3599 7.40611C19.9984 8.87605 19.2412 10.2189 18.1706 11.2891L16.9363 12.5247C17.2868 13.2626 17.4003 14.091 17.2612 14.896C17.122 15.701 16.737 16.4432 16.1591 17.0206L14.7641 18.417C14.6405 18.5405 14.473 18.6098 14.2984 18.6098C14.1237 18.6098 13.9562 18.5405 13.8327 18.417L12.3573 16.9416V16.9403ZM17.7267 2.10752C16.5116 1.7274 15.2157 1.68714 13.9794 1.9911C12.7431 2.29507 11.6136 2.93166 10.7134 3.83186L9.63845 4.90546L9.64372 4.91073L8.71239 5.84206L8.70712 5.83679L5.91181 8.6321L5.91708 8.63737L5.38621 9.16824C5.29226 9.29504 5.24697 9.45137 5.25857 9.60876C5.27018 9.76615 5.33791 9.91414 5.44944 10.0258L11.0453 15.6204C11.1572 15.732 11.3056 15.7997 11.4632 15.8111C11.6209 15.8225 11.7774 15.7767 11.9042 15.6823L12.4338 15.154L12.4377 15.1593L15.233 12.364L15.2291 12.3587L16.1604 11.4274L16.1643 11.4327L17.2393 10.3578C18.1399 9.45752 18.7769 8.32786 19.0811 7.0913C19.3853 5.85474 19.3451 4.55849 18.9649 3.34315C18.8736 3.05251 18.7133 2.7883 18.4977 2.57312C18.282 2.35794 18.0175 2.19819 17.7267 2.10752ZM13.3704 16.0906L14.2977 17.0193L15.2291 16.088C15.5561 15.7615 15.7915 15.3547 15.9117 14.9085C16.032 14.4622 16.0328 13.9922 15.9141 13.5456L13.3704 16.0906ZM7.52418 5.15707C7.07755 5.03835 6.60756 5.03915 6.16134 5.15938C5.71511 5.2796 5.30833 5.51503 4.9818 5.84206L4.05179 6.77339L4.98048 7.70077L7.52287 5.15838L7.52418 5.15707ZM8.35013 14.7891L6.28197 12.721L5.11485 13.4192L7.65064 15.9563L8.35013 14.7891ZM4.5247 17.4764C4.58999 17.4163 4.64243 17.3435 4.67889 17.2625C4.71534 17.1816 4.73505 17.0941 4.73682 17.0053C4.7386 16.9165 4.72241 16.8283 4.68922 16.746C4.65604 16.6636 4.60654 16.5888 4.54371 16.5261C4.48088 16.4633 4.40602 16.4139 4.32361 16.3809C4.24121 16.3478 4.15297 16.3317 4.0642 16.3336C3.97543 16.3355 3.88796 16.3554 3.80705 16.3919C3.72614 16.4285 3.65345 16.481 3.59337 16.5464L1.26439 18.8754C1.20148 18.9362 1.1513 19.0088 1.11678 19.0892C1.08226 19.1696 1.06409 19.256 1.06333 19.3434C1.06257 19.4309 1.07924 19.5176 1.11236 19.5986C1.14547 19.6795 1.19438 19.7531 1.25622 19.8149C1.31806 19.8767 1.3916 19.9256 1.47255 19.9588C1.55349 19.9919 1.64023 20.0085 1.72768 20.0078C1.81514 20.007 1.90156 19.9889 1.98192 19.9543C2.06228 19.9198 2.13496 19.8696 2.19572 19.8067L4.5247 17.4764ZM2.66072 14.6824C2.7842 14.806 2.85356 14.9735 2.85356 15.1481C2.85356 15.3228 2.7842 15.4903 2.66072 15.6138L1.72544 16.5477C1.60105 16.6676 1.43458 16.7337 1.26188 16.732C1.08918 16.7302 0.924069 16.6607 0.802119 16.5384C0.680168 16.4161 0.611132 16.2508 0.609881 16.0781C0.608629 15.9054 0.675262 15.7391 0.795428 15.6151L1.72939 14.6824C1.85291 14.559 2.02041 14.4896 2.19506 14.4896C2.36971 14.4896 2.53721 14.559 2.66072 14.6824ZM6.38867 19.3417C6.50865 19.2175 6.57504 19.0511 6.57354 18.8784C6.57204 18.7057 6.50277 18.5405 6.38065 18.4184C6.25853 18.2963 6.09333 18.227 5.92064 18.2255C5.74794 18.224 5.58157 18.2904 5.45734 18.4104L4.52338 19.3444C4.46047 19.4051 4.4103 19.4778 4.37578 19.5582C4.34126 19.6385 4.32309 19.7249 4.32233 19.8124C4.32157 19.8999 4.33823 19.9866 4.37135 20.0675C4.40447 20.1485 4.45337 20.222 4.51522 20.2839C4.57706 20.3457 4.6506 20.3946 4.73154 20.4277C4.81249 20.4608 4.89922 20.4775 4.98667 20.4767C5.07413 20.476 5.16056 20.4578 5.24092 20.4233C5.32127 20.3888 5.39395 20.3386 5.45471 20.2757L6.38867 19.3417Z"
+            fill="white" />
+        </svg></a>
+    </div>
+  </section>
+  <!--*** Call to action area end ***-->
+
+  <!--*** Available tips area start ***-->
+  <section class="analytic-data-main-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="common-heading-div">
+            <p class="heading-para">Tips</p>
+            <h2 class="heading"><span>Know the available tips</span> for a specific seller
+            </h2>
+          </div>
+          <p class="common-sub-heading-para">Lorem ipsum dolor sit amet consectetur. Dolor risus donec massa
+            ullamcorper viverra tempor. Leo mattis iaculis quam vivamus arurna orci ipsum. </p>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/our-mission-tick.svg" width="32" height="32" alt="Tick">
+              </div>
+            </div>
+            <div class="right-part">
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis
+                ultrices tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/our-mission-tick.svg" width="32" height="32" alt="Tick">
+              </div>
+            </div>
+            <div class="right-part">
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis
+                ultrices tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/our-mission-tick.svg" width="32" height="32" alt="Tick">
+              </div>
+            </div>
+            <div class="right-part">
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis
+                ultrices tristique.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center text-lg-start mt-5 mt-lg-0">
+          <img src="images/icons/available-tips.svg" class="img-fluid" alt="Tips">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--*** Available tips area end ***-->
+
+  <!--*** Multi channel area start ***-->
+  <section class="analytic-data-main-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 text-center text-lg-start mt-5 mt-lg-0">
+          <img src="images/icons/mcf.svg" class="img-fluid" alt="Creating Labels">
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="common-heading-div">
+            <p class="heading-para">MCF</p>
+            <h2 class="heading"><span>Multi-channel Fulfillment (MCF)</span></h2>
+          </div>
+          <p class="common-sub-heading-para">Lorem ipsum dolor sit amet consectetur. Dolor risus donec massa ullamcorper
+            viverra tempor. Leo mattis iaculis quam vivamus arurna orci ipsum.</p>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/reimbursement-chev.svg" width="15" height="25" alt="Chevrolate">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Lost or damaged inventory</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+          <div class="each-analyzing-points-div">
+            <div class="left-part">
+              <div class="h-auto w-auto">
+                <img src="images/icons/reimbursement-chev.svg" width="15" height="25" alt="Chevrolate">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Incorrect refund</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                tristique.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--*** Multi channel area end ***-->
+
+<div class="container">
+  <hr class="seperated-line">
+</div>
+
+  <!--*** Tool points area end ***-->
+  <section class="tool-points-main-section sec-padding-y">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mt-5">
+          <div class="each-solution-card-div">
+            <div class="left-part">
+              <div class="bg-1">
+                <img src="images/icons/powerfull-dashboard.svg" class="img-fluid" width="52" alt="Powerful Dashboard">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Powerful Dashboard</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis
+                ultrices tristique. Mi et habitasse a ut. Cras id consectetur commodo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mt-5">
+          <div class="each-solution-card-div">
+            <div class="left-part">
+              <div class="bg-2">
+                <img src="images/icons/smart-alert.svg" class="img-fluid" width="52" alt="Smart alerts">
+              </div>
+            </div>
+            <div class="right-part">
+              <h3>Smart alerts</h3>
+              <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis
+                ultrices tristique. Mi et habitasse a ut. Cras id consectetur commodo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--*** Tool points area end ***-->
+
+  <!--*** Footer area end ***-->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <a href="index.html"><img src="images/logo/logo.svg" alt="Footer" class="img-fluid footer-logo" width="133"
+              height="51"></a>
+          <p class="footer-large-para">Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc
+            convallis ultrices tristique.</p>
+          <div class="social-div">
+            <ul>
+              <li class="fb">
+                <a href="javascript:void(0)" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="20" viewBox="0 0 11 20" fill="none">
+                    <path
+                      d="M3.46085 19.526V10.4474H0.991333V7.17874H3.46085V4.38684C3.46085 2.19294 4.9196 0.178223 8.28088 0.178223C9.64181 0.178223 10.6481 0.305047 10.6481 0.305047L10.5689 3.35746C10.5689 3.35746 9.54255 3.34775 8.42259 3.34775C7.21046 3.34775 7.01626 3.89075 7.01626 4.79198V7.17874H10.6652L10.5064 10.4474H7.01626V19.526H3.46085Z"
+                      fill="#fff" />
+                  </svg>
+                </a>
+              </li>
+              <li class="twitter">
+                <a href="javascript:void(0)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="16" viewBox="0 0 20 16" fill="none">
+                    <path
+                      d="M19.8988 1.91682C19.1948 2.22877 18.4385 2.43955 17.6435 2.53482C18.4638 2.04395 19.0776 1.27139 19.3702 0.36127C18.5994 0.819073 17.7559 1.14132 16.8762 1.31399C16.2847 0.682383 15.5012 0.263743 14.6473 0.123068C13.7934 -0.0176082 12.917 0.127551 12.1541 0.536008C11.3912 0.944465 10.7845 1.59337 10.4282 2.38197C10.0719 3.17057 9.98589 4.05475 10.1836 4.89723C8.62186 4.81882 7.09408 4.41291 5.6994 3.70583C4.30471 2.99876 3.07428 2.00633 2.08797 0.792945C1.75072 1.3747 1.55681 2.04919 1.55681 2.76752C1.55643 3.41419 1.71568 4.05095 2.02042 4.62131C2.32516 5.19167 2.76597 5.67799 3.30374 6.03713C2.68007 6.01728 2.07016 5.84876 1.52477 5.54559V5.59618C1.52471 6.50315 1.83844 7.38222 2.41273 8.08421C2.98701 8.7862 3.78649 9.26789 4.67549 9.44753C4.09693 9.60411 3.49036 9.62717 2.90158 9.51498C3.1524 10.2954 3.64099 10.9778 4.29893 11.4667C4.95688 11.9557 5.75124 12.2266 6.57082 12.2416C5.17954 13.3338 3.46131 13.9262 1.69255 13.9236C1.37923 13.9237 1.06618 13.9054 0.755005 13.8688C2.5504 15.0232 4.64037 15.6359 6.77485 15.6335C14.0004 15.6335 17.9504 9.64904 17.9504 4.45881C17.9504 4.29019 17.9461 4.11988 17.9386 3.95126C18.7069 3.39562 19.3701 2.70757 19.8971 1.91935L19.8988 1.91682Z"
+                      fill="#fff" />
+                  </svg>
+                </a>
+              </li>
+              <li class="likedin">
+                <a href="javascript:void(0)" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                    <path
+                      d="M4.90856 18.6334H1.21557V6.74079H4.90856V18.6334ZM3.05984 5.11855C1.8791 5.11855 0.921021 4.14011 0.921021 2.95937C0.921021 2.39212 1.14636 1.84811 1.54747 1.447C1.94857 1.0459 2.49259 0.820557 3.05984 0.820557C3.62708 0.820557 4.1711 1.0459 4.57221 1.447C4.97331 1.84811 5.19865 2.39212 5.19865 2.95937C5.19865 4.14011 4.24057 5.11855 3.05984 5.11855ZM18.7301 18.6334H15.0453V12.8442C15.0453 11.4644 15.0174 9.69518 13.1254 9.69518C11.2054 9.69518 10.9109 11.194 10.9109 12.745V18.6334H7.22168V6.74079H10.7633V8.36303H10.8148C11.3078 7.42849 12.5121 6.44242 14.3087 6.44242C18.0462 6.44242 18.7332 8.90378 18.7332 12.1006V18.6334H18.7301Z"
+                      fill="#fff" />
+                  </svg>
+                </a>
+              </li>
+              <li class="insta">
+                <a href="javascript:void(0)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="19" viewBox="0 0 18 19" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M5.19227 0.904947C6.13238 0.861668 6.43212 0.852051 8.82687 0.852051C11.2216 0.852051 11.5214 0.86247 12.4607 0.904947C13.4 0.947424 14.0411 1.0973 14.6022 1.31449C15.1896 1.53649 15.7226 1.88352 16.1634 2.33234C16.6122 2.77234 16.9584 3.3045 17.1796 3.89277C17.3976 4.45379 17.5467 5.09495 17.59 6.03266C17.6333 6.97437 17.6429 7.27411 17.6429 9.66806C17.6429 12.0628 17.6325 12.3625 17.59 13.3027C17.5475 14.2404 17.3976 14.8815 17.1796 15.4425C16.9584 16.0309 16.6116 16.5639 16.1634 17.0046C15.7226 17.4534 15.1896 17.7996 14.6022 18.0208C14.0411 18.2388 13.4 18.3879 12.4623 18.4312C11.5214 18.4744 11.2216 18.4841 8.82687 18.4841C6.43212 18.4841 6.13238 18.4736 5.19227 18.4312C4.25457 18.3887 3.6134 18.2388 3.05239 18.0208C2.46405 17.7996 1.93101 17.4528 1.49035 17.0046C1.04184 16.5643 0.694758 16.0315 0.473304 15.4433C0.25611 14.8823 0.107039 14.2412 0.0637603 13.3035C0.0204817 12.3617 0.0108643 12.062 0.0108643 9.66806C0.0108643 7.27331 0.0212832 6.97356 0.0637603 6.03426C0.106237 5.09495 0.25611 4.45379 0.473304 3.89277C0.695085 3.30457 1.04243 2.77179 1.49115 2.33154C1.93118 1.88312 2.4637 1.53605 3.05158 1.31449C3.6126 1.0973 4.25377 0.948225 5.19147 0.904947H5.19227ZM12.3893 2.49183C11.4597 2.44935 11.1807 2.44053 8.82687 2.44053C6.473 2.44053 6.19409 2.44935 5.2644 2.49183C4.40444 2.5311 3.93799 2.67456 3.62703 2.79558C3.21588 2.95587 2.92175 3.14582 2.61319 3.45438C2.32069 3.73893 2.09559 4.08535 1.95439 4.46822C1.83337 4.77918 1.68991 5.24563 1.65064 6.10559C1.60816 7.03528 1.59935 7.31418 1.59935 9.66806C1.59935 12.0219 1.60816 12.3008 1.65064 13.2305C1.68991 14.0905 1.83337 14.5569 1.95439 14.8679C2.09545 15.2502 2.32066 15.5972 2.61319 15.8817C2.89771 16.1743 3.24474 16.3995 3.62703 16.5405C3.93799 16.6616 4.40444 16.805 5.2644 16.8443C6.19409 16.8868 6.47219 16.8956 8.82687 16.8956C11.1815 16.8956 11.4597 16.8868 12.3893 16.8443C13.2493 16.805 13.7157 16.6616 14.0267 16.5405C14.4379 16.3802 14.732 16.1903 15.0406 15.8817C15.3331 15.5972 15.5583 15.2502 15.6993 14.8679C15.8204 14.5569 15.9638 14.0905 16.0031 13.2305C16.0456 12.3008 16.0544 12.0219 16.0544 9.66806C16.0544 7.31418 16.0456 7.03528 16.0031 6.10559C15.9638 5.24563 15.8204 4.77918 15.6993 4.46822C15.5391 4.05707 15.3491 3.76294 15.0406 3.45438C14.756 3.1619 14.4096 2.9368 14.0267 2.79558C13.7157 2.67456 13.2493 2.5311 12.3893 2.49183ZM7.70083 12.3858C8.32969 12.6476 9.02994 12.6829 9.68197 12.4857C10.334 12.2886 10.8973 11.8712 11.2758 11.3048C11.6543 10.7385 11.8244 10.0583 11.757 9.38042C11.6897 8.70257 11.3891 8.06913 10.9066 7.58828C10.5991 7.2809 10.2272 7.04555 9.81774 6.89915C9.40829 6.75275 8.97148 6.69895 8.53874 6.74164C8.10601 6.78432 7.68813 6.92241 7.31517 7.14598C6.94221 7.36955 6.62346 7.67303 6.38187 8.03457C6.14028 8.39611 5.98186 8.80672 5.918 9.23684C5.85415 9.66696 5.88645 10.1059 6.01259 10.522C6.13873 10.9382 6.35557 11.3211 6.64749 11.6434C6.93941 11.9657 7.29916 12.2192 7.70083 12.3858ZM5.62265 6.46384C6.04344 6.04306 6.54298 5.70927 7.09276 5.48154C7.64254 5.25382 8.23179 5.13661 8.82687 5.13661C9.42195 5.13661 10.0112 5.25382 10.561 5.48154C11.1108 5.70927 11.6103 6.04306 12.0311 6.46384C12.4519 6.88462 12.7857 7.38417 13.0134 7.93395C13.2411 8.48373 13.3583 9.07298 13.3583 9.66806C13.3583 10.2631 13.2411 10.8524 13.0134 11.4022C12.7857 11.9519 12.4519 12.4515 12.0311 12.8723C11.1813 13.7221 10.0287 14.1995 8.82687 14.1995C7.62506 14.1995 6.47246 13.7221 5.62265 12.8723C4.77284 12.0225 4.29542 10.8699 4.29542 9.66806C4.29542 8.46624 4.77284 7.31365 5.62265 6.46384ZM14.3633 5.81145C14.4676 5.71309 14.5511 5.59481 14.6088 5.4636C14.6665 5.3324 14.6974 5.19094 14.6995 5.04761C14.7016 4.90428 14.6749 4.76199 14.621 4.62916C14.5671 4.49633 14.4871 4.37566 14.3857 4.2743C14.2844 4.17293 14.1637 4.09294 14.0309 4.03905C13.898 3.98516 13.7557 3.95847 13.6124 3.96056C13.4691 3.96265 13.3276 3.99348 13.1964 4.05122C13.0652 4.10895 12.9469 4.19243 12.8486 4.2967C12.6573 4.4995 12.5525 4.76886 12.5566 5.04761C12.5607 5.32636 12.6732 5.59256 12.8703 5.78969C13.0675 5.98682 13.3337 6.09936 13.6124 6.10342C13.8912 6.10749 14.1605 6.00275 14.3633 5.81145Z"
+                      fill="#fff" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <div class="each-link-div">
+            <p>Features</p>
+            <ul>
+              <li><a href="inventory.html">Inventory</a></li>
+              <li><a href="tools.html">Tools</a></li>
+              <li><a href="ppc.html">PPC</a></li>
+              <li><a href="smart-alert.html">Smart Alerts</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <div class="each-link-div">
+            <p>Company</p>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <div class="each-link-div">
+            <p>Information</p>
+            <ul>
+              <li><a href="term-of-use.html">Terms of Use</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="copyright-policy.html">Copyright Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="footer-bottom-para">© azone 2023. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- signup modal area start -->
+  <div class="modal fade auth-modal-main-div" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <button class="modal-close-btn btn" data-bs-dismiss="modal" aria-label="Close">
+          <img src="images/icons/modal-close.svg" class="img-fluid" width="34" height="34" alt="Close">
+        </button>
+        <div class="modal-body p-0">
+          <div class="main-row">
+            <div class="col1">
+              <h3 class="auth-heading">Sign Up</h3>
+              <p class="auth-para">Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc
+                convallis ultrices tristique. </p>
+
+              <img src="images/icons/signup-hero.svg" alt="Hero" class="img-fluid">
+
+            </div>
+            <div class="col2">
+              <form action="javascript:void(0)">
+                <div class="each-auth-input-div">
+                  <input type="text" id="fname">
+                  <label for="fname">Full Name</label>
+                </div>
+                <div class="each-auth-input-div">
+                  <input type="text" id="email">
+                  <label for="email">Email Address</label>
+                </div>
+                <div class="each-auth-input-div">
+                  <input type="password" id="password">
+                  <label for="password">Password</label>
+                  <p class="show-hide-para inputEyeIcon">Show</p>
+                </div>
+                <p class="signup-agreement-para">By continuing, you agree to our <a href="term-of-use.html">Terms of
+                    Use</a> and <a href="privacy-policy.html">Privacy Policy</a>.</p>
+                <div class="login-forget-btn-div">
+                  <button type="submit" class="btn login-btn">Create an Account</button>
+                </div>
+              </form>
+              <p class="or-login-with-para">or sign up with</p>
+
+              <button class="btn google-auth-btn">Google <img src="images/icons/google-icon.svg" alt="Google"></button>
+              <p class="text-para mt-5">Already have an account?</p>
+              <button class="create-login-auth-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+              data-bs-target="#loginModal">Login now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- signup modal area end -->
+
+  <!-- Login modal area start -->
+  <div class="modal fade auth-modal-main-div" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <button class="modal-close-btn btn" data-bs-dismiss="modal" aria-label="Close">
+          <img src="images/icons/modal-close.svg" class="img-fluid" width="34" height="34" alt="Close">
+        </button>
+        <div class="modal-body p-0">
+          <div class="main-row">
+            <div class="col1">
+              <h3 class="auth-heading">Login</h3>
+              <p class="auth-para">Enter new password and confirm it to reset your password</p>
+              <img src="images/icons/login-hero.svg" alt="Hero" class="img-fluid">
+            </div>
+            <div class="col2">
+              <form action="javascript:void(0)">
+                <div class="each-auth-input-div">
+                  <input type="text" id="email">
+                  <label for="email">Email Address</label>
+                </div>
+                <div class="each-auth-input-div">
+                  <input type="password" id="password">
+                  <label for="password">Password</label>
+                  <p class="show-hide-para inputEyeIcon">Show</p>
+                </div>
+                <div class="login-forget-btn-div">
+                  <button type="submit" class="btn login-btn">Login</button>
+                  <button class="btn forgot-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+                    data-bs-target="#forgetPasswordModal">Forgot Password?</button>
+                </div>
+              </form>
+              <p class="or-login-with-para">or login with</p>
+              <button class="btn google-auth-btn">Google <img src="images/icons/google-icon.svg" alt="Google"></button>
+              <p class="text-para">Don't have an account?</p>
+              <button class="create-login-auth-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+                data-bs-target="#signupModal">Create an Account</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Login modal area end -->
+
+  <!-- Forget password modal area start -->
+  <div class="modal fade auth-modal-main-div" id="forgetPasswordModal" tabindex="-1"
+    aria-labelledby="forgetPasswordModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <button class="modal-close-btn btn" data-bs-dismiss="modal" aria-label="Close">
+          <img src="images/icons/modal-close.svg" class="img-fluid" width="34" height="34" alt="Close">
+        </button>
+        <div class="modal-body forgot-password-body">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-8 offset-md-2">
+                <h3>Forgot Password</h3>
+                <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                  tristique. </p>
+                <form action="javascript:void(0)">
+                  <div class="forgot-pass-form-div">
+                    <div class="each-auth-input-div">
+                      <input type="text" id="email">
+                      <label for="email">Email Address</label>
+                    </div>
+                    <button type="submit" class="btn forgot-btn">Send me Reset Link</button>
+
+                    <p class="forgot-para">Got your password?</p>
+                    <button class="auth-back-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+                    data-bs-target="#loginModal">Back to Login</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Forget password modal area end -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="node_modules/jquery/dist/jquery.js"></script>
+  <script src="node_modules/owl.carousel/dist/owl-carousel.min.js"></script>
+  <script src="js/custom.js"></script>
+
+  <script>
+    window.onscroll = function () { myFunction() };
+    function myFunction() {
+      if (window.scrollY > 40) {
+        document.querySelector('.navbar-main').classList.add("nav-main-section2");
+      }
+      else {
+        document.querySelector('.navbar-main').classList.remove("nav-main-section2");
+      }
+    };
+
+  </script>
+
+  <script>
+    var owl = $('.owl-carousel');
+    owl.owlCarousel({
+      margin: 0,
+      loop: true,
+      nav: true,
+      items: 4,
+      pagination: true,
+      autoPlay: false,
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 2
+        },
+        1200: {
+          items: 3
+        }
+      }
+    })
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="50" height="50" rx="5" fill="#DEDEDE"/>
+<g clip-path="url(#clip0_617_659)">
+<mask id="mask0_617_659" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="9" y="9" width="32" height="32">
+<path d="M9 9H41V41H9V9Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_617_659)">
+<path d="M11.6665 26.3334C11.6665 33.6974 17.6358 39.6667 24.9998 39.6667C32.3638 39.6667 38.3332 33.6974 38.3332 26.3334C38.3332 18.9694 32.3638 13 24.9998 13C17.6358 13 11.6665 18.9694 11.6665 26.3334Z" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.6665 15C39.6665 12.548 37.6665 10.3333 34.6199 10.3333" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.3333 15C10.3333 12.548 12.3333 10.3333 15.3799 10.3333" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 39.6667C13 37 15.6667 36.704 15.6667 36.704" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.9999 39.6667C36.9999 37 34.3333 36.704 34.3333 36.704" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 13V10.3333" stroke="#666666" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.9998 17C24.2625 17 23.6665 17.596 23.6665 18.3334V25C23.6665 25.3547 23.8065 25.6934 24.0572 25.9427L28.0572 29.9427C28.3172 30.2027 28.6585 30.3334 28.9998 30.3334C29.3412 30.3334 29.6825 30.2027 29.9425 29.9427C30.4638 29.4214 30.4638 28.5787 29.9425 28.0574L26.3332 24.448V18.3334C26.3332 17.596 25.7372 17 24.9998 17Z" fill="#666666"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_617_659">
+<rect width="32" height="32" fill="white" transform="translate(9 9)"/>
+</clipPath>
+</defs>
+</svg>

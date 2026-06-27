@@ -1,0 +1,3421 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+* {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+body {
+    overflow-x: hidden;
+}
+.common-bg{
+    background-color: #F6F6F6;
+}
+.btn:focus,
+.btn:active {
+    box-shadow: none;
+}
+.custom-container {
+    padding-inline: 60px;
+    position: relative;
+    z-index: 0;
+}
+.section-py {
+    padding-block: 50px;
+}
+.section-my {
+    margin-block: 65px;
+}
+
+.common-heading {
+    color: #1e6ca4;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 50px;
+}
+.common-heading span {
+    font-weight: 400;
+}
+/* Navbar start */
+nav .mca-navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-block: 25px;
+}
+
+nav .nav-phone {
+    text-decoration: none;
+    color: #1e6ca4;
+    font-size: 22px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Navbar end */
+
+/* Hero start */
+.mca-hero-section {
+    background-color: #085098;
+}
+.mca-hero-section .mca-hero-img {
+    float: right;
+}
+.mca-hero-section .left-text .hero-heading {
+    color: #fff;
+    font-size: 44px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.mca-hero-section .left-text .hero-para-1 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+.mca-hero-section .left-text .hero-para-1 span {
+    font-weight: 600;
+}
+.mca-hero-section .hero-buttons-div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.mca-hero-section .hero-buttons-div .learn-more-btn {
+    text-decoration: none;
+    border: 2px solid #fff;
+    background-color: transparent;
+    border-radius: 50px;
+    padding: 12px 45px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+}
+.mca-hero-section .hero-buttons-div .learn-more-btn:hover {
+    background-color: #fff;
+    color: #085098;
+}
+.mca-hero-section .hero-buttons-div .get-started-btn {
+    text-decoration: none;
+    border: 2px solid #efc22f;
+    background-color: #efc22f;
+    border-radius: 50px;
+    padding: 12px 45px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #000000;
+    text-align: center;
+    white-space: nowrap;
+}
+.mca-hero-section .hero-buttons-div .get-started-btn:hover {
+    background-color: transparent;
+    color: #efc22f;
+}
+
+.mca-hero-section .left-text .hero-para-2 {
+    color: #8db3cb;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    margin-bottom: 5px;
+}
+.mca-hero-section .left-text .hero-para-3 {
+    color: #8db3cb;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    margin-bottom: 10px;
+}
+.mca-hero-section .height-funding {
+    position: relative;
+    background-image: linear-gradient(
+        90deg,
+        #f5be36 0%,
+        #f5be37 0.39%,
+        #f5be37 0.78%,
+        #f5bf38 1.17%,
+        #f5bf39 1.56%,
+        #f5bf39 1.95%,
+        #f5bf3a 2.34%,
+        #f5bf3b 2.73%,
+        #f5c03b 3.12%,
+        #f5c03c 3.52%,
+        #f5c03d 3.91%,
+        #f5c03d 4.3%,
+        #f6c13e 4.69%,
+        #f6c13f 5.08%,
+        #f6c13f 5.47%,
+        #f6c140 5.86%,
+        #f6c140 6.25%,
+        #f6c241 6.64%,
+        #f6c242 7.03%,
+        #f6c242 7.42%,
+        #f6c243 7.81%,
+        #f6c244 8.2%,
+        #f6c344 8.59%,
+        #f6c345 8.98%,
+        #f6c346 9.37%,
+        #f6c346 9.77%,
+        #f6c447 10.16%,
+        #f6c448 10.55%,
+        #f6c448 10.94%,
+        #f6c449 11.33%,
+        #f6c44a 11.72%,
+        #f6c54a 12.11%,
+        #f6c54b 12.5%,
+        #f6c54c 12.89%,
+        #f6c54c 13.28%,
+        #f6c64d 13.67%,
+        #f6c64e 14.06%,
+        #f6c64e 14.45%,
+        #f7c64f 14.84%,
+        #f7c650 15.23%,
+        #f7c750 15.62%,
+        #f7c751 16.02%,
+        #f7c751 16.41%,
+        #f7c752 16.8%,
+        #f7c753 17.19%,
+        #f7c853 17.58%,
+        #f7c854 17.97%,
+        #f7c855 18.36%,
+        #f7c855 18.75%,
+        #f7c956 19.14%,
+        #f7c957 19.53%,
+        #f7c957 19.92%,
+        #f7c958 20.31%,
+        #f7c959 20.7%,
+        #f7ca59 21.09%,
+        #f7ca5a 21.48%,
+        #f7ca5b 21.87%,
+        #f7ca5b 22.27%,
+        #f7ca5c 22.66%,
+        #f7cb5d 23.05%,
+        #f7cb5d 23.44%,
+        #f7cb5e 23.83%,
+        #f7cb5f 24.22%,
+        #f7cc5f 24.61%,
+        #f8cc60 25%,
+        #f8cc60 25.39%,
+        #f8cc61 25.78%,
+        #f8cc62 26.17%,
+        #f8cd62 26.56%,
+        #f8cd63 26.95%,
+        #f8cd64 27.34%,
+        #f8cd64 27.73%,
+        #f8cd65 28.13%,
+        #f8ce66 28.52%,
+        #f8ce66 28.91%,
+        #f8ce67 29.3%,
+        #f8ce68 29.69%,
+        #f8cf68 30.08%,
+        #f8cf69 30.47%,
+        #f8cf6a 30.86%,
+        #f8cf6a 31.25%,
+        #f8cf6b 31.64%,
+        #f8d06c 32.03%,
+        #f8d06c 32.42%,
+        #f8d06d 32.81%,
+        #f8d06e 33.2%,
+        #f8d06e 33.59%,
+        #f8d16f 33.98%,
+        #f8d16f 34.38%,
+        #f9d170 34.77%,
+        #f9d171 35.16%,
+        #f9d271 35.55%,
+        #f9d272 35.94%,
+        #f9d273 36.33%,
+        #f9d273 36.72%,
+        #f9d274 37.11%,
+        #f9d375 37.5%,
+        #f9d375 37.89%,
+        #f9d376 38.28%,
+        #f9d377 38.67%,
+        #f9d377 39.06%,
+        #f9d478 39.45%,
+        #f9d479 39.84%,
+        #f9d479 40.23%,
+        #f9d47a 40.63%,
+        #f9d57b 41.02%,
+        #f9d57b 41.41%,
+        #f9d57c 41.8%,
+        #f9d57d 42.19%,
+        #f9d57d 42.58%,
+        #f9d67e 42.97%,
+        #f9d67e 43.36%,
+        #f9d67f 43.75%,
+        #f9d680 44.14%,
+        #f9d680 44.53%,
+        #fad781 44.92%,
+        #fad782 45.31%,
+        #fad782 45.7%,
+        #fad783 46.09%,
+        #fad884 46.48%,
+        #fad884 46.88%,
+        #fad885 47.27%,
+        #fad886 47.66%,
+        #fad886 48.05%,
+        #fad987 48.44%,
+        #fad988 48.83%,
+        #fad988 49.22%,
+        #fad989 49.61%,
+        #fada8a 50%,
+        #fada8a 50.39%,
+        #fada8b 50.78%,
+        #fada8c 51.17%,
+        #fada8c 51.56%,
+        #fadb8d 51.95%,
+        #fadb8d 52.34%,
+        #fadb8e 52.73%,
+        #fadb8f 53.13%,
+        #fadb8f 53.52%,
+        #fadc90 53.91%,
+        #fadc91 54.3%,
+        #fadc91 54.69%,
+        #fbdc92 55.08%,
+        #fbdd93 55.47%,
+        #fbdd93 55.86%,
+        #fbdd94 56.25%,
+        #fbdd95 56.64%,
+        #fbdd95 57.03%,
+        #fbde96 57.42%,
+        #fbde97 57.81%,
+        #fbde97 58.2%,
+        #fbde98 58.59%,
+        #fbde99 58.98%,
+        #fbdf99 59.38%,
+        #fbdf9a 59.77%,
+        #fbdf9b 60.16%,
+        #fbdf9b 60.55%,
+        #fbe09c 60.94%,
+        #fbe09c 61.33%,
+        #fbe09d 61.72%,
+        #fbe09e 62.11%,
+        #fbe09e 62.5%,
+        #fbe19f 62.89%,
+        #fbe1a0 63.28%,
+        #fbe1a0 63.67%,
+        #fbe1a1 64.06%,
+        #fbe1a2 64.45%,
+        #fce2a2 64.84%,
+        #fce2a3 65.23%,
+        #fce2a4 65.63%,
+        #fce2a4 66.02%,
+        #fce3a5 66.41%,
+        #fce3a6 66.8%,
+        #fce3a6 67.19%,
+        #fce3a7 67.58%,
+        #fce3a8 67.97%,
+        #fce4a8 68.36%,
+        #fce4a9 68.75%,
+        #fce4aa 69.14%,
+        #fce4aa 69.53%,
+        #fce4ab 69.92%,
+        #fce5ab 70.31%,
+        #fce5ac 70.7%,
+        #fce5ad 71.09%,
+        #fce5ad 71.48%,
+        #fce6ae 71.88%,
+        #fce6af 72.27%,
+        #fce6af 72.66%,
+        #fce6b0 73.05%,
+        #fce6b1 73.44%,
+        #fce7b1 73.83%,
+        #fce7b2 74.22%,
+        #fce7b3 74.61%,
+        #fde7b3 75%,
+        #fde7b4 75.39%,
+        #fde8b5 75.78%,
+        #fde8b5 76.17%,
+        #fde8b6 76.56%,
+        #fde8b7 76.95%,
+        #fde9b7 77.34%,
+        #fde9b8 77.73%,
+        #fde9b9 78.13%,
+        #fde9b9 78.52%,
+        #fde9ba 78.91%,
+        #fdeaba 79.3%,
+        #fdeabb 79.69%,
+        #fdeabc 80.08%,
+        #fdeabc 80.47%,
+        #fdebbd 80.86%,
+        #fdebbe 81.25%,
+        #fdebbe 81.64%,
+        #fdebbf 82.03%,
+        #fdebc0 82.42%,
+        #fdecc0 82.81%,
+        #fdecc1 83.2%,
+        #fdecc2 83.59%,
+        #fdecc2 83.98%,
+        #fdecc3 84.38%,
+        #fdedc4 84.77%,
+        #feedc4 85.16%,
+        #feedc5 85.55%,
+        #feedc6 85.94%,
+        #feeec6 86.33%,
+        #feeec7 86.72%,
+        #feeec8 87.11%,
+        #feeec8 87.5%,
+        #feeec9 87.89%,
+        #feefc9 88.28%,
+        #feefca 88.67%,
+        #feefcb 89.06%,
+        #feefcb 89.45%,
+        #feefcc 89.84%,
+        #fef0cd 90.23%,
+        #fef0cd 90.63%,
+        #fef0ce 91.02%,
+        #fef0cf 91.41%,
+        #fef1cf 91.8%,
+        #fef1d0 92.19%,
+        #fef1d1 92.58%,
+        #fef1d1 92.97%,
+        #fef1d2 93.36%,
+        #fef2d3 93.75%,
+        #fef2d3 94.14%,
+        #fef2d4 94.53%,
+        #fef2d5 94.92%,
+        #fff2d5 95.31%,
+        #fff3d6 95.7%,
+        #fff3d7 96.09%,
+        #fff3d7 96.48%,
+        #fff3d8 96.88%,
+        #fff4d8 97.27%,
+        #fff4d9 97.66%,
+        #fff4da 98.05%,
+        #fff4da 98.44%,
+        #fff4db 98.83%,
+        #fff5dc 99.22%,
+        #fff5dc 99.61%,
+        #fff5dd 100%
+    );
+    padding: 35px;
+    border-radius: 10px;
+}
+.mca-hero-section .left-design {
+    position: absolute;
+    left: 20px;
+    top: -45px;
+}
+.mca-hero-section .right-design {
+    position: absolute;
+    right: 20px;
+    top: -120px;
+}
+.mca-hero-section .video-card-head {
+    font-size: 24px;
+    font-weight: 400;
+    color: #1e6ca4;
+    margin-bottom: 25px;
+}
+
+.mca-hero-section .video-card-head span {
+    font-weight: 600;
+}
+
+.mca-hero-section .video-card-para {
+    font-size: 18px;
+    font-weight: 400;
+    color: #278cbc;
+    margin: 0;
+}
+/* Hero end */
+
+/* Benifit start */
+.mca-benifit {
+    max-width: 1100px;
+    width: 100%;
+    margin-inline: auto;
+    background-color: #eff5ff;
+    padding: 50px 15px;
+    border-radius: 20px;
+}
+.mca-benifit .each-card {
+    text-align: center;
+}
+.mca-benifit .each-card p {
+    color: #2688cf;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+.mca-benifit .each-card p span {
+    font-weight: 700;
+}
+/* Benifit end */
+
+/* Learn about MCA start */
+.about-bg {
+    background-color: #f6f6f6;
+}
+.learn-about-mca-inner h3 {
+    font-size: 20px;
+    color: #1e6ca4;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.learn-about-mca-inner p {
+    font-size: 18px;
+    color: #1b6198;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+.learn-about-mca-inner p:last-child {
+    margin-bottom: 0;
+}
+.learn-about-mca-inner p span {
+    font-weight: 700;
+}
+.learn-about-mca-inner p a {
+    color: #1b6198;
+}
+/* Learn about MCA end */
+
+/* Basic qualification start */
+.basic-qualification-inner {
+    text-align: center;
+    background-image: linear-gradient(
+        90deg,
+        #1b6198 0%,
+        #1b6198 0.78%,
+        #1c6299 1.56%,
+        #1c629a 2.34%,
+        #1d639a 3.12%,
+        #1e649b 3.91%,
+        #1e649b 4.69%,
+        #1f659c 5.47%,
+        #1f659d 6.25%,
+        #20669d 7.03%,
+        #20679e 7.81%,
+        #21679f 8.59%,
+        #21689f 9.37%,
+        #2269a0 10.16%,
+        #2369a1 10.94%,
+        #236aa1 11.72%,
+        #246aa2 12.5%,
+        #246ba2 13.28%,
+        #256ca3 14.06%,
+        #256ca4 14.84%,
+        #266da4 15.62%,
+        #276da5 16.41%,
+        #276ea6 17.19%,
+        #286fa6 17.97%,
+        #286fa7 18.75%,
+        #2970a7 19.53%,
+        #2970a8 20.31%,
+        #2a71a9 21.09%,
+        #2a72a9 21.87%,
+        #2b72aa 22.66%,
+        #2c73ab 23.44%,
+        #2c73ab 24.22%,
+        #2d74ac 25%,
+        #2d75ad 25.78%,
+        #2e75ad 26.56%,
+        #2e76ae 27.34%,
+        #2f77ae 28.12%,
+        #3077af 28.91%,
+        #3078b0 29.69%,
+        #3178b0 30.47%,
+        #3179b1 31.25%,
+        #327ab2 32.03%,
+        #327ab2 32.81%,
+        #337bb3 33.59%,
+        #337bb4 34.37%,
+        #347cb4 35.16%,
+        #357db5 35.94%,
+        #357db5 36.72%,
+        #367eb6 37.5%,
+        #367eb7 38.28%,
+        #377fb7 39.06%,
+        #3780b8 39.84%,
+        #3880b9 40.62%,
+        #3981b9 41.41%,
+        #3982ba 42.19%,
+        #3a82bb 42.97%,
+        #3a83bb 43.75%,
+        #3b83bc 44.53%,
+        #3b84bc 45.31%,
+        #3c85bd 46.09%,
+        #3c85be 46.87%,
+        #3d86be 47.66%,
+        #3e86bf 48.44%,
+        #3e87c0 49.22%,
+        #3f88c0 50%,
+        #3f88c1 50.78%,
+        #4089c1 51.56%,
+        #4089c2 52.34%,
+        #418ac3 53.12%,
+        #428bc3 53.91%,
+        #428bc4 54.69%,
+        #438cc5 55.47%,
+        #438cc5 56.25%,
+        #448dc6 57.03%,
+        #448ec7 57.81%,
+        #458ec7 58.59%,
+        #458fc8 59.38%,
+        #4690c8 60.16%,
+        #4790c9 60.94%,
+        #4791ca 61.72%,
+        #4891ca 62.5%,
+        #4892cb 63.28%,
+        #4993cc 64.06%,
+        #4993cc 64.84%,
+        #4a94cd 65.63%,
+        #4b94ce 66.41%,
+        #4b95ce 67.19%,
+        #4c96cf 67.97%,
+        #4c96cf 68.75%,
+        #4d97d0 69.53%,
+        #4d97d1 70.31%,
+        #4e98d1 71.09%,
+        #4e99d2 71.88%,
+        #4f99d3 72.66%,
+        #509ad3 73.44%,
+        #509bd4 74.22%,
+        #519bd4 75%,
+        #519cd5 75.78%,
+        #529cd6 76.56%,
+        #529dd6 77.34%,
+        #539ed7 78.13%,
+        #539ed8 78.91%,
+        #549fd8 79.69%,
+        #559fd9 80.47%,
+        #55a0da 81.25%,
+        #56a1da 82.03%,
+        #56a1db 82.81%,
+        #57a2db 83.59%,
+        #57a2dc 84.38%,
+        #58a3dd 85.16%,
+        #59a4dd 85.94%,
+        #59a4de 86.72%,
+        #5aa5df 87.5%,
+        #5aa5df 88.28%,
+        #5ba6e0 89.06%,
+        #5ba7e1 89.84%,
+        #5ca7e1 90.63%,
+        #5ca8e2 91.41%,
+        #5da9e2 92.19%,
+        #5ea9e3 92.97%,
+        #5eaae4 93.75%,
+        #5faae4 94.53%,
+        #5fabe5 95.31%,
+        #60ace6 96.09%,
+        #60ace6 96.88%,
+        #61ade7 97.66%,
+        #62ade7 98.44%,
+        #62aee8 99.22%,
+        #63afe9 100%
+    );
+    padding: 50px 5%;
+    border-radius: 45px;
+    max-width: 1160px;
+    margin-inline: auto;
+}
+.basic-qualification-inner h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.basic-qualification-inner .para-area {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    margin-bottom: 0;
+}
+/* Basic qualification end */
+
+/* MCA key details start */
+.mca-key-details-inner{
+    max-width: 1100px;
+    margin-inline: auto;
+}
+.mca-key-details-inner .table-head {
+    background-color: #28719f;
+    text-align: center;
+    padding: 15px;
+}
+.mca-key-details-inner .table-head div {
+    font-size: 24px;
+    color: #fff;
+    font-weight: 700;
+}
+
+.mca-key-details-inner .table-row {
+    background-color: #f2f4f5;
+    padding: 15px;
+}
+.mca-key-details-inner .table-row:nth-child(odd) {
+    background-color: #fff;
+}
+.mca-key-details-inner .table-th {
+    font-size: 18px;
+    color: #000;
+    font-weight: 700;
+}
+.mca-key-details-inner .table-td {
+    font-size: 18px;
+    color: #000;
+    font-weight: 400;
+}
+/* MCA key details end */
+
+/* CTA start */
+.mca-cta-inner {
+    background-image: linear-gradient(
+        90deg,
+        #1b6198 0%,
+        #1b6198 0.78%,
+        #1c6299 1.56%,
+        #1c629a 2.34%,
+        #1d639a 3.13%,
+        #1e649b 3.91%,
+        #1e649b 4.69%,
+        #1f659c 5.47%,
+        #1f659d 6.25%,
+        #20669d 7.03%,
+        #20679e 7.81%,
+        #21679f 8.59%,
+        #21689f 9.38%,
+        #2269a0 10.16%,
+        #2369a1 10.94%,
+        #236aa1 11.72%,
+        #246aa2 12.5%,
+        #246ba2 13.28%,
+        #256ca3 14.06%,
+        #256ca4 14.84%,
+        #266da4 15.63%,
+        #276da5 16.41%,
+        #276ea6 17.19%,
+        #286fa6 17.97%,
+        #286fa7 18.75%,
+        #2970a7 19.53%,
+        #2970a8 20.31%,
+        #2a71a9 21.09%,
+        #2a72a9 21.87%,
+        #2b72aa 22.66%,
+        #2c73ab 23.44%,
+        #2c73ab 24.22%,
+        #2d74ac 25%,
+        #2d75ad 25.78%,
+        #2e75ad 26.56%,
+        #2e76ae 27.34%,
+        #2f77ae 28.12%,
+        #3077af 28.91%,
+        #3078b0 29.69%,
+        #3178b0 30.47%,
+        #3179b1 31.25%,
+        #327ab2 32.03%,
+        #327ab2 32.81%,
+        #337bb3 33.59%,
+        #337bb4 34.37%,
+        #347cb4 35.16%,
+        #357db5 35.94%,
+        #357db5 36.72%,
+        #367eb6 37.5%,
+        #367eb7 38.28%,
+        #377fb7 39.06%,
+        #3780b8 39.84%,
+        #3880b9 40.62%,
+        #3981b9 41.41%,
+        #3982ba 42.19%,
+        #3a82bb 42.97%,
+        #3a83bb 43.75%,
+        #3b83bc 44.53%,
+        #3b84bc 45.31%,
+        #3c85bd 46.09%,
+        #3c85be 46.87%,
+        #3d86be 47.66%,
+        #3e86bf 48.44%,
+        #3e87c0 49.22%,
+        #3f88c0 50%,
+        #3f88c1 50.78%,
+        #4089c1 51.56%,
+        #4089c2 52.34%,
+        #418ac3 53.12%,
+        #428bc3 53.91%,
+        #428bc4 54.69%,
+        #438cc5 55.47%,
+        #438cc5 56.25%,
+        #448dc6 57.03%,
+        #448ec7 57.81%,
+        #458ec7 58.59%,
+        #458fc8 59.37%,
+        #4690c8 60.16%,
+        #4790c9 60.94%,
+        #4791ca 61.72%,
+        #4891ca 62.5%,
+        #4892cb 63.28%,
+        #4993cc 64.06%,
+        #4993cc 64.84%,
+        #4a94cd 65.62%,
+        #4b94ce 66.41%,
+        #4b95ce 67.19%,
+        #4c96cf 67.97%,
+        #4c96cf 68.75%,
+        #4d97d0 69.53%,
+        #4d97d1 70.31%,
+        #4e98d1 71.09%,
+        #4e99d2 71.87%,
+        #4f99d3 72.66%,
+        #509ad3 73.44%,
+        #509bd4 74.22%,
+        #519bd4 75%,
+        #519cd5 75.78%,
+        #529cd6 76.56%,
+        #529dd6 77.34%,
+        #539ed7 78.12%,
+        #539ed8 78.91%,
+        #549fd8 79.69%,
+        #559fd9 80.47%,
+        #55a0da 81.25%,
+        #56a1da 82.03%,
+        #56a1db 82.81%,
+        #57a2db 83.59%,
+        #57a2dc 84.37%,
+        #58a3dd 85.16%,
+        #59a4dd 85.94%,
+        #59a4de 86.72%,
+        #5aa5df 87.5%,
+        #5aa5df 88.28%,
+        #5ba6e0 89.06%,
+        #5ba7e1 89.84%,
+        #5ca7e1 90.62%,
+        #5ca8e2 91.41%,
+        #5da9e2 92.19%,
+        #5ea9e3 92.97%,
+        #5eaae4 93.75%,
+        #5faae4 94.53%,
+        #5fabe5 95.31%,
+        #60ace6 96.09%,
+        #60ace6 96.87%,
+        #61ade7 97.66%,
+        #62ade7 98.44%,
+        #62aee8 99.22%,
+        #63afe9 100%
+    );
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+}
+.mca-cta-inner .cta-para {
+    font-family: "League Spartan", sans-serif;
+    font-size: 36px;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.mca-cta-inner .get-started-btn {
+    font-family: "League Spartan", sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 20px;
+    border: 1px solid #efc22f;
+    background-color: #efc22f;
+    color: #000;
+    font-weight: 600;
+    text-align: center;
+    padding: 15px 35px;
+    max-width: 265px;
+    width: 100%;
+    border-radius: 50px;
+}
+.mca-cta-inner .get-started-btn:hover {
+    background-color: transparent;
+    color: #efc22f;
+}
+/* CTA end */
+
+/* MCA key details start */
+.mca-product-feature-inner .table-row {
+    background-color: transparent;
+    padding: 15px;
+}
+.mca-product-feature-inner .table-th {
+    font-size: 18px;
+    color: #124769;
+    font-weight: 700;
+}
+.mca-product-feature-inner .table-td {
+    font-size: 18px;
+    color: #124769;
+    font-weight: 400;
+}
+/* MCA key details end */
+
+/* MCA explore rate start */
+.mca-explore-bg {
+    background-color: #f3f6fa;
+}
+.mca-explore-rate-inner .explore-rate-head {
+    font-size: 24px;
+    color: #2688cf;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "League Spartan", sans-serif;
+}
+
+.mca-explore-rate-inner .explore-rate-para {
+    font-size: 18px;
+    color: #28719f;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+.mca-explore-rate-inner .explore-rate-para a {
+    text-decoration: none;
+    color: #28719f;
+    font-weight: 700;
+}
+.mca-explore-rate-inner .selector-label {
+    color: #28719f;
+    font-size: 16px;
+    font-weight: 700;
+    margin-block: 15px 5px;
+}
+.range-and-data-div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.range-and-data-div .range-slider-inp {
+    flex: 1;
+}
+.range-and-data-div .range-value-inp {
+    text-align: center;
+    background-color: #fff;
+    border: 1px solid #cfc5b3;
+    padding: 5px 10px;
+    color: #28719f;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: none;
+    outline: none;
+}
+
+/* Range slider */
+.range {
+    background: linear-gradient(to left, #e2e2ea 100%, #423089 0%);
+    height: 12px;
+    max-width: 100%;
+    width: 100%;
+    position: relative;
+    border: none;
+    border-radius: 20px;
+    margin: 5px 0;
+    appearance: none;
+}
+.range [type="range"] {
+    appearance: none;
+    background: transparent;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: 30px;
+}
+.range [type="range"]:focus {
+    outline: none;
+}
+.range [type="range"]::-webkit-slider-runnable-track {
+    background: transparent;
+}
+.range [type="range"]::-moz-range-track {
+    background: transparent;
+}
+.range [type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #3badeb;
+    cursor: pointer;
+    border: none;
+}
+.range [type="range"]::-moz-range-thumb {
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #3badeb;
+    cursor: pointer;
+    border: none;
+}
+.range [type="range"]::-ms-thumb {
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #3badeb;
+    cursor: pointer;
+    border: none;
+}
+.range [type="range"]::-ms-fill-lower {
+    background: #423089;
+}
+.range [type="range"]::-ms-fill-upper {
+    background: #e2e2ea;
+}
+.range [type="range"]::-ms-track {
+    color: transparent;
+    border: 0 solid transparent;
+    background: transparent;
+}
+.range [type="range"]::-ms-tooltip {
+    display: none;
+}
+.preferred-payment {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.preferred-payment label {
+    width: 100%;
+    border: 1px solid #cfc5b3;
+    background-color: #fff;
+    padding: 8px;
+    font-size: 16px;
+    color: #28719f;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+}
+.preferred-payment input:checked + label {
+    background-color: #28719f;
+    color: #fff;
+}
+
+.explore-rate-right-top {
+    border: 1px solid #28719f;
+    background-color: #fff;
+    padding: 25px;
+    margin-top: 29px;
+}
+
+.explore-rate-right-top .explore-text {
+    font-size: 24px;
+    color: #2688cf;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.explore-rate-right-top .explore-text span{
+    font-weight: 700;
+    text-decoration: underline;
+}
+.principle-interest {
+    background-color: #ebebeb;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+}
+.principle-interest span {
+    font-size: 18px;
+    color: #2688cf;
+    font-weight: 400;
+}
+.explore-rate-right-bottom {
+    margin-top: 20px;
+    text-align: center;
+}
+.explore-rate-right-bottom p {
+    font-size: 16px;
+    color: #2688cf;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.explore-rate-right-bottom a {
+    font-family: "League Spartan", sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 20px;
+    border: 1px solid #efc22f;
+    background-color: #efc22f;
+    color: #000;
+    font-weight: 600;
+    text-align: center;
+    padding: 15px 35px;
+    max-width: 265px;
+    width: 100%;
+    border-radius: 50px;
+    margin-inline: auto;
+}
+.explore-rate-right-bottom a:hover {
+    border: 1px solid #efc22f;
+    background-color: transparent;
+    color: #efc22f;
+}
+/* MCA explore rate start */
+
+/* Common use of fund start */
+.common-usees-fund-inner {
+    background-image: linear-gradient(
+        112deg,
+        #f5be36 0%,
+        #f5be37 0.39%,
+        #f5be37 0.78%,
+        #f5bf38 1.17%,
+        #f5bf39 1.56%,
+        #f5bf39 1.95%,
+        #f5bf3a 2.34%,
+        #f5bf3b 2.73%,
+        #f5c03b 3.13%,
+        #f5c03c 3.52%,
+        #f5c03d 3.91%,
+        #f5c03d 4.3%,
+        #f6c13e 4.69%,
+        #f6c13f 5.08%,
+        #f6c13f 5.47%,
+        #f6c140 5.86%,
+        #f6c140 6.25%,
+        #f6c241 6.64%,
+        #f6c242 7.03%,
+        #f6c242 7.42%,
+        #f6c243 7.81%,
+        #f6c244 8.2%,
+        #f6c344 8.59%,
+        #f6c345 8.98%,
+        #f6c346 9.38%,
+        #f6c346 9.77%,
+        #f6c447 10.16%,
+        #f6c448 10.55%,
+        #f6c448 10.94%,
+        #f6c449 11.33%,
+        #f6c44a 11.72%,
+        #f6c54a 12.11%,
+        #f6c54b 12.5%,
+        #f6c54c 12.89%,
+        #f6c54c 13.28%,
+        #f6c64d 13.67%,
+        #f6c64e 14.06%,
+        #f6c64e 14.45%,
+        #f7c64f 14.84%,
+        #f7c650 15.23%,
+        #f7c750 15.63%,
+        #f7c751 16.02%,
+        #f7c751 16.41%,
+        #f7c752 16.8%,
+        #f7c753 17.19%,
+        #f7c853 17.58%,
+        #f7c854 17.97%,
+        #f7c855 18.36%,
+        #f7c855 18.75%,
+        #f7c956 19.14%,
+        #f7c957 19.53%,
+        #f7c957 19.92%,
+        #f7c958 20.31%,
+        #f7c959 20.7%,
+        #f7ca59 21.09%,
+        #f7ca5a 21.48%,
+        #f7ca5b 21.88%,
+        #f7ca5b 22.27%,
+        #f7ca5c 22.66%,
+        #f7cb5d 23.05%,
+        #f7cb5d 23.44%,
+        #f7cb5e 23.83%,
+        #f7cb5f 24.22%,
+        #f8cc5f 24.61%,
+        #f8cc60 25%,
+        #f8cc60 25.39%,
+        #f8cc61 25.78%,
+        #f8cc62 26.17%,
+        #f8cd62 26.56%,
+        #f8cd63 26.95%,
+        #f8cd64 27.34%,
+        #f8cd64 27.73%,
+        #f8cd65 28.13%,
+        #f8ce66 28.52%,
+        #f8ce66 28.91%,
+        #f8ce67 29.3%,
+        #f8ce68 29.69%,
+        #f8cf68 30.08%,
+        #f8cf69 30.47%,
+        #f8cf6a 30.86%,
+        #f8cf6a 31.25%,
+        #f8cf6b 31.64%,
+        #f8d06c 32.03%,
+        #f8d06c 32.42%,
+        #f8d06d 32.81%,
+        #f8d06e 33.2%,
+        #f8d06e 33.59%,
+        #f8d16f 33.98%,
+        #f8d16f 34.38%,
+        #f9d170 34.77%,
+        #f9d171 35.16%,
+        #f9d271 35.55%,
+        #f9d272 35.94%,
+        #f9d273 36.33%,
+        #f9d273 36.72%,
+        #f9d274 37.11%,
+        #f9d375 37.5%,
+        #f9d375 37.89%,
+        #f9d376 38.28%,
+        #f9d377 38.67%,
+        #f9d377 39.06%,
+        #f9d478 39.45%,
+        #f9d479 39.84%,
+        #f9d479 40.23%,
+        #f9d47a 40.63%,
+        #f9d57b 41.02%,
+        #f9d57b 41.41%,
+        #f9d57c 41.8%,
+        #f9d57d 42.19%,
+        #f9d57d 42.58%,
+        #f9d67e 42.97%,
+        #f9d67e 43.36%,
+        #f9d67f 43.75%,
+        #f9d680 44.14%,
+        #f9d780 44.53%,
+        #fad781 44.92%,
+        #fad782 45.31%,
+        #fad782 45.7%,
+        #fad783 46.09%,
+        #fad884 46.48%,
+        #fad884 46.88%,
+        #fad885 47.27%,
+        #fad886 47.66%,
+        #fad886 48.05%,
+        #fad987 48.44%,
+        #fad988 48.83%,
+        #fad988 49.22%,
+        #fad989 49.61%,
+        #fada8a 50%,
+        #fada8a 50.39%,
+        #fada8b 50.78%,
+        #fada8c 51.17%,
+        #fada8c 51.56%,
+        #fadb8d 51.95%,
+        #fadb8d 52.34%,
+        #fadb8e 52.73%,
+        #fadb8f 53.12%,
+        #fadb8f 53.52%,
+        #fadc90 53.91%,
+        #fadc91 54.3%,
+        #fadc91 54.69%,
+        #fbdc92 55.08%,
+        #fbdd93 55.47%,
+        #fbdd93 55.86%,
+        #fbdd94 56.25%,
+        #fbdd95 56.64%,
+        #fbdd95 57.03%,
+        #fbde96 57.42%,
+        #fbde97 57.81%,
+        #fbde97 58.2%,
+        #fbde98 58.59%,
+        #fbde99 58.98%,
+        #fbdf99 59.37%,
+        #fbdf9a 59.77%,
+        #fbdf9b 60.16%,
+        #fbdf9b 60.55%,
+        #fbe09c 60.94%,
+        #fbe09c 61.33%,
+        #fbe09d 61.72%,
+        #fbe09e 62.11%,
+        #fbe09e 62.5%,
+        #fbe19f 62.89%,
+        #fbe1a0 63.28%,
+        #fbe1a0 63.67%,
+        #fbe1a1 64.06%,
+        #fbe1a2 64.45%,
+        #fce2a2 64.84%,
+        #fce2a3 65.23%,
+        #fce2a4 65.62%,
+        #fce2a4 66.02%,
+        #fce3a5 66.41%,
+        #fce3a6 66.8%,
+        #fce3a6 67.19%,
+        #fce3a7 67.58%,
+        #fce3a8 67.97%,
+        #fce4a8 68.36%,
+        #fce4a9 68.75%,
+        #fce4aa 69.14%,
+        #fce4aa 69.53%,
+        #fce4ab 69.92%,
+        #fce5ab 70.31%,
+        #fce5ac 70.7%,
+        #fce5ad 71.09%,
+        #fce5ad 71.48%,
+        #fce6ae 71.87%,
+        #fce6af 72.27%,
+        #fce6af 72.66%,
+        #fce6b0 73.05%,
+        #fce6b1 73.44%,
+        #fce7b1 73.83%,
+        #fce7b2 74.22%,
+        #fce7b3 74.61%,
+        #fde7b3 75%,
+        #fde7b4 75.39%,
+        #fde8b5 75.78%,
+        #fde8b5 76.17%,
+        #fde8b6 76.56%,
+        #fde8b7 76.95%,
+        #fde9b7 77.34%,
+        #fde9b8 77.73%,
+        #fde9b9 78.12%,
+        #fde9b9 78.52%,
+        #fde9ba 78.91%,
+        #fdeabb 79.3%,
+        #fdeabb 79.69%,
+        #fdeabc 80.08%,
+        #fdeabc 80.47%,
+        #fdebbd 80.86%,
+        #fdebbe 81.25%,
+        #fdebbe 81.64%,
+        #fdebbf 82.03%,
+        #fdebc0 82.42%,
+        #fdecc0 82.81%,
+        #fdecc1 83.2%,
+        #fdecc2 83.59%,
+        #fdecc2 83.98%,
+        #fdecc3 84.37%,
+        #fdedc4 84.77%,
+        #feedc4 85.16%,
+        #feedc5 85.55%,
+        #feedc6 85.94%,
+        #feeec6 86.33%,
+        #feeec7 86.72%,
+        #feeec8 87.11%,
+        #feeec8 87.5%,
+        #feeec9 87.89%,
+        #feefca 88.28%,
+        #feefca 88.67%,
+        #feefcb 89.06%,
+        #feefcb 89.45%,
+        #feefcc 89.84%,
+        #fef0cd 90.23%,
+        #fef0cd 90.62%,
+        #fef0ce 91.02%,
+        #fef0cf 91.41%,
+        #fef1cf 91.8%,
+        #fef1d0 92.19%,
+        #fef1d1 92.58%,
+        #fef1d1 92.97%,
+        #fef1d2 93.36%,
+        #fef2d3 93.75%,
+        #fef2d3 94.14%,
+        #fef2d4 94.53%,
+        #fef2d5 94.92%,
+        #fff2d5 95.31%,
+        #fff3d6 95.7%,
+        #fff3d7 96.09%,
+        #fff3d7 96.48%,
+        #fff3d8 96.87%,
+        #fff4d9 97.27%,
+        #fff4d9 97.66%,
+        #fff4da 98.05%,
+        #fff4da 98.44%,
+        #fff4db 98.83%,
+        #fff5dc 99.22%,
+        #fff5dc 99.61%,
+        #fff5dd 100%
+    );
+    padding: 50px 5%;
+    border-radius: 45px;
+    max-width: 1160px;
+    margin-inline: auto;
+}
+.common-usees-fund-inner h2 {
+    font-size: 32px;
+    font-weight: 400;
+    color: #28719f;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.common-usees-fund-inner .text-area .text-para {
+    color: #28719f;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+/* Common use of fund end */
+
+/* Credit card split start */
+.credit-card-split-inner {
+    background-image: linear-gradient(
+        90deg,
+        #1b6198 0%,
+        #1b6198 0.78%,
+        #1c6299 1.56%,
+        #1c629a 2.34%,
+        #1d639a 3.12%,
+        #1e649b 3.91%,
+        #1e649b 4.69%,
+        #1f659c 5.47%,
+        #1f659d 6.25%,
+        #20669d 7.03%,
+        #20679e 7.81%,
+        #21679f 8.59%,
+        #21689f 9.37%,
+        #2269a0 10.16%,
+        #2369a1 10.94%,
+        #236aa1 11.72%,
+        #246aa2 12.5%,
+        #246ba2 13.28%,
+        #256ca3 14.06%,
+        #256ca4 14.84%,
+        #266da4 15.62%,
+        #276da5 16.41%,
+        #276ea6 17.19%,
+        #286fa6 17.97%,
+        #286fa7 18.75%,
+        #2970a7 19.53%,
+        #2970a8 20.31%,
+        #2a71a9 21.09%,
+        #2a72a9 21.87%,
+        #2b72aa 22.66%,
+        #2c73ab 23.44%,
+        #2c73ab 24.22%,
+        #2d74ac 25%,
+        #2d75ad 25.78%,
+        #2e75ad 26.56%,
+        #2e76ae 27.34%,
+        #2f77ae 28.12%,
+        #3077af 28.91%,
+        #3078b0 29.69%,
+        #3178b0 30.47%,
+        #3179b1 31.25%,
+        #327ab2 32.03%,
+        #327ab2 32.81%,
+        #337bb3 33.59%,
+        #337bb4 34.37%,
+        #347cb4 35.16%,
+        #357db5 35.94%,
+        #357db5 36.72%,
+        #367eb6 37.5%,
+        #367eb7 38.28%,
+        #377fb7 39.06%,
+        #3780b8 39.84%,
+        #3880b9 40.62%,
+        #3981b9 41.41%,
+        #3982ba 42.19%,
+        #3a82bb 42.97%,
+        #3a83bb 43.75%,
+        #3b83bc 44.53%,
+        #3b84bc 45.31%,
+        #3c85bd 46.09%,
+        #3c85be 46.87%,
+        #3d86be 47.66%,
+        #3e86bf 48.44%,
+        #3e87c0 49.22%,
+        #3f88c0 50%,
+        #3f88c1 50.78%,
+        #4089c1 51.56%,
+        #4089c2 52.34%,
+        #418ac3 53.12%,
+        #428bc3 53.91%,
+        #428bc4 54.69%,
+        #438cc5 55.47%,
+        #438cc5 56.25%,
+        #448dc6 57.03%,
+        #448ec7 57.81%,
+        #458ec7 58.59%,
+        #458fc8 59.38%,
+        #4690c8 60.16%,
+        #4790c9 60.94%,
+        #4791ca 61.72%,
+        #4891ca 62.5%,
+        #4892cb 63.28%,
+        #4993cc 64.06%,
+        #4993cc 64.84%,
+        #4a94cd 65.63%,
+        #4b94ce 66.41%,
+        #4b95ce 67.19%,
+        #4c96cf 67.97%,
+        #4c96cf 68.75%,
+        #4d97d0 69.53%,
+        #4d97d1 70.31%,
+        #4e98d1 71.09%,
+        #4e99d2 71.88%,
+        #4f99d3 72.66%,
+        #509ad3 73.44%,
+        #509bd4 74.22%,
+        #519bd4 75%,
+        #519cd5 75.78%,
+        #529cd6 76.56%,
+        #529dd6 77.34%,
+        #539ed7 78.13%,
+        #539ed8 78.91%,
+        #549fd8 79.69%,
+        #559fd9 80.47%,
+        #55a0da 81.25%,
+        #56a1da 82.03%,
+        #56a1db 82.81%,
+        #57a2db 83.59%,
+        #57a2dc 84.38%,
+        #58a3dd 85.16%,
+        #59a4dd 85.94%,
+        #59a4de 86.72%,
+        #5aa5df 87.5%,
+        #5aa5df 88.28%,
+        #5ba6e0 89.06%,
+        #5ba7e1 89.84%,
+        #5ca7e1 90.63%,
+        #5ca8e2 91.41%,
+        #5da9e2 92.19%,
+        #5ea9e3 92.97%,
+        #5eaae4 93.75%,
+        #5faae4 94.53%,
+        #5fabe5 95.31%,
+        #60ace6 96.09%,
+        #60ace6 96.88%,
+        #61ade7 97.66%,
+        #62ade7 98.44%,
+        #62aee8 99.22%,
+        #63afe9 100%
+    );
+    padding: 50px 5%;
+    border-radius: 45px;
+    max-width: 1160px;
+    margin-inline: auto;
+}
+.credit-card-split-inner h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #fff;
+    text-align: center;
+}
+
+.credit-card-split-inner .para-area {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    margin-bottom: 0;
+}
+.credit-card-split-inner .para-area span {
+    font-weight: 700;
+}
+/* Credit card split end */
+
+/* MCA key details start */
+.pros-and-cons-inner{
+    max-width: 1100px;
+    margin-inline: auto;
+}
+.pros-and-cons-inner .table-head {
+    background-color: #f3f6fa;
+    text-align: left;
+    padding: 15px;
+}
+.pros-and-cons-inner .table-head div {
+    font-size: 24px;
+    color: #000;
+    font-weight: 400;
+}
+
+.pros-and-cons-inner .table-row {
+    background-color: #fff;
+    padding: 15px;
+}
+.pros-and-cons-inner .table-th {
+    font-size: 18px;
+    color: #000;
+    font-weight: 700;
+}
+.pros-and-cons-inner .table-td {
+    font-size: 18px;
+    color: #000;
+    font-weight: 400;
+}
+/* MCA key details end */
+
+/* CTA second start */
+.mca-cta-inner2 {
+    background-image: linear-gradient(
+        99deg,
+        #f5be36 0%,
+        #f5be37 0.39%,
+        #f5be37 0.78%,
+        #f5bf38 1.17%,
+        #f5bf39 1.56%,
+        #f5bf39 1.95%,
+        #f5bf3a 2.34%,
+        #f5bf3b 2.73%,
+        #f5c03b 3.13%,
+        #f5c03c 3.52%,
+        #f5c03d 3.91%,
+        #f5c03d 4.3%,
+        #f6c13e 4.69%,
+        #f6c13f 5.08%,
+        #f6c13f 5.47%,
+        #f6c140 5.86%,
+        #f6c140 6.25%,
+        #f6c241 6.64%,
+        #f6c242 7.03%,
+        #f6c242 7.42%,
+        #f6c243 7.81%,
+        #f6c244 8.2%,
+        #f6c344 8.59%,
+        #f6c345 8.98%,
+        #f6c346 9.38%,
+        #f6c346 9.77%,
+        #f6c447 10.16%,
+        #f6c448 10.55%,
+        #f6c448 10.94%,
+        #f6c449 11.33%,
+        #f6c44a 11.72%,
+        #f6c54a 12.11%,
+        #f6c54b 12.5%,
+        #f6c54c 12.89%,
+        #f6c54c 13.28%,
+        #f6c64d 13.67%,
+        #f6c64e 14.06%,
+        #f6c64e 14.45%,
+        #f7c64f 14.84%,
+        #f7c650 15.23%,
+        #f7c750 15.63%,
+        #f7c751 16.02%,
+        #f7c751 16.41%,
+        #f7c752 16.8%,
+        #f7c753 17.19%,
+        #f7c853 17.58%,
+        #f7c854 17.97%,
+        #f7c855 18.36%,
+        #f7c855 18.75%,
+        #f7c956 19.14%,
+        #f7c957 19.53%,
+        #f7c957 19.92%,
+        #f7c958 20.31%,
+        #f7c959 20.7%,
+        #f7ca59 21.09%,
+        #f7ca5a 21.48%,
+        #f7ca5b 21.88%,
+        #f7ca5b 22.27%,
+        #f7ca5c 22.66%,
+        #f7cb5d 23.05%,
+        #f7cb5d 23.44%,
+        #f7cb5e 23.83%,
+        #f7cb5f 24.22%,
+        #f8cc5f 24.61%,
+        #f8cc60 25%,
+        #f8cc60 25.39%,
+        #f8cc61 25.78%,
+        #f8cc62 26.17%,
+        #f8cd62 26.56%,
+        #f8cd63 26.95%,
+        #f8cd64 27.34%,
+        #f8cd64 27.73%,
+        #f8cd65 28.13%,
+        #f8ce66 28.52%,
+        #f8ce66 28.91%,
+        #f8ce67 29.3%,
+        #f8ce68 29.69%,
+        #f8cf68 30.08%,
+        #f8cf69 30.47%,
+        #f8cf6a 30.86%,
+        #f8cf6a 31.25%,
+        #f8cf6b 31.64%,
+        #f8d06c 32.03%,
+        #f8d06c 32.42%,
+        #f8d06d 32.81%,
+        #f8d06e 33.2%,
+        #f8d06e 33.59%,
+        #f8d16f 33.98%,
+        #f8d16f 34.38%,
+        #f9d170 34.77%,
+        #f9d171 35.16%,
+        #f9d271 35.55%,
+        #f9d272 35.94%,
+        #f9d273 36.33%,
+        #f9d273 36.72%,
+        #f9d274 37.11%,
+        #f9d375 37.5%,
+        #f9d375 37.89%,
+        #f9d376 38.28%,
+        #f9d377 38.67%,
+        #f9d377 39.06%,
+        #f9d478 39.45%,
+        #f9d479 39.84%,
+        #f9d479 40.23%,
+        #f9d47a 40.63%,
+        #f9d57b 41.02%,
+        #f9d57b 41.41%,
+        #f9d57c 41.8%,
+        #f9d57d 42.19%,
+        #f9d57d 42.58%,
+        #f9d67e 42.97%,
+        #f9d67e 43.36%,
+        #f9d67f 43.75%,
+        #f9d680 44.14%,
+        #f9d780 44.53%,
+        #fad781 44.92%,
+        #fad782 45.31%,
+        #fad782 45.7%,
+        #fad783 46.09%,
+        #fad884 46.48%,
+        #fad884 46.87%,
+        #fad885 47.27%,
+        #fad886 47.66%,
+        #fad886 48.05%,
+        #fad987 48.44%,
+        #fad988 48.83%,
+        #fad988 49.22%,
+        #fad989 49.61%,
+        #fada8a 50%,
+        #fada8a 50.39%,
+        #fada8b 50.78%,
+        #fada8c 51.17%,
+        #fada8c 51.56%,
+        #fadb8d 51.95%,
+        #fadb8d 52.34%,
+        #fadb8e 52.73%,
+        #fadb8f 53.12%,
+        #fadb8f 53.52%,
+        #fadc90 53.91%,
+        #fadc91 54.3%,
+        #fadc91 54.69%,
+        #fbdc92 55.08%,
+        #fbdd93 55.47%,
+        #fbdd93 55.86%,
+        #fbdd94 56.25%,
+        #fbdd95 56.64%,
+        #fbdd95 57.03%,
+        #fbde96 57.42%,
+        #fbde97 57.81%,
+        #fbde97 58.2%,
+        #fbde98 58.59%,
+        #fbde99 58.98%,
+        #fbdf99 59.37%,
+        #fbdf9a 59.77%,
+        #fbdf9b 60.16%,
+        #fbdf9b 60.55%,
+        #fbe09c 60.94%,
+        #fbe09c 61.33%,
+        #fbe09d 61.72%,
+        #fbe09e 62.11%,
+        #fbe09e 62.5%,
+        #fbe19f 62.89%,
+        #fbe1a0 63.28%,
+        #fbe1a0 63.67%,
+        #fbe1a1 64.06%,
+        #fbe1a2 64.45%,
+        #fce2a2 64.84%,
+        #fce2a3 65.23%,
+        #fce2a4 65.62%,
+        #fce2a4 66.02%,
+        #fce3a5 66.41%,
+        #fce3a6 66.8%,
+        #fce3a6 67.19%,
+        #fce3a7 67.58%,
+        #fce3a8 67.97%,
+        #fce4a8 68.36%,
+        #fce4a9 68.75%,
+        #fce4aa 69.14%,
+        #fce4aa 69.53%,
+        #fce4ab 69.92%,
+        #fce5ab 70.31%,
+        #fce5ac 70.7%,
+        #fce5ad 71.09%,
+        #fce5ad 71.48%,
+        #fce6ae 71.87%,
+        #fce6af 72.27%,
+        #fce6af 72.66%,
+        #fce6b0 73.05%,
+        #fce6b1 73.44%,
+        #fce7b1 73.83%,
+        #fce7b2 74.22%,
+        #fce7b3 74.61%,
+        #fde7b3 75%,
+        #fde7b4 75.39%,
+        #fde8b5 75.78%,
+        #fde8b5 76.17%,
+        #fde8b6 76.56%,
+        #fde8b7 76.95%,
+        #fde9b7 77.34%,
+        #fde9b8 77.73%,
+        #fde9b9 78.12%,
+        #fde9b9 78.52%,
+        #fde9ba 78.91%,
+        #fdeabb 79.3%,
+        #fdeabb 79.69%,
+        #fdeabc 80.08%,
+        #fdeabc 80.47%,
+        #fdebbd 80.86%,
+        #fdebbe 81.25%,
+        #fdebbe 81.64%,
+        #fdebbf 82.03%,
+        #fdebc0 82.42%,
+        #fdecc0 82.81%,
+        #fdecc1 83.2%,
+        #fdecc2 83.59%,
+        #fdecc2 83.98%,
+        #fdecc3 84.37%,
+        #fdedc4 84.77%,
+        #feedc4 85.16%,
+        #feedc5 85.55%,
+        #feedc6 85.94%,
+        #feeec6 86.33%,
+        #feeec7 86.72%,
+        #feeec8 87.11%,
+        #feeec8 87.5%,
+        #feeec9 87.89%,
+        #feefca 88.28%,
+        #feefca 88.67%,
+        #feefcb 89.06%,
+        #feefcb 89.45%,
+        #feefcc 89.84%,
+        #fef0cd 90.23%,
+        #fef0cd 90.62%,
+        #fef0ce 91.02%,
+        #fef0cf 91.41%,
+        #fef1cf 91.8%,
+        #fef1d0 92.19%,
+        #fef1d1 92.58%,
+        #fef1d1 92.97%,
+        #fef1d2 93.36%,
+        #fef2d3 93.75%,
+        #fef2d3 94.14%,
+        #fef2d4 94.53%,
+        #fef2d5 94.92%,
+        #fff2d5 95.31%,
+        #fff3d6 95.7%,
+        #fff3d7 96.09%,
+        #fff3d7 96.48%,
+        #fff3d8 96.87%,
+        #fff4d9 97.27%,
+        #fff4d9 97.66%,
+        #fff4da 98.05%,
+        #fff4da 98.44%,
+        #fff4db 98.83%,
+        #fff5dc 99.22%,
+        #fff5dc 99.61%,
+        #fff5dd 100%
+    );
+    border-radius: 15px;
+    padding: 25px 5%;
+    text-align: center;
+}
+.mca-cta-inner2 .cta-para {
+    font-family: "League Spartan", sans-serif;
+    font-size: 36px;
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.mca-cta-inner2 .get-started-btn {
+    font-family: "League Spartan", sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 20px;
+    border: 1px solid #efc22f;
+    background-color: #efc22f;
+    color: #000;
+    font-weight: 600;
+    text-align: center;
+    padding: 15px 35px;
+    max-width: 265px;
+    width: 100%;
+    border-radius: 50px;
+}
+.mca-cta-inner2 .get-started-btn:hover {
+    background-color: transparent;
+    color: #efc22f;
+}
+/* CTA second end */
+
+/* Why choose funderial start */
+.why-choose-bg {
+    background-color: #f0f6fe;
+}
+.why-choose-heading {
+    color: #1e6ca4;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.each-choose-card {
+    height: 100%;
+    background-color: #fff;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 6.667px 6.667px 8.333px 0 rgba(0, 0, 0, 0.05);
+}
+.each-choose-card p {
+    font-size: 18px;
+    color: #000;
+    font-weight: 400;
+    margin-block: 15px 0;
+}
+
+.why-choose-details-para {
+    font-size: 20px;
+    color: #1b6198;
+    font-weight: 400;
+    line-height: 1.5;
+}
+.why-choose-details-para span {
+    font-weight: 700;
+}
+
+.choose-six-box-para {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2688cf;
+    margin-block: 15px 0;
+}
+.why-choose-note-para {
+    color: #8db3cb;
+    font-size: 18px;
+    font-weight: 400;
+    margin-block: 75px 35px;
+    text-transform: uppercase;
+    text-align: center;
+}
+.why-choose-note-para span {
+    font-weight: 700;
+}
+/* Why choose funderial end */
+
+/* Explore case study start */
+.explore-case-study-inner {
+    position: relative;
+    background-image: linear-gradient(
+        90deg,
+        #1b6198 0%,
+        #1b6198 0.78%,
+        #1c6299 1.56%,
+        #1c629a 2.34%,
+        #1d639a 3.12%,
+        #1e649b 3.91%,
+        #1e649b 4.69%,
+        #1f659c 5.47%,
+        #1f659d 6.25%,
+        #20669d 7.03%,
+        #20679e 7.81%,
+        #21679f 8.59%,
+        #21689f 9.37%,
+        #2269a0 10.16%,
+        #2369a1 10.94%,
+        #236aa1 11.72%,
+        #246aa2 12.5%,
+        #246ba2 13.28%,
+        #256ca3 14.06%,
+        #256ca4 14.84%,
+        #266da4 15.62%,
+        #276da5 16.41%,
+        #276ea6 17.19%,
+        #286fa6 17.97%,
+        #286fa7 18.75%,
+        #2970a7 19.53%,
+        #2970a8 20.31%,
+        #2a71a9 21.09%,
+        #2a72a9 21.87%,
+        #2b72aa 22.66%,
+        #2c73ab 23.44%,
+        #2c73ab 24.22%,
+        #2d74ac 25%,
+        #2d75ad 25.78%,
+        #2e75ad 26.56%,
+        #2e76ae 27.34%,
+        #2f77ae 28.12%,
+        #3077af 28.91%,
+        #3078b0 29.69%,
+        #3178b0 30.47%,
+        #3179b1 31.25%,
+        #327ab2 32.03%,
+        #327ab2 32.81%,
+        #337bb3 33.59%,
+        #337bb4 34.37%,
+        #347cb4 35.16%,
+        #357db5 35.94%,
+        #357db5 36.72%,
+        #367eb6 37.5%,
+        #367eb7 38.28%,
+        #377fb7 39.06%,
+        #3780b8 39.84%,
+        #3880b9 40.62%,
+        #3881b9 41.41%,
+        #3981ba 42.19%,
+        #3a82ba 42.97%,
+        #3a83bb 43.75%,
+        #3b83bc 44.53%,
+        #3b84bc 45.31%,
+        #3c85bd 46.09%,
+        #3c85be 46.87%,
+        #3d86be 47.66%,
+        #3e86bf 48.44%,
+        #3e87c0 49.22%,
+        #3f88c0 50%,
+        #3f88c1 50.78%,
+        #4089c1 51.56%,
+        #4089c2 52.34%,
+        #418ac3 53.13%,
+        #418bc3 53.91%,
+        #428bc4 54.69%,
+        #438cc5 55.47%,
+        #438cc5 56.25%,
+        #448dc6 57.03%,
+        #448ec6 57.81%,
+        #458ec7 58.59%,
+        #458fc8 59.38%,
+        #468fc8 60.16%,
+        #4790c9 60.94%,
+        #4791ca 61.72%,
+        #4891ca 62.5%,
+        #4892cb 63.28%,
+        #4993cc 64.06%,
+        #4993cc 64.84%,
+        #4a94cd 65.63%,
+        #4a94cd 66.41%,
+        #4b95ce 67.19%,
+        #4c96cf 67.97%,
+        #4c96cf 68.75%,
+        #4d97d0 69.53%,
+        #4d97d1 70.31%,
+        #4e98d1 71.09%,
+        #4e99d2 71.88%,
+        #4f99d3 72.66%,
+        #4f9ad3 73.44%,
+        #509ad4 74.22%,
+        #519bd4 75%,
+        #519cd5 75.78%,
+        #529cd6 76.56%,
+        #529dd6 77.34%,
+        #539dd7 78.13%,
+        #539ed8 78.91%,
+        #549fd8 79.69%,
+        #559fd9 80.47%,
+        #55a0d9 81.25%,
+        #56a1da 82.03%,
+        #56a1db 82.81%,
+        #57a2db 83.59%,
+        #57a2dc 84.38%,
+        #58a3dd 85.16%,
+        #58a4dd 85.94%,
+        #59a4de 86.72%,
+        #5aa5df 87.5%,
+        #5aa5df 88.28%,
+        #5ba6e0 89.06%,
+        #5ba7e0 89.84%,
+        #5ca7e1 90.63%,
+        #5ca8e2 91.41%,
+        #5da8e2 92.19%,
+        #5ea9e3 92.97%,
+        #5eaae4 93.75%,
+        #5faae4 94.53%,
+        #5fabe5 95.31%,
+        #60abe5 96.09%,
+        #60ace6 96.88%,
+        #61ade7 97.66%,
+        #61ade7 98.44%,
+        #62aee8 99.22%,
+        #63afe9 100%
+    );
+    padding: 50px 5%;
+    border-radius: 20px;
+}
+.explore-case-study-inner .thunder-design {
+    position: absolute;
+    right: 5%;
+    top: 0;
+}
+
+.explore-case-study-inner .case-study-head {
+    position: relative;
+    font-family: "League Spartan", sans-serif;
+    font-size: 36px;
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    line-height: 1.2;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+.explore-case-tab-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 8px;
+    z-index: 2;
+    margin-top: 45px;
+}
+.explore-case-tab-btn div {
+    border: 1px solid #1e6ca4;
+    background-color: #fff;
+    padding: 18px 50px;
+    text-align: center;
+    color: #278cbc;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.explore-case-tab-btn div.active {
+    background-color: #efc22f;
+    border-color: #1e6ca4;
+}
+
+.explose-case-left .top-para {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0;
+}
+.explose-case-left .top-para span {
+    font-weight: 400;
+}
+
+.botom-testimonial-para {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 35px;
+}
+.botom-testimonial-para span {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.explore-bottom-large-para {
+    font-size: 32px;
+    font-weight: 800;
+    color: #fff;
+    margin-block: 35px 0;
+    text-align: center;
+}
+/* Explore case study end */
+
+/* Notice start */
+.notification-div {
+    background-image: linear-gradient(
+        90deg,
+        #f5be36 0%,
+        #f5be37 0.39%,
+        #f5be37 0.78%,
+        #f5bf38 1.17%,
+        #f5bf39 1.56%,
+        #f5bf39 1.95%,
+        #f5bf3a 2.34%,
+        #f5bf3b 2.73%,
+        #f5c03b 3.13%,
+        #f5c03c 3.52%,
+        #f5c03d 3.91%,
+        #f5c03d 4.3%,
+        #f6c13e 4.69%,
+        #f6c13f 5.08%,
+        #f6c13f 5.47%,
+        #f6c140 5.86%,
+        #f6c140 6.25%,
+        #f6c241 6.64%,
+        #f6c242 7.03%,
+        #f6c242 7.42%,
+        #f6c243 7.81%,
+        #f6c244 8.2%,
+        #f6c344 8.59%,
+        #f6c345 8.98%,
+        #f6c346 9.38%,
+        #f6c346 9.77%,
+        #f6c447 10.16%,
+        #f6c448 10.55%,
+        #f6c448 10.94%,
+        #f6c449 11.33%,
+        #f6c44a 11.72%,
+        #f6c54a 12.11%,
+        #f6c54b 12.5%,
+        #f6c54c 12.89%,
+        #f6c54c 13.28%,
+        #f6c64d 13.67%,
+        #f6c64e 14.06%,
+        #f6c64e 14.45%,
+        #f7c64f 14.84%,
+        #f7c650 15.23%,
+        #f7c750 15.63%,
+        #f7c751 16.02%,
+        #f7c751 16.41%,
+        #f7c752 16.8%,
+        #f7c753 17.19%,
+        #f7c853 17.58%,
+        #f7c854 17.97%,
+        #f7c855 18.36%,
+        #f7c855 18.75%,
+        #f7c956 19.14%,
+        #f7c957 19.53%,
+        #f7c957 19.92%,
+        #f7c958 20.31%,
+        #f7c959 20.7%,
+        #f7ca59 21.09%,
+        #f7ca5a 21.48%,
+        #f7ca5b 21.88%,
+        #f7ca5b 22.27%,
+        #f7ca5c 22.66%,
+        #f7cb5d 23.05%,
+        #f7cb5d 23.44%,
+        #f7cb5e 23.83%,
+        #f7cb5f 24.22%,
+        #f8cc5f 24.61%,
+        #f8cc60 25%,
+        #f8cc60 25.39%,
+        #f8cc61 25.78%,
+        #f8cc62 26.17%,
+        #f8cd62 26.56%,
+        #f8cd63 26.95%,
+        #f8cd64 27.34%,
+        #f8cd64 27.73%,
+        #f8cd65 28.13%,
+        #f8ce66 28.52%,
+        #f8ce66 28.91%,
+        #f8ce67 29.3%,
+        #f8ce68 29.69%,
+        #f8cf68 30.08%,
+        #f8cf69 30.47%,
+        #f8cf6a 30.86%,
+        #f8cf6a 31.25%,
+        #f8cf6b 31.64%,
+        #f8d06c 32.03%,
+        #f8d06c 32.42%,
+        #f8d06d 32.81%,
+        #f8d06e 33.2%,
+        #f8d06e 33.59%,
+        #f8d16f 33.98%,
+        #f8d16f 34.38%,
+        #f9d170 34.77%,
+        #f9d171 35.16%,
+        #f9d271 35.55%,
+        #f9d272 35.94%,
+        #f9d273 36.33%,
+        #f9d273 36.72%,
+        #f9d274 37.11%,
+        #f9d375 37.5%,
+        #f9d375 37.89%,
+        #f9d376 38.28%,
+        #f9d377 38.67%,
+        #f9d377 39.06%,
+        #f9d478 39.45%,
+        #f9d479 39.84%,
+        #f9d479 40.23%,
+        #f9d47a 40.63%,
+        #f9d57b 41.02%,
+        #f9d57b 41.41%,
+        #f9d57c 41.8%,
+        #f9d57d 42.19%,
+        #f9d57d 42.58%,
+        #f9d67e 42.97%,
+        #f9d67e 43.36%,
+        #f9d67f 43.75%,
+        #f9d680 44.14%,
+        #f9d680 44.53%,
+        #fad781 44.92%,
+        #fad782 45.31%,
+        #fad782 45.7%,
+        #fad783 46.09%,
+        #fad884 46.48%,
+        #fad884 46.88%,
+        #fad885 47.27%,
+        #fad886 47.66%,
+        #fad886 48.05%,
+        #fad987 48.44%,
+        #fad988 48.83%,
+        #fad988 49.22%,
+        #fad989 49.61%,
+        #fada8a 50%,
+        #fada8a 50.39%,
+        #fada8b 50.78%,
+        #fada8c 51.17%,
+        #fada8c 51.56%,
+        #fadb8d 51.95%,
+        #fadb8d 52.34%,
+        #fadb8e 52.73%,
+        #fadb8f 53.13%,
+        #fadb8f 53.52%,
+        #fadc90 53.91%,
+        #fadc91 54.3%,
+        #fadc91 54.69%,
+        #fbdc92 55.08%,
+        #fbdd93 55.47%,
+        #fbdd93 55.86%,
+        #fbdd94 56.25%,
+        #fbdd95 56.64%,
+        #fbdd95 57.03%,
+        #fbde96 57.42%,
+        #fbde97 57.81%,
+        #fbde97 58.2%,
+        #fbde98 58.59%,
+        #fbde99 58.98%,
+        #fbdf99 59.38%,
+        #fbdf9a 59.77%,
+        #fbdf9b 60.16%,
+        #fbdf9b 60.55%,
+        #fbe09c 60.94%,
+        #fbe09c 61.33%,
+        #fbe09d 61.72%,
+        #fbe09e 62.11%,
+        #fbe09e 62.5%,
+        #fbe19f 62.89%,
+        #fbe1a0 63.28%,
+        #fbe1a0 63.67%,
+        #fbe1a1 64.06%,
+        #fbe1a2 64.45%,
+        #fce2a2 64.84%,
+        #fce2a3 65.23%,
+        #fce2a4 65.63%,
+        #fce2a4 66.02%,
+        #fce3a5 66.41%,
+        #fce3a6 66.8%,
+        #fce3a6 67.19%,
+        #fce3a7 67.58%,
+        #fce3a8 67.97%,
+        #fce4a8 68.36%,
+        #fce4a9 68.75%,
+        #fce4aa 69.14%,
+        #fce4aa 69.53%,
+        #fce4ab 69.92%,
+        #fce5ab 70.31%,
+        #fce5ac 70.7%,
+        #fce5ad 71.09%,
+        #fce5ad 71.48%,
+        #fce6ae 71.88%,
+        #fce6af 72.27%,
+        #fce6af 72.66%,
+        #fce6b0 73.05%,
+        #fce6b1 73.44%,
+        #fce7b1 73.83%,
+        #fce7b2 74.22%,
+        #fce7b3 74.61%,
+        #fde7b3 75%,
+        #fde7b4 75.39%,
+        #fde8b5 75.78%,
+        #fde8b5 76.17%,
+        #fde8b6 76.56%,
+        #fde8b7 76.95%,
+        #fde9b7 77.34%,
+        #fde9b8 77.73%,
+        #fde9b9 78.13%,
+        #fde9b9 78.52%,
+        #fde9ba 78.91%,
+        #fdeaba 79.3%,
+        #fdeabb 79.69%,
+        #fdeabc 80.08%,
+        #fdeabc 80.47%,
+        #fdebbd 80.86%,
+        #fdebbe 81.25%,
+        #fdebbe 81.64%,
+        #fdebbf 82.03%,
+        #fdebc0 82.42%,
+        #fdecc0 82.81%,
+        #fdecc1 83.2%,
+        #fdecc2 83.59%,
+        #fdecc2 83.98%,
+        #fdecc3 84.38%,
+        #fdedc4 84.77%,
+        #feedc4 85.16%,
+        #feedc5 85.55%,
+        #feedc6 85.94%,
+        #feeec6 86.33%,
+        #feeec7 86.72%,
+        #feeec8 87.11%,
+        #feeec8 87.5%,
+        #feeec9 87.89%,
+        #feefc9 88.28%,
+        #feefca 88.67%,
+        #feefcb 89.06%,
+        #feefcb 89.45%,
+        #feefcc 89.84%,
+        #fef0cd 90.23%,
+        #fef0cd 90.63%,
+        #fef0ce 91.02%,
+        #fef0cf 91.41%,
+        #fef1cf 91.8%,
+        #fef1d0 92.19%,
+        #fef1d1 92.58%,
+        #fef1d1 92.97%,
+        #fef1d2 93.36%,
+        #fef2d3 93.75%,
+        #fef2d3 94.14%,
+        #fef2d4 94.53%,
+        #fef2d5 94.92%,
+        #fff2d5 95.31%,
+        #fff3d6 95.7%,
+        #fff3d7 96.09%,
+        #fff3d7 96.48%,
+        #fff3d8 96.88%,
+        #fff4d9 97.27%,
+        #fff4d9 97.66%,
+        #fff4da 98.05%,
+        #fff4da 98.44%,
+        #fff4db 98.83%,
+        #fff5dc 99.22%,
+        #fff5dc 99.61%,
+        #fff5dd 100%
+    );
+    padding: 15px;
+    border-radius: 8px;
+    color: #1b6198;
+    font-weight: 500;
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    max-width: 1000px;
+    width: 100%;
+    margin-inline: auto;
+}
+/* Notice end */
+
+/* Did you know section */
+.did-you-know-carousel {
+    max-width: 1000px;
+    margin-inline: auto;
+    background-color: #eff5ff;
+    border-radius: 10px;
+    padding: 20px 15px;
+}
+.did-you-know-carousel .carousel-item {
+    text-align: center;
+}
+.did-you-know-carousel .carousel-caption {
+    position: static;
+}
+.did-you-know-carousel .carousel-caption h3 {
+    color: #1e6ca4;
+    font-size: 24px;
+    font-weight: 700;
+    font-style: italic;
+}
+.did-you-know-carousel .carousel-caption p {
+    color: #1e6ca4;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+.did-you-know-carousel .carousel-caption p:last-child {
+    margin: 0;
+}
+.did-you-know-carousel .carousel-indicators {
+    bottom: -50px;
+}
+
+.did-you-know-carousel .carousel-control-prev {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #b2b2b2;
+    left: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.2;
+}
+.did-you-know-carousel .carousel-control-next {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #b2b2b2;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.2;
+}
+.did-you-know-carousel .carousel-control-prev:hover,
+.did-you-know-carousel .carousel-control-next:hover {
+    opacity: 1;
+}
+/* Did you know section */
+
+/* FAQ start */
+.faq-bg {
+    background: #ebebeb;
+}
+.faq-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.faq-heading div {
+    width: 100%;
+    height: 4px;
+    background-color: #3274a7;
+}
+.faq-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e6ca4;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    padding-inline: 30px;
+    background-color: #ebebeb;
+    white-space: nowrap;
+}
+.faq-heading h2 a {
+    text-decoration: none;
+    font-weight: 700;
+    color: #1e6ca4;
+}
+.faq-heading h2 i {
+    font-weight: 700;
+}
+
+.faq-accordation .accordion-item {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.faq-accordation .accordion-header {
+    background-color: #f3f6fa;
+    color: #1e6ca4;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.faq-accordation .accordion-button {
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+    outline: none;
+    color: #1e6ca4;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 15px;
+}
+.faq-accordation .accordion-body {
+    background-color: #ffffff;
+    color: #1e6ca4;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 15px;
+    padding-left: 25px;
+}
+
+.faq-accordation .accordion-body a {
+    color: #1e6ca4;
+}
+
+.faq-each-label {
+    display: block;
+    font-size: 24px;
+    color: #1e6ca4;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+/* FAQ end */
+
+/* Start today cta start */
+.start-today-cta {
+    background-image: linear-gradient(
+        90deg,
+        #f5be36 0%,
+        #f5be37 0.39%,
+        #f5be37 0.78%,
+        #f5bf38 1.17%,
+        #f5bf39 1.56%,
+        #f5bf39 1.95%,
+        #f5bf3a 2.34%,
+        #f5bf3b 2.73%,
+        #f5c03b 3.13%,
+        #f5c03c 3.52%,
+        #f5c03d 3.91%,
+        #f5c03d 4.3%,
+        #f6c13e 4.69%,
+        #f6c13f 5.08%,
+        #f6c13f 5.47%,
+        #f6c140 5.86%,
+        #f6c140 6.25%,
+        #f6c241 6.64%,
+        #f6c242 7.03%,
+        #f6c242 7.42%,
+        #f6c243 7.81%,
+        #f6c244 8.2%,
+        #f6c344 8.59%,
+        #f6c345 8.98%,
+        #f6c346 9.38%,
+        #f6c346 9.77%,
+        #f6c447 10.16%,
+        #f6c448 10.55%,
+        #f6c448 10.94%,
+        #f6c449 11.33%,
+        #f6c44a 11.72%,
+        #f6c54a 12.11%,
+        #f6c54b 12.5%,
+        #f6c54c 12.89%,
+        #f6c54c 13.28%,
+        #f6c54d 13.67%,
+        #f6c64e 14.06%,
+        #f6c64e 14.45%,
+        #f7c64f 14.84%,
+        #f7c64f 15.23%,
+        #f7c750 15.63%,
+        #f7c751 16.02%,
+        #f7c751 16.41%,
+        #f7c752 16.8%,
+        #f7c753 17.19%,
+        #f7c853 17.58%,
+        #f7c854 17.97%,
+        #f7c855 18.36%,
+        #f7c855 18.75%,
+        #f7c956 19.14%,
+        #f7c957 19.53%,
+        #f7c957 19.92%,
+        #f7c958 20.31%,
+        #f7c959 20.7%,
+        #f7ca59 21.09%,
+        #f7ca5a 21.48%,
+        #f7ca5b 21.88%,
+        #f7ca5b 22.27%,
+        #f7ca5c 22.66%,
+        #f7cb5d 23.05%,
+        #f7cb5d 23.44%,
+        #f7cb5e 23.83%,
+        #f7cb5f 24.22%,
+        #f7cc5f 24.61%,
+        #f8cc60 25%,
+        #f8cc60 25.39%,
+        #f8cc61 25.78%,
+        #f8cc62 26.17%,
+        #f8cd62 26.56%,
+        #f8cd63 26.95%,
+        #f8cd64 27.34%,
+        #f8cd64 27.73%,
+        #f8cd65 28.13%,
+        #f8ce66 28.52%,
+        #f8ce66 28.91%,
+        #f8ce67 29.3%,
+        #f8ce68 29.69%,
+        #f8cf68 30.08%,
+        #f8cf69 30.47%,
+        #f8cf6a 30.86%,
+        #f8cf6a 31.25%,
+        #f8cf6b 31.64%,
+        #f8d06c 32.03%,
+        #f8d06c 32.42%,
+        #f8d06d 32.81%,
+        #f8d06e 33.2%,
+        #f8d06e 33.59%,
+        #f8d16f 33.98%,
+        #f8d16f 34.38%,
+        #f9d170 34.77%,
+        #f9d171 35.16%,
+        #f9d271 35.55%,
+        #f9d272 35.94%,
+        #f9d273 36.33%,
+        #f9d273 36.72%,
+        #f9d274 37.11%,
+        #f9d375 37.5%,
+        #f9d375 37.89%,
+        #f9d376 38.28%,
+        #f9d377 38.67%,
+        #f9d377 39.06%,
+        #f9d478 39.45%,
+        #f9d479 39.84%,
+        #f9d479 40.23%,
+        #f9d47a 40.63%,
+        #f9d57b 41.02%,
+        #f9d57b 41.41%,
+        #f9d57c 41.8%,
+        #f9d57d 42.19%,
+        #f9d57d 42.58%,
+        #f9d67e 42.97%,
+        #f9d67e 43.36%,
+        #f9d67f 43.75%,
+        #f9d680 44.14%,
+        #f9d680 44.53%,
+        #fad781 44.92%,
+        #fad782 45.31%,
+        #fad782 45.7%,
+        #fad783 46.09%,
+        #fad884 46.48%,
+        #fad884 46.88%,
+        #fad885 47.27%,
+        #fad886 47.66%,
+        #fad886 48.05%,
+        #fad987 48.44%,
+        #fad988 48.83%,
+        #fad988 49.22%,
+        #fad989 49.61%,
+        #fada8a 50%,
+        #fada8a 50.39%,
+        #fada8b 50.78%,
+        #fada8c 51.17%,
+        #fada8c 51.56%,
+        #fadb8d 51.95%,
+        #fadb8d 52.34%,
+        #fadb8e 52.73%,
+        #fadb8f 53.13%,
+        #fadb8f 53.52%,
+        #fadc90 53.91%,
+        #fadc91 54.3%,
+        #fadc91 54.69%,
+        #fbdc92 55.08%,
+        #fbdd93 55.47%,
+        #fbdd93 55.86%,
+        #fbdd94 56.25%,
+        #fbdd95 56.64%,
+        #fbdd95 57.03%,
+        #fbde96 57.42%,
+        #fbde97 57.81%,
+        #fbde97 58.2%,
+        #fbde98 58.59%,
+        #fbde99 58.98%,
+        #fbdf99 59.38%,
+        #fbdf9a 59.77%,
+        #fbdf9b 60.16%,
+        #fbdf9b 60.55%,
+        #fbe09c 60.94%,
+        #fbe09c 61.33%,
+        #fbe09d 61.72%,
+        #fbe09e 62.11%,
+        #fbe09e 62.5%,
+        #fbe19f 62.89%,
+        #fbe1a0 63.28%,
+        #fbe1a0 63.67%,
+        #fbe1a1 64.06%,
+        #fbe1a2 64.45%,
+        #fce2a2 64.84%,
+        #fce2a3 65.23%,
+        #fce2a4 65.63%,
+        #fce2a4 66.02%,
+        #fce3a5 66.41%,
+        #fce3a6 66.8%,
+        #fce3a6 67.19%,
+        #fce3a7 67.58%,
+        #fce3a8 67.97%,
+        #fce4a8 68.36%,
+        #fce4a9 68.75%,
+        #fce4aa 69.14%,
+        #fce4aa 69.53%,
+        #fce4ab 69.92%,
+        #fce5ab 70.31%,
+        #fce5ac 70.7%,
+        #fce5ad 71.09%,
+        #fce5ad 71.48%,
+        #fce6ae 71.88%,
+        #fce6af 72.27%,
+        #fce6af 72.66%,
+        #fce6b0 73.05%,
+        #fce6b1 73.44%,
+        #fce7b1 73.83%,
+        #fce7b2 74.22%,
+        #fce7b3 74.61%,
+        #fde7b3 75%,
+        #fde7b4 75.39%,
+        #fde8b5 75.78%,
+        #fde8b5 76.17%,
+        #fde8b6 76.56%,
+        #fde8b7 76.95%,
+        #fde9b7 77.34%,
+        #fde9b8 77.73%,
+        #fde9b9 78.13%,
+        #fde9b9 78.52%,
+        #fde9ba 78.91%,
+        #fdeaba 79.3%,
+        #fdeabb 79.69%,
+        #fdeabc 80.08%,
+        #fdeabc 80.47%,
+        #fdeabd 80.86%,
+        #fdebbe 81.25%,
+        #fdebbe 81.64%,
+        #fdebbf 82.03%,
+        #fdebc0 82.42%,
+        #fdecc0 82.81%,
+        #fdecc1 83.2%,
+        #fdecc2 83.59%,
+        #fdecc2 83.98%,
+        #fdecc3 84.38%,
+        #fdedc4 84.77%,
+        #feedc4 85.16%,
+        #feedc5 85.55%,
+        #feedc6 85.94%,
+        #feeec6 86.33%,
+        #feeec7 86.72%,
+        #feeec8 87.11%,
+        #feeec8 87.5%,
+        #feeec9 87.89%,
+        #feefc9 88.28%,
+        #feefca 88.67%,
+        #feefcb 89.06%,
+        #feefcb 89.45%,
+        #feefcc 89.84%,
+        #fef0cd 90.23%,
+        #fef0cd 90.63%,
+        #fef0ce 91.02%,
+        #fef0cf 91.41%,
+        #fef1cf 91.8%,
+        #fef1d0 92.19%,
+        #fef1d1 92.58%,
+        #fef1d1 92.97%,
+        #fef1d2 93.36%,
+        #fef2d3 93.75%,
+        #fef2d3 94.14%,
+        #fef2d4 94.53%,
+        #fef2d5 94.92%,
+        #fff2d5 95.31%,
+        #fff3d6 95.7%,
+        #fff3d7 96.09%,
+        #fff3d7 96.48%,
+        #fff3d8 96.88%,
+        #fff4d8 97.27%,
+        #fff4d9 97.66%,
+        #fff4da 98.05%,
+        #fff4da 98.44%,
+        #fff4db 98.83%,
+        #fff5dc 99.22%,
+        #fff5dc 99.61%,
+        #fff5dd 100%
+    );
+    padding: 25px 5%;
+}
+
+.start-today-cta .left-part {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1e6ca4;
+    margin: 0;
+}
+.start-today-cta .right-part {
+    font-size: 20px;
+    font-weight: 400;
+    color: #1e6ca4;
+    margin: 0;
+}
+.start-today-cta .right-part span {
+    font-weight: 700;
+}
+/* Start today cta end */
+
+/* Get funding form start */
+.get-funding-form-section {
+    background-color: #065897;
+    background-image: url("../images/form-bg-img.svg");
+    background-position: 100%;
+}
+.get-funding-form-section .heading {
+    color: #fff;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+}
+.get-funding-form-section .inquiry-now-para {
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+.get-funding-form-section .sub-heading {
+    color: #fff;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    max-width: 874px;
+    margin-inline: auto;
+}
+.get-funding-form-section .steps-main-div {
+    max-width: 600px;
+    width: 100%;
+    margin-inline: auto;
+    margin-top: 50px;
+}
+
+/* Get funding form start */
+
+.funding-form {
+    width: 100%;
+}
+
+.funding-form-step {
+    display: none;
+}
+
+.funding-form-step.active {
+    display: block;
+    transform-origin: top;
+    animation: animate 0.5s;
+}
+
+/* Progress bar */
+
+.all-steps {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    counter-reset: step;
+    margin-bottom: 30px;
+}
+
+.all-steps::before,
+.progress {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 2px;
+    width: 100%;
+    background-color: #0c6cb6;
+    z-index: 1;
+}
+
+.progress {
+    background-color: #65bcff;
+    width: 0;
+    transition: 0.5s;
+}
+
+.progress-step {
+    width: 75px;
+    height: 75px;
+    background-color: #0c6cb6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    color: #3388c9;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.progress-step::before {
+    counter-increment: step;
+    content: counter(step);
+}
+
+/* .progress-step::after {
+    content: attr(data-title);
+    position: absolute;
+    top: calc(100% + 0.20rem);
+    font-size: 0.85rem;
+    color: black !important;
+} */
+
+.progress-step.active {
+    background-color: #65bcff;
+    color: white;
+}
+
+@keyframes animate {
+    from {
+        transform: scale(1, 0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1, 1);
+        opacity: 1;
+    }
+}
+
+.funding-form .funding-question {
+    color: #fff;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    max-width: 650px;
+    width: 100%;
+    margin: 15px auto 30px auto;
+}
+.funding-form .each-options {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.funding-form .each-options .checkbox-label div {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #65bcff;
+    background: #004172;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.blue-form-control {
+    border: 1px solid #65bcff;
+    background: #004172;
+    cursor: pointer;
+    min-height: 50px;
+    color: #fff;
+    padding-left: 20px;
+    margin-inline: auto;
+    font-size: 18px;
+}
+.mw-500 {
+    max-width: 500px;
+}
+.select-chevron {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    filter: contrast(0);
+}
+.funding-form .each-options p {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 300;
+    margin: 0;
+    cursor: pointer;
+}
+
+.funding-form .each-options input:checked ~ .checkbox-label div svg path {
+    stroke: #93d0ff;
+}
+.funding-form .all-form-butons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+.funding-form .all-form-butons .btn-next {
+    border-radius: 5px;
+    background: #ffb600;
+    max-width: 390px;
+    width: 100%;
+    padding-block: 15px;
+    color: #141414;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.funding-form .all-form-butons .btn-next:hover {
+    background-color: transparent;
+    color: #ffb600;
+    border: 1px solid #ffb600;
+}
+.funding-form .all-form-butons .btn-next:hover svg path {
+    stroke: #ffb600;
+}
+.funding-form .all-form-butons .btn-prev {
+    border-radius: 5px;
+    background: #0464ad;
+    padding: 17px 10px;
+    color: #141414;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.funding-form .all-form-butons .btn-prev:hover {
+    background: #0472c7;
+}
+
+.funding-form .all-form-butons .form-submit-btn {
+    border-radius: 5px;
+    background: #ffb600;
+    max-width: 390px;
+    width: 100%;
+    padding-block: 15px;
+    color: #141414;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.funding-form .all-form-butons .form-submit-btn:hover {
+    background-color: transparent;
+    color: #ffb600;
+    border: 1px solid #ffb600;
+}
+/* End Progress bar */
+.final-form-div label {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    display: block;
+    margin-bottom: 5px;
+}
+.final-form-div input {
+    border-radius: 8px;
+    border: 1px solid #65bcff;
+    background: #004172;
+    width: 100%;
+    height: 55px;
+    padding-inline: 15px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+    box-shadow: none;
+    outline: none;
+}
+.final-form-div input::placeholder {
+    color: #1d6eac;
+    font-size: 18px;
+    font-weight: 400;
+}
+.final-form-div textarea {
+    border-radius: 8px;
+    border: 1px solid #65bcff;
+    background: #004172;
+    width: 100%;
+    min-height: 100px;
+    padding-inline: 15px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+    box-shadow: none;
+    outline: none;
+}
+.final-form-div textarea::placeholder {
+    color: #1d6eac;
+    font-size: 18px;
+    font-weight: 400;
+}
+.contact-area-div {
+    text-align: center;
+    margin-top: 100px;
+}
+.contact-area-div .phone-number-para {
+    color: #fff;
+    text-align: center;
+    font-size: 62px;
+    font-weight: 700;
+    margin: 0;
+}
+.contact-area-div .phone-number-para a {
+    color: #fff;
+    text-decoration: none;
+}
+.contact-area-div .lightning-fast-para {
+    color: #83daff;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 400;
+    margin-block: 12px 35px;
+}
+.contact-area-div .call-now-btn {
+    text-decoration: none;
+    border-radius: 28.92px;
+    background: #3bc4ff;
+    border: 1px solid #3bc4ff;
+    padding: 10px 50px;
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: none;
+}
+.contact-area-div .call-now-btn:hover {
+    background-color: transparent;
+    color: #3bc4ff;
+}
+.total-funded-section {
+    background-image: url("../images/total-funded-bg.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-block: 150px;
+}
+.total-funded-section p {
+    color: #1c6899;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 500;
+}
+.total-funded-section p span {
+    font-weight: 700;
+}
+/* Get funding form end */
+
+/* New client cta start */
+.new-client-inner .text-para-1 {
+    color: #28719f;
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0;
+    text-align: center;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+.new-client-inner .text-para-1 span {
+    font-weight: 700;
+}
+
+.new-client-inner .text-para-2 {
+    background-image: linear-gradient(
+        90deg,
+        #1b6198 0%,
+        #1b6198 0.78%,
+        #1c6299 1.56%,
+        #1c629a 2.34%,
+        #1d639a 3.13%,
+        #1e649b 3.91%,
+        #1e649b 4.69%,
+        #1f659c 5.47%,
+        #1f659d 6.25%,
+        #20669d 7.03%,
+        #20679e 7.81%,
+        #21679f 8.59%,
+        #21689f 9.38%,
+        #2269a0 10.16%,
+        #2369a1 10.94%,
+        #236aa1 11.72%,
+        #246aa2 12.5%,
+        #246ba2 13.28%,
+        #256ca3 14.06%,
+        #256ca4 14.84%,
+        #266da4 15.63%,
+        #276da5 16.41%,
+        #276ea6 17.19%,
+        #286fa6 17.97%,
+        #286fa7 18.75%,
+        #2970a7 19.53%,
+        #2970a8 20.31%,
+        #2a71a9 21.09%,
+        #2a72a9 21.88%,
+        #2b72aa 22.66%,
+        #2c73ab 23.44%,
+        #2c73ab 24.22%,
+        #2d74ac 25%,
+        #2d75ad 25.78%,
+        #2e75ad 26.56%,
+        #2e76ae 27.34%,
+        #2f77ae 28.13%,
+        #3077af 28.91%,
+        #3078b0 29.69%,
+        #3178b0 30.47%,
+        #3179b1 31.25%,
+        #327ab2 32.03%,
+        #327ab2 32.81%,
+        #337bb3 33.59%,
+        #337bb4 34.38%,
+        #347cb4 35.16%,
+        #357db5 35.94%,
+        #357db5 36.72%,
+        #367eb6 37.5%,
+        #367eb7 38.28%,
+        #377fb7 39.06%,
+        #3780b8 39.84%,
+        #3880b9 40.63%,
+        #3981b9 41.41%,
+        #3982ba 42.19%,
+        #3a82bb 42.97%,
+        #3a83bb 43.75%,
+        #3b83bc 44.53%,
+        #3b84bc 45.31%,
+        #3c85bd 46.09%,
+        #3c85be 46.88%,
+        #3d86be 47.66%,
+        #3e86bf 48.44%,
+        #3e87c0 49.22%,
+        #3f88c0 50%,
+        #3f88c1 50.78%,
+        #4089c1 51.56%,
+        #4089c2 52.34%,
+        #418ac3 53.13%,
+        #428bc3 53.91%,
+        #428bc4 54.69%,
+        #438cc5 55.47%,
+        #438cc5 56.25%,
+        #448dc6 57.03%,
+        #448ec7 57.81%,
+        #458ec7 58.59%,
+        #458fc8 59.38%,
+        #4690c8 60.16%,
+        #4790c9 60.94%,
+        #4791ca 61.72%,
+        #4891ca 62.5%,
+        #4892cb 63.28%,
+        #4993cc 64.06%,
+        #4993cc 64.84%,
+        #4a94cd 65.63%,
+        #4a94ce 66.41%,
+        #4b95ce 67.19%,
+        #4c96cf 67.97%,
+        #4c96cf 68.75%,
+        #4d97d0 69.53%,
+        #4d97d1 70.31%,
+        #4e98d1 71.09%,
+        #4e99d2 71.88%,
+        #4f99d3 72.66%,
+        #509ad3 73.44%,
+        #509bd4 74.22%,
+        #519bd4 75%,
+        #519cd5 75.78%,
+        #529cd6 76.56%,
+        #529dd6 77.34%,
+        #539ed7 78.13%,
+        #539ed8 78.91%,
+        #549fd8 79.69%,
+        #559fd9 80.47%,
+        #55a0da 81.25%,
+        #56a1da 82.03%,
+        #56a1db 82.81%,
+        #57a2db 83.59%,
+        #57a2dc 84.38%,
+        #58a3dd 85.16%,
+        #59a4dd 85.94%,
+        #59a4de 86.72%,
+        #5aa5df 87.5%,
+        #5aa5df 88.28%,
+        #5ba6e0 89.06%,
+        #5ba7e1 89.84%,
+        #5ca7e1 90.63%,
+        #5ca8e2 91.41%,
+        #5da9e2 92.19%,
+        #5ea9e3 92.97%,
+        #5eaae4 93.75%,
+        #5faae4 94.53%,
+        #5fabe5 95.31%,
+        #60ace6 96.09%,
+        #60ace6 96.88%,
+        #61ade7 97.66%,
+        #62ade7 98.44%,
+        #62aee8 99.22%,
+        #63afe9 100%
+    );
+    font-style: italic;
+    text-align: center;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+    max-width: 875px;
+    margin-inline: auto;
+    padding: 10px;
+    margin-block: 40px 0;
+    border-radius: 8px;
+}
+/* New client cta end */
+
+/* Fun movement start */
+.fun-bg {
+    background-color: #f0f6fe;
+}
+.carot-para {
+    color: #1e6ca4;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+    font-style: italic;
+    margin: 0;
+}
+.carot-para span {
+    font-weight: 700;
+}
+/* Fun movement end */
+
+
+/* Footer start */
+.footer-area .footer-contact-links li {
+    display: flex;
+    align-items: center;
+}
+.footer-area {
+    background-color: #f2f4f5;
+}
+.footer-area .footer-top {
+    padding: 45px 0 60px;
+}
+.footer-area .footer-desc {
+    color: #242424;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0 0;
+    max-width: 275px;
+}
+.footer-area .cerificate-main-div {
+    display: block;
+    margin-top: 1rem;
+}
+.footer-area .cerificate-main-div img {
+    max-width: 165px;
+    display: block;
+    margin-bottom: 20px;
+}
+.footer-area .footer-links-head {
+    color: #000;
+    font-size: 20px;
+    font-weight: 700;
+}
+.footer-area .footer-links-list {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.footer-area .footer-links-list li {
+    color: #000;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+    transition: 0.25s;
+}
+.footer-area .footer-links-list li p {
+    font-weight: 400;
+    font-size: 18px;
+    color: #6d6e71;
+    margin-top: 8px;
+}
+.footer-area .footer-links-list li a {
+    color: #000;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+}
+.footer-area .footer-links-list li:hover {
+    margin-left: 2px;
+}
+.footer-area .footer-contact-links li img {
+    margin-right: 8px;
+}
+.footer-area .footer-bottom-div {
+    background: var(--white-clr);
+    text-align: center;
+    padding: 14px 0;
+}
+.footer-area .footer-bottom-div p {
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+    margin: 0;
+}
+.footer-area .footer-bottom-div p a {
+    color: #2b59ff;
+    text-decoration: none;
+}
+.footer-area .footer-social-media-section {
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+}
+.footer-area .footer-social-media-section div {
+    width: 32px;
+    height: 32px;
+    background: #1c6899;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.footer-area .footer-social-media-section div a img {
+    display: block;
+}
+.footer-area .footer-social-media-section div:hover {
+    background: #6a6a6a;
+}
+/* Footer end */

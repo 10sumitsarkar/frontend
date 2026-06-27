@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+  <link rel="stylesheet"
+    href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <title>My Profile</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-main navbar-expand-md nav-main-section2">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/logo/logo.png" alt="Logo" class="img-fluid" width="60"
+          height="60"></a>
+      <div class="mob-bar-and-pro-img-div">
+        <button class="navbar-toggler mob-nav-bar-btn" type="button">
+          <svg id="mobBars" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 21V17H22V21H13ZM9 7V3H22L22 7L9 7ZM3 14V10L22 10V14L3 14Z" fill="#fff" />
+          </svg>
+        </button>
+        <button class="btn mob-nav-pro navbar-toggler">
+          <div class="nav-pro-img">
+            <img src="images/user-image.png" alt="Profile Image">
+          </div>
+          <div class="nav-dropdown-main-div">
+            <div class="nav-dropdown-inner-div">
+              <ul>
+                <li>
+                  <p>Hi, Allen Pikazi!</p>
+                </li>
+
+                <li><a href="user-profile.html"><img src="images/icons/nav-jov-appiled.svg" alt="Job Applied">Jobs
+                    Applied
+                  </a></li>
+
+                <li><a href="change-password.html"><img src="images/icons/change-password.svg"
+                      alt="Change Password">Change Password
+                  </a></li>
+
+                <li><a href="my-profile.html"><img src="images/icons/edit-profile.svg" alt="Change Password">Edit
+                    Profile
+                  </a></li>
+
+                <li><a href="index.html"><img src="images/icons/logout.svg" alt="Change Password">Logout
+                  </a></li>
+              </ul>
+            </div>
+          </div>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"> Jobs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html">Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Courses</a>
+          </li>
+
+          <li class="nav-item nav-pro-li">
+            <div class="nav-pro-img">
+              <img src="images/user-image.png" alt="Profile Image">
+            </div>
+            <div class="nav-user-name">
+              Allen
+              <img src="images/icons/nav-dropdown.svg" alt="Arrow" class="img-fluid">
+            </div>
+
+            <div class="nav-dropdown-main-div">
+              <div class="nav-dropdown-inner-div">
+                <ul>
+                  <li>
+                    <p>Hi, Allen Pikazi!</p>
+                  </li>
+
+                   <li><a href="user-profile.html"><img src="images/icons/nav-jov-appiled.svg" alt="Job Applied">Jobs
+                      Applied
+                    </a></li>
+
+                  <li><a href="posted-jobs.html"><img src="images/icons/nav-posted-jobs.svg" alt="Job Applied">Jobs
+                      Posted
+                    </a></li>
+
+                  <li><a href="change-password.html"><img src="images/icons/change-password.svg"
+                        alt="Change Password">Change Password
+                    </a></li>
+
+                  <li><a href="my-profile.html"><img src="images/icons/edit-profile.svg" alt="Change Password">Edit
+                      Profile
+                    </a></li>
+
+                  <li><a href="index.html"><img src="images/icons/logout.svg" alt="Change Password">Logout
+                    </a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- mobile menu start -->
+  <div class="mob-navbar" id="mobNavbar">
+    <div class="mob-navbar-top">
+      <a target="_blank" href="javascript:void(0)" class="navbar-brand p-0">
+        <img src="images/logo/logo.png" class="img-fluid" alt="Logo">
+      </a>
+      <img src="images/icons/nav-close.svg" alt="Close" id="closeNavbar">
+    </div>
+
+    <ul class="navbar-nav mob-navbar-ul">
+      <li class="nav-item"><a target="_blank" href="index.html" class="nav-link">Jobs</a></li>
+      <li class="nav-item"><a target="_blank" href="events.html" class="nav-link">Events</a></li>
+      <li class="nav-item"><a target="_blank" href="courses.html" class="nav-link">Courses</a></li>
+    </ul>
+  </div>
+  <!-- mobile menu end -->
+
+  <section class="my-profile-main-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 offset-md-3">
+          <p class="heading-para">Edit Profile</p>
+          <div class="profile-image-div">
+            <input type="file" id="proImg" hidden>
+            <label for="proImg"><img src="images/icons/edit-icon.svg" class="img-fluid" width="12" height="13"
+                alt="Edit"></label>
+            <div class="inner-div">
+              <img src="images/user-image2.png" class="img-fluid" alt="User">
+            </div>
+          </div>
+          <div class="profile-main-inputes-div">
+            <div class="each-animatted-input-div">
+              <input type="text" id="fname">
+              <label for="fname">Name</label>
+            </div>
+            <div class="each-animatted-input-div">
+              <input type="email" id="email">
+              <label for="email">Email Address</label>
+            </div>
+            <div class="each-animatted-input-div">
+              <input type="tel" id="phone">
+              <label for="phone">Phone Number (Optional)</label>
+            </div>
+            <button type="submit" class="btn submit-btn">Update your Profile</button>
+          </div>
+          <button type="button" class="btn profile-back-btn mx-auto" onclick="history.back()"><img src="images/icons/back-arrow.svg" alt="Baack">
+            Back</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="user-dashboard-footer">
+    <div class="container">
+      <p> Copyright © 2023 Legal Spiel</p>
+    </div>
+  </footer>
+
+  <script src='js/jquery.min.js'></script>
+  <script src='js/owl-carousel.min.js'></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>

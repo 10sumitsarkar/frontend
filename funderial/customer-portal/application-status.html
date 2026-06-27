@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Application Status</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+    </head>
+
+    <body>
+
+        <div class="sidebar-area d-none d-md-block">
+            <div class="collapse-btn">
+                <img src="assets/images/icons/aside-bar.svg" width="24" height="24" class="img-fluid aside-bar" alt="Bar">
+            </div>
+            <div class="header-part">
+                <img src="assets/images/logo.svg" width="198" height="38" class="img-fluid logo" alt="Logo">
+                <img src="assets/images/icons/small-logo.svg" width="24" class="img-fluid small-logo" height="38" alt="Logo">
+
+                <div class="profile-img">
+                    <img src="assets/images/icons/profile-img.svg" width="50" height="50" alt="Profile">
+                    <p class="name">John Doe</p>
+                </div>
+            </div>
+
+            <div class="links-area">
+                <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="32" height="32" class="img-fluid" alt="My Funding"> <span>My Fundings</span></a>
+                <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="32" height="32" class="img-fluid" alt="Account"> <span>Account</span></a>
+            </div>
+
+            <a href="index.html" class="logout-btn"> <img src="assets/images/icons/logout-icon.svg" width="32" height="32" class="img-fluid" alt="Logout"> <span>Logout</span></a>
+        </div>
+
+        <div class="main-content-area">
+            <div class="page-bg d-none d-md-block">
+                <img src="assets/images/blue-bg.png" class="img-fluid page-blue-bg" alt="BG">
+            </div>
+            <!-- Navbar Start -->
+            <nav class="nav-bar custom-container">
+                <img src="assets/images/white-logo.svg" class="img-fluid mob-nav-logo" alt="Logo">
+
+                <div class="nav-profile">
+                    <div>
+                        <img src="assets/images/icons/nav-pro-icon.svg" alt="Profile">
+                    </div>
+                    <img src="assets/images/icons/nav-chev.svg" alt="Chev">
+
+                    <div class="nav-dropdown">
+                        <div class="inner-div">
+                            <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="20" height="20" class="img-fluid" alt="My Funding"> My Fundings</a>
+                            <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Account</a>
+                            <a href="index.html" class="each-link"><img src="assets/images/icons/nav-logout.svg" width="20" height="20" class="img-fluid" alt="Account"> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- Navbar End -->
+
+            <!-- Mob Footer Nav Start-->
+            <footer class="mob-footer-nav d-md-none">
+                <a href="my-fundings.html" class="each-link"><img src="assets/images/icons/my-funding-icon.svg" width="26" height="26" class="img-fluid" alt="My Funding"> My Fundings</a>
+                <a href="account.html" class="each-link"><img src="assets/images/icons/account-icon.svg" width="26" height="26" class="img-fluid" alt="Account"> Account</a>
+            </footer>
+            <!-- Mob Footer Nav End-->
+
+
+            <div class="content-area-box">
+                <div class="common-heading">
+                    <h1 class="fs-mob-24">Application status</h1>
+                    <button class="back-btn" onclick="history.back()"> <img src="assets/images/icons/back-icon.svg" alt="Back"> Back</button>
+                </div>
+
+                <div class="all-steps mt-4">
+                    <div class="each-step active">
+                        <div class="step-info">
+                            <div class="step-num">1</div>
+                            Application
+                        </div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="each-step">
+                        <div class="step-info">
+                            <div class="step-num">2</div>
+                            Underwriting
+                        </div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="each-step">
+                        <div class="step-info">
+                            <div class="step-num">3</div>
+                            Approved
+                        </div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="each-step">
+                        <div class="step-info">
+                            <div class="step-num">4</div>
+                            Contract Review
+                        </div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="each-step">
+                        <div class="step-info">
+                            <div class="step-num">5</div>
+                            Funded
+                        </div>
+                        <div class="step-line"></div>
+                    </div>
+                </div>
+
+                <div class="container-fluid p-0 mt-5">
+                    <div class="row">
+                        <div class="col-lg-10 mx-auto">
+                            <div class="notify-area">
+                                <div>
+                                    <img src="assets/images/icons/yellow-tick.svg" alt="Tick">
+                                </div>
+                                <div>
+                                    <h3 class="fs-mob-18">Your documents have been successfully verified.</h3>
+                                    <p class="fs-mob-16">We are processing your Submission, no further information is required at this time</p>
+                                </div>
+                            </div>
+
+                            <h3 class="app-data-head fs-mob-20"><span>Application Number :</span> 0315533</h3>
+                            <div class="row">
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Desired Amount:</label>
+                                        <p class="fs-mob-16">$7,845,635.00</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Applied On:</label>
+                                        <p class="fs-mob-16">09/11/2025</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="app-data-head fs-mob-20">Business Information</h3>
+                            <div class="row">
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Legal Business Name: </label>
+                                        <p class="fs-mob-16">Dans Pizza</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">DBA (Business Name)</label>
+                                        <p class="fs-mob-16">Dans Pizza</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Annual Revenue</label>
+                                        <p class="fs-mob-16">$67,845,635.00</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Use of Funds</label>
+                                        <p class="fs-mob-16">N/A</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Business Start Date</label>
+                                        <p class="fs-mob-16">09/28/2016</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Business Email</label>
+                                        <p class="fs-mob-16">Dan@funderial.com</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Business Phone</label>
+                                        <p class="fs-mob-16">(884) 086-0841</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Website</label>
+                                        <p class="fs-mob-16">www.funderia.com</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Entity</label>
+                                        <p class="fs-mob-16">Sole Prop</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Business Address</label>
+                                        <p class="fs-mob-16">247 W 36 St, New York, NY, 10018</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="app-data-head fs-mob-20">Owner Information 1</h3>
+                            <div class="row">
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Owner Name </label>
+                                        <p class="fs-mob-16">Phat Huynh</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Email Address</label>
+                                        <p class="fs-mob-16">phathuynh@yahoo.com</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="app-data-head fs-mob-20">Owner Information 2</h3>
+                            <div class="row">
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Owner Name </label>
+                                        <p class="fs-mob-16">Phat Huynh</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-3">
+                                    <div class="each-app-data">
+                                        <label class="fs-mob-14">Email Address</label>
+                                        <p class="fs-mob-16">phathuynh@yahoo.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <div class="help-fixed-btn">
+            <img src="assets/images/icons/que-mark.svg" alt="Question Mark">
+            <div class="nav-dropdown">
+                <div class="inner-div">
+                    <div class="head">
+                        <p>Ask a Question</p>
+                    </div>
+                    <a href="tel:(855) 386-3464" class="each-link"><img src="assets/images/icons/call-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> (855) 386-3464</a>
+                    <a href="mailto:info@funderial.com" class="each-link"><img src="assets/images/icons/mail-icon.svg" width="20" height="20" class="img-fluid" alt="Account"> Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <script>
+            (function () {
+                const asideCollapseBtn = document.querySelector(".collapse-btn");
+
+                asideCollapseBtn.addEventListener("click", () => {
+                    document.body.classList.toggle('aside-collapsed')
+                })
+            })();
+        </script>
+
+        <script>
+            document.querySelectorAll(".each-profile-inp").forEach((wrapper) => {
+                const input = wrapper.querySelector("input");
+                const button = wrapper.querySelector(".inp-edit-btn");
+                const icon = button.querySelector("img");
+
+                button.addEventListener("click", (e) => {
+                    e.preventDefault();
+
+                    if (input.hasAttribute("readonly")) {
+                        // Make editable
+                        input.removeAttribute("readonly");
+                        input.focus();
+                        icon.src = "assets/images/icons/tick-icon.svg";
+                        icon.alt = "Save";
+                    } else {
+                        // Make read-only again
+                        input.setAttribute("readonly", true);
+                        icon.src = "assets/images/icons/edit-icon.svg";
+                        icon.alt = "Edit";
+                    }
+                });
+            });
+
+        </script>
+    </body>
+</html>

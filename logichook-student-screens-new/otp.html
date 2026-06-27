@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="container-fluid authentication-section">
+        <div class="row h-100">
+            <div class="col-md-6">
+                <nav class="navbar">
+                    <div class="container-fluid">
+                      <a class="navbar-brand" href="#">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                      </a>
+                    </div>
+                </nav>
+                <div class="authentication-form-section">
+                    <div class="text-center">
+                        <h2 class="fw-bold">OTP VERIFICATION</h2>
+                        <p class="gray-text">Enter the 4-digit OTP received on your email address</p>
+                        <form action="index.html">
+                            <div class="mb-3 py-3">
+                                <div id="otpInputs" class="otp-inputs d-flex justify-content-center gap-3">
+                                    <input class="form-control otp-input" type="password" inputmode="numeric" maxlength="1" />
+                                    <input class="form-control otp-input" type="password" inputmode="numeric" maxlength="1" />
+                                    <input class="form-control otp-input" type="password" inputmode="numeric" maxlength="1" />
+                                    <input class="form-control otp-input" type="password" inputmode="numeric" maxlength="1" />
+                                </div>
+                                <!-- Error Label -->
+                                <label class="error-label error-text d-block fs-14 mt-1" id="otpErrorLabel">Invalid OTP!</label>
+                                
+                                <div class="mt-4">
+                                    <!-- Remove the "disabled" attribute if valid email address typed -->
+                                    <button class="btn blue-btn" id="submitOtpButton" disabled>SUBMIT OTP</button>
+
+                                    <div class="pt-4">
+                                        <p class="gray-text fs-14">Reset OTP in 32 seconds</p>
+                                        <button class="btn fs-14 text-decoration-underline blue-text">Resend OTP</button>
+                                    </div>
+                                </div>
+                                
+                              </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 px-0 h-100 right-half-part position-relative">
+                <img src="images/bg.png" class="login-background img-fluid" alt="Login Background">
+
+                <div class="py-5 px-4 py-md-2">
+                <picture>
+                        <img src="images/otp.png" class="img-fluid cen" alt="Login Image">
+                    </picture>
+                </div>                
+            </div>
+        </div>
+    </section>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+
+        // OTP Javascript Code
+        let inputs = document.querySelectorAll(".otp-input"); 
+        let errorLabel = document.querySelector(".error-label"); 
+        // console.log(inputs.length)  // length = 4
+        inputs.forEach((input, idx) => {
+            input.addEventListener("keyup", (e) => {
+                if(!isNaN(e.key)){
+                    errorLabel.textContent = "";
+                    if(idx == inputs.length -1){
+                        return;
+                    }
+                    if(input.value.trim().length == 0){
+                        errorLabel.textContent = "Only digits are allowed!"
+                        return;
+                    }
+                    input.nextElementSibling.focus();
+                }else{
+                    errorLabel.textContent = "Only digits are allowed!"
+                }
+                if(e.key == 'Backspace' || e.key == 'Delete'){
+                    errorLabel.textContent = "";
+                    if(idx == 0){
+                        return;
+                    }
+                    input.previousElementSibling.focus();
+                }
+            });
+        });
+    </script>
+
+    <script>
+        const otpInputs = document.querySelectorAll('.otp-input');
+    const submitOtpButton = document.getElementById('submitOtpButton');
+    const otpErrorLabel = document.getElementById('otpErrorLabel');
+
+    otpInputs.forEach(input => {
+        input.addEventListener('input', function() {
+            // Remove non-numeric characters if any
+            this.value = this.value.replace(/[^0-9]/g, '');
+
+            // Check if all inputs are filled with valid digits
+            const allFilled = Array.from(otpInputs).every(input => input.value !== '');
+
+            if (allFilled) {
+                submitOtpButton.removeAttribute('disabled');
+                otpErrorLabel.style.display = 'none'; // Hide error message if all inputs are filled
+            } else {
+                submitOtpButton.setAttribute('disabled', true);
+                otpErrorLabel.style.display = 'block'; // Show error message if not all inputs are filled
+            }
+        });
+    });
+    </script>
+</body>
+</html>

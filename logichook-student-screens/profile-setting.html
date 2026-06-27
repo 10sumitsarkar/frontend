@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Profile Setting</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+         <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/dark-style.css">
+    </head>
+
+    <body>
+                <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <div class="d-flex align-items-center gap-4">
+                        <div class="user d-flex align-items-center gap-2">
+                            <label class="user-circle fw-semibold fs-20">JD</label>
+                            <div>
+                                <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                                <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                            </div>
+                        </div>
+                        <button class="btn mode-button px-1" id="mode-button">
+                            <img src="images/icons/icon-dark-light-white.svg" width="32" height="32" alt="Light Mode" loading="lazy">
+                            <img src="images/icons/icon-dark-light.svg" width="32" height="32" alt="Dark Mode" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Left part start -->
+        <aside class="aside-area">
+            <button class="sidebar-collapse-btn"><img src="images/icons/collapse-btn.svg" alt="Collapse Button"></button>
+            <div class="scroll-div pt-5">
+                <a href="index.html">
+                    <img src="images/icons/dashboard.svg" alt="Dashboard">
+                    Dashboard</a>
+                <a href="learning.html">
+                    <img src="images/icons/courses.svg" alt="Learning">
+                    Learning</a>
+                <a href="exams.html">
+                    <img src="images/icons/exam.svg" alt="Exams">
+                    Exams</a>
+                <a href="quiz.html">
+                    <img src="images/icons/quiz.svg" alt="Quiz">
+                    Quiz</a>
+                <a href="javascript:void(0)">
+                    <img src="images/icons/my-progress.svg" alt="My Progress">
+                    My Progress</a>
+                <a href="javascript:void(0)">
+                    <img src="images/icons/subscription.svg" alt="Subscription">
+                    Subscription</a>
+                <a href="javascript:void(0)" class="active">
+                    <img src="images/icons/account-setting.svg" alt="Account Settings">
+                    Account Settings</a>
+            </div>
+        </aside>
+        <!-- Left part end -->
+
+        <!-- Right part start -->
+        <div class="dashboard-right-part">
+            <div class="header-div">
+                <h1>Account Settings</h1>
+            </div>
+
+            <div class="add-edit-main-div pt-0">
+                <div class="profile-area-div">
+                    <div class="left-part">
+                        <div class="img-div">
+                            <div class="img">
+                                <img src="images/icons/default-user.svg" id="proImg" alt="User">
+                            </div>
+                            <input accept="image/*" type='file' id="imgInp" hidden />
+                            <label for="imgInp"><img src="images/icons/profile-edit-blue.svg" width="100" height="100" class="img-fluid" alt="Upload"></label>
+                        </div>
+                        <div>
+                            <p class="name">Priyanka Singh</p>
+                            <p class="address">sector 21, Dwarka, New Delhi, 110043</p>
+                        </div>
+                    </div>
+                    <div class="right-part">
+                        <button class="pro-edit-btn" data-bs-toggle="modal" data-bs-target="#warningModal">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.9083 12.0342V15.7342C15.9081 16.2577 15.7001 16.7597 15.3299 17.1299C14.9597 17.5001 14.4577 17.7081 13.9342 17.7084H4.26668C4.00648 17.7082 3.74886 17.6567 3.50863 17.5567C3.2684 17.4568 3.05029 17.3103 2.86684 17.1258C2.68339 16.9412 2.53822 16.7223 2.43965 16.4815C2.34109 16.2406 2.29109 15.9827 2.29252 15.7225V6.06586C2.29097 5.80606 2.34099 5.54854 2.4397 5.30823C2.5384 5.06791 2.68382 4.84957 2.86753 4.66587C3.05123 4.48216 3.26957 4.33674 3.50989 4.23804C3.7502 4.13933 4.00772 4.08931 4.26752 4.09086H7.96668" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M15.9083 7.49576L12.5041 4.09076M5.6958 13.1691V11.3649C5.69747 11.0674 5.8158 10.7816 6.02497 10.5708L13.9683 2.62743C14.0737 2.52085 14.1992 2.43624 14.3375 2.3785C14.4758 2.32075 14.6242 2.29102 14.7741 2.29102C14.924 2.29102 15.0724 2.32075 15.2108 2.3785C15.3491 2.43624 15.4746 2.52085 15.58 2.62743L17.3725 4.41993C17.479 4.52533 17.5637 4.65082 17.6214 4.78915C17.6792 4.92747 17.7089 5.07587 17.7089 5.22576C17.7089 5.37566 17.6792 5.52406 17.6214 5.66238C17.5637 5.80071 17.479 5.9262 17.3725 6.0316L9.42913 13.9749C9.21791 14.1847 8.93265 14.3029 8.63497 14.3041H6.8308C6.68169 14.3043 6.534 14.2751 6.3962 14.2181C6.25839 14.1612 6.13318 14.0776 6.02775 13.9722C5.92231 13.8667 5.83871 13.7415 5.78175 13.6037C5.72479 13.4659 5.69558 13.3182 5.6958 13.1691Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            Edit Profile</button>
+                    </div>
+                </div>
+                <div class="col-md-8 mx-auto pt-2 pb-3">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <label for="fName" class="mb-2 inp-label">First Name</label>
+                                <div class="w-100">
+                                    <input type="text" id="fName" class="form-control ps-3 custom-form-control" placeholder="First Name" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="lName" class="mb-2 inp-label">Last Name</label>
+                                <div class="w-100">
+                                    <input type="text" id="lName" class="form-control ps-3 custom-form-control" placeholder="Last Name" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="email" class="mb-2 inp-label">Email Address</label>
+                                <div class="w-100 locked">
+                                    <input type="email" id="email" class="form-control ps-3 custom-form-control" value="priyanka@gmail.com" placeholder="Email Address" readonly>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="phone" class="mb-2 inp-label">Phone</label>
+                                <div class="w-100">
+                                    <input type="tel" id="phone" class="form-control ps-3 custom-form-control" maxlength="10" placeholder="Phone" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="gender" class="mb-2 inp-label">Gender</label>
+                                <div class="w-100 position-relative">
+                                    <select name="" id="gender" class="form-control custom-form-control form-select ps-3" disabled>
+                                        <option value="" hidden>Select Gender</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                    </select>
+                                    <i class="icon-right"><img src="images/icons/down-chevron.svg" class="img-fluid" alt="Chevron"></i>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="dob" class="mb-2 inp-label">Date of Birth</label>
+                                <div class="w-100 position-relative">
+                                    <input type="date" id="dob" class="form-control ps-3 custom-form-control custom-date-input" maxlength="10" placeholder="DOB" disabled>
+                                    <label for="dob" id="formattedDate">DOB</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="address" class="mb-2 inp-label">Address</label>
+                                <div class="w-100 position-relative">
+                                    <input type="text" id="address" class="form-control ps-3 custom-form-control" maxlength="10" placeholder="Address" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="city" class="mb-2 inp-label">City</label>
+                                <div class="w-100 position-relative">
+                                    <input type="text" id="city" class="form-control ps-3 custom-form-control" maxlength="10" placeholder="City" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="state" class="mb-2 inp-label">State</label>
+                                <div class="w-100 position-relative">
+                                    <input type="text" id="state" class="form-control ps-3 custom-form-control" maxlength="10" placeholder="State" disabled>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="pincode" class="mb-2 inp-label">Pincode</label>
+                                <div class="w-100 position-relative">
+                                    <input type="text" id="pincode" class="form-control ps-3 custom-form-control" maxlength="10" placeholder="Pincode" disabled>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12 mb-4">
+                                <label for="interest" class="mb-2 inp-label">Interest</label>
+                                <div class="w-100 position-relative">
+                                    <div class="interests-container disabled">
+                                        <div class="interests-input">
+                                            <span class="interest-placeholder">Select your interests!</span>
+                                            <div class="all-chips-div" id="selected-tags"></div>
+                                            <span id="more-tags" class="hidden-chips">(3 more)</span>
+                                        </div>
+
+                                        <div class="interests-dropdown">
+                                            <div class="interest-dropdown-header">
+                                                <p>Choose Your Interests</p>
+                                                <button id="dropdown-close">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="16" viewBox="0 0 15 16" fill="none">
+                                                        <path d="M8.99599 7.99996L14.7099 1.76969C15.0817 1.36443 15.0817 0.709194 14.7099 0.30394C14.3382 -0.101313 13.7373 -0.101313 13.3656 0.30394L7.65152 6.53421L1.93764 0.30394C1.56579 -0.101313 0.965016 -0.101313 0.59334 0.30394C0.221491 0.709194 0.221491 1.36443 0.59334 1.76969L6.30722 7.99996L0.59334 14.2302C0.221491 14.6355 0.221491 15.2907 0.59334 15.696C0.778569 15.8981 1.02212 15.9997 1.26549 15.9997C1.50886 15.9997 1.75224 15.8981 1.93764 15.696L7.65152 9.46571L13.3656 15.696C13.551 15.8981 13.7944 15.9997 14.0377 15.9997C14.2811 15.9997 14.5245 15.8981 14.7099 15.696C15.0817 15.2907 15.0817 14.6355 14.7099 14.2302L8.99599 7.99996Z" fill="#ABC1C9" />
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                            <input type="text" placeholder="Search..." id="dropdown-search" />
+                                            <div class="interests-options-div">
+                                                <!-- Interests options go here -->
+                                                <span class="interest-options">Web Development</span>
+                                                <span class="interest-options">Web Designing</span>
+                                                <span class="interest-options">UI/UX</span>
+                                            </div>
+                                            <button id="interest-done-btn">Done</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12 mb-4">
+                                <label for="pincode" class="mb-2 inp-label">Bio</label>
+                                <div class="w-100 position-relative">
+                                    <textarea id="pincode" class="form-control ps-3 custom-form-control" placeholder="Write something about your self..." disabled></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="mt-4 mx-auto text-center">
+                            <button class="btn blue-btn px-5 text-bold d-none">Submit Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Right part end -->
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/bootstrap-datepicker.min.js"></script>
+        <script src="js/mode.js"></script>
+
+        <script>
+            // Sidebar collapse start
+            const sidebarBtn = document.querySelector('.sidebar-collapse-btn')
+            if (sidebarBtn) {
+                sidebarBtn.addEventListener('click', (e) => {
+                    const sideBarDiv = e.target.closest('.aside-area')
+                    if (sideBarDiv.classList.contains("collapsed")) {
+                        e.target.closest('.aside-area').classList.remove('collapsed')
+                    }
+                    else {
+                        e.target.closest('.aside-area').classList.add('collapsed')
+                    }
+
+                })
+            }
+
+            // Sidebar not show when screen size less than 992px start
+            function toggleSidebarOnResize() {
+                const sidebar = document.querySelector('.aside-area');
+                if (window.innerWidth < 991) {
+                    sidebar.classList.add('collapsed');
+                } else {
+                    sidebar.classList.remove('collapsed');
+                }
+            }
+
+            // Run on page load and on window resize
+            window.addEventListener('load', toggleSidebarOnResize);
+            window.addEventListener('resize', toggleSidebarOnResize);
+
+            // Img Preview
+
+            imgInp.onchange = evt => {
+                const [file] = imgInp.files
+                if (file) {
+                    proImg.src = URL.createObjectURL(file)
+                }
+            }
+
+            // Date input formate
+            // Fallback for browsers that support `showPicker`
+            document.getElementById('dob').addEventListener('focus', function () {
+                if (this.showPicker) {
+                    this.showPicker();
+                }
+            });
+
+            const dob = document.getElementById('dob');
+            const formattedDateSpan = document.getElementById('formattedDate');
+
+            dob.addEventListener('change', function () {
+                const selectedDate = new Date(this.value);
+
+                const options = { month: 'long', day: 'numeric', year: 'numeric' };
+                const formattedDate = selectedDate.toLocaleDateString('en-US', options);
+
+                formattedDateSpan.textContent = formattedDate;
+                formattedDateSpan.classList.add('selected')
+            });
+
+
+            // Interest
+            const interestsInput = document.querySelector(".interests-input");
+            const selectedTagsContainer = document.getElementById("selected-tags");
+            const interestsPopup = document.querySelector(".interests-dropdown");
+            const interestsOptions = document.querySelectorAll(".interest-options");
+            const doneBtn = document.getElementById("interest-done-btn");
+            const moreTags = document.getElementById("more-tags");
+
+            let selectedTags = [];
+
+            // Function to get the selected tags array
+            function onSelectedTagsChange(updatedTags) {
+                console.log("Selected tags updated:", updatedTags);
+            }
+
+            // Show popup when the interests input area is clicked, but not on chips
+            interestsInput.addEventListener("click", function (event) {
+                if (!event.target.classList.contains("interest-tag") && !event.target.classList.contains("remove-tag")) {
+                    interestsPopup.style.display = "block";
+                }
+            });
+
+            // Show popup when "+ more" is clicked
+            moreTags.addEventListener("click", function () {
+                interestsPopup.style.display = "block";
+            });
+
+            // Hide popup and add chips when "Done" is clicked
+            doneBtn.addEventListener("click", function () {
+                interestsPopup.style.display = "none";
+                updateSelectedTagsContainer();
+            });
+
+            // Toggle selection of interest options
+            interestsOptions.forEach(function (option) {
+                option.addEventListener("click", function () {
+                    if (option.classList.contains("selected")) {
+                        option.classList.remove("selected");
+                        selectedTags = selectedTags.filter((t) => t !== option.textContent);
+                    } else {
+                        option.classList.add("selected");
+                        selectedTags.push(option.textContent);
+                    }
+                    updateSelectedTagsContainer();
+                    onSelectedTagsChange(selectedTags);
+                });
+            });
+
+            // Search functionality
+            const popupSearch = document.getElementById("dropdown-search");
+            popupSearch.addEventListener("input", function () {
+                const searchTerm = popupSearch.value.toLowerCase();
+                interestsOptions.forEach(function (option) {
+                    if (option.textContent.toLowerCase().includes(searchTerm)) {
+                        option.style.display = "inline-block";
+                    } else {
+                        option.style.display = "none";
+                    }
+                });
+            });
+
+            // Function to update the selected tags container
+            function updateSelectedTagsContainer() {
+                // Clear the existing tags
+                selectedTagsContainer.innerHTML = "";
+
+                // Add the new tags to the container
+                selectedTags.forEach(function (text, index) {
+                    if (index < 2) {
+                        const tag = document.createElement("span");
+                        tag.className = "interest-tag";
+                        tag.innerHTML = `
+            ${text}<span class="remove-tag">&times;</span>`;
+                        tag.querySelector(".remove-tag").addEventListener("click", function () {
+                            removeTag(text);
+                        });
+                        selectedTagsContainer.appendChild(tag);
+                    }
+                });
+
+                // Update the +more button and hide/show the placeholder
+                updateMoreTags();
+                hidePlaceholder();
+            }
+
+            // Function to remove a tag
+            function removeTag(text) {
+                selectedTags = selectedTags.filter((t) => t !== text);
+
+                // Remove from both selected tags array and UI
+                const matchingOption = [...interestsOptions].find(
+                    (opt) => opt.textContent === text
+                );
+                if (matchingOption) {
+                    matchingOption.classList.remove("selected");
+                }
+
+                // Update the container and notify the change
+                updateSelectedTagsContainer();
+                onSelectedTagsChange(selectedTags);
+            }
+
+            // Function to update the "+ more" tag visibility
+            function updateMoreTags() {
+                const visibleTags = Math.min(2, selectedTags.length);
+                const hiddenChipsTags = selectedTags.length - visibleTags;
+
+                if (hiddenChipsTags > 0) {
+                    moreTags.textContent = `(${hiddenChipsTags} more)`;
+                    moreTags.classList.remove("hidden-chips");
+                } else {
+                    moreTags.classList.add("hidden-chips");
+                }
+            }
+
+            // Function to hide or show the placeholder
+            function hidePlaceholder() {
+                const placeholder = document.querySelector(".interest-placeholder");
+                if (selectedTags.length > 0) {
+                    placeholder.classList.add("d-none");
+                } else {
+                    placeholder.classList.remove("d-none");
+                }
+            }
+
+            // Dropdown close on click on dropdown cross button
+            var dropdownCloseBtn = document.getElementById("dropdown-close");
+            dropdownCloseBtn.addEventListener("click", (e) => {
+                interestsPopup.style.display = "none";
+            });
+
+            // Edit profile 
+           
+const editProfileButton = document.querySelector('.pro-edit-btn');
+const submitButton = document.querySelector('.blue-btn');
+const inputs = document.querySelectorAll('input, select, textarea');
+const interestsContainer = document.querySelector('.interests-container');
+
+// Add click event listener for the 'Edit Profile' button
+editProfileButton.addEventListener('click', function () {
+    // Change button text to 'Editing...'
+    editProfileButton.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M15.9083 12.0342V15.7342C15.9081 16.2577 15.7001 16.7597 15.3299 17.1299C14.9597 17.5001 14.4577 17.7081 13.9342 17.7084H4.26668C4.00648 17.7082 3.74886 17.6567 3.50863 17.5567C3.2684 17.4568 3.05029 17.3103 2.86684 17.1258C2.68339 16.9412 2.53822 16.7223 2.43965 16.4815C2.34109 16.2406 2.29109 15.9827 2.29252 15.7225V6.06586C2.29097 5.80606 2.34099 5.54854 2.4397 5.30823C2.5384 5.06791 2.68382 4.84957 2.86753 4.66587C3.05123 4.48216 3.26957 4.33674 3.50989 4.23804C3.7502 4.13933 4.00772 4.08931 4.26752 4.09086H7.96668" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /> <path d="M15.9083 7.49576L12.5041 4.09076M5.6958 13.1691V11.3649C5.69747 11.0674 5.8158 10.7816 6.02497 10.5708L13.9683 2.62743C14.0737 2.52085 14.1992 2.43624 14.3375 2.3785C14.4758 2.32075 14.6242 2.29102 14.7741 2.29102C14.924 2.29102 15.0724 2.32075 15.2108 2.3785C15.3491 2.43624 15.4746 2.52085 15.58 2.62743L17.3725 4.41993C17.479 4.52533 17.5637 4.65082 17.6214 4.78915C17.6792 4.92747 17.7089 5.07587 17.7089 5.22576C17.7089 5.37566 17.6792 5.52406 17.6214 5.66238C17.5637 5.80071 17.479 5.9262 17.3725 6.0316L9.42913 13.9749C9.21791 14.1847 8.93265 14.3029 8.63497 14.3041H6.8308C6.68169 14.3043 6.534 14.2751 6.3962 14.2181C6.25839 14.1612 6.13318 14.0776 6.02775 13.9722C5.92231 13.8667 5.83871 13.7415 5.78175 13.6037C5.72479 13.4659 5.69558 13.3182 5.6958 13.1691Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /> </svg> Editing...';
+
+    // Enable all input fields by removing the 'disabled' attribute
+    inputs.forEach(input => {
+        input.removeAttribute('disabled');
+    });
+
+    // Enable interests selection by removing the 'disabled' class
+    interestsContainer.classList.remove('disabled');
+
+    // Show the 'Submit Now' button by adding 'd-block' and removing 'd-none'
+    submitButton.classList.remove('d-none');
+});
+
+        </script>
+
+    </body>
+</html>

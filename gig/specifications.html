@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/new-css.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font and font awesome CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>GIG - Specifications</title>
+</head>
+
+<body>
+    <!-- -------------------------
+            Nav Area Start
+     ------------------------- -->
+    <header class="navHeader">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo/logo.png" alt="logo">
+                    <span class="navlnerht"></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"  aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="fa-solid fa-bars text-white"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Orders</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Specifications</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Billing</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="d-flex align-items-center justify-content-center">
+                            <!-- Profile dropdown start -->
+                            <div class="navUserDrpdwn">
+                                <a class="nav-link usriconNav" aria-current="page" href="#"> <img src="images/icons/nav-user-icon.svg" alt="">&nbsp;&nbsp;Mike Roser<i class="fa-solid fa-caret-down text-white ms-2"></i></a>
+                                <div class="navUsrDrpLnk">
+                                    <div class="mobusrproscrl">
+                                        <a href="javascript:void(0)">My Profile</a>
+                                        <a href="javascript:void(0)">Change Password</a>
+                                        <a href="javascript:void(0)">Log Out</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Profile dropdown end -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- -------------------------
+        Create order section Start
+     ------------------------- -->
+    <section>
+        <div class="crtodrcntnr">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+                        <div class="crtordrhdng">
+                            <h3 class="montserrat-font bold-fw">Create Order</h3>
+                            <p>Enjoy your first 1 retouch image for free</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------
+  Create order section end
+-------------------------- -->
+
+    <!-- -------------------------
+  Create order Tabs 
+-------------------------- -->
+
+    <section class="mt-4 pb-5">
+        <div class="container">
+            <div class="row gx-3 sticky-row">
+                <div class="col-md-4 mb-2">
+                    <a href="upload-images.html" class="nav-link create-order-tab active">
+                        <span>1</span>
+                        <label>Upload Images</label>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <a href="specifications.html" class="nav-link create-order-tab active">
+                        <span>2</span>
+                        <label>Specifications</label>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <a href="confirm-and-payment.html" class="nav-link create-order-tab">
+                        <span>3</span>
+                        <label>Confirm & Payment</label>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center pt-4 mt-2 pb-2">
+                <h4 class="fs-24 medium-fw">Select Specifications for images</h4>
+                <p>Choose specifications as per your need to apply on images</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="nav flex-column nav-pills create-tab-pills me-3 w-100" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                        <a class="nav-link active d-flex flex-column align-items-center" id="lastSpecifications-tab" data-bs-toggle="pill" data-bs-target="#lastSpecifications" type="button" role="tab" aria-controls="lastSpecifications" aria-selected="true">
+                            <label class="medium-fw">Last Used/Created Specifications</label>
+                        </a>
+                        <a class="nav-link d-flex flex-column align-items-center" id="popularSpecifications-tab" data-bs-toggle="pill" data-bs-target="#popularSpecifications" type="button" role="tab" aria-controls="popularSpecifications" aria-selected="false">
+                            <label class="medium-fw">Popular Specifications</label>
+                        </a>
+                        <a class="nav-link d-flex flex-column align-items-center" id="customSpecificaitons-tab" data-bs-toggle="pill" data-bs-target="#customSpecificaitons" type="button" role="tab" aria-controls="customSpecificaitons" aria-selected="false">
+                            <label class="medium-fw">Advance/Custom Specifications</label>
+                        </a>
+                        <a class="nav-link d-flex flex-column align-items-center" id="retouchingServices-tab" data-bs-toggle="pill" data-bs-target="#retouchingServices" type="button" role="tab" aria-controls="retouchingServices" aria-selected="false">
+                            <label class="medium-fw">Retouching Services</label>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="tab-content py-4 py-lg-0 py-md-0">
+                        <!--  -->
+                        <div class="tab-pane fade active show h-100" id="lastSpecifications" role="tabpanel" aria-labelledby="lastSpecifications-tab">
+                            <div class="specification-div">
+                                <h5 class="semi-bold-fw green-clr text-center fs-20">Last Used / Created Specifications</h5>
+
+                                <div class="row mt-4">
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio1" hidden>
+                                            <label for="radio1" class="spec-label">
+                                                <img src="images/spec-1.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Particles</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 1</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio2" hidden>
+                                            <label for="radio2" class="spec-label">
+                                                <img src="images/spec-2.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Tiny Particles</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>png</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 2</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio3" hidden>
+                                            <label for="radio3" class="spec-label">
+                                                <img src="images/spec-3.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Wooden</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 3</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio4" hidden>
+                                            <label for="radio4" class="spec-label">
+                                                <img src="images/spec-4.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Animal</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Animal Planet</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio5" hidden>
+                                            <label for="radio5" class="spec-label">
+                                                <img src="images/spec-5.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Transparent</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>png</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Transparent BG</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio6" hidden>
+                                            <label for="radio6" class="spec-label">
+                                                <img src="images/spec-6.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Master Card</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>png</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">MasterCard</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+                        <div class="tab-pane fade h-100" id="popularSpecifications" role="tabpanel" aria-labelledby="popularSpecifications-tab">
+                            <div class="specification-div">
+                                <h5 class="semi-bold-fw green-clr text-center fs-20">Popular Specifications</h5>
+                                <div class="row mt-4">
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio7" hidden>
+                                            <label for="radio7" class="spec-label">
+                                                <img src="images/spec-7.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Colorful</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 4</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio8" hidden>
+                                            <label for="radio8" class="spec-label">
+                                                <img src="images/spec-8.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Dark BG</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 5</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio9" hidden>
+                                            <label for="radio9" class="spec-label">
+                                                <img src="images/spec-9.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Fruit</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 6</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio10" hidden>
+                                            <label for="radio10" class="spec-label">
+                                                <img src="images/spec-10.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Plain BG</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specificaiton 7</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio11" hidden>
+                                            <label for="radio11" class="spec-label">
+                                                <img src="images/spec-11.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Drawing</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 8</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio12" hidden>
+                                            <label for="radio12" class="spec-label">
+                                                <img src="images/spec-12.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Universe</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>png</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 9</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <button class="btn common-green-btn">Show More</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+                        <div class="tab-pane fade h-100" id="customSpecificaitons" role="tabpanel"
+                            aria-labelledby="customSpecificaitons-tab">
+                            <div class="specification-div">
+                                <div class="d-flex justify-content-between mb-3 align-items-center">
+                                    <h5 class="semi-bold-fw green-clr text-center fs-20 mb-0">Advance/Custom Specifications</h5>
+                                    <button class="btn common-green-outline-btn" data-bs-toggle="collapse" href="#customCollapse" role="button" aria-expanded="false" aria-controls="customCollapse">Create New</button>
+                                </div>
+
+                                <div class="row mt-4">
+                                    <div class="col-md-12 pb-2 mb-4">
+                                        <div class="sky-border collapse" id="customCollapse">
+                                            <div class="row">
+                                                <div class="col-sm-4">
+                                                    <div class="custom-specification-card" data-bs-target="#customSpecificationModal1" data-bs-toggle="modal">
+                                                        <img src="images/icons/custom-1.svg" class="img-fluid" alt="GIG Custom Specification">
+                                                        <h6 class="semi-bold-fw mt-3">Marketplace</h6>
+                                                        <p>Just tell us which website you plan on using your images (Amazon, Google, Rakuten...) and we will take care of the rest.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="col-sm-4">
+                                                    <div class="custom-specification-card" data-bs-target="#customSpecificationModal2" data-bs-toggle="modal">
+                                                        <img src="images/icons/custom-2.svg" class="img-fluid" alt="GIG Custom Specification">
+                                                        <h6 class="semi-bold-fw mt-3">Readymade</h6>
+                                                        <p>White background, Square resizing, Shadows, Just the basics readymade specification.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="col-sm-4">
+                                                    <div class="custom-specification-card" data-bs-target="#customSpecificationModal3" data-bs-toggle="modal">
+                                                        <img src="images/icons/custom-3.svg" class="img-fluid" alt="GIG Custom Specification">
+                                                        <h6 class="semi-bold-fw mt-3">Customize</h6>
+                                                        <p>If you want to tell us the details and want cutomize specification, use the advanced options.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio13" hidden>
+                                            <label for="radio13" class="spec-label">
+                                                <img src="images/spec-13.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Stylish</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Nice Style</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio14" hidden>
+                                            <label for="radio14" class="spec-label">
+                                                <img src="images/spec-14.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Fair</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>png</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Fair</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="spec-card">
+                                            <input type="radio" name="radio" class="spec-radio-input" id="radio15" hidden>
+                                            <label for="radio15" class="spec-label">
+                                                <img src="images/spec-3.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                                <div class="spec-details">
+                                                    <div class="row">
+                                                        <div class="col">
+                                                            <div>Background</div>
+                                                            <span>Wooden</span>
+                                                        </div>
+                                                        <div class="col text-end">
+                                                            <div>Image Type</div>
+                                                            <span>jpg</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                                <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                            </label>
+                                            <p class="mb-0 fs-18 text-center pt-1">Specification 3</p>
+                                        </div>
+                                    </div>                                   
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+
+                        <div class="tab-pane fade h-100" id="retouchingServices" role="tabpanel" aria-labelledby="retouchingServices-tab">
+                            <div class="accordion retouching-accordion" id="accordionExample">
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingOne">
+                                    <div class="accordion-button medium-fw" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        <span>Apparel Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch1">
+                                            <label class="form-check-label" for="retouch1">Select</label>
+                                        </div>
+                                    </div>
+                                  </h2>
+                                  <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-1.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingTwo">
+                                    <div class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <span>Baby and Newborn Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch2">
+                                            <label class="form-check-label" for="retouch2">Select</label>
+                                        </div>
+                                    </div>
+                                  </h2>
+                                  <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-2.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        <span>Baby Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch3">
+                                            <label class="form-check-label" for="retouch3">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-3.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingFour">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                        <span>Background Change</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch4">
+                                            <label class="form-check-label" for="retouch4">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-4.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingFive">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                        <span>Body Retouching</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch5">
+                                            <label class="form-check-label" for="retouch5">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-5.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="headingSix">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                        <span>Car Retouching</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch6">
+                                            <label class="form-check-label" for="retouch6">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-6.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading7">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                                        <span>Clipping Path</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch7">
+                                            <label class="form-check-label" for="retouch7">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-1.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading8">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                                        <span>Ecommerce Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch8">
+                                            <label class="form-check-label" for="retouch8">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-2.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading9">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                                        <span>Family Photography Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch9">
+                                            <label class="form-check-label" for="retouch9">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-3.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading10">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                                        <span>Fashion Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch10">
+                                            <label class="form-check-label" for="retouch10">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-4.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading11">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                                        <span>Food Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch11">
+                                            <label class="form-check-label" for="retouch11">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="heading11" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-5.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading12">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse12" aria-expanded="false" aria-controls="collapse12">
+                                        <span>Furniture Photo Retouching</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch12">
+                                            <label class="form-check-label" for="retouch12">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse12" class="accordion-collapse collapse" aria-labelledby="heading12" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-6.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading13">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse13" aria-expanded="false" aria-controls="collapse13">
+                                        <span>Headshot Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch13">
+                                            <label class="form-check-label" for="retouch13">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse13" class="accordion-collapse collapse" aria-labelledby="heading13" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-1.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading14">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse14" aria-expanded="false" aria-controls="collapse14">
+                                        <span>Image Masking Service</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch14">
+                                            <label class="form-check-label" for="retouch14">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse14" class="accordion-collapse collapse" aria-labelledby="heading14" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-2.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading15">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse15" aria-expanded="false" aria-controls="collapse15">
+                                        <span>Model Images Retouching Service</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch15">
+                                            <label class="form-check-label" for="retouch15">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse15" class="accordion-collapse collapse" aria-labelledby="heading15" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-3.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading16">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse16" aria-expanded="false" aria-controls="collapse16">
+                                        <span>Outsourcing the Photo Editing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch16">
+                                            <label class="form-check-label" for="retouch16">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse16" class="accordion-collapse collapse" aria-labelledby="heading16" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-4.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading17">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse17" aria-expanded="false" aria-controls="collapse17">
+                                        <span>Photo Airbrushing Service</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch17">
+                                            <label class="form-check-label" for="retouch17">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse17" class="accordion-collapse collapse" aria-labelledby="heading17" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-5.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading18">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse18" aria-expanded="false" aria-controls="collapse18">
+                                        <span>Photo Manipulation Service</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch18">
+                                            <label class="form-check-label" for="retouch18">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse18" class="accordion-collapse collapse" aria-labelledby="heading18" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-6.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading19">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse19" aria-expanded="false" aria-controls="collapse19">
+                                        <span>Photo Restoration</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch19">
+                                            <label class="form-check-label" for="retouch19">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse19" class="accordion-collapse collapse" aria-labelledby="heading19" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-1.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading20">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse20" aria-expanded="false" aria-controls="collapse20">
+                                        <span>Photography Post Processing</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch20">
+                                            <label class="form-check-label" for="retouch20">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse20" class="accordion-collapse collapse" aria-labelledby="heading20" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-2.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading21">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse21" aria-expanded="false" aria-controls="collapse21">
+                                        <span>Product Photography</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch21">
+                                            <label class="form-check-label" for="retouch21">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse21" class="accordion-collapse collapse" aria-labelledby="heading21" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-3.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="heading22">
+                                    <button class="accordion-button medium-fw collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse22" aria-expanded="false" aria-controls="collapse22">
+                                        <span>Web Optimized Images</span>
+                                        <div class="form-check custom-form-check select-form-check me-5">
+                                            <input class="form-check-input" type="radio" name="retouching" id="retouch22">
+                                            <label class="form-check-label" for="retouch22">Select</label>
+                                        </div>
+                                    </button>
+                                  </h2>
+                                  <div id="collapse22" class="accordion-collapse collapse" aria-labelledby="heading22" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="text-center">
+                                            <img src="images/specifications/retouch-4.png" class="img-fluid" alt="GIG Retouching">
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 d-flex flex-wrap justify-content-between align-items-end">
+                        <div class="GoBckBtn mb-5 mb-md-0">
+                            <a href="upload-images.html"><button class="btn form-control"><img src="images/icons/left-chevrolate.svg" alt="">&nbsp;&nbsp;&nbsp;Go Back</button></a>
+                        </div>
+                        <div class="d-flex flex-column align-items-center">
+                            <label class="montserrat-font bold-fw green-clr fs-20 mb-2">$5.00 <span class="medium-fw fs-16 common-clr">(6 Images)</span></label>
+                            <a href="confirm-and-payment.html" class="nav-link next-step-btn">Next Step: Confirm & Payment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="modal fade custom-modal" id="customSpecificationModal1" tabindex="-1" aria-labelledby="advanceSearchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">Create New Technical Specifications - <span class="green-clr">Marketplace</span></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <div class="form-group mb-3">
+                                <label for="keywords" class="form-label">Enter Name of Technical Specification</label>
+                                <input type="text" id="keywords" class="form-control custom-input" aria-describedby="keywords" placeholder="Specification 10">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <button class="btn custom-spec-btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#marketplace1" aria-expanded="false" aria-controls="marketplace1">Choose Marketplace</button>
+                                </div>
+                                <div class="col-md-6">
+                                    <button class="btn custom-spec-btn w-100 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#extras1" aria-expanded="false" aria-controls="extras1">Extras</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="pt-5 collapse show" id="marketplace1">
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec1" hidden>
+                                    <label for="radioSpec1" class="spec-label">
+                                        <img src="images/specifications/marketplace-1.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec2" hidden>
+                                    <label for="radioSpec2" class="spec-label">
+                                        <img src="images/specifications/marketplace-2.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec3" hidden>
+                                    <label for="radioSpec3" class="spec-label">
+                                        <img src="images/specifications/marketplace-3.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec4" hidden>
+                                    <label for="radioSpec4" class="spec-label">
+                                        <img src="images/specifications/marketplace-4.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec5" hidden>
+                                    <label for="radioSpec5" class="spec-label">
+                                        <img src="images/specifications/marketplace-5.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec6" hidden>
+                                    <label for="radioSpec6" class="spec-label">
+                                        <img src="images/specifications/marketplace-6.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec7" hidden>
+                                    <label for="radioSpec7" class="spec-label">
+                                        <img src="images/specifications/marketplace-7.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec8" hidden>
+                                    <label for="radioSpec8" class="spec-label">
+                                        <img src="images/specifications/marketplace-8.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="spec-card auto">
+                                    <input type="radio" name="radio" class="spec-radio-input" id="radioSpec9" hidden>
+                                    <label for="radioSpec9" class="spec-label">
+                                        <img src="images/specifications/marketplace-9.png" class="img-fluid" alt="GIG Specification">
+                                        <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                        <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-5 collapse" id="extras1">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Particulars</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="particular1">
+                                            <label class="form-check-label" for="particular1">Invisible Mannequin 3D (+ $1.00)</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="particular2">
+                                            <label class="form-check-label" for="particular2">Color Adjustment (+ $0.50)</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Shadow</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="shadow" id="shadow1">
+                                            <label class="form-check-label" for="shadow1">No Shadow</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow2">
+                                            <label class="form-check-label" for="shadow2">Natural Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow3">
+                                            <label class="form-check-label" for="shadow3">Cast Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow4">
+                                            <label class="form-check-label" for="shadow4">Drop Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow5">
+                                            <label class="form-check-label" for="shadow5">Reflection Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Clipping Path</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath1">
+                                            <label class="form-check-label" for="clipPath1">No Clipping</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath2">
+                                            <label class="form-check-label" for="clipPath2">Clipping path for textwrap + Mask (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath3">
+                                            <label class="form-check-label" for="clipPath3">Clipping path (hand drawn) (+ $0.50)</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>              
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn common-green-btn">SUBMIT</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="modal fade custom-modal" id="customSpecificationModal2" tabindex="-1" aria-labelledby="advanceSearchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">Create New Technical Specifications - <span class="green-clr">Readymade</span></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <div class="form-group mb-3">
+                                <label for="keywords" class="form-label">Choose one of the Readymade Specifications</label>
+                                <input type="text" id="keywords" class="form-control custom-input" aria-describedby="keywords" placeholder="Specification 10">
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="pt-3">
+                        <div class="specification-div">
+
+                            <div class="row mt-4">
+                                <div class="col-md-4 mb-4">
+                                    <div class="spec-card">
+                                        <input type="radio" name="radio" class="spec-radio-input" id="readymade1" hidden>
+                                        <label for="readymade1" class="spec-label">
+                                            <img src="images/spec-1.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                            <div class="spec-details">
+                                                <div class="row">
+                                                    <div class="col">
+                                                        <div>Background</div>
+                                                        <span>Particles</span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <div>Image Type</div>
+                                                        <span>jpg</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                            <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                        </label>
+                                        <p class="mb-0 fs-18 text-center pt-1">Specification 1</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="spec-card">
+                                        <input type="radio" name="radio" class="spec-radio-input" id="readymade2" hidden>
+                                        <label for="readymade2" class="spec-label">
+                                            <img src="images/spec-2.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                            <div class="spec-details">
+                                                <div class="row">
+                                                    <div class="col">
+                                                        <div>Background</div>
+                                                        <span>Tiny Particles</span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <div>Image Type</div>
+                                                        <span>png</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                            <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                        </label>
+                                        <p class="mb-0 fs-18 text-center pt-1">Specification 2</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="spec-card">
+                                        <input type="radio" name="radio" class="spec-radio-input" id="readymade3" hidden>
+                                        <label for="readymade3" class="spec-label">
+                                            <img src="images/spec-3.png" class="img-fluid spec-img" alt="GIG Specification">
+
+                                            <div class="spec-details">
+                                                <div class="row">
+                                                    <div class="col">
+                                                        <div>Background</div>
+                                                        <span>Wooden</span>
+                                                    </div>
+                                                    <div class="col text-end">
+                                                        <div>Image Type</div>
+                                                        <span>jpg</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <span class="middle-circle"><img src="images/icons/check-black.svg" class="img-fluid" alt="Check"></span>
+                                            <span class="check-circle"><img src="images/icons/check-white.svg" class="img-fluid" alt="Check"></span>
+                                        </label>
+                                        <p class="mb-0 fs-18 text-center pt-1">Specification 3</p>
+                                    </div>
+                                </div>
+                               
+                               
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>              
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn common-green-btn">SUBMIT</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade custom-modal" id="customSpecificationModal3" tabindex="-1" aria-labelledby="advanceSearchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">Create New Technical Specifications - <span class="green-clr">Customize</span></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <div class="form-group mb-3">
+                                <label for="keywords" class="form-label">Enter Name of Technical Specification</label>
+                                <input type="text" id="keywords" class="form-control custom-input" aria-describedby="keywords" placeholder="Specification 10">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <button class="btn custom-spec-btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#generalSetting" aria-expanded="false" aria-controls="generalSetting">General Settings</button>
+                                </div>
+                                <div class="col-md-6">
+                                    <button class="btn custom-spec-btn w-100 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#moreSetting" aria-expanded="false" aria-controls="moreSetting">More Settings</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="pt-5 collapse show" id="generalSetting">
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <h6 class="fs-18 medium-fw bb-heading">File type</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="filetype" id="jpg">
+                                            <label class="form-check-label" for="jpg">jpg</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="filetype" id="png">
+                                            <label class="form-check-label" for="png">png</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="filetype" id="psd">
+                                            <label class="form-check-label" for="psd">psd</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="filetype" id="tiff">
+                                            <label class="form-check-label" for="tiff">tiff</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="filetype" id="eps">
+                                            <label class="form-check-label" for="eps">eps</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Background</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="asIs">
+                                            <label class="form-check-label" for="asIs">As Is</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="white">
+                                            <label class="form-check-label" for="white">White</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="transparent">
+                                            <label class="form-check-label" for="transparent">Transparent</label>
+                                        </div>
+                                    </li>
+                                </ul>
+
+                                <h6 class="fs-18 medium-fw bb-heading pt-3">Margin</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="asIs2">
+                                            <label class="form-check-label" for="asIs2">As Is</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="percent">
+                                            <label class="form-check-label" for="percent">Percent</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="pixel">
+                                            <label class="form-check-label" for="pixel">Pixel</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Sizing</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="asIs3">
+                                            <label class="form-check-label" for="asIs3">As Is</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="aspectRatio">
+                                            <label class="form-check-label" for="aspectRatio">Aspect Ratio</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="exactSize">
+                                            <label class="form-check-label" for="exactSize">Exact Size</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="cropTight">
+                                            <label class="form-check-label" for="cropTight">Crop Tightly</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="background" id="useMinMax">
+                                            <label class="form-check-label" for="useMinMax">Use Min/Max Setting</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-5 collapse" id="moreSetting">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Extras</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="invisible">
+                                            <label class="form-check-label" for="invisible">Invisible Mannequin 3D (+ $1.00)</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="colorAdjustment">
+                                            <label class="form-check-label" for="colorAdjustment">Color Adjustment (+ $0.50)</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Shadow</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="shadow" id="shadow11">
+                                            <label class="form-check-label" for="shadow11">No Shadow</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow12">
+                                            <label class="form-check-label" for="shadow12">Natural Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow13">
+                                            <label class="form-check-label" for="shadow13">Cast Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow14">
+                                            <label class="form-check-label" for="shadow14">Drop Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="'shadow" id="shadow15">
+                                            <label class="form-check-label" for="shadow15">Reflection Shadow (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fs-18 medium-fw bb-heading">Clipping Path</h6>
+                                <ul class="nav flex-column">
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath11">
+                                            <label class="form-check-label" for="clipPath11">No Clipping</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath12">
+                                            <label class="form-check-label" for="clipPath12">Clipping path for textwrap + Mask (+ $0.50 )</label>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item mb-2">
+                                        <div class="form-check custom-form-check">
+                                            <input class="form-check-input" type="radio" name="clippingPath" id="clipPath13">
+                                            <label class="form-check-label" for="clipPath13">Clipping path (hand drawn) (+ $0.50)</label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>              
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn common-green-btn">SUBMIT</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- -------------------------
+  Create order Tabs End
+-------------------------- -->
+
+<!-- -----------------------------
+ Footer Area Start
+------------------------------ -->
+    <footer>
+        <div class="ftrDiv">
+            <p>Copyright 2019 GIG. All rights reserved</p>
+        </div>
+    </footer>
+<!-- -----------------------------
+ Footer Area End
+------------------------------ -->
+
+<!-- ---------------------
+    js code start here
+---------------------- -->
+    <!-- <script src="../js/company-pro-multi-select2.js"></script> -->
+    <!-- <script src="../js/custom.js"></script> -->
+</body>
+</html>

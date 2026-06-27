@@ -1,0 +1,928 @@
+@media (min-width: 991.99px) and (max-width: 1199.99px) {
+  .transaction-row-div {
+    display: block;
+  }
+  .transaction-row-div .col-lg-6 {
+    width: 100%;
+  }
+}
+@media (min-width: 767.99px) and (max-width: 1199.99px) {
+  .profile-main-section .profile-right-main-div {
+    padding: 35px 25px;
+  }
+  .our-all-astro-div .our-astro-each-main-div .our-astro-exp-price {
+    display: block;
+  }
+  .our-all-astro-div .our-astro-each-main-div .our-astro-exp-price p {
+    margin-bottom: 0.5rem;
+    width: 100%;
+  }
+  .our-all-astro-div .our-astro-each-main-div .our-astro-call-message {
+    display: block;
+  }
+  .our-all-astro-div .our-astro-each-main-div .our-astro-call-message a {
+    margin-bottom: 0.5rem;
+    width: 100%;
+  }
+  .live-astro-div .live-astro-each-main-div .live-astro-share-btn {
+    font-size: 0 !important;
+    border-radius: 50% !important;
+    width: 30px !important;
+    height: 30px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: transparent !important;
+    padding: 0 !important;
+  }
+  .live-astro-div .live-astro-each-main-div .live-astro-share-btn svg {
+    margin-left: 2px;
+  }
+  .astro-details-main-section .astro-details-right-main-div {
+    padding: 25px;
+  }
+}
+@media (min-width: 991.99px) {
+  .navbar-main-section nav .container .nav-search-list-div .mobile-bar-button-div {
+    display: none;
+  }
+}
+@media (max-width: 991.99px) {
+  .navbar-main-section {
+    padding: 10px 0;
+  }
+  .navbar-main-section nav .container .nav-search-list-div ul {
+    display: none;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div {
+    text-align: center;
+    margin-top: 1.5rem;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div p {
+    font-weight: 600;
+    font-size: 24px;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div ul li {
+    font-weight: 400;
+    font-size: 18px;
+    margin-top: 0.4rem;
+  }
+  .footer-main .footer-links-main-div .footer-contact-div {
+    text-align: center;
+  }
+  .footer-main .footer-links-main-div .footer-contact-div li a {
+    justify-content: center;
+  }
+  .footer-main .footer-links-main-div .footer-social-list {
+    justify-content: center;
+  }
+  .footer-main .footer-newslater-main-div {
+    display: block;
+    text-align: center;
+    width: 35rem;
+    margin-top: 2rem;
+  }
+  .footer-main .footer-newslater-main-div .footer-newslater-signup-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    width: 100%;
+  }
+  .footer-main .footer-newslater-main-div .footer-newslater-signup-form a {
+    position: relative;
+    display: block;
+    width: 7.8125rem;
+    height: 2.1875rem;
+    box-shadow: none;
+    outline: none;
+    color: #F79432;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.3125rem;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+  }
+  .desktop-nav-profile-btn {
+    display: none !important;
+  }
+  .transaction-main-div .transaction-date-filter {
+    justify-content: end !important;
+  }
+  .transaction-main-div .transaction-date-filter .trans-month-div a {
+    display: none !important;
+  }
+  .product-detail-main-section .product-full-details {
+    margin-top: 50px;
+  }
+  .product-detail-main-section .product-full-details h3 {
+    text-align: center;
+  }
+  .product-detail-main-section .product-full-details p {
+    text-align: center;
+  }
+  .product-detail-main-section .product-full-details a {
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    width: 225px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin: 0 auto;
+  }
+  .free-banner-section .free-each-banner {
+    display: block;
+  }
+  .free-banner-section .free-each-banner p:nth-child(1) {
+    text-align: center;
+    font-size: 24px;
+  }
+  .free-banner-section .free-each-banner p:nth-child(2) {
+    font-size: 24px;
+    text-align: center;
+  }
+  .free-banner-section .free-each-banner a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    width: 205px;
+    height: 45px;
+    text-decoration: none;
+    margin-top: 45px;
+    margin: 35px auto 0 auto;
+  }
+  .free-banner-section .free-each-banner img {
+    -o-object-fit: contain;
+       object-fit: contain;
+    display: block;
+    margin: 1rem auto 0 auto;
+  }
+  .panchang-content-main-div .panchang-search-filter-div {
+    display: block;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 75px;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-search-div {
+    display: flex;
+    justify-content: center;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 1rem;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a {
+    padding: 0 35px;
+    height: 42px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 16px;
+    gap: 5px;
+    text-decoration: none;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a span {
+    font-weight: 500;
+    font-size: 12px;
+  }
+}
+@media (max-width: 991.99px) and (min-width: 574.99px) {
+  .container {
+    max-width: 92% !important;
+  }
+}
+@media (max-width: 991.99px) and (min-width: 767.99px) {
+  .auth-main-section .auth-form-side p {
+    max-width: 100%;
+  }
+  .auth-main-section .auth-form-side .auth-Form-input-div {
+    width: 100%;
+  }
+  .auth-main-section .auth-form-side button.btn {
+    width: 100%;
+  }
+  .how-to-work-main-section .process-main .how-work-each-col .connected-line2 {
+    bottom: 5.5rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div {
+    width: 100%;
+    padding: 3.375rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-para {
+    font-size: 2rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-text-para {
+    font-size: 0.875rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-large-line {
+    width: 0.3125rem;
+  }
+  .wallet-each-pricing {
+    display: block !important;
+    justify-content: center !important;
+    text-align: center;
+  }
+  .wallet-each-pricing a {
+    display: block;
+    margin: 0 auto;
+    margin-top: 1rem;
+  }
+  .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown {
+    left: unset;
+    transform: unset;
+    right: 0 !important;
+    top: 9.5rem;
+  }
+}
+@media (min-width: 767.99px) {
+  .auth-main-section .auth-main-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .navbar-main-section nav .container .nav-search-list-div .nav-search-div.mobile-search-icon {
+    display: none;
+  }
+  .row-fl-md {
+    display: flex;
+    align-items: center;
+  }
+  .home-hero-main-section .home-hero-right img {
+    float: right;
+  }
+}
+@media (max-width: 767.99px) {
+  .padding-75 {
+    padding: 2.1875rem 0;
+  }
+  .heading-common {
+    display: block;
+    font-size: 1.75rem;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .header-with-button-div {
+    display: block;
+  }
+  .header-with-button-div a {
+    max-width: 260px;
+    height: 3rem;
+    font-size: 1.125rem;
+    margin: 2rem auto;
+  }
+  .header-with-button-div a img {
+    margin-top: 0.3125rem;
+  }
+  .auth-main-section {
+    padding-top: 2.75rem;
+  }
+  .auth-main-section .auth-main-row .auth-image-side {
+    order: 2;
+    margin-top: 3rem;
+  }
+  .auth-main-section .auth-form-side p {
+    max-width: 100%;
+  }
+  .auth-main-section .auth-form-side .auth-Form-input-div {
+    width: 100%;
+  }
+  .auth-main-section .auth-form-side button.btn {
+    width: 100%;
+  }
+  .top-header-main-section .top-header-main-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .top-header-main-section .top-header-main-div .top-header-contacts-div {
+    display: none;
+  }
+  .navbar-main-section nav .container .nav-search-list-div {
+    gap: 0.625rem;
+  }
+  .navbar-main-section nav .container .nav-search-list-div .nav-search-div.desktop-search-input {
+    display: none;
+  }
+  .home-hero-main-section .home-hero-left h1 {
+    font-size: 2.875rem;
+    text-align: center;
+  }
+  .home-hero-main-section .home-hero-left p {
+    text-align: center;
+  }
+  .home-hero-main-section .home-hero-left a {
+    display: flex;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .home-hero-main-section .home-hero-right {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+  .home-hero-main-section .home-hero-right img {
+    float: unset;
+  }
+  .how-to-work-main-section .head-top-para {
+    margin-top: 1.5625rem;
+  }
+  .how-to-work-main-section .process-wrap {
+    margin-top: 2.1875rem;
+  }
+  .how-to-work-main-section .process-wrap .process-main .how-work-each-col {
+    width: 50%;
+    margin-top: 3rem;
+  }
+  .how-to-work-main-section .process-wrap .process-main .how-work-each-col .connected-line {
+    display: none;
+  }
+  .how-to-work-main-section .process-wrap .process-main .how-work-each-col .connected-line2 {
+    display: none;
+  }
+  .banner-ads-main-section .menu-wrapper {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow-x: hidden;
+    overflow-y: hidden;
+  }
+  .banner-ads-main-section .menu {
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    margin: 0;
+    padding: 0;
+  }
+  .banner-ads-main-section .menu::-webkit-scrollbar {
+    width: 0;
+  }
+  .banner-ads-main-section .menu .item {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    padding: 1em;
+  }
+  .banner-ads-main-section .paddles {
+    display: none;
+  }
+  .banner-ads-main-section .paddle {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: 0;
+    width: 3em;
+    height: 3em;
+    border: 2px solid #F79432;
+    background: none;
+    border-radius: 50%;
+  }
+  .banner-ads-main-section .left-paddle {
+    left: 0;
+  }
+  .banner-ads-main-section .right-paddle {
+    right: 0;
+  }
+  .banner-ads-main-section .hidden {
+    display: none;
+  }
+  .banner-ads-main-section .print {
+    margin: auto;
+    max-width: 500px;
+  }
+  .banner-ads-main-section .print span {
+    display: inline-block;
+    width: 100px;
+  }
+  .banner-ads-main-section .banner-ads-main-div {
+    display: flex;
+    align-items: center;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 {
+    min-width: 100%;
+    background: linear-gradient(90deg, #EB4335 0%, #ECBC8D 100%);
+    border-radius: 0.3125rem;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 .first-time-offer-para {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 0px 15px 15px 0px;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #fff;
+    padding: 12px 25px;
+    margin: 15px 0 0 0;
+    margin-left: -0.8rem;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 .banner-ads-heading {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #fff;
+    margin: 1.75rem 0 0 0;
+    white-space: break-spaces;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 .banner-ads-price-para {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #fff;
+    margin: 0.3rem 0 0 0;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 a {
+    text-decoration: none;
+    width: 10.5rem;
+    height: 2.5rem;
+    left: 7.875rem;
+    background: #FF1400;
+    border: 1px solid #FF1400;
+    border-radius: 0.3125rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 1.125rem;
+    text-align: center;
+    color: #fff;
+    margin: 1.875rem 0 1.5625rem 0;
+  }
+  .banner-ads-main-section .banner-ads-main-div .ads-no1 a:hover {
+    border: 1px solid #FF1400;
+    background: #fff;
+    color: #FF1400;
+  }
+  .call-to-action-main-section .call-to-action-main-div {
+    width: 100%;
+    padding: 3.375rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div {
+    display: block !important;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras {
+    margin-top: 2.5rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-para {
+    font-size: 2.625rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-paras .count-text-para {
+    font-size: 0.875rem;
+    margin-top: 0.3125rem;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-counter-div .call-to-action-line {
+    display: none;
+  }
+  .call-to-action-main-section .call-to-action-main-div .call-to-action-large-line {
+    display: none;
+  }
+  .testimonial-main-section .head-top-para {
+    margin-top: 1.5625rem;
+  }
+  .footer-main .footer-links-main-div {
+    margin-top: 2rem;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div {
+    text-align: center;
+    margin-top: 1.5rem;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div p {
+    font-weight: 600;
+    font-size: 24px;
+  }
+  .footer-main .footer-links-main-div .footer-each-links-div ul li {
+    font-weight: 400;
+    font-size: 18px;
+    margin-top: 0.4rem;
+  }
+  .footer-main .footer-links-main-div .footer-contact-div {
+    text-align: center;
+  }
+  .footer-main .footer-links-main-div .footer-contact-div li a {
+    justify-content: center;
+  }
+  .footer-main .footer-links-main-div .footer-social-list {
+    justify-content: center;
+  }
+  .footer-main .footer-newslater-main-div {
+    display: block;
+    text-align: center;
+    width: 100%;
+    margin-top: 2rem;
+  }
+  .footer-main .footer-newslater-main-div .footer-newslater-signup-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    width: 100%;
+  }
+  .footer-main .footer-newslater-main-div .footer-newslater-signup-form a {
+    position: relative;
+    display: block;
+    width: 7.8125rem;
+    height: 2.1875rem;
+    box-shadow: none;
+    outline: none;
+    color: #F79432;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.3125rem;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+  }
+  .live-call-to-action-main-section .live-cta-main-div {
+    padding: 35px 15px;
+    border-radius: 10px;
+  }
+  .live-call-to-action-main-section .live-cta-main-div .live-cta-left-div p {
+    text-align: center;
+    font-size: 1.5rem;
+  }
+  .live-call-to-action-main-section .live-cta-main-div .live-cta-left-div a {
+    height: 45px;
+    width: 220px;
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 30px;
+  }
+  .live-call-to-action-main-section .live-cta-main-div .live-cta-left-div a img {
+    margin-top: 4px;
+  }
+  .ads-main-section .ads-main-div .ads-left-div {
+    padding: 1.25rem;
+  }
+  .ads-main-section .ads-main-div .ads-left-div p {
+    text-align: center;
+  }
+  .ads-main-section .ads-main-div .ads-left-div a {
+    margin: 2rem auto 0;
+  }
+  .ads-main-section .ads-main-div .ads-right-div {
+    display: none;
+  }
+  .profile-main-section .profile-right-main-div {
+    margin-top: 3rem;
+    padding: 35px 15px;
+  }
+  .profile-main-section .profile-right-main-div h1 {
+    text-align: center;
+  }
+  .profile-main-section .profile-right-main-div .my-profile-form-field .my-pro-submit-btn {
+    margin-bottom: 0;
+  }
+  .astro-details-main-section .astro-details-right-main-div {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 25px 30px;
+  }
+  .panchang-content-main-div .panchang-content-bg {
+    border-radius: 20px;
+    padding: 45px;
+    margin-top: 30px;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-common-head {
+    font-weight: 700;
+    font-size: 20px;
+    margin: 45px 0;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-each-main-card {
+    margin-bottom: 1.5rem;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card:hover {
+    border: 1px solid #F79432;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-each-main-card .panchang-each-card p {
+    font-weight: 700;
+    font-size: 20px;
+    margin: 5px 0 0 0;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-each-main-card p {
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    margin: 15px 0 0 0;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-tables .row {
+    text-align: center;
+  }
+  .panchang-content-main-div .panchang-content-bg .panchang-tables .row div .panchang-table-th {
+    display: block;
+    margin-bottom: 1rem;
+  }
+  .theme-converter {
+    height: 50px;
+    width: 50px;
+    right: 1rem;
+    bottom: 1rem;
+  }
+  .theme-converter svg {
+    width: 36px;
+    height: 36px;
+  }
+  .choose-horoscope-main-section h1 {
+    text-align: center;
+  }
+  .choose-horoscope-main-section .choose-horoscope-top-para {
+    text-align: center;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div .choose-horoscope-inner-img {
+    display: inline-block;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div div h3 {
+    text-align: center;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-inner-img-div div p {
+    text-align: center;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li {
+    text-align: center;
+  }
+  .choose-horoscope-main-section .choose-horoscope-each-div .choose-horoscope-for li:first-child {
+    margin: 0;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select {
+    display: block;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select {
+    padding: 8px 50px 8px 25px;
+  }
+  .horoscope-details-main-section .horoscope-details-heading {
+    text-align: center;
+  }
+  .horoscope-details-main-section div .horoscope-details-category-head {
+    text-align: center;
+    display: block;
+  }
+  .horoscope-details-main-section div .horoscope-details-category-head img {
+    vertical-align: middle;
+    margin-right: 0.3rem;
+    margin-top: -0.2rem;
+  }
+  .horoscope-details-main-section div .horoscope-details-category-para {
+    text-align: center;
+  }
+  .horoscope-details-main-section .lucky-tip-items-head {
+    text-align: center;
+  }
+  .horoscope-details-main-section .tip-and-lucky-items-each-div .head {
+    text-align: center;
+  }
+  .horoscope-details-main-section .tip-and-lucky-items-each-div .para {
+    text-align: center;
+  }
+  .kundli-basic-main-section .kundli-tabs-main-div {
+    border: 1px solid #F79432;
+  }
+  .kundli-basic-main-section .kundli-tabs-main-div div {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #F79432;
+  }
+  .kundli-basic-main-section .kundli-tabs-main-div div.active {
+    background: #F79432;
+    border: 1px solid #F79432;
+    color: #fff;
+  }
+  .kundli-basic-main-section .both-detail-table .row div {
+    text-align: center;
+  }
+  .kundli-basic-main-section .both-detail-table .row div .panchang-table-th {
+    margin-bottom: 0.5rem;
+  }
+  .kundli-basic-main-section .free-roport-tab p {
+    text-align: center;
+  }
+}
+@media (max-width: 576px) {
+  .modal-content {
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .calender-main-section .calender-details .row {
+    padding: 15px;
+  }
+  .calender-main-section .calender-details .row div:first-child {
+    text-align: center;
+  }
+  .calender-main-section .calender-details .row div {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .calender-main-section .calender-details .row.calender-table-head {
+    display: none;
+  }
+  .kundli-basic-main-section .kundli-tabs-main-div {
+    display: block;
+    border-radius: 20px;
+  }
+  .kundli-basic-main-section .tab-content {
+    margin-top: 75px;
+  }
+}
+@media (max-width: 525.99px) {
+  .payment-main-section .payment-left-div {
+    padding: 15px;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div {
+    display: block;
+    gap: 35px;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div {
+    display: flex;
+    justify-content: space-between;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div {
+    margin-bottom: 35px;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 15px rgba(104, 109, 123, 0.15);
+    border-radius: 50px;
+    width: 92px;
+    height: 92px;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div a:hover {
+    box-shadow: 0px 0px 15px rgba(104, 109, 123, 0.5);
+  }
+  .payment-main-section .payment-right-div {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+  }
+}
+@media (max-width: 525.99px) {
+  .wallet-each-pricing {
+    display: block !important;
+    justify-content: center !important;
+    text-align: center;
+  }
+  .wallet-each-pricing a {
+    display: block;
+    margin: 0 auto;
+    margin-top: 1rem;
+  }
+  .transaction-main-div .transaction-date-filter {
+    justify-content: center !important;
+  }
+  .transaction-main-div .transaction-date-filter .trans-month-div a {
+    display: none !important;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div {
+    display: block;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a {
+    max-width: 297px;
+    padding: 0 35px;
+    height: 42px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 16px;
+    gap: 5px;
+    text-decoration: none;
+    margin: 5px auto 0 auto;
+  }
+  .panchang-content-main-div .panchang-search-filter-div .panchang-filter-btn-div a span {
+    font-weight: 500;
+    font-size: 12px;
+  }
+  .blog-details-main-div .blog-all-details-main-div {
+    padding: 8px 15px;
+    gap: 20px;
+  }
+  .blog-details-main-div .blog-all-details-main-div .blog-details-inner-div-1 {
+    display: flex;
+    gap: 10px;
+  }
+  .blog-details-main-div .blog-all-details-main-div .blog-details-inner-div-1 div {
+    font-size: 14px;
+    gap: 2px;
+  }
+  .blog-details-main-div .blog-all-details-main-div .blog-details-inner-div-2 div {
+    font-size: 14px;
+    gap: 2px;
+  }
+}
+@media (max-width: 454.99px) {
+  .how-to-work-main-section .head-top-para {
+    margin-top: 1.5625rem;
+  }
+  .how-to-work-main-section .process-wrap .process-main .how-work-each-col {
+    width: 100%;
+    margin-top: 3rem;
+  }
+  .how-to-work-main-section .process-label {
+    font-size: 1.375rem;
+  }
+  .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .noty {
+    display: block;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .top-header-main-section .top-header-main-div .top-header-after-loged-div .top-header-after-loged-noty-pro .notification-nav-main-div .nav-noty-dropdown {
+    left: unset;
+    transform: unset;
+    right: -35px !important;
+    top: 9.5rem;
+  }
+  .my-pro-submit-btn {
+    width: 100% !important;
+  }
+  .profile-main-section .transaction-main-div .each-transaction-details {
+    display: block;
+    justify-content: center;
+  }
+  .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div {
+    display: block;
+    text-align: center;
+  }
+  .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div .transactiom-astro-img-div {
+    margin: 0 auto;
+  }
+  .profile-main-section .transaction-main-div .each-transaction-details .each-transaction-left-div div .astro-payment-method {
+    display: inline-block;
+  }
+  .profile-main-section .transaction-main-div .each-transaction-details .transaction-amount {
+    text-align: center;
+    margin-top: 0.625rem;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 15px rgba(104, 109, 123, 0.15);
+    border-radius: 50px;
+    width: 75px;
+    height: 75px;
+  }
+  .payment-main-section .payment-left-div .payment-left-inner-div .payment-otions-div div a:hover {
+    box-shadow: 0px 0px 15px rgba(104, 109, 123, 0.5);
+  }
+  .payment-main-section .payment-right-div {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select {
+    display: block;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div {
+    display: block;
+  }
+  .horoscope-details-main-section .horoscope-details-head-select .horoscope-details-select-div select {
+    padding: 8px 25px;
+    width: 100%;
+    margin-top: 1rem;
+  }
+}/*# sourceMappingURL=responsive.css.map */

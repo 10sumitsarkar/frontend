@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>OTP</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0">
+                <!-- Auth nav area start -->
+                <section>
+                    <div class="authTopDiv">
+                        <img src="../images/icons/navbar-bg.png" alt="Nav Background" class="navBgImage">
+                        <p class="authHelloPara">Verification</p>
+                        <p class="authNavBottomPara">Please enter 4- digit code <br> <span>sent to your phone</span></p>
+                    </div>
+                </section>
+                <!-- Auth nav area end -->
+
+                <!-- Auth middle start -->
+                <section class="allMiddleSection">
+                    <div class="backBtnDiv">
+                        <a href="javascript:void(0)" class="commonBackButton"><img src="../images/icons/back-arrow.svg" alt="Back Icon">Back</a>
+                    </div>
+                    <p class="authMiddlePara">Enter your 4-digit code</p>
+                    <div class="all-inputs-div">
+                        <input type="text" class="form-control" placeholder="1" maxlength=1
+                            oninput='digitValidate(this)' onkeyup='tabChange(1)'>
+                        <input type="text" class="form-control" placeholder="2" maxlength=1
+                            oninput='digitValidate(this)' onkeyup='tabChange(2)'>
+                        <input type="text" class="form-control" placeholder="3" maxlength=1
+                            oninput='digitValidate(this)' onkeyup='tabChange(3)'>
+                        <input type="text" class="form-control" placeholder="4" maxlength=1
+                            oninput='digitValidate(this)' onkeyup='tabChange(4)'>
+
+                    </div>
+                    <a href="index.html" class="allAuthBtn" data-bs-toggle="modal" data-bs-target="#otpVarifySuccessModal">Submit</a>
+                    <p class="authBottomPara">By creating an account, you agree to our <br>
+                        <a href="javascript:void(0)">term of service</a> and <a href="javascript:void(0)">privacy policy</a>
+                    </p>
+                </section>
+                <!-- Auth middle end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Successfull otp modal start -->
+    <div class="modal fade modalInnerDiv" id="otpVarifySuccessModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog ">
+            <div class="modal-content modalBodyDiv">
+                <div class="modal-body">
+                        <div class="modalBigTick">
+                            <img src="../images/icons/big-tick.svg" alt="Tick">
+                        </div>
+                    <p class="otpSuccessPara">Successfully logged in / <br> signed up to your account</p>
+                    <a href="index.html" class="allAuthBtn">Ok</a>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <!-- Successfull otp modal end -->
+    <script src="../js/custom.js"></script>
+    <script>
+        // OTP field full validation
+        let digitValidate = function (ele) {
+            ele.value = ele.value.replace(/[^0-9]/g, '');
+        }
+        let tabChange = function (val) {
+            let ele = document.querySelectorAll('input');
+            if (ele[val - 1].value != '') {
+                ele[val].focus()
+            }
+            else if (ele[val - 1].value == '') {
+                ele[val - 2].focus()
+            }
+        }                    
+    </script>
+</body>
+
+</html>

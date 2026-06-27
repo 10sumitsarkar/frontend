@@ -1,0 +1,25 @@
+name: DevWork Brnch to Staging
+
+on:
+  push:
+    branches:
+      - devwork
+  
+jobs:
+  deploy:
+    name: Deploy on Devwork Push
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Files Checkout
+      
+        uses: actions/checkout@v2
+
+      - name: Final Deployment
+        uses: easingthemes/ssh-deploy@main
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.DEVWORK_SSH_KEY }}
+          REMOTE_HOST: ${{ secrets.DEVWORK_HOST_DNS }}
+          REMOTE_USER: ${{ secrets.DEVWORK_USERNAME }}
+          REMOTE_PORT: ${{ secrets.DEVWORK_PORT }}
+          TARGET: ${{ secrets.DEVWORK_TARGET_DIR_M }}

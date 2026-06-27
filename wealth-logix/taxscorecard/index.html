@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700;900&display=swap"
+            rel="stylesheet">
+        <title>Login</title>
+
+        <style>
+            .loader-overlay {
+              position: fixed;
+              top: 0;
+              left: 0;
+              right: 0;
+              bottom: 0;
+              overflow: hidden;
+              z-index: 9999;
+              background-color: #a5a5a5;
+              background-color: rgba(31, 31, 31, 0.4);
+            }
+            .loader-spinner {
+              position: absolute;
+              top: 50%;
+              left: 0;
+              right: 0;
+              transform: translateY(-50%);
+              text-align: center;
+              z-index: -1;
+            }
+            .loader-spinner .loader-bounce1 {
+              animation-delay: -0.32s;
+            }
+            .loader-spinner .loader-bounce2 {
+              animation-delay: -0.16s;
+            }
+            .loader-spinner > div {
+              display: inline-block;
+              width: 18px;
+              height: 18px;
+              background-color: #e1e1e1;
+              border-radius: 50%;
+              vertical-align: middle;
+              animation: loader-bouncedelay 1.4s infinite ease-in-out;
+              animation-fill-mode: both;
+            }
+            @keyframes loader-bouncedelay {
+              0%,
+              80%,
+              100% {
+                transform: scale(0);
+              }
+              40% {
+                transform: scale(1);
+              }
+            }
+            </style>
+        <style>
+                .error{
+                    color: red !important;
+                }
+            </style>
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand nav-main-area">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo/logo.svg"
+                        class="img-fluid" alt="Logo" width="250"
+                        height="40"></a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse"
+                    id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <!-- <a class="nav-link active" aria-current="page" href="#">Home</a> -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="common-main-section">
+            <div class="container">
+                <h1 class="heading text">Tax Scorecard Login</h1>
+
+                <div class="row d-md-flex align-items-center">
+                    <div class="col-md-6 text-center">
+                        <img src="images/icons/login.svg" alt="Login"
+                            class="img-fluid">
+                    </div>
+                    <div class="col-md-6">
+                        <form action="javascript:void(0)"
+                            onsubmit="submitForm()">
+
+                            <div
+                                class="auth-form-div mx-auto mt-4 ms-md-0 mt-md-0">
+                                <label for class="error text-center"
+                                    id="login_error" style="display: none;">Username
+                                    or password did not match.</label>
+                                <div class="each-inputs mt-3">
+                                    <label for="username">Username</label>
+                                    <input type="text" id="username"
+                                        name="username"
+                                        placeholder="Username"
+                                        value>
+
+                                    <label for class="error" id="username_error"
+                                        style="display: none;">This field is
+                                        required.</label>
+                                </div>
+                                <div class="each-inputs mt-4">
+                                    <label for="password">Password</label>
+                                    <div class="password-field">
+                                        <img src="images/icons/open-eye.svg"
+                                            class="eye-btn" alt="Open Eye">
+                                        <input type="password" id="password"
+                                            name="password"
+                                            placeholder="Password">
+                                        <label for class="error"
+                                            id="password_error"
+                                            style="display: none;">This
+                                            field is required.</label>
+                                    </div>
+                                </div>
+
+                                <label class="form-check-area"
+                                    for="remember_checkbox">
+                                    <input type="checkbox"
+                                        id="remember_checkbox" hidden>
+                                    <label for="remember_checkbox"
+                                        class="checkbox-label">
+                                        <img src="images/icons/check-tick.svg"
+                                            alt="Tick">
+                                    </label>
+                                    Remember Me
+                                </label>
+
+                                <button class="btn auth-submit-btn">
+                                    Sign In
+                                </button>
+
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="loader-overlay" style="display: none;">
+            <div class="loader-spinner">
+                <div class="loader-bounce1"></div>
+                <div class="loader-bounce2"></div>
+                <div class="loader-bounce3"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            © Tax Scorecard 2023 powered by WealthLogix. All Rights Reserved.
+        </footer>
+
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
+        <script src="assets/js/login.js"></script>
+
+        <script>
+        </script>
+    </body>
+
+</html>

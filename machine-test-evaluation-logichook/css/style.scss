@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --blue-1: #8775F3;
+    --blue-2: #7360F1;
+    --blue-3: #5038ED;;
+    --btn-gradient: linear-gradient(100deg, #9181F4 -5.85%, #5038ED 109.55%);
+    --gray-1: #525252;
+    --input-light: rgba(240, 237, 255, 0.80);
+    --disabled: #D3CCFF;
+    --error: #f00;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.gray-text{
+    color: var(--gray-1);
+}
+.blue-text{
+    color: var(--blue-2);
+}
+.error-text{
+    color: var(--error);
+}
+@mixin center-align(){
+    display: grid;
+    place-items: center;
+}
+@mixin colored-btn-style(){
+    color: #fff;
+    border-radius: 8px;
+    padding: 0.65rem 1.75rem;
+}
+// Common font sizes
+.fs-14{
+    font-size: 14px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-24{
+    font-size: 24px;
+}
+.fs-32{
+    font-size: 32px;
+}
+.form-control:focus, .btn:focus{
+    box-shadow: none;
+}
+// Authentication Sections - Login/OTP
+.authentication-section{
+    height: 100vh;
+
+    @media screen and (max-width: 767px){
+        height: auto;
+    }
+
+    .login-background{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: -1;
+    }
+    .authentication-form-section{
+        height: calc(100vh - 66px);
+        padding-block: 3rem;
+        @include center-align();
+
+        @media screen and (max-width: 767px){
+            height: auto;
+        }
+    }
+}
+.right-half-part{
+    @include center-align();
+}
+.custom-form-control{
+    border-radius: 8px;
+    background: rgba(240, 237, 255, 0.80);
+    min-height: 52px;
+    padding: 0.65rem 1.5rem 0.65rem 3rem;
+
+    &::placeholder{
+        color: #aaa;
+    }
+}
+.input-div{
+    i{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 1rem;
+    }
+}
+.blue-btn{
+    border-radius: 8px;
+    background: var(--btn-gradient);
+    box-shadow: 0px 8px 21px 0px rgba(0, 0, 0, 0.16);
+    @include colored-btn-style();
+
+    &:hover{
+        opacity: 0.75;
+        color: #fff;
+    }
+
+    &:disabled{
+        background: var(--disabled);
+        border: 0;
+        color: #fff;
+    }
+}
+.otp-input{
+    border-radius: 8px;
+    background: rgba(240, 237, 255, 0.80);
+    min-height: 52px;
+    width: 52px;
+    padding: 0.65rem 1rem;
+    text-align: center;
+}
+
+// Feedback Page
+.header{
+    nav{
+        background-color: rgba(240, 237, 255, 0.50);
+        padding-inline: 2.5rem;
+
+        @media screen and (max-width: 767px){
+            padding-inline: 0;
+        }
+
+        .user-circle{
+            @include center-align;
+            width: 40px;
+            height: 40px;
+            background-color: var(--blue-3);
+            color: #fff;
+            border-radius: 50%;
+        }
+    }
+}
+.common-inline-padding{
+    padding-inline: 2.5rem;
+
+    @media screen and (max-width: 767px) {
+        padding-inline: 0;
+    }
+}
+.test-score-label{
+    border-radius: 5px;
+    background: #01BAEF;
+    color: #fff;
+    font-size: 1.5rem;
+    padding: 0.65rem 3rem;
+}
+.thanks-test-div{
+    label{
+        border-radius: 5px;
+        background: #64D620;
+        color: #fff;
+        padding: 0.25rem 3rem;
+    }
+}
+.evaluation-table{
+    border: 1px solid #8B9296;
+
+    thead th{
+        background: #EDF1F2;
+        padding: 0.75rem 1.25rem;
+        border: 1px solid #8B9296;
+    }
+    tbody td{
+        padding: 0.75rem 1.25rem;
+        border: 1px solid #8B9296;
+    }
+
+    .score-input{
+        border-radius: 8px;
+        max-width: 80px;
+        min-width: 65px;
+        background: rgba(240, 237, 255, 0.80);
+    }
+}
+.evaluation-table-wrapper{
+    ul.nav{
+        border-right: 1px solid #8B9296;
+        li{
+            padding: 0.75rem 1.25rem;            
+            border-bottom: 1px solid #8B9296;
+            
+            &:last-child{
+                border-bottom: 0;                
+            }
+        }
+    }
+    .feedback-para-div{
+        padding: 0.75rem 1.25rem;
+
+        .feedback-para{
+
+            @media screen and (min-width: 768px){  
+                max-height: 400px;
+                overflow-y: auto;
+            }
+        }
+    }
+    textarea{
+        border-radius: 8px;
+        background: rgba(240, 237, 255, 0.80);
+        resize: none;
+        padding: 0.75rem 1.25rem;
+        min-width: 225px;
+    }
+}
+
+.gray-div{
+    border-radius: 5px;
+    border: 1px solid #DDDBEA;
+    background: #F7F6FF;
+    padding: 2.5rem 3rem;
+}
+
+.candidate-name{
+    color: var(--blue-3);   
+}
+.icon-right{
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+// Autocomplete input css
+.autocomplete {
+    position: relative;
+}  
+  .autocomplete-items {
+    position: absolute;
+    border: 1px solid #d4d4d4;
+    border-bottom: none;
+    border-top: none;
+    z-index: 99;
+    /*position the autocomplete items to be the same width as the container:*/
+    top: 100%;
+    left: 0;
+    right: 0;
+  }
+  
+  .autocomplete-items div {
+    padding: 10px;
+    cursor: pointer;
+    background-color: #fff; 
+    border-bottom: 1px solid #d4d4d4; 
+  }
+  
+  /*when hovering an item:*/
+  .autocomplete-items div:hover {
+    background-color: #e9e9e9; 
+  }
+  
+  /*when navigating through the items using the arrow keys:*/
+  .autocomplete-active {
+    background-color: DodgerBlue !important; 
+    color: #ffffff; 
+  }
+
+@media screen and (min-width: 768px){
+    .w-md-75{
+        width: 75% !important;
+    }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Upload Photos</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0">
+                <!-- Auth nav area start -->
+                <section>
+                    <div class="authTopDiv">
+                        <img src="../images/icons/navbar-bg.png" alt="Nav Background" class="navBgImage">
+                        <p class="authHelloPara">Setup</p>
+                        <p class="authNavBottomPara">You need to fill your<br> <span>personal information</span></p>
+                    </div>
+                </section>
+                <!-- Auth nav area end -->
+
+                <!-- Auth middle start -->
+                <section class="allMiddleSection pb-5">
+                    <div class="backBtnDiv">
+                        <a href="javascript:void(0)" class="commonBackButton"><img src="../images/icons/back-arrow.svg" alt="Back Icon">Back</a>
+                    </div>
+                    <!-- Progres step start -->
+                    <ul class="progresShowingBar">
+                        <li class="active">
+                            <p class="stepNumber">1</p>
+                            <p class="stepPara">Personal</p>
+                        </li>
+                        <li class="active">
+                            <p class="stepNumber">2</p>
+                            <p class="stepPara">Document</p>
+                        </li>
+                        <li class="active">
+                            <p class="stepNumber">3</p>
+                            <p class="stepPara">Photos</p>
+                        </li>
+                    </ul>
+                    <!-- Progres step End -->
+                    <h4 class="uploadFormHeading">Car Photos</h4>
+                    <p class="minimumMedatory mb-0">Minimum 5 photos mandatory*</p>
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="carUploadDocumentMainDiv">
+                                <div class="carUuploadDocumentInnerDiv">
+                                    <img src="../images/car-image.png" alt="images" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 order-last">
+                            <label class="carUploadDocumentMainDiv" for="files">
+                                <div class="carUuploadDocumentInnerDiv">
+                                    <input id="files" type="file" multiple hidden />
+                                    <div class="CarUploadBtn"><img src="../images/icons/upload-button.svg"
+                                            alt="upload-btn"></div>
+                                    <div class="carUploadText">
+                                        <p>Upload</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                      <div class="acceptTermDiv">
+                        <input type="checkbox" id="agree" hidden>
+                        <label for="agree" class="checkBocLabel"></label>
+                        <label for="agree" class="checkTextLabel">I agree to the <a href="privacy-policy.html">Terms of Service</a>.</label>
+                      </div>
+                    <a href="index.html" class="allAuthBtn">Submit</a>
+                </section>
+                <!-- Auth middle end -->
+            </div>
+        </div>
+    </div>
+    <script src="../js/custom.js"></script>
+    <script>
+          document.getElementById('files').addEventListener('change', handleFileSelect, false);
+
+function handleFileSelect(evt) {
+
+    var files = evt.target.files;
+    var output = document.getElementById("sortableImgThumbnailPreview");
+
+    // Loop through the FileList and render image files as thumbnails.
+    for (var i = 0, f; f = files[i]; i++) {
+
+        // Only process image files.
+        if (!f.type.match('image.*')) {
+            continue;
+        }
+
+        var reader = new FileReader();
+
+        // Closure to capture the file information.
+        reader.onload = (function (theFile) {
+            return function (e) {
+                // Render thumbnail.
+                var imgThumbnailElem = "<div class='col-6 col-md-2 RearangeBox imgThumbContainer'><div class='lrnAllcardEachDiv IMGthumbnail'><img src='" + e.target.result + "'" + " title='" + theFile.name + "' class='img-fluid mainImgUploaded' alt='img'>  </div> <div class='lrnBtmDelDiv' onclick='removeThumbnailIMG(this)'><img src='images/icons/minus-icon.svg' alt='delete' class='material-icons imgRemoveBtn'></div></div>";
+
+                output.innerHTML = output.innerHTML + imgThumbnailElem;
+
+            };
+        })(f);
+        // Read in the image file as a data URL.
+        reader.readAsDataURL(f);
+    }
+}
+function removeThumbnailIMG(elm) {
+    elm.parentNode.outerHTML = '';
+} 
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,200 @@
+@media (min-width: 1400px) {
+  .dashboard-middle-area-div {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 1200px) {
+  .auth-main-section .auth-left-main-div .auth-welcome-para2 br {
+    display: none;
+  }
+}
+@media (max-width: 991.99px) {
+  .auth-main-section .auth-left-main-div {
+    padding: 35px;
+  }
+  .dashboard-main-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+  }
+  .dashboard-main-section .left-tabs-main-div {
+    max-width: 100%;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    border: none;
+    gap: 5px;
+  }
+  .dashboard-main-section .left-tabs-main-div a {
+    width: 100%;
+  }
+  .dashboard-main-section .left-tabs-main-div a div {
+    background: #F4F4F4;
+    width: 100%;
+    padding: 10px 0;
+  }
+}
+@media (max-width: 767.99px) {
+  .auth-main-section .auth-left-main-div {
+    display: none;
+  }
+  .auth-main-section .auth-right-main-div {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+  .auth-main-section .auth-right-main-div .auth-mobile-bottom-div {
+    display: block;
+  }
+  .auth-main-section .auth-right-main-div .mobile-back-btn {
+    display: block !important;
+  }
+  .preview-button {
+    display: flex;
+  }
+  .dashboard-main-section .preview-div {
+    display: none;
+  }
+  .my-account-main-section {
+    padding: 35px 0;
+  }
+  .my-account-main-section .my-account-area-div .my-account-heading {
+    font-size: 24px;
+    padding: 10px 35px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div {
+    padding: 35px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .save-details-btn {
+    width: 100%;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section {
+    margin-top: 50px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section .change-password-btn {
+    width: 100%;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section .account-delete-btn {
+    width: 100%;
+  }
+  .error-main-section {
+    padding: 35px 0;
+  }
+  .error-main-section h1 {
+    text-align: center;
+    font-size: 40px;
+  }
+  .error-main-section h2 {
+    text-align: center;
+    font-size: 42px;
+  }
+  .error-main-section p {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+  }
+  .error-main-section a {
+    width: 100%;
+  }
+  table.customer-list-table .mobile-d-none {
+    display: none !important;
+  }
+}
+@media (max-width: 576px) {
+  .auth-main-section .auth-left-main-div {
+    padding: 15px;
+  }
+  .navbar-main .nav-share-pro-div {
+    gap: 15px;
+  }
+  .navbar-main .nav-share-pro-div .nav-pro-btn-div {
+    border: none;
+  }
+  .navbar-main .nav-share-pro-div .nav-pro-btn-div .user-icon-div {
+    border: 1px solid #4CDEBA;
+    border-radius: 5px;
+  }
+  .navbar-main .nav-share-pro-div .nav-pro-btn-div .user-name-div {
+    display: none;
+  }
+  .dashboard-main-section .dashboard-middle-area-div .all-saved-link-main-div .all-saved-each-link {
+    display: block;
+  }
+  .dashboard-main-section .dashboard-middle-area-div .all-saved-link-main-div .all-saved-each-link .input-btn-div {
+    width: 100%;
+  }
+  .dashboard-main-section .dashboard-middle-area-div .all-saved-link-main-div .all-saved-each-link .added-links-delete-active {
+    justify-content: left;
+    margin-top: 20px;
+  }
+  .dashboard-main-section .edit-page-heading {
+    display: block;
+    padding-inline: 15px;
+  }
+  .dashboard-main-section .edit-page-heading .business-name {
+    display: block;
+    transform: none;
+    position: unset;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 28px;
+  }
+  .output-main-section {
+    width: 100%;
+    min-height: 100vh;
+    background: #F5F5F5;
+    padding: 0;
+  }
+  .output-main-section .output-middle-div {
+    border-radius: 0;
+  }
+  .my-account-main-section {
+    padding: 35px 0;
+  }
+  .my-account-main-section .my-account-area-div .my-account-heading {
+    padding: 10px 15px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div {
+    padding: 35px 15px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .save-details-btn {
+    width: 100%;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section {
+    margin-top: 50px;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section .change-password-btn {
+    width: 100%;
+  }
+  .my-account-main-section .my-account-area-div .my-account-inner-div .my-acount-each-section .account-delete-btn {
+    width: 100%;
+  }
+  .filter-offcanvas {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .preview-modal .modal-body .modal-preview-area-div .preview-qr-main-div .qrcode-div {
+    max-width: 100%;
+  }
+  .preview-modal .modal-body .modal-preview-area-div .preview-qr-main-div a {
+    width: 100%;
+  }
+  .dashboard-middle-area-div .analytics-counter-div {
+    gap: 10px;
+  }
+  .dashboard-middle-area-div .analytics-counter-div div {
+    padding: 8px 5px;
+  }
+  .dashboard-middle-area-div .analytics-counter-div div .analytics-title {
+    font-size: 20px;
+  }
+  .dashboard-middle-area-div .analytics-counter-div div .analytics-count {
+    font-size: 30px;
+  }
+  .dashboard-middle-area-div .analytics-change-business-div {
+    flex-direction: column;
+    row-gap: 5px;
+  }
+  .assigned-successfull-main-section .assigned-successfull-div a {
+    width: 100%;
+  }
+}/*# sourceMappingURL=responsive.css.map */

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build the following</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+
+  <body>
+    <main class="position-relative">
+      <div class="main-content">
+        <div class="build-following-heading">
+          <h1>Build a Following</h1>
+          <p>We’ve found some people in San Diego, CA with similar interests!</p>
+        </div>
+        <input type="text" class="search-input mt-4" placeholder="Search ...">
+        <div class="users-list-div">
+          <div class="loading-div-area">
+            <i class="fa-circle-loading d-block mx-auto "></i>
+          </div>
+          <div class="all-data-div">
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-1.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn following">Following</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-2.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button connected">Connected</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-3.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn follow">+Follow</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-4.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn follow">+Follow</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-5.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn follow">+Follow</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-6.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn follow">+Follow</button>
+              </div>
+            </div>
+            <div class="user-list-card follow mb-3">
+              <div class="left-part">
+                <div class="user-img-div">
+                  <img src="../assets/images/user-7.png" alt="User">
+                </div>
+                <div>
+                  <p class="name">John Malziano</p>
+                  <p class="location">(San Diego, CA)</p>
+                </div>
+              </div>
+              <div class="right-part">
+                <button class="button follow-unfollow-btn follow">+Follow</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-fixed-div pt-3">
+          <a href="javascript:void(0)" class="common-blue-clr-button">NO THANKS, I’M READY</a>
+        </div>
+      </div>
+      <!-- Tost notification start -->
+      <div class="notification-div" id="toast">
+        <button class="noty-close-btn" onclick="dismissToast()">
+          <img src="../assets/images/icons/noty-close.svg" width="8" height="8" alt="Close">
+        </button>
+        <div class="noty-img-div">
+          <div><img src="../assets/images/user-1.png" alt="User"></div>
+        </div>
+        <p>You’re now <span class="noty-action-name">following </span>&nbsp; <span class="noty-name">John M.</span></p>
+      </div>
+      <!-- Tost notification end -->
+    </main>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+
+    <script>
+      // Follow unfollow user start
+      $('.user-list-card button.follow-unfollow-btn').click(function () {
+        if ($(this).hasClass("follow")) {
+          $(this).removeClass("follow");
+          $(this).addClass("following");
+          $(this).text('Following')
+        } else {
+          $(this).addClass("follow");
+          $(this).removeClass("following");
+          $(this).text('+Follow')
+        }
+      })
+      // Follow unfollow user end
+
+      // Toast notification
+      var followUnfollowBtn = document.querySelectorAll('.follow-unfollow-btn')
+      var toastUserImg = document.querySelector('.noty-img-div img')
+      var toastUserName = document.querySelector('.noty-name');
+      var toastActionName = document.querySelector('.noty-action-name');
+      followUnfollowBtn.forEach(function (eachFollowUnfollowBtn) {
+        eachFollowUnfollowBtn.addEventListener('click', function (e) {
+          var imgSrc = e.target.closest('.user-list-card').querySelector('.user-img-div img').src;
+          toastUserImg.src = imgSrc;
+          var toast = document.getElementById('toast');
+          var userName = e.target.closest('.user-list-card').querySelector('.name').innerText;
+          toastUserName.innerText = userName;
+
+          if (e.target.classList.contains("follow")) {
+            toastActionName.innerText = "Unfollow"
+          } else {
+            toastActionName.innerText = 'Following'
+          }
+          toast.style.bottom = '30px';
+          setTimeout(function () {
+            dismissToast();
+          }, 5000);
+        })
+      })
+
+      function dismissToast() {
+        var toast = document.getElementById('toast');
+        toast.style.bottom = '-100px';
+      }
+      // Toast notification
+
+      // Show loading div for some time start
+      setTimeout(function () {
+        $('.loading-div-area').each(function () {
+          $(this).fadeOut(1000);
+        })
+      }, 2000);
+      setTimeout(function () {
+        $('.all-data-div').each(function () {
+          $(this).fadeIn(3000);;
+        })
+      }, 2000);
+      // Show loading div for some time end
+    </script>
+  </body>
+</html>

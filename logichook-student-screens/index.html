@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Dashboard</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/dark-style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <div class="d-flex align-items-center gap-4">
+                        <div class="user d-flex align-items-center gap-2">
+                            <label class="user-circle fw-semibold fs-20">JD</label>
+                            <div>
+                                <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                                <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                            </div>
+                        </div>
+                        <button class="btn mode-button px-1" id="mode-button">
+                            <img src="images/icons/icon-dark-light-white.svg" width="32" height="32" alt="Light Mode" loading="lazy">
+                            <img src="images/icons/icon-dark-light.svg" width="32" height="32" alt="Dark Mode" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Left part start -->
+        <aside class="aside-area">
+            <button class="sidebar-collapse-btn"><img src="images/icons/collapse-btn.svg" alt="Collapse Button"></button>
+            <div class="scroll-div pt-5">
+                <a href="index.html" class="active">
+                    <img src="images/icons/dashboard.svg" alt="Dashboard">
+                    Dashboard</a>
+                <a href="learning.html">
+                    <img src="images/icons/courses.svg" alt="Learning">
+                    Learning</a>
+                <a href="exams.html">
+                    <img src="images/icons/exam.svg" alt="Exams">
+                    Exams</a>
+                <a href="quiz.html">
+                    <img src="images/icons/quiz.svg" alt="Quiz">
+                    Quiz</a>
+                <a href="javascript:void(0)">
+                    <img src="images/icons/my-progress.svg" alt="My Progress">
+                    My Progress</a>
+                <a href="javascript:void(0)">
+                    <img src="images/icons/subscription.svg" alt="Subscription">
+                    Subscription</a>
+                <a href="javascript:void(0)">
+                    <img src="images/icons/account-setting.svg" alt="Account Settings">
+                    Account Settings</a>
+            </div>
+        </aside>
+        <!-- Left part end -->
+
+        <!-- Right part start -->
+        <div class="dashboard-right-part">
+            <div class="header-div">
+                <h1>Dashboard</h1>
+
+                <div class="header-noty-div">
+                    <img src="images/icons/e-learning.svg" alt="">
+                    Get 25% discount on all tech courses. <a href="#">Register</a> now to grab it.
+                    <button class="btn close-btn" onclick="this.closest('.header-noty-div').remove()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                            <path d="M5.99805 18.5L18.0014 6.5M5.99805 6.5L18.0014 18.5" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3 mt-4">
+                    <div class="each-cards card1">
+                        <span class="count">1</span>
+                        <span class="para">Course Opted</span>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mt-4">
+                    <div class="each-cards card2">
+                        <span class="count">5</span>
+                        <span class="para">Quiz Attempted</span>
+                    </div>
+                </div>
+                <div class="col-md-3 mt-4">
+                    <div class="each-cards card3">
+                        <span class="count">1</span>
+                        <span class="para">Exam Completed</span>
+                    </div>
+                </div>
+                <div class="col-md-3 mt-4">
+                    <div class="each-cards card4">
+                        <span class="count">75%</span>
+                        <span class="para">Average Progress</span>
+                        <div class="progress">
+                            <p style="width: 75%;"></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="recent-quizes-exam-area">
+                        <div class="head">
+                            <h2>Recent Quizzes</h2>
+                            <a href="quiz.html">View All</a>
+                        </div>
+
+                        <a href="quiz-review.html" class="each-inner-card mt-3">
+                            <div class="left-part">
+                                <div class="img-div">
+                                    <img src="images/icons/html.svg" width="50" height="50" alt="Html">
+                                </div>
+                                <div class="details">
+                                    <h3 class="name">HTML Beginner Quiz</h3>
+                                    <p class="position beginner">Beginner</p>
+                                </div>
+                            </div>
+                            <div class="right-part">
+                                <p class="marks">10/10</p>
+                                <p class="status">Attempted</p>
+                            </div>
+                        </a>
+                        <a href="quiz-review.html" class="each-inner-card mt-3">
+                            <div class="left-part">
+                                <div class="img-div">
+                                    <img src="images/icons/css.svg" width="50" height="50" alt="CSS">
+                                </div>
+                                <div class="details">
+                                    <h3 class="name">CSS Basics Quiz</h3>
+                                    <p class="position intermediate">Intermediate</p>
+                                </div>
+                            </div>
+                            <div class="right-part">
+                                <p class="marks">8/10</p>
+                                <p class="status">Attempted</p>
+                            </div>
+                        </a>
+                        <a href="quiz-review.html" class="each-inner-card mt-3">
+                            <div class="left-part">
+                                <div class="img-div">
+                                    <img src="images/icons/js.svg" width="50" height="50" alt="JS">
+                                </div>
+                                <div class="details">
+                                    <h3 class="name">JS Fundamental Quiz</h3>
+                                    <p class="position advanced">Advanced</p>
+                                </div>
+                            </div>
+                            <div class="right-part">
+                                <p class="marks">5/10</p>
+                                <p class="status">Attempted</p>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="recent-quizes-exam-area">
+                        <div class="head">
+                            <h2>Recent Exams</h2>
+                            <a href="#">View All</a>
+                        </div>
+                        <div class="recent-exam-inner mt-3">
+                            <img src="images/icons/recent-exam.png" width="112" height="115" class="img-fluid" alt="Recent Exam">
+                            <p>No exam attempted by you yet.</p>
+                            <a href="#">Check out exams</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Right part end -->
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/bootstrap-datepicker.min.js"></script>
+        <script src="js/mode.js"></script>
+
+        <script>
+            // Sidebar collapse start
+            const sidebarBtn = document.querySelector('.sidebar-collapse-btn')
+            if (sidebarBtn) {
+                sidebarBtn.addEventListener('click', (e) => {
+                    const sideBarDiv = e.target.closest('.aside-area')
+                    if (sideBarDiv.classList.contains("collapsed")) {
+                        e.target.closest('.aside-area').classList.remove('collapsed')
+                    }
+                    else {
+                        e.target.closest('.aside-area').classList.add('collapsed')
+                    }
+
+                })
+            }
+
+            // Sidebar not show when screen size less than 992px start
+            function toggleSidebarOnResize() {
+                const sidebar = document.querySelector('.aside-area');
+                if (window.innerWidth < 991) {
+                    sidebar.classList.add('collapsed');
+                } else {
+                    sidebar.classList.remove('collapsed');
+                }
+            }
+
+            // Run on page load and on window resize
+            window.addEventListener('load', toggleSidebarOnResize);
+            window.addEventListener('resize', toggleSidebarOnResize);
+        </script>
+    </body>
+</html>

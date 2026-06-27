@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Account</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+    </head>
+
+    <body>
+        <!-- Navbar Start -->
+        <nav class="nav-bar">
+            <div class="container-fluid custom-container d-flex justify-content-between align-items-center">
+                <img src="assets/images/logo.svg" width="214" height="40" class="img-fluid logo-icon" alt="Logo">
+                <button type="button" class="lang-btn"> ES </button>
+            </div>
+        </nav>
+        <!-- Navbar End -->
+
+        <!-- Hero area Start -->
+        <section class="hero-area">
+            <img src="assets/images/hero-img-2.png" alt="Hero Image">
+        </section>
+        <!-- Hero Area End -->
+
+        <!-- Content Area Start -->
+        <div class="container-fluid custom-container">
+            <section class="content-area">
+                <h1 class="main-hading fs-mob-28">Upload your Financials directly to Your Secure Folder</h1>
+                <p class="main-para">If you have multiple business accounts, upload statements for each account.</p>
+
+                <p class="drag-para">Tap the box on mobile, or Click / Drag & Drop on desktop.</p>
+                <p class="max-limit-para">(*Maximum File Size up to: 5MB)</p>
+
+                <div class="row">
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area blue">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="contents">
+                                <img src="assets/images/icons/bank-statement.svg" alt="Upload Icon">
+                                <p class="text"><span>*</span>Bank Statement 1</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area blue">
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <div class="contents">
+                                <img src="assets/images/icons/bank-statement.svg" alt="Upload Icon">
+                                <p class="text"><span>*</span>Bank Statement 2</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area blue">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <div class="contents">
+                                <!-- moved input outside contents + added class -->
+                                <input type="file" class="file-input" hidden>
+                                <img src="assets/images/icons/bank-statement.svg" alt="Upload Icon">
+                                <p class="text"><span>*</span>Bank Statement 3</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area blue">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <input type="file" class="file-input" hidden>
+                            <label class="contents">
+                                <img src="assets/images/icons/bank-statement.svg" alt="Upload Icon">
+                                <p class="text"><span>*</span>Bank Statement 4</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </label>
+                        </label>
+                    </div>
+                </div>
+
+                <p class="aggrement-text">By uploading, you agree to our <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></p>
+                <button type="button" class="submit-btn">
+                    <div class="btn-upload-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="31" viewBox="0 0 24 25" fill="none">
+                            <path d="M20 16.75V20.5H5V16.75H2.5V20.5C2.5 21.875 3.625 23 5 23H20C21.375 23 22.5 21.875 22.5 20.5V16.75H20ZM6.25 9.25L8.0125 11.0125L11.25 7.7875V18H13.75V7.7875L16.9875 11.0125L18.75 9.25L12.5 3L6.25 9.25Z" fill="black" />
+                        </svg>
+                    </div>
+                    Upload
+                </button>
+
+                <div class="upload-noty mt-5">
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25" fill="none">
+                            <path d="M12.0273 17.1514L14.0273 17.142L13.9991 11.1421L11.9991 11.1515L12.0273 17.1514ZM12.9897 9.14681C13.2731 9.14548 13.5103 9.04837 13.7014 8.85547C13.8925 8.66257 13.987 8.42479 13.985 8.14213C13.983 7.85947 13.8859 7.62259 13.6937 7.43149C13.5015 7.24039 13.2637 7.1455 12.9803 7.14683C12.697 7.14816 12.4601 7.24528 12.2697 7.43817C12.0793 7.63107 11.9844 7.86885 11.985 8.15152C11.9857 8.43419 12.0828 8.6714 12.2764 8.86316C12.47 9.05492 12.7077 9.14947 12.9897 9.14681ZM13.0508 22.1467C11.6675 22.1532 10.3662 21.8966 9.14712 21.377C7.928 20.8574 6.86633 20.15 5.96212 19.2549C5.05791 18.3598 4.34061 17.3048 3.81024 16.09C3.27986 14.8751 3.01109 13.5764 3.00393 12.1937C2.99677 10.8111 3.25333 9.50987 3.77361 8.29008C4.29389 7.07029 5.00124 6.00862 5.89567 5.10508C6.79011 4.20154 7.84509 3.48424 9.06061 2.95319C10.2761 2.42215 11.5749 2.15338 12.9569 2.14689C14.3388 2.1404 15.6401 2.39696 16.8605 2.91657C18.081 3.43617 19.1426 4.14353 20.0455 5.03863C20.9484 5.93374 21.666 6.98871 22.1984 8.20356C22.7308 9.41841 22.9992 10.7172 23.0037 12.0998C23.0082 13.4825 22.7516 14.7837 22.234 16.0035C21.7164 17.2233 21.0091 18.2849 20.112 19.1885C19.2149 20.092 18.1599 20.8097 16.947 21.3414C15.7342 21.8731 14.4354 22.1415 13.0508 22.1467Z" fill="#FFCC00" />
+                        </svg>
+                    </div>
+                    Uploading additional documents could help us expedite the approval and funding process.
+                </div>
+
+                <p class="upload-area-title text-center text-md-start">Supporting Documents</p>
+                <div class="row">
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="contents">
+                                <img src="assets/images/icons/driver-license.svg" alt="Upload Icon">
+                                <p class="text">Driver License</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="contents">
+                                <img src="assets/images/icons/voided-check.svg" alt="Upload Icon">
+                                <p class="text">Voided Check</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="contents">
+                                <img src="assets/images/icons/processing-statement.svg" alt="Upload Icon">
+                                <p class="text">Processing Statement</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mt-4">
+                        <label class="each-upload-area">
+                            <div class="check-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 10 8" fill="none">
+                                    <path d="M9.03 0.970073C9.17045 1.1107 9.24934 1.30132 9.24934 1.50007C9.24934 1.69882 9.17045 1.88945 9.03 2.03007L4.03 7.03007C3.88938 7.17052 3.69875 7.24941 3.5 7.24941C3.30125 7.24941 3.11063 7.17052 2.97 7.03007L0.970001 5.03007C0.896314 4.96141 0.837212 4.87861 0.79622 4.78661C0.755228 4.69461 0.733186 4.5953 0.731409 4.49459C0.729633 4.39389 0.748157 4.29386 0.785878 4.20047C0.823599 4.10709 0.879744 4.02225 0.950962 3.95103C1.02218 3.87982 1.10701 3.82367 1.2004 3.78595C1.29379 3.74823 1.39382 3.7297 1.49452 3.73148C1.59523 3.73326 1.69454 3.7553 1.78654 3.79629C1.87854 3.83728 1.96134 3.89639 2.03 3.97007L3.5 5.44007L5.735 3.20507L7.97 0.970073C8.11063 0.829622 8.30125 0.750732 8.5 0.750732C8.69875 0.750732 8.88938 0.829622 9.03 0.970073Z" fill="#fff" />
+                                </svg>
+                            </div>
+                            <!-- added class="file-input" -->
+                            <input type="file" class="file-input" hidden>
+                            <div class="contents">
+                                <img src="assets/images/icons/business-license.svg" alt="Upload Icon">
+                                <p class="text">Business License</p>
+                                <p class="file-name">No file chosen</p>
+                                <!-- Progress Bar -->
+                                <div class="progress-circle d-none">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle cx="30" cy="30" r="25" stroke="#000" stroke-width="4" fill="none" />
+                                        <circle class="progress-bar" cx="30" cy="30" r="25" stroke="#ff0000" stroke-width="4" fill="none" stroke-dasharray="157" stroke-dashoffset="157" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <img src="assets/images/icons/all-trusted-icons.png" class="img-fluid trusted-icons" alt="Trusted">
+            </section>
+
+            <div class="ratings-div">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-6 col-xl-3">
+                            <div class="ratings-each">
+                                <img src="assets/images/icons/bbb-ratings.svg" class="img-fluid" alt="Ratings">
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xl-3">
+                            <div class="ratings-each">
+                                <img src="assets/images/icons/fb-ratings.svg" class="img-fluid" alt="Ratings">
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xl-3">
+                            <div class="ratings-each">
+                                <img src="assets/images/icons/trustpilot-ratings.svg" class="img-fluid" alt="Ratings">
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xl-3">
+                            <div class="ratings-each">
+                                <img src="assets/images/icons/Google-ratings.svg" class="img-fluid" alt="Ratings">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="copyright-text">Copyright © 2010-2025 Funderial®, LLC. ALL RIGHTS RESERVED.</p>
+        </div>
+
+
+        <!-- Content Area End -->
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script>
+            document.querySelectorAll(".each-upload-area").forEach(area => {
+                const input = area.querySelector(".file-input");
+                const fileName = area.querySelector(".file-name");
+                const progressCircle = area.querySelector(".progress-circle");
+                const progressRing = area.querySelector(".progress-bar");
+                const checkBox = area.querySelector(".check-box");
+
+                const radius = 25;
+                const circumference = 2 * Math.PI * radius;
+                if (progressRing) {
+                    progressRing.style.strokeDasharray = circumference;
+                    progressRing.style.strokeDashoffset = circumference;
+                }
+
+                // counter to handle enter/leave on child elements
+                let dragCounter = 0;
+
+                // Open file dialog
+                area.addEventListener("click", (e) => {
+                    // prevent click from firing when clicking on children that are <label> or nested input etc.
+                    if (e.target.tagName.toLowerCase() === 'input') return;
+                    input?.click();
+                });
+
+                // File selected manually
+                input?.addEventListener("change", (e) => handleFile(e.target.files[0]));
+
+                // IMPORTANT: keep dragover to allow drop
+                area.addEventListener("dragover", (e) => {
+                    e.preventDefault();
+                    // visually ensure the class is present while dragging
+                    area.classList.add("dragover");
+                });
+
+                // Use dragenter / dragleave with counter to avoid flicker when entering children
+                area.addEventListener("dragenter", (e) => {
+                    e.preventDefault();
+                    dragCounter++;
+                    area.classList.add("dragover");
+                });
+
+                area.addEventListener("dragleave", (e) => {
+                    e.preventDefault();
+                    // decrement and only remove class when fully left
+                    dragCounter = Math.max(0, dragCounter - 1);
+                    if (dragCounter === 0) {
+                        area.classList.remove("dragover");
+                    }
+                });
+
+                // Drop
+                area.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    dragCounter = 0;
+                    area.classList.remove("dragover");
+                    const file = e.dataTransfer.files && e.dataTransfer.files[0];
+                    handleFile(file);
+                });
+
+                // If the user cancels drag (e.g., drops outside), ensure state reset
+                // optional: reset on document dragend/dragcancel
+                ['dragend', 'drop'].forEach(evt => {
+                    document.addEventListener(evt, () => {
+                        dragCounter = 0;
+                        area.classList.remove("dragover");
+                    }, { passive: true });
+                });
+
+                function handleFile(file) {
+                    if (!file) return;
+
+                    fileName.textContent = `${file.name}`;
+                    area.classList.add("uploaded");
+
+                    // Reset progress ring before new upload
+                    if (progressRing) progressRing.style.strokeDashoffset = circumference;  // back to 0%
+                    if (progressCircle) progressCircle.classList.remove("d-none");
+                    if (checkBox) checkBox.classList.add("d-none"); // hide check again
+
+                    let progress = 0;
+                    let fakeUpload = setInterval(() => {
+                        progress += 10;
+                        if (progressRing) {
+                            let offset = circumference - (progress / 100) * circumference;
+                            progressRing.style.strokeDashoffset = offset;
+                        }
+
+                        if (progress >= 100) {
+                            clearInterval(fakeUpload);
+                            setTimeout(() => {
+                                if (progressCircle) progressCircle.classList.add("d-none");
+                                if (checkBox) checkBox.classList.remove("d-none");
+                            }, 500);
+                        }
+                    }, 200);
+                }
+            });
+        </script>
+
+
+
+
+    </body>
+</html>

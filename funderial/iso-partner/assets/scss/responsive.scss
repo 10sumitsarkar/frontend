@@ -1,0 +1,81 @@
+@media (max-width: 991.99px) {
+    .common-middle-section {
+        width: 92%;
+        &.thankyou-page-middle-area {
+            margin: -100px auto 125px auto;
+        }
+
+        .common-middle-main-div {
+            padding: 35px 20px;
+        }
+    }
+}
+
+@media (max-width: 842px) {
+    .signature-boxed-main-div {
+        #imageContainer {
+            min-height: auto !important;
+        }
+
+        input.mark-button {
+            margin-inline: auto !important;
+        }
+
+        #clearImgBtn {
+            display: flex;
+            position: relative !important;
+            margin-inline: auto;
+            margin-top: 15px;
+        }
+        .signature-box-label-para {
+            &.invisible {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (max-width: 767.99px) {
+    .common-hero-section {
+        .logo {
+            left: 50%;
+            transform: translateX(-50%);
+            max-width: 100%;
+        }
+
+        .visit-website-btn {
+            left: 50%;
+            transform: translateX(-50%);
+            top: 100px;
+        }
+    }
+
+    .common-middle-section {
+        .back-btn {
+            top: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        p {
+            font-size: 36px;
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .common-hero-section {
+        .visit-website-btn {
+            left: 50%;
+            transform: translateX(-50%);
+            top: 100px;
+        }
+    }
+    .common-middle-section {
+        .common-middle-main-div {
+            padding: 25px 15px;
+        }
+        p {
+            font-size: 28px;
+        }
+    }
+}

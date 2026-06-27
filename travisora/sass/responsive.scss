@@ -1,0 +1,19 @@
+@media screen and (max-width: 767px) {
+  .main-heading {
+    font-size: 2rem;
+  }
+  .main-para {
+    font-size: 1rem;
+  }
+  .order-3-mob {
+    order: 3;
+  }
+}
+@media screen and (max-width: 450px) {
+  .overlay a {
+    font-size: 32px;
+  }
+  .overlay .closebtn {
+    font-size: 40px;
+  }
+}

@@ -1,0 +1,169 @@
+@import "variables";
+
+@media (max-width: 568px) {
+    .common-middle-section {
+        .form-area-main-div {
+            .seperator {
+                margin-block: 20px 20px;
+            }
+        }
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar-main .navbar-nav .nav-item .nav-back-btn {
+        padding-inline: 12px;
+        height: 45px;
+    }
+    .common-middle-section {
+        padding-block: 125px 250px;
+        .form-area-main-div .content-area {
+            h1.heading {
+                font-size: 28px;
+            }
+            .form-div {
+                .each-input {
+                    label.inpLabel {
+                        font-size: 15px;
+                        line-height: 1.4;
+                    }
+                    label.inpLabel.active {
+                        font-size: 12px;
+                        line-height: 1.4;
+                    }
+                }
+                .each-input.mob-height {
+                    input {
+                        height: unset;
+                        min-height: 52px;
+                    }
+                }
+                .after-input-para {
+                    text-align: center;
+                }
+                &.multiselect-form {
+                    .dropdown .select-box-div {
+                        &.mob-height {
+                            height: unset;
+                            min-height: 52px;
+
+                            .multiSel {
+                                padding-block: 40px 8px;
+                            }
+                            .inpLabel {
+                                padding-right: 40px;
+                                font-size: 15px;
+                                line-height: 1.4;
+                            }
+                            label.inpLabel.active {
+                                font-size: 12px;
+                                line-height: 1.4;
+                            }
+                        }
+                    }
+                }
+                .dropdown-select {
+                    height: unset;
+                    min-height: 52px;
+                    padding-right: 40px;
+                    line-height: 1.4;
+                    padding-block: 8px;
+                }
+                .select-box.active label {
+                    padding-right: 40px;
+                }
+                .prev-next-btn-main-div {
+                    a {
+                        width: 145px;
+                        padding: 10px;
+                        font-size: 18px;
+                    }
+                }
+                .checkboxes-main-div {
+                    justify-content: start;
+                }
+                
+                label.form-indicator {
+                    padding-top: 35px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 387px) {
+    .common-middle-section {
+        .form-area-main-div .content-area {
+            .form-div {
+                .each-input.mob-label-387 {
+                    input {
+                        height: unset;
+                        min-height: 52px;
+                        padding-top: 40px;
+                        padding-bottom: 8px;
+                    }
+                }
+                .prev-next-btn-main-div {
+                    a {
+                        width: 145px;
+                        padding: 10px;
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 320px) {
+    .common-middle-section {
+        .form-area-main-div .content-area {
+            h1.heading {
+                font-size: 24px;
+            }
+            .form-div {
+                .prev-next-btn-main-div {
+                    a {
+                        width: 135px;
+                        padding: 5px;
+                        font-size: 16px;
+                    }
+                }
+                .select-box.active {
+                    .dropdown-select {
+                        padding-block: 42px 8px;
+                    }
+                }
+                .dropdown-select {
+                    height: unset;
+                    min-height: 72px;
+                    padding-right: 40px;
+                    line-height: 1.4;
+                    padding-block: 8px;
+                }
+                &.multiselect-form {
+                    .dropdown .select-box-div {
+                        &.mob-height {
+                            height: unset;
+                            min-height: 68px;
+
+                            .multiSel {
+                                padding-block: 40px 8px;
+                            }
+                            .inpLabel {
+                                padding-right: 40px;
+                            }
+                        }
+                    }
+                }
+                .each-input.mob-label-320 {
+                    input {
+                        height: unset;
+                        min-height: 52px;
+                        padding-top: 40px;
+                    }
+                }
+            }
+        }
+    }
+}

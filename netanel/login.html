@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <title>Login</title>
+</head>
+
+<body>
+  <div class="auth-modal-main-div seperate-login">
+    <div class="main-row">
+        <div class="col1">
+          <img src="images/logo/logo.svg" alt="Logo" class="mb-4 d-block d-md-none mx-auto" width="124" height="50">
+          <h3 class="auth-heading">Login</h3>
+          <p class="auth-para">Enter your email address and password for login to your account</p>
+          <img src="images/icons/login-hero.svg" alt="Hero" class="img-fluid">
+        </div>
+        <div class="col2">
+          <img src="images/logo/logo.svg" alt="Logo" class="mb-5 d-none d-md-block mx-auto" width="124" height="50">
+          <form action="javascript:void(0)">
+            <div class="each-auth-input-div">
+              <input type="text" id="email" placeholder="">
+              <label for="email">Email Address</label>
+            </div>
+            <div class="each-auth-input-div">
+              <input type="password" id="password" placeholder="">
+              <label for="password">Password</label>
+              <p class="show-hide-para inputEyeIcon">Show</p>
+            </div>
+            <div class="login-forget-btn-div">
+              <button type="submit" class="btn login-btn">Login</button>
+              <button class="btn forgot-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+                data-bs-target="#forgetPasswordModal">Forgot Password?</button>
+            </div>
+          </form>
+          <p class="or-login-with-para">or login with</p>
+          <button class="btn google-auth-btn">Google <img src="images/icons/google-icon.svg" alt="Google"></button>
+          <p class="text-para">Don't have an account?</p>
+          <button class="create-login-auth-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+            data-bs-target="#signupModal">Create an Account</button>
+        </div>
+      </div>
+  </div>
+
+    <!-- signup modal area start -->
+    <div class="modal fade auth-modal-main-div" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <button class="modal-close-btn btn" data-bs-dismiss="modal" aria-label="Close">
+          <img src="images/icons/modal-close.svg" class="img-fluid" width="34" height="34" alt="Close">
+        </button>
+        <div class="modal-body p-0">
+          <div class="main-row">
+            <div class="col1">
+              <h3 class="auth-heading">Sign Up</h3>
+              <p class="auth-para">Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc
+                convallis ultrices tristique. </p>
+
+              <img src="images/icons/signup-hero.svg" alt="Hero" class="img-fluid">
+
+            </div>
+            <div class="col2">
+              <form action="javascript:void(0)">
+                <div class="each-auth-input-div">
+                  <input type="text" id="fname" placeholder="">
+                  <label for="fname">Full Name</label>
+                </div>
+                <div class="each-auth-input-div">
+                  <input type="text" id="email" placeholder="">
+                  <label for="email">Email Address</label>
+                </div>
+                <div class="each-auth-input-div">
+                  <input type="password" id="password" placeholder="">
+                  <label for="password">Password</label>
+                  <p class="show-hide-para inputEyeIcon">Show</p>
+                </div>
+                <p class="signup-agreement-para">By continuing, you agree to our <a href="term-of-use.html">Terms of
+                    Use</a> and <a href="privacy-policy.html">Privacy Policy</a>.</p>
+                <div class="login-forget-btn-div">
+                  <button type="submit" class="btn login-btn">Create an Account</button>
+                </div>
+              </form>
+              <p class="or-login-with-para">or sign up with</p>
+
+              <button class="btn google-auth-btn">Google <img src="images/icons/google-icon.svg" alt="Google"></button>
+              <p class="text-para mt-5">Already have an account?</p>
+              <button class="create-login-auth-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+              data-bs-target="#loginModal">Login now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- signup modal area end -->
+
+   <!-- Forget password modal area start -->
+   <div class="modal fade auth-modal-main-div" id="forgetPasswordModal" tabindex="-1"
+   aria-labelledby="forgetPasswordModalLabel" aria-hidden="true">
+   <div class="modal-dialog modal-dialog-centered">
+     <div class="modal-content">
+       <button class="modal-close-btn btn" data-bs-dismiss="modal" aria-label="Close">
+         <img src="images/icons/modal-close.svg" class="img-fluid" width="34" height="34" alt="Close">
+       </button>
+       <div class="modal-body forgot-password-body">
+         <div class="container">
+           <div class="row">
+             <div class="col-md-8 offset-md-2">
+               <h3>Forgot Password</h3>
+               <p>Lorem ipsum dolor sit amet consectetur. Eu pellentesque ornare fames quis in nunc convallis ultrices
+                 tristique. </p>
+               <form action="javascript:void(0)">
+                 <div class="forgot-pass-form-div">
+                   <div class="each-auth-input-div">
+                     <input type="text" id="email" placeholder="">
+                     <label for="email">Email Address</label>
+                   </div>
+                   <button type="submit" class="btn forgot-btn">Send me Reset Link</button>
+ 
+                   <p class="forgot-para">Got your password?</p>
+                   <button class="auth-back-btn" data-bs-dismiss="modal" aria-label="Close" data-bs-toggle="modal"
+                   data-bs-target="#loginModal">Back to Login</button>
+                 </div>
+               </form>
+             </div>
+           </div>
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+ <!-- Forget password modal area end -->
+ <script src="js/bootstrap.bundle.min.js"></script>
+ <script src="node_modules/jquery/dist/jquery.js"></script>
+ <script src="node_modules/owl.carousel/dist/owl-carousel.min.js"></script>
+ <script src="js/custom.js"></script>
+
+ <script>
+   window.onscroll = function () { myFunction() };
+   function myFunction() {
+     if (window.scrollY > 40) {
+       document.querySelector('.navbar-main').classList.add("nav-main-section2");
+     }
+     else {
+       document.querySelector('.navbar-main').classList.remove("nav-main-section2");
+     }
+   };
+
+ </script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

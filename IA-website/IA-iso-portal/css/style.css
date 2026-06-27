@@ -1,0 +1,1187 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+.mainBgImageForAll {
+    position: fixed;
+    width: 100%;
+    height: auto;
+    bottom: 0;
+    left: 0;
+    z-index: -9999999;
+}
+/* auth Page End */
+.auth-main-section {
+    position: relative;
+    background: #F4F4F4;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.auth-main-section .auth-bg-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+.login-top-logo {
+    display: flex;
+    justify-content: center;
+}
+.auth-main-container-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+.auth-form-main-div {
+    background: #FFFFFF;
+    border: 1px solid #EBEBEB;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.03);
+    border-radius: 15px;
+    padding: 60px;
+    width: 610px;
+    text-align: center;
+    margin-top: 30px;
+}
+.auth-form-main-div .authHeading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 42px;
+    text-transform: uppercase;
+}
+.auth-form-main-div .authPara {
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #555555;
+    margin: 0;
+    margin-bottom: 20px;
+}
+.auth-form-inner-div {
+    position: relative;
+    width: 100%;
+}
+.auth-input-div {
+    position: relative;
+    width: 370px;
+    margin: 0 auto;
+}
+.auth-input-div input {
+    width: 100%;
+    border: 1px solid #B8B8B8;
+    border-radius: 50px;
+    height: 50px;
+    padding: 0 2.6rem 0 3.5rem;
+    font-size: 18px;
+    color: #333333;
+    background: transparent;
+}
+.auth-input-div input:focus {
+    outline: none;
+    box-shadow: none;
+    border: 1px solid #B8B8B8;
+}
+.auth-input-div input::placeholder {
+    font-size: 18px;
+    color: #B0B0B0;
+}
+.auth-input-div .auth-left-icon {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #B8B8B8;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.auth-form-inner-div .submitButton {
+    width: 250px;
+    height: 50px;
+    background: #555555;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 25px;
+    border: none;
+}
+.auth-form-inner-div .submitButton:hover {
+    background: #ffffff;
+    border: 1.5px solid #555555;
+    color: #555555;
+}
+.auth-otp-main-div {
+    display: flex;
+}
+.auth-otp-main-div input {
+    width: 80px;
+    height: 50px;
+    border: 1px solid #B8B8B8;
+    border-radius: 50px;
+    text-align: center;
+    margin-left: 12px;
+}
+.auth-otp-main-div input::placeholder {
+    font-size: 72px;
+    margin: 0;
+    color: #B0B0B0;
+    text-align: center;
+}
+.auth-otp-main-div input:focus {
+    border: 1px solid #B8B8B8;
+    box-shadow: none;
+    outline: none;
+}
+.auth-otp-main-div input:first-child {
+    margin-left: 0;
+}
+/* Auth Page end */
+/* Nabvar Page Start */
+.navbar-bg-clr {
+    background: #F3F3F3;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+.navbar-toggler {
+    background: transparent;
+    padding: 0;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+.nav-container {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.navRightMainDrpdownDiv {
+    position: relative;
+}
+.navRightUserDrpdown {
+    border: 1px solid #818181;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    cursor: pointer;
+}
+.navRightUserDrpdown .navUserImg {
+    width: 30px;
+    height: 30px;
+    background: #818181;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 6px;
+}
+.navRightUserDrpdown .navUserImg img {
+    width: auto;
+    height: auto;
+}
+.navRightUserDrpdown .userNamePara {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #555555;
+    margin-left: 5px;
+}
+.navRightUserDrpdown .navDropdownArrowIcon {
+    margin-left: 5px;
+    margin-right: 12px;
+}
+.navDropDownTopDiv {
+    position: absolute;
+    display: none;
+    right: 0;
+    padding-top: 5px;
+}
+.navDropDownListMainDiv {
+    background: #FFFFFF;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    min-width: 145px;
+    overflow: hidden;
+}
+.navRightMainDrpdownDiv:hover .navDropDownTopDiv {
+    display: block;
+}
+.navDropDownListMainDiv a {
+    padding: 8px 15px;
+    background: #fff;
+    width: 100%;
+    display: flex;
+    font-weight: 400;
+    font-size: 16px;
+    color: #333333;
+    text-decoration: none;
+    border-bottom: 1px solid #E0E0E0;
+    cursor: pointer;
+}
+.navDropDownListMainDiv a:hover {
+    background: #EFEFEF;
+}
+.navDropDownListMainDiv a:last-child {
+    border: none;
+}
+/* Nabvar Page End */
+/* My application Start */
+.leftPartMainDiv {
+    width: 250px;
+    height: calc(100vh - 68px);
+    position: fixed;
+    left: 0;
+    top: 72px;
+    border-right: 1px solid#CED4DA;
+    padding: 25px 0;
+    margin: 0;
+}
+.leftPartTabsDiv {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    color: #555555;
+    padding: 20px 15px;
+    border-bottom: 1px solid #CED4DA;
+    cursor: pointer;
+    width: 100%;
+    margin: 0;
+}
+.leftPartMainDiv .leftPartTabsDiv:last-child {
+    border-bottom: none;
+}
+.leftPartTabsDiv div {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #555555;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-right: 10px;
+}
+.leftPartTabsDiv.active {
+    background: rgba(224, 224, 224, 0.6);
+    font-weight: 600;
+    font-size: 18px;
+    color: #333333;
+}
+.leftPartTabsDiv.active div {
+    border: 1px solid #333333;
+}
+.leftPartTabsDiv.active div svg path {
+    fill: #333333;
+}
+.leftPartTabsDiv:hover {
+    background: rgba(224, 224, 224, 0.6);
+    font-size: 18px;
+    color: #333333;
+}
+.leftPartTabsDiv:hover div {
+    border: 1px solid #333333;
+}
+.leftPartTabsDiv:hover div svg path {
+    fill: #333333;
+}
+/*  */
+.RightPartMainDiv {
+    padding: 25px 50px;
+    margin-left: 250px;
+}
+.topCardMainDiv {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.eachCardDiv {
+    width: 100%;
+    background: rgba(168, 168, 168, 0.25);
+    border: 1px solid #B6B6B6;
+    border-radius: 8px;
+    text-align: center;
+    padding: 12px;
+    margin-left: 1rem;
+}
+.eachCardDiv .cardHeading {
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #555555;
+    margin: 0;
+}
+.eachCardDiv .cardNumbers {
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+    color: #333333;
+    margin: 0;
+    margin-top: 10px;
+}
+.topCardMainDiv .eachCardDiv:first-child {
+    margin-left: 0;
+}
+.myApplicationTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 50px;
+    background: transparent;
+    border-radius: 10px;
+}
+.myApplicationTable td,
+.myApplicationTable th {
+    padding: 25px 15px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #3F3D56;
+    border-bottom: 1px solid #E7ECED
+}
+.myApplicationTable th {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 600;
+    border-bottom: 1px solid #A8A8A8 !important;
+}
+.myApplicationTable tbody tr:nth-child(even) {
+    background: rgba(168, 168, 168, 0.05);
+}
+.myApplicationTable .loanApproved {
+    color: #0CBA70;
+    font-weight: 600;
+}
+.myApplicationTable .loanDeclined {
+    color: #DD352E;
+    font-weight: 600;
+}
+.myApplicationTable .loanIncomplete {
+    color: #FFAF2A;
+    font-weight: 600;
+}
+.myApplicationTable .tableViewBtn {
+    font-weight: 400;
+    font-size: 12px;
+    text-decoration-line: underline;
+    color: #006799;
+}
+/*responsive*/
+@media (max-width:992px) {
+    .myApplicationTable thead {
+        display: none;
+    }
+    .myApplicationTable,
+    .myApplicationTable tbody,
+    .myApplicationTable tr,
+    .myApplicationTable td {
+        display: block;
+        width: 100%;
+    }
+    .myApplicationTable tr {
+        margin-bottom: 15px;
+    }
+    .myApplicationTable td {
+        padding-left: 50%;
+        text-align: left;
+        position: relative;
+    }
+    .myApplicationTable td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 50%;
+        padding-left: 15px;
+        font-size: 15px;
+        font-weight: bold;
+        text-align: left;
+    }
+}
+.appReceivMainDiv {
+    padding: 25px !important;
+    margin-top: 45px !important;
+    background: #F3F3F3 !important;
+    border: 1px solid #006799 !important;
+}
+.appReceivInnerDiv {
+    display: flex;
+    align-items: center;
+}
+.appReceivInnerDiv .tickCircleDiv {
+    width: 50px;
+    height: 50px;
+    background: #F8981D;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.appReceiveParaDiv {
+    margin-left: 20px;
+}
+.appReceiveParaDiv h6 {
+    font-weight: 700;
+    font-size: 20px;
+    color: #333333;
+    line-height: 30px;
+    margin: 0;
+}
+.appReceiveParaDiv p {
+    font-weight: 400;
+    font-size: 16px;
+    color: #000000;
+    margin: 0;
+    margin-top: 5px;
+}
+.appReceiveParaDiv a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    color: #006799;
+    display: block;
+    margin-top: 6px;
+}
+.declineContactDetails {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: #000000;
+    margin: 0;
+    margin-top: 20px;
+}
+.declineContactDetails img {
+    margin-right: 15px;
+}
+.declineContactDetailsParaDiv {
+    margin-left: 70px;
+}
+.myAppInfoMainDiv {
+    padding: 12px 15px !important;
+    margin-top: 20px !important;
+    background: #F3F3F3 !important;
+    border: 1px solid #006799 !important;
+    border-radius: 8px;
+}
+.appReceivInnerDiv .smallInfoCircleDiv {
+    width: 18px;
+    height: 18px;
+    background: #F8981D;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.applicationInfoParaDiv {
+    margin-left: 5px;
+}
+.applicationInfoParaDiv p {
+    margin: 0 !important;
+    padding: 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #555555;
+}
+.applicationInfoParaDiv p a {
+    color: #555555;
+}
+.infoCloseBtn {
+    margin-left: auto;
+    cursor: pointer;
+}
+.yourRepresemtativeMainDiv {
+    background: #F3F3F3;
+    border: 1px solid #222222;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+.yourRepresemtativeMainDiv p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.yourRepresemtativeMainDiv img {
+    margin-right: 8px;
+}
+.yourRepresemtativeMainDiv .yourRepresentaviHead {
+    background: #E9E9E9;
+    height: 100%;
+    width: 20%;
+}
+.yourRepresemtativeMainDiv .yourRepresentaviHead p {
+    font-weight: 700;
+    font-size: 16px;
+    color: #222222;
+    padding: 14px 20px;
+}
+.yourRepresemtativeDetails {
+    display: flex;
+    width: 100%;
+}
+.yourRepresemtativeDetails p {
+    display: flex;
+    padding: 0 6%;
+}
+.reviewContractPara {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #000000;
+    margin: 0;
+    text-align: center;
+    margin-top: 16px;
+}
+.reviewContractPara a {
+    color: #006799;
+    text-decoration-color: #006799;
+}
+/* My application End */
+/* appplicaton details Start */
+.progresShowingBar {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.progresShowingBar li {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+}
+.progresShowingBar li .stepNumber {
+    width: 35px;
+    height: 35px;
+    background: #f9f9f9;
+    border: 1px solid #A8A8A8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 15px;
+    color: #B0B0B0;
+    margin: 0;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.progresShowingBar li .stepPara {
+    margin: 0;
+    font-weight: 700;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 5px;
+    color: #B0B0B0;
+}
+.progresShowingBar li .needStatement {
+    font-weight: 500;
+    font-size: 13px;
+    text-align: center;
+    color: #D13852;
+}
+.progresShowingBar li:first-child:after {
+    content: '';
+    position: absolute;
+    width: 50% !important;
+    height: 2.78px;
+    background: #A8A8A8;
+    top: 17.5px;
+    z-index: -1;
+}
+.progresShowingBar li::before {
+    content: '';
+    position: absolute;
+    width: 100% !important;
+    height: 2.78px;
+    background: #A8A8A8;
+    left: 0;
+    top: 17.5px;
+    z-index: -1;
+}
+.progresShowingBar li:last-child:before {
+    content: '';
+    width: 50% !important;
+}
+.progresShowingBar li:first-child:before {
+    display: none;
+}
+.progresShowingBar li:last-child:after {
+    content: '';
+    display: none;
+}
+.progresShowingBar li.completed .stepNumber {
+    background: #333333;
+    border: 1px solid #333333;
+    color: #fff;
+}
+.progresShowingBar li.completed .stepPara {
+    color: #222222;
+}
+.detailsAreaMainArea {
+    background: transparent;
+    border: 1px solid #CED4DA;
+    border-radius: 10px;
+    padding: 25px 50px;
+    margin-top: 20px;
+}
+.appNumANdStatusDiv {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 103, 153, 0.15);
+    padding-bottom: 10px;
+}
+.appNumANdStatusDiv .appNumDetails {
+    margin: 0;
+    color: #000000;
+    font-weight: 400;
+    font-size: 18px;
+}
+.appNumANdStatusDiv .appNumDetails span {
+    font-weight: 700;
+    color: #333333;
+}
+.appNumANdStatusDiv .appStatusDetail {
+    margin: 0;
+    color: #000000;
+    font-weight: 400;
+    font-size: 18px;
+}
+.appNumANdStatusDiv .appStatusDetail span.approved {
+    font-weight: 600;
+    color: #0CBA70;
+}
+.appNumANdStatusDiv .appStatusDetail span.incomplete {
+    font-weight: 600;
+    color: #FFAF2A;
+}
+.appNumANdStatusDiv .appStatusDetail span.declined {
+    font-weight: 600;
+    color: #DD352E;
+}
+.detailsHeadAndDataDiv {
+    margin-top: 30px;
+}
+.detailsHeadAndDataDiv .detailsHeadPara {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000000;
+}
+.detailsHeadAndDataDiv .detailsDataPara {
+    margin: 0;
+    font-weight: 600;
+    font-size: 18px;
+    color: #555555;
+    margin-top: 10px;
+}
+.detailsHeadAndDataDiv .detailsAmountDataPara {
+    font-size: 22px;
+}
+.detailsHeadAndDataDiv .detailsApplyOnPara {
+    font-size: 20px;
+}
+.DetailsMainHeading {
+    font-weight: 600;
+    font-size: 28px;
+    text-transform: capitalize;
+    color: #333333;
+    margin-top: 45px;
+}
+.details-border-div {
+    border-bottom: 1px solid rgba(0, 103, 153, 0.15);
+    margin-top: 25px;
+}
+.GoBackBtn {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+.GoBackBtn a {
+    background: #FFFFFF;
+    border: 1px solid #555555;
+    border-radius: 8px;
+    padding: 10px 32px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    color: #555555;
+}
+.GoBackBtn a:hover {
+    background: #555555;
+    color: #fff;
+}
+.madeWithNewYorkCityDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.madeWithNewYorkCityDiv p {
+    background: #FFFFFF;
+    border-radius: 50px;
+    padding: 8px 25px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #000000;
+    position: relative;
+    z-index: 1;
+}
+.madeWithNewYorkCityDiv p img {
+    vertical-align: middle;
+    margin-left: 5px;
+    z-index: 999999;
+}
+.madeWithNewYorkCityDiv p::before {
+    content: '';
+    position: absolute;
+    width: 35px !important;
+    height: 1px;
+    background: #CACACA;
+    z-index: -1;
+    left: -35px;
+    top: 50%;
+}
+.madeWithNewYorkCityDiv p::after {
+    content: '';
+    position: absolute;
+    width: 35px !important;
+    height: 1px;
+    background: #CACACA;
+    z-index: -1;
+    right: -35px;
+    top: 50%;
+}
+/* appplicaton details End */
+/* My Profile Start */
+.myProfileHeading {
+    font-weight: 700;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: #333333;
+    margin-bottom: 12px;
+    margin-top: 50px;
+}
+.myProfileTopTabsMainDiv {
+    position: relative;
+    width: 100%;
+}
+.profleDetailsAreaMainArea {
+    border: 1px solid #E0E0E0;
+    border-radius: 0 10px 10px 10px;
+    padding: 50px 50px;
+    width: 100%;
+    background: transparent;
+}
+.myProfileBothTabs {
+    display: flex;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+}
+.myProfileBothTabs .myPersonalDetails {
+    padding: 15px;
+    z-index: 5;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 18px;
+    color: #A8A8A8;
+}
+.myProfileBothTabs .myPersonalDetails.active {
+    background: transparent;
+    border: 1px solid #E0E0E0;
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+    font-size: 18px;
+    color: #333333;
+}
+.myProfileBothTabs .myUpdateDetails {
+    padding: 15px;
+    z-index: 5;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 18px;
+    color: #A8A8A8;
+}
+.myProfileBothTabs .myUpdateDetails.active {
+    background: transparent;
+    border: 1px solid #E0E0E0;
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+    font-size: 18px;
+    color: #333333;
+}
+.myProfileBothTabs:has(> .myUpdateDetails.active)~.profleDetailsAreaMainArea {
+    border-radius: 10px;
+}
+.myProfileBothTabs:has(> .myUpdateDetails.active)>.myPersonalDetails {
+    border: none !important;
+}
+.myProfileMainHeading {
+    font-weight: 600;
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 21px;
+    margin-top: 35px;
+}
+
+.myProfileHeadAndDataDiv {
+    margin-top: 25px;
+}
+.myProfileHeadAndDataDiv .myProfileHeadPara {
+    margin: 0;
+    font-weight: 600;
+    font-size: 18px;
+    color: #555555;
+}
+.myProfileHeadAndDataDiv .myProfileDataPara {
+    margin: 0;
+    font-weight: 600;
+    font-size: 16px;
+    color: #000000;
+    margin-top: 10px;
+}
+.myProfleAreaMainArea {
+    padding: 25px 50px;
+}
+/* My Profile End */
+/* Profile Update Start */
+.ProUpdateInputDiv {
+    margin-bottom: 25px;
+}
+.ProUpdateInputDiv label {
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+}
+.ProUpdateInputDiv input {
+    background: transparent;
+    border: 1px solid #CACACA;
+    border-radius: 5px;
+    width: 100%;
+    height: 45px;
+    margin-top: 5px;
+    padding: 0 10px;
+    outline: none;
+    box-shadow: none;
+    font-weight: 400;
+    font-size: 18px;
+    color: #3F3D56;
+}
+.ProUpdateInputDiv select {
+    display: block;
+    background: transparent;
+    border: 1px solid #CACACA;
+    border-radius: 5px;
+    width: 100%;
+    height: 45px;
+    margin-top: 5px;
+    padding: 0 10px;
+    outline: none;
+    box-shadow: none;
+    font-weight: 400;
+    font-size: 18px;
+    color: #3F3D56;
+}
+
+.ProUpdateInputDiv select option {
+    background: transparent !important;
+}
+.ProUpdateInputDiv input:focus, .ProUpdateInputDiv input:valid , .ProUpdateInputDiv select:focus , .ProUpdateInputDiv select:valid{
+    border-color: #333333;
+}
+.update-submit-btn {
+    background: #555555;
+    border: 1px solid #555555;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    outline: none;
+    box-shadow: none;
+    margin-top: 25px;
+}
+.update-submit-btn:hover {
+    background: #fff;
+    border: 1px solid #555555;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #555555;
+}
+.update-submit-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+.update-submit-btn.disabled{
+    pointer-events: none;
+    background:#c4c4c4;
+    border: 1px solid #c4c4c4;
+    }
+/* Profile Update End */
+/* ISO Auth Start */
+.inputEyeIcon {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.clearInputIcon {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.changePasswordAreaMainArea {
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 50px;
+    width: 100%;
+    background: transparent;
+}
+.forgetPasswordLink {
+    display: block;
+    margin-left: 50%;
+    margin-top: 5px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #555555;
+}
+.forgetPasswordLink:hover {
+    color: #1d1c1c;
+}
+/* ISO Auth End */
+/* Applu for renewal Start */
+.applyForRenewalAreaMainArea {
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 35px 40px;
+    width: 100%;
+    background: transparent;
+}
+.renewal-form-inner-div {
+    position: relative;
+    width: 100%;
+}
+.renewal-form-inner-div .submitButton {
+    width: 100%;
+    height: 50px;
+    background: #555555;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 25px;
+    border: none;
+}
+.renewal-form-inner-div .submitButton:hover {
+    background: #ffffff;
+    border: 1.5px solid #555555;
+    color: #555555;
+}
+.renewal-form-inner-div h6 {
+    font-weight: 700;
+    font-size: 28px;
+    color: #333333;
+    margin: 0;
+}
+.renewal-form-inner-div .FileSelectMainDiv {
+    border: 1px solid #CACACA;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+}
+.renewal-form-inner-div .FileSelectMainDiv p {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    text-transform: lowercase;
+    color: #555555;
+    padding: 12px 15px;
+}
+.renewalAllFileInputs .renewalHeadLabel {
+    font-weight: 600;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #333333;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}
+.renewal-form-inner-div .FileSelectMainDiv label {
+    background: #777777;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 10px 60px;
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #FFFFFF;
+    cursor: pointer;
+    user-select: none;
+}
+.renewal-form-inner-div .FileSelectMainDiv label.disabled{
+pointer-events: none;
+background:#c4c4c4;
+}
+.renewal-top-para1 {
+    font-weight: 700;
+    font-size: 20px;
+    color: #333333;
+    margin: 0;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+.renewal-top-para2 {
+    font-weight: 700;
+    font-size: 20px;
+    color: #333333;
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+.renewalRightPartMainDiv {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Applu for renewal End */
+/* Submit application main div start */
+.submitAppMainHeading {
+    font-weight: 700;
+    font-size: 28px;
+    text-transform: capitalize;
+    color: #333333;
+    margin: 0;
+    margin-bottom: 30px;
+}
+/* Submit application main div end */
+
+/* 404 Page start */
+.center-area-error{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.error-div{
+    min-width: 665px;
+background: #FFFFFF;
+border: 1px solid #EBEBEB;
+box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.03);
+border-radius: 15px;
+padding: 45px;
+}
+
+.error-para1{
+    font-weight: 800;
+    font-size: 150px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #12679B;
+    line-height: 170px;
+    margin: 0;
+}
+.error-para2{
+    font-weight: 600;
+font-size: 20px;
+text-align: center;
+color: #555555;
+margin:0;
+}
+.gobackBtn{
+    width: 165px;
+height: 45px;
+border: 1px solid #555555;
+background: #555555;
+border-radius: 8px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: #fff;
+font-weight: 600;
+font-size: 18px;
+line-height: 25px;
+text-align: center;
+color: #FFFFFF;
+text-decoration: none;
+margin: 30px auto 15px auto;
+}
+.gobackBtn:hover{
+    background: #fff;
+    color: #555555;
+}
+.goto-dashboard-btn{
+    display: block;
+    font-weight: 600;
+font-size: 18px;
+line-height: 25px;
+text-align: center;
+color: #555555;
+margin: 0 auto;
+text-decoration: none;
+}
+.goto-dashboard-btn:hover{
+    color: #333333;
+}
+/* 404 Page start */
+@media (max-width:767px) {
+    .center-area-error{
+        padding: 0 15px;
+    }
+    .error-div{
+        min-width: 100%;
+        padding: 45px 25px;
+    }
+
+}
+@media (max-width:375px) {
+    .error-para1{
+        font-size: 120px;
+    }
+}

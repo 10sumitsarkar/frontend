@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/dark-green.css">
+  <link rel="stylesheet" href="css/light-blue.css">
+  <link rel="stylesheet" href="css/dark-blue.css">
+  <link rel="stylesheet" href="css/dark-blue.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+
+  <title>WealthLogix - Historical Simulations</title>
+
+</head>
+
+<body id="commonSwtchdarkOrLight">
+  <nav class="navbar navbar-expand-lg fixed-top top-navbar report-top-navbar">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/wlx-logo-green.png" class="img-fluid logo-green" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-blue.png" class="img-fluid logo-blue" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-dark.png" class="img-fluid logo-dark" alt="WealthLogix Logo" width="170">
+      </a>
+      
+      <div class="collapse navbar-collapse overWriteNavCollapse show" id="navbar">
+        <div class="dropdown theme-btn-dropdown ms-auto">
+          <button class="btn theme-btn dropdown-toggle no-after" role="button" id="newDropdownBtn2"
+            data-bs-toggle="dropdown" aria-label="false">Theme</span>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="newDropdownBtn2">
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-green">
+               
+                  <span>Light Mode Green</span>
+                <div class="round ms-2 light-mode-green">
+                  <input type="radio" name="modeRadio" id="light-green"/>
+                  <label for="light-green"></label>
+                </div>
+               
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-blue">
+               
+                  <span>Light Mode Blue</span>
+                <div class="round ms-2 light-mode-blue">
+                  <input type="radio" name="modeRadio" id="light-blue"/>
+                  <label for="light-blue"></label>
+                </div>
+                
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-green">
+             
+                <span>Dark Mode Green</span>
+                <div class="round ms-2 dark-mode-green">
+                  <input type="radio" name="modeRadio" id="dark-green" />
+                  <label for="dark-green"></label>
+                </div>
+              
+              </a></li>
+              <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-blue">
+               
+                <span>Dark Mode Blue</span>
+                <div class="round ms-2 dark-mode-blue">
+                  <input type="radio" name="modeRadio" id="dark-blue"/>
+                  <label for="dark-blue"></label>
+                </div>
+              
+              </a></li>
+          </ul>
+        </div>
+        <ul class="navbar-nav ms-auto my-2 my-lg-0">
+          
+          <li class="nav-item dropdown top-user-dropdown ms-4">
+            <a class="nav-link dropdown-toggle no-after" href="#" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <span><img src="images/icons/user.svg" class="img-fluid" alt="User"></span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="main-section mt-0 historical-mainSection">
+    <div class="reviewProgressMainDiv py-5 HistoricalPositionStatic historicalMarginBottom">
+      <ul class="mt-1 review-progress" id="reviewProgress">
+        <li class="done"><a href="create-new-scenario.html" class="nav-link p-0">Scenario Details</a></li>
+        <li class="done"><a href="illustration-data.html" class="nav-link p-0">Illustration Data</a></li>
+        <li class="done"><a href="comparative-vehicles.html" class="nav-link p-0">Comparative Vehicles</a></li>
+        <li class="active"><a href="historical-simulations.html" class="nav-link p-0">Historical Simulations</a></li>
+      </ul>
+      <a href="index.html" class="btn mt-1 ms-1">
+        <img src="images/icons/cross.svg" alt="cross" class="ReviewCrossBtn">
+      </a>
+    </div>
+    <div class="container-fluid">
+      <div class="row justify-content-center form-row">
+        <div class="col-md-9">
+          <div class="main-form-div">
+            <div class="main-form-heading">
+              <div class="heading-container">
+                <h2 class="fs-34 bold-fw main-tab-heading me-2">New Scenario</h2>
+              </div>
+            </div>
+            <div class="form-wrapper">
+              <p class="historicalAllSetPara">Your Scenario is all set!</p>
+              
+              <div class="text-center mt-30">
+                <a href="review-summary.html" class="nav-link btn form-next-btn fs-14 active">Review</a>
+                <span class="d-block mb-2"></span>
+                <a href="historical-simulations.html" class="nav-link btn form-back-btn fs-14 active"><img
+                    src="images/icons/chevron-left-grey.svg" class="img-fluid" alt="Chevron" width="6"> Back</a>
+              </div>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script defer src="js/mode-switch.js"></script>
+</body>
+
+</html>

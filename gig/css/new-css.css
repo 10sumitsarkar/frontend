@@ -1,0 +1,415 @@
+* {
+  font-family: 'Roboto', sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box !important;
+}
+:root {
+  --nav-bg-clr: var(--black-clr);
+  --white-clr: #fff;
+  --light-green-clr: #47C5A9;
+  --black-clr: #2D3038;
+  --thin-fw: 100;
+  --extra-light-fw: 200;
+  --light-fw: 300;
+  --regular-fw: 400;
+  --medium-fw: 500;
+  --semi-bold-fw: 600;
+  --bold-fw: 700;
+  --extra-bold-fw: 800;
+  --black-fw: 900;
+}
+* button:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+/*-- --------------------------------
+            Common CSS
+--------------------------------- --*/
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.clr-999 {
+  color: #999;
+}
+.green-clr {
+  color: var(--light-green-clr);
+}
+.common-clr {
+  color: #202020;
+}
+/* Different Font Sizes */
+.fs-10 {
+  font-size: 0.625rem;
+}
+.fs-12 {
+  font-size: 0.75rem;
+}
+.fs-14 {
+  font-size: 0.875rem;
+}
+.fs-16 {
+  font-size: 1rem;
+}
+.fs-18 {
+  font-size: 1.125rem;
+}
+.fs-20 {
+  font-size: 1.25rem;
+}
+.fs-22 {
+  font-size: 1.375rem;
+}
+.fs-24 {
+  font-size: 1.5rem;
+}
+.fs-26 {
+  font-size: 1.625rem;
+}
+.fs-28 {
+  font-size: 1.75rem;
+}
+.fs-30 {
+  font-size: 1.875rem;
+}
+.fs-32 {
+  font-size: 2rem;
+}
+.fs-34 {
+  font-size: 2.125rem;
+}
+.fs-36 {
+  font-size: 2.25rem;
+}
+.fs-38 {
+  font-size: 2.375rem;
+}
+.fs-40 {
+  font-size: 2.5rem;
+}
+.fs-42 {
+  font-size: 2.625rem;
+}
+.fs-44 {
+  font-size: 2.75rem;
+}
+.fs-46 {
+  font-size: 2.875rem;
+}
+.fs-48 {
+  font-size: 3rem;
+}
+.fs-50 {
+  font-size: 3.125rem;
+}
+.fs-52 {
+  font-size: 3.25rem;
+}
+.fs-54 {
+  font-size: 3.375rem;
+}
+.fs-56 {
+  font-size: 3.5rem;
+}
+.fs-58 {
+  font-size: 3.625rem;
+}
+.fs-60 {
+  font-size: 3.75rem;
+}
+/* Different Font Weights */
+.thin-fw {
+  font-weight: var(--thin-fw);
+}
+.extra-light-fw {
+  font-weight: var(--extra-light-fw);
+}
+.light-fw {
+  font-weight: var(--light-fw);
+}
+.regular-fw {
+  font-weight: var(--regular-fw);
+}
+.medium-fw {
+  font-weight: var(--medium-fw);
+}
+.semi-bold-fw {
+  font-weight: var(--semi-bold-fw);
+}
+.bold-fw {
+  font-weight: var(--bold-fw);
+}
+.extra-bold-fw {
+  font-weight: var(--extra-bold-fw);
+}
+.black-fw {
+  font-weight: var(--black-fw);
+}
+/* Margin Styles */
+.mt-30 {
+  margin-top: 1.875rem;
+}
+.mt-32 {
+  margin-top: 2rem;
+}
+.mt-36 {
+  margin-top: 2.25rem;
+}
+.mt-40 {
+  margin-top: 2.5rem;
+}
+.mt-42 {
+  margin-top: 2.625rem;
+}
+.mt-50 {
+  margin-top: 3.125rem;
+}
+.mt-60 {
+  margin-top: 3.75rem;
+}
+.mb-30 {
+  margin-bottom: 1.875rem;
+}
+.mb-32 {
+  margin-bottom: 2rem;
+}
+.mb-36 {
+  margin-bottom: 2.25rem;
+}
+.mb-40 {
+  margin-bottom: 2.5rem;
+}
+.mb-42 {
+  margin-bottom: 2.625rem;
+}
+.mb-50 {
+  margin-bottom: 3.125rem;
+}
+.mb-60 {
+  margin-bottom: 3.75rem;
+}
+/* Different Text Styles */
+.font-style-italic {
+  font-style: italic;
+}
+.text-underline {
+  text-decoration: underline;
+}
+.text-decoration-none {
+  text-decoration: none;
+}
+/*-- --------------------------------
+    Payment And Comment Area Start
+--------------------------------- --*/
+/* Upload images area start */
+.AncorLinks {
+  color: #107BD4;
+}
+.orderNameDiv p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+}
+.orderNameDiv p span {
+  font-size: 16px;
+  font-weight: 400;
+  color: #47C5A9;
+}
+.pymntImguploadArea {
+  border: 1px solid #CCC;
+  border-radius: 5px;
+  background: #F3FFFA;
+  padding: 1.5rem 1.25rem;
+}
+.pymntMltiImgmMaindiv div {
+  display: flex;
+  margin-right: 0.6rem;
+}
+.pymntMultiImgDiv {
+  height: 90px;
+  width: 90px;
+  padding: 3.2rem;
+  background: var(--white-clr);
+  position: relative;
+  border: 1px solid #E7EAF1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pymntMultiImgDiv i {
+  position: absolute;
+  right: -0.3rem;
+  top: -0.5rem;
+}
+.AddMoreImgInput a {
+  text-decoration: none;
+}
+.AddMoreImgInput a {
+  background: var(--white-clr);
+  border: 1px solid var(--black-clr);
+  padding: 0.8rem 3rem;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--black-clr);
+  display: inline-block;
+}
+.fileinput-button {
+  position: relative;
+  overflow: hidden;
+}
+.fileinput-button input {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  opacity: 0;
+  direction: ltr;
+  cursor: pointer;
+}
+.thumb {
+  height: 90px;
+  width: 90px;
+}
+ul.thumb-Images li {
+  float: left;
+  display: flex;
+  vertical-align: top;
+}
+.pyplDbtParaDiv p:nth-child(1) {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--black-clr);
+  margin: 0;
+  padding: 0;
+}
+.pyplDbtParaDiv p:nth-child(1) span {
+  color: var(--light-green-clr);
+}
+.pyplDbtParaDiv p:nth-child(2) {
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+.pyplDbtBtnParaDiv p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+}
+.pymntPaypalCrdtBtnDiv a button {
+  height: 55px;
+  background: #F1FFFC;
+  border: 1px solid #009EE3;
+  border-radius: 5px;
+  margin: 0.6rem 0;
+}
+.GoBckBtn button img {
+  padding-bottom: 0.2rem;
+}
+.GoBckBtn button {
+  font-size: 18px;
+  font-weight: 500;
+  color: #202020;
+  background: #74F1FF;
+  border: 2px solid #41A7DC;
+  border-radius: 5px;
+  padding: 0.5rem 2rem;
+}
+.GoBckBtn button:hover {
+  background-color: #fff;
+}
+/* Upload images area start */
+
+/* Technical specification area start */
+.techSpcfcnHeadDiv {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #CCCCCC;
+}
+.techSpcfcnHeadDiv div:nth-child(1) p {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--light-green-clr);
+}
+.techSpcfcnHeadDiv div:nth-child(2) p {
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--black-clr);
+}
+.techSpcfcnHeadDiv div:nth-child(2) p span {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--light-green-clr);
+}
+.tchspcfctnDthd1 {
+  border-bottom: 1px solid #CCCCCC;
+}
+.tchspcfctnDthd1 p{
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--black-clr);
+  margin: 0;
+  padding: 0.3rem 0;
+}
+.tchspcfctnDtl2 p {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--black-clr);
+  margin: 0;
+  padding: 0.2rem 0;
+}
+.tchspcfctnDtl2 p span {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--black-clr);
+}
+.tchspcfctnDthd2 {
+  border-bottom: 1px solid #CCCCCC;
+}
+.tchspcfctnDthd2 p {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--black-clr);
+  margin: 0;
+  padding: 0.3rem 0;
+}
+/* Technical specification area end */
+
+/*Comment area start */
+.pymntCmntFormDiv label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #202020;
+  padding: 1.2rem 0 .5rem;
+}
+.pymntCmntFormDiv textarea {
+  background: #F4F4F4;
+  border: 1px solid #E5E5E5;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #202020;
+  resize: none;
+}
+.pymntCmntFormDiv textarea:focus {
+  background: var(--white-clr);
+  outline: none;
+  box-shadow: none;
+}
+.pymntCmntSbmtBtn button {
+  background: var(--white-clr);
+  border: 1px solid var(--black-clr);
+  padding: 0.8rem 3rem;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+/*Comment area end */
+/*-- --------------------------------
+    Payment And Comment Area end
+--------------------------------- --*/

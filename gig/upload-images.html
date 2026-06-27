@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font and font awesome CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>GIG - Upload Images</title>
+</head>
+
+<body>
+    <!-- -------------------------
+            Nav Area Start
+     ------------------------- -->
+    <header class="navHeader">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo/logo.png" alt="logo">
+                    <span class="navlnerht"></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="fa-solid fa-bars text-white"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Orders</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Specifications</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page">Billing</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="d-flex align-items-center justify-content-center">
+                            <!-- Profile dropdown start -->
+                            <div class="navUserDrpdwn">
+                                <a class="nav-link usriconNav" aria-current="page" href="#"> <img src="images/icons/nav-user-icon.svg" alt="">&nbsp;&nbsp;Mike Roser<i class="fa-solid fa-caret-down text-white ms-2"></i></a>
+                                <div class="navUsrDrpLnk">
+                                    <div class="mobusrproscrl">
+                                        <a href="javascript:void(0)">My Profile</a>
+                                        <a href="javascript:void(0)">Change Password</a>
+                                        <a href="javascript:void(0)">Log Out</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Profile dropdown end -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- -------------------------
+        Create order section Start
+     ------------------------- -->
+    <section>
+        <div class="crtodrcntnr">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+                        <div class="crtordrhdng">
+                            <h3 class="montserrat-font bold-fw">Create Order</h3>
+                            <p>Enjoy your first 1 retouch image for free</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- -------------------------
+  Create order section end
+-------------------------- -->
+
+<!-- -------------------------
+  Create order Tabs 
+-------------------------- -->
+<section class="mt-4 pb-5">
+    <div class="container">
+        <div class="row gx-3 sticky-row">
+            <div class="col-md-4 mb-2">
+                <a href="upload-images.html" class="nav-link create-order-tab active">
+                    <span>1</span>
+                    <label>Upload Images</label>
+                </a>
+            </div>
+            <div class="col-md-4 mb-2">
+                <a href="specifications.html" class="nav-link create-order-tab">
+                    <span>2</span>
+                    <label>Specifications</label>
+                </a>
+            </div>
+            <div class="col-md-4 mb-2">
+                <a href="confirm-and-payment.html" class="nav-link create-order-tab">
+                    <span>3</span>
+                    <label>Confirm & Payment</label>
+                </a>
+            </div>
+        </div>
+
+        <div class="text-center pt-4 mt-2 pb-2">
+            <h4 class="fs-24 medium-fw">Upload your product images</h4>
+            <p>Choose any of the way to upload your images</p>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3">
+                <div class="nav flex-column nav-pills create-tab-pills me-3" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                    <a class="nav-link active d-flex flex-column align-items-center" id="uploadByComputer-tab" data-bs-toggle="pill" data-bs-target="#uploadByComputer" type="button" role="tab" aria-controls="uploadByComputer" aria-selected="true">
+                        <img src="images/icons/upload-icon-1.png" class="img-fluid mb-2" alt="Upload Icon">
+                        <label class="medium-fw">By Computer</label>
+                        <span class="fs-14">Upload images from your computer</span>
+                    </a>
+                    <a class="nav-link d-flex flex-column align-items-center" id="uploadByCloud-tab" data-bs-toggle="pill" data-bs-target="#uploadByCloud" type="button" role="tab" aria-controls="uploadByCloud" aria-selected="false">
+                        <img src="images/icons/upload-icon-2.png" class="img-fluid mb-2" alt="Upload Icon">
+                        <label class="medium-fw">By Cloud Links</label>
+                        <span class="fs-14">WeTransfer, Dropbox, Google Drive</span>
+                    </a>
+                    <a class="nav-link d-flex flex-column align-items-center" id="uploadByFTP-tab" data-bs-toggle="pill" data-bs-target="#uploadByFTP" type="button" role="tab" aria-controls="uploadByFTP" aria-selected="false">
+                        <img src="images/icons/upload-icon-3.png" class="img-fluid mb-2" alt="Upload Icon">
+                        <label class="medium-fw">By FTP</label>
+                        <span class="fs-14">Upload Images by hosted FTP Server</span>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="uploadByComputer" role="tabpanel" aria-labelledby="uploadByComputer-tab">
+                        <div class="d-flex flex-column align-items-center justify-content-center upload-area" id="uploadArea">
+                            <div class="d-flex flex-column align-items-center text-center">
+                                <img src="images/icons/upload-icon-1.png" class="img-fluid mb-3" alt="Upload Icon" width="30">
+                                <span>Drag & drop images here to upload <br> or </span>
+                                <div class="mt-3 mb-2">
+                                    <input type="file" multiple hidden id="uploadInput">
+                                    <label for="upload" class="browse-label-btn cursor-pointer">Click to Browse Images</label>
+                                </div>
+                                <span class="fs-14 clr-999">(Maximum upto 50 MB)</span>
+                            </div>
+                        </div>
+
+                        <div class="uploading-images mt-3 py-4 d-none" id="uploadingImages">
+                            <h4 class="green-clr text-center">Your Image(s)</h4>
+                            <div class="table-responsive pt-3">
+                                <table class="table img-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Image</th>
+                                            <th>Image Name</th>
+                                            <th></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- <tr>
+                                            <td><img src="images/others-image/human-img1.png" width="50" alt="Human"> </td>
+                                            <td width="50%">
+                                                <span class="img-name" onclick="editImgName(this)">human-img1.png</span>
+                                                <div class="td-input-div d-none">
+                                                    <input type="text" class="form-control" onblur="saveImgName(this)">
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center gap-2 justify-content-end">
+                                                    <div class="progress progress-div progress-width me-4">
+                                                        <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                                      </div>
+                                                      <div class="upload-actions d-flex gap-2">
+                                                        <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none">
+                                                        <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button>
+                                                    </div>
+                                                </div>
+                                            </td> 
+                                        </tr>
+                                        <tr>
+                                            <td><img src="images/others-image/human-img2.png" width="50" alt="Human"> </td>
+                                            <td width="50%">
+                                                <span class="img-name" onclick="editImgName(this)">human-img2.png</span>
+                                                <div class="td-input-div d-none">
+                                                    <input type="text" class="form-control" onblur="saveImgName(this)">
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center gap-2 justify-content-end">
+                                                    <div class="progress progress-div progress-width me-4">
+                                                        <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                                      </div>
+                                                      <div class="upload-actions d-flex gap-2">
+                                                        <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none">
+                                                        <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button>
+                                                    </div>
+                                                </div>
+                                            </td> 
+                                        </tr>
+                                        <tr>
+                                            <td><img src="images/others-image/human-img3.png" width="50" alt="Human"> </td>
+                                            <td width="50%">
+                                                <span class="img-name" onclick="editImgName(this)">human-img3.png</span>
+                                                <div class="td-input-div d-none">
+                                                    <input type="text" class="form-control" onblur="saveImgName(this)">
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center gap-2 justify-content-end">
+                                                    <div class="progress progress-div progress-width me-4">
+                                                        <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                                      </div>
+                                                      <div class="upload-actions d-flex gap-2">
+                                                        <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none">
+                                                        <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button>
+                                                    </div>
+                                                </div>
+                                            </td> 
+                                        </tr>
+                                        <tr>
+                                            <td><img src="images/others-image/human-img4.png" width="50" alt="Human"> </td>
+                                            <td width="50%">
+                                                <span class="img-name" onclick="editImgName(this)">human-img4.png</span>
+                                                <div class="td-input-div d-none">
+                                                    <input type="text" class="form-control" onblur="saveImgName(this)">
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="d-flex align-items-center gap-2 justify-content-end">
+                                                    <div class="progress progress-div progress-width me-4">
+                                                        <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                                      </div>
+                                                      <div class="upload-actions d-flex gap-2">
+                                                        <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none">
+                                                        <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button>
+                                                        <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button>
+                                                    </div>
+                                                </div>
+                                            </td> 
+                                        </tr> -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="crtodrrhtcntnr mt-4">
+                            <div class="crtodrparas">
+                                <p><span>Uploaded Image(s) - </span> 6 File(s)</p>
+                            </div>
+                            <div class="crtodrimgdiv">
+                                <div class="p-relative"><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                <div class="p-relative"><img src="images/others-image/human-img4.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                <div class="p-relative"><img src="images/others-image/human-img3.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                <div class="p-relative"><img src="images/others-image/human-img5.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                <div class="p-relative"><img src="images/others-image/human-img1.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                                <div class="p-relative"><img src="images/others-image/human-img2.png" class="img-fluid" alt="GIG Uploaded Image"><button class="btn img-cancel-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="7"></button></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="uploadByCloud" role="tabpanel" aria-labelledby="uploadByCloud-tab">
+                        <div class="cloud-links-div">
+                            <h3 class="semi-bold-fw text-center">Cloud Links</h3>
+                            <p class="clr-999 fs-14 text-center">(Wetransfer, Dropbox, Google Drive...)</p>
+                        
+
+                            <p class="text-center">Please provide links to your images or stores</p>
+                            <div class="all-inputs-wrapper">
+                                <div class="form-group mb-3 form-width">
+                                    <input type="text" class="form-control custom-input">
+                                </div>
+                                <!-- <div class="input-div p-relative mb-3 form-width">
+                                    <input type="text" class="form-control custom-input">
+                                    <button class="btn delete-input-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button>
+                                </div> -->
+                            </div>
+                            <div class="text-center my-3">
+                                <button class="btn add-link-btn"><img src="images/icons/plus-green-circle.svg" class="img-fluid me-1" alt="Add Link"> Add Link</button>
+                            </div>
+                            <div class="d-flex justify-content-center gap-2">
+                                <button class="btn common-green-btn">Done</button>
+                                <button class="btn common-cancel-btn">Cancel</button>
+                            </div>
+                        </div>
+
+                        <div class="crtodrrhtcntnr mt-4">
+                            <div class="crtodrparas">
+                                <p class="mb-0"><span>Uploaded Cloud Link(s) - </span> 3 Link(s)</p>
+                            </div>
+                            <ul class="nav cloud-links-nav">
+                                <li class="nav-item">
+                                    <img src="images/icons/link.svg" class="img-fluid" alt="Link Icon">
+                                    <a href="javascript:void(0)" class="nav-link" target="_blank">https://drive.google.com/file/d/1cymlLDv_bzu_RGR06caRr2pKDjslxiEM/view?usp=sharing</a>
+                                    <button class="btn link-delete-btn ms-auto"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="10"></button>
+                                </li>
+                                <li class="nav-item">
+                                    <img src="images/icons/link.svg" class="img-fluid" alt="Link Icon">
+                                    <a href="javascript:void(0)" class="nav-link" target="_blank">https://drive.google.com/file/d/1cymlLDv_bzu_RGR06caRr2pKDjslxiEM/view?usp=sharing</a>
+                                    <button class="btn link-delete-btn ms-auto"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="10"></button>
+                                </li>
+                                <li class="nav-item">
+                                    <img src="images/icons/link.svg" class="img-fluid" alt="Link Icon">
+                                    <a href="javascript:void(0)" class="nav-link" target="_blank">https://drive.google.com/file/d/1cymlLDv_bzu_RGR06caRr2pKDjslxiEM/view?usp=sharing</a>
+                                    <button class="btn link-delete-btn ms-auto"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Delete Image" width="10"></button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="uploadByFTP" role="tabpanel" aria-labelledby="uploadByFTP-tab">
+                        <div class="cloud-links-div">
+                            <h3 class="semi-bold-fw text-center">Uploading by FTP</h3>
+                            <p class="clr-999 fs-14 text-center">(Please find below the instruction to uploads images through FTP.)</p>
+                            <div class="pt-2">
+                                <h5 class="green-clr text-center">Step 1:</h5>
+                                <p class="text-center">In Filezilla Client (Find it below) use the following settings for the FTP connection</p>
+
+                                <ul class="nav flex-column ftp-details-nav">
+                                    <li class="nav-item mb-2"><span class="clr-999">Host:</span> ftp.thepix.net</li>
+                                    <li class="nav-item mb-2"><span class="clr-999">Port:</span> 21</li>
+                                    <li class="nav-item mb-2"><span class="clr-999">Username:</span> hariom@epixelsoftware.com</li>
+                                    <li class="nav-item"><span class="clr-999">Password:</span> <span class="font-style-italic">Your login password</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="pt-4">
+                                <h5 class="green-clr text-center">Step 2:</h5>
+                                <p class="text-center">Once FTP is connected, upload your images to the <img src="images/icons/folder.svg" class="img-fluid mx-1" width="22" alt="Folder" style="position: relative; top: -2px;"> <span class="green-clr">/upload/2022031120</span> folder.</p>
+                            </div>
+
+                            <div class="pt-4 pb-3">
+                                <h5 class="green-clr text-center">Step 3:</h5>
+                                <p class="text-center">After the images have been uploaded, click the <span class="green-clr medium-fw">Next</span> button below</p>
+                            </div>
+                       
+                            <div class="d-flex justify-content-center gap-2">
+                                <button class="btn common-green-btn">NEXT</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-4 d-flex justify-content-end">
+                    <div class="d-flex flex-column align-items-center">
+                        <label class="montserrat-font bold-fw green-clr fs-20 mb-2">$5.00 <span class="medium-fw fs-16 common-clr">(6 Images)</span></label>
+                        <a href="specifications.html" class="nav-link next-step-btn">Next Step: Specifications</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- -------------------------
+  Create order Tabs End
+-------------------------- -->
+
+  <!-- -----------------------------
+ Footer Area Start
+------------------------------ -->
+<footer>
+<div class="ftrDiv">
+    <p>Copyright 2019 GIG. All rights reserved</p>
+</div>
+</footer>
+  <!-- -----------------------------
+ Footer Area End
+------------------------------ -->
+
+<!-- ---------------------
+    js code start here
+---------------------- -->
+    <!-- <script src="../js/company-pro-multi-select2.js"></script> -->
+    <script src="../js/custom.js"></script>
+    <script>
+
+        /* When clicked on Edit Icon Button */
+        function editImgName(elem){
+            let $imgName = $(elem).parents("tr").find(".img-name");
+            let imgNameText = $imgName.text().split(".")[0];
+            let $uploadActions = $(elem).parents("tr").find(".upload-actions");
+            let $inputDiv = $(elem).parents("tr").find(".td-input-div");
+            let $changeNameActions = $(elem).parents("tr").find(".change-name-actions");
+
+            $imgName.hide();
+            $uploadActions.addClass("d-none");
+            $inputDiv.removeClass("d-none").find("input").val(imgNameText).focus();
+            $changeNameActions.removeClass("d-none");
+        }
+
+         /* When clicked on Delete Icon Button */
+        function deleteImg(elem){
+            let $uploadingImages = $(".uploading-images");
+            let tr = $(elem).parents("tr");
+            let totalTR = $(elem).parents("table").find("tbody tr").length;
+            tr.remove();
+
+            if(totalTR - 1 == 0){
+                $uploadingImages.addClass("d-none");
+                return;
+            }   
+        }
+
+         /* When clicked on Check Icon Button */
+        function confirmImgName(elem){
+            let $imgName = $(elem).parents("tr").find(".img-name");
+            let imgNameText = $imgName.text().split(".");
+            let imgExtension = imgNameText[imgNameText.length - 1];
+            let $uploadActions = $(elem).parents("tr").find(".upload-actions");
+            let $inputDiv = $(elem).parents("tr").find(".td-input-div");
+            let $changeNameActions = $(elem).parents("tr").find(".change-name-actions");
+
+            let newImgName = $inputDiv.find("input").val();
+            console.log(newImgName);
+            $imgName.text(`${newImgName}.${imgExtension}`).show();
+            $uploadActions.removeClass("d-none");
+            $inputDiv.addClass("d-none");
+            $changeNameActions.addClass("d-none");
+        }
+
+        /* When clicked on Cross Icon Button */
+        function cancelEditing(elem){
+            let $imgName = $(elem).parents("tr").find(".img-name");
+            let imgNameText = $imgName.text();
+            let $uploadActions = $(elem).parents("tr").find(".upload-actions");
+            let $inputDiv = $(elem).parents("tr").find(".td-input-div");
+            let $changeNameActions = $(elem).parents("tr").find(".change-name-actions");
+
+            $imgName.text(imgNameText).show();
+            $uploadActions.removeClass("d-none");
+            $inputDiv.addClass("d-none");
+            $changeNameActions.addClass("d-none");
+        }
+        
+        /* When clicked on Cross Icon Button */
+        function saveImgName(elem){
+            let $imgName = $(elem).parents("tr").find(".img-name");
+            let imgNameText = $imgName.text().split(".");
+            let imgExtension = imgNameText[imgNameText.length - 1];
+            let $uploadActions = $(elem).parents("tr").find(".upload-actions");
+            let $inputDiv = $(elem).parents("tr").find(".td-input-div");
+            let $changeNameActions = $(elem).parents("tr").find(".change-name-actions");
+
+            let inputText = $(elem).val();
+            $imgName.text(`${inputText}.${imgExtension}`).show();
+            $uploadActions.removeClass("d-none");
+            $inputDiv.addClass("d-none");
+            $changeNameActions.addClass("d-none");
+        }
+
+
+        /* To add the input field for cloud link */
+		$(function(){
+			var inputs_limit = 0,
+			max_inputs_limit = 25,
+			all_inputs_wrapper = $('.all-inputs-wrapper'),
+			add_inputs_btn = $('.add-link-btn');
+
+            $(add_inputs_btn).on('click', function(e){
+                e.preventDefault();
+                if(inputs_limit <= max_inputs_limit ){
+                inputs_limit++;
+            
+                $(all_inputs_wrapper).append('<div class="input-div p-relative mb-3 form-width"><input type="text" class="form-control custom-input"> <button class="btn delete-input-btn"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button></div>');
+                }
+			});
+
+            /* Delete the input field when clicked on cross icon button */
+			$(all_inputs_wrapper).on('click', '.delete-input-btn', function(e){
+				e.preventDefault();
+				$(this).parents('.input-div').remove();
+				inputs_limit--;
+			});
+		});
+    </script>
+
+    <script>
+        let uploadInput = document.getElementById("uploadInput");
+        let dropArea = document.getElementById("uploadArea");
+        let uploadingImage = document.getElementById("uploadingImages");
+        let table = uploadingImage.querySelector("table");
+
+        dropArea.addEventListener("click", (e) => {
+            uploadInput.click();
+        });
+
+        uploadInput.addEventListener("change", () => {
+            let files = uploadInput.files;
+
+            if(files.length > 0){
+                uploadingImage.classList.remove("d-none");
+            }else{
+                return;
+            }
+
+            readallfiles(files);
+
+            function readallfiles(files) {
+                var reader = new FileReader();
+
+                function readFile(index) {
+                    if (index >= files.length) return;
+                    var file = files[index];
+                    reader.onload = function(e) {
+                        // Take the File Content
+                        var fileUrl = e.target.result;
+                        readFile(index + 1);
+
+                        // let oldIndex = document.getElementById("uploadingImages").querySelectorAll("tr").length;
+
+                        let allowedExtensions = ["image/jpeg", "image/jpg", "image/png"];
+
+                        if (allowedExtensions.includes(file.type)) {
+                            let tr = `<tr> <td><img src="${fileUrl}" width="50" alt="Human"> </td> <td width="50%"> <span class="img-name" onclick="editImgName(this)">${file.name}</span> <div class="td-input-div d-none"> <input type="text" class="form-control" onblur="saveImgName(this)"> </div> </td> <td> <div class="d-flex align-items-center gap-2 justify-content-end"> <div class="progress progress-div progress-width me-4"> <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div> </div> <div class="upload-actions d-flex gap-2"> <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button> <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button> </div> <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none"> <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button> <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button> </div> </div> </td> </tr>`;
+                            table.querySelector("tbody").innerHTML += tr;
+                        }
+                    }
+                    reader.readAsDataURL(file);
+                }
+                readFile(0);
+            }                 
+
+        })
+
+        dropArea.addEventListener("dragover", (e) => {
+            e.preventDefault();
+            dropArea.classList.add("plain-border");
+        });
+
+        dropArea.addEventListener("dragleave", (e) => {
+            e.preventDefault();
+            dropArea.classList.remove("plain-border");
+        });
+
+        dropArea.addEventListener("drop", (e) => {
+            e.preventDefault();
+            dropArea.classList.remove("plain-border");
+
+            var files = e.dataTransfer.files;
+
+            if(files.length > 0){
+                uploadingImage.classList.remove("d-none");
+            }else{
+                return;
+            }
+
+            readallfiles(files);
+
+            function readallfiles(files) {
+                var reader = new FileReader();
+
+                function readFile(index) {
+                    if (index >= files.length) return;
+                    var file = files[index];
+                    reader.onload = function(e) {
+                        // Take the File Content
+                        var fileUrl = e.target.result;
+                        readFile(index + 1);
+
+                        let allowedExtensions = ["image/jpeg", "image/jpg", "image/png"];
+
+                        if (allowedExtensions.includes(file.type)) {
+                            let tr = `<tr> <td><img src="${fileUrl}" width="50" alt="Human"> </td> <td width="50%"> <span class="img-name" onclick="editImgName(this)">${file.name}</span> <div class="td-input-div d-none"> <input type="text" class="form-control" onblur="saveImgName(this)"> </div> </td> <td> <div class="d-flex align-items-center gap-2 justify-content-end"> <div class="progress progress-div progress-width me-4"> <div class="progress-bar w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div> </div> <div class="upload-actions d-flex gap-2"> <button class="btn action-btn edit-action-btn" onclick="editImgName(this)"><img src="images/icons/pen-black.svg" class="img-fluid" alt="Edit"></button> <button class="btn action-btn delete-action-btn" onclick="deleteImg(this)"><img src="images/icons/delete-black.svg" class="img-fluid" alt="Delete"></button> </div> <div class="d-flex align-items-center gap-2 justify-content-end change-name-actions d-none"> <button class="btn action-btn edit-action-btn" onclick="confirmImgName(this)"><img src="images/icons/check-black.svg" class="img-fluid" alt="Confirm"></button> <button class="btn action-btn delete-action-btn" onclick="cancelEditing(this)"><img src="images/icons/cross-black.svg" class="img-fluid" alt="Cancel"></button> </div> </div> </td> </tr>`;
+                            table.querySelector("tbody").innerHTML += tr;
+                        }
+
+                    }
+                    reader.readAsDataURL(file);                            
+                }
+                readFile(0);
+            
+
+            }                    
+            
+        });
+
+        // function deleteImg(elem){
+        //     let tr = elem.closest("tr");
+        //     tr.remove();
+
+        //     let num = 0;
+        //     let totalRows = document.getElementById("imgTable").querySelectorAll("tr");
+        //     totalRows.forEach(function(row){
+        //         num++;
+        //         row.querySelector("td").textContent = num;
+        //     });
+        // }
+
+        /* JS ends for the Add Menu Pop-Up */
+
+        /* JS for tooltips */   
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl, {trigger:'hover'})
+        });           
+    </script>
+    <!-- ---------------------
+   js code end here
+---------------------- -->
+</body>
+
+</html>

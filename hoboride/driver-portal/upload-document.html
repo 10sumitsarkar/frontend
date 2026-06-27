@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Upload Documents</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0">
+                <!-- Auth nav area start -->
+                <section>
+                    <div class="authTopDiv">
+                        <img src="../images/icons/navbar-bg.png" alt="Nav Background" class="navBgImage">
+                        <p class="authHelloPara">Setup</p>
+                        <p class="authNavBottomPara">You need to fill your<br> <span>personal information</span></p>
+                    </div>
+                </section>
+                <!-- Auth nav area end -->
+
+                <!-- Auth middle start -->
+                <section class="allMiddleSection pb-5">
+                    <div class="backBtnDiv">
+                        <a href="javascript:void(0)" class="commonBackButton"><img src="../images/icons/back-arrow.svg" alt="Back Icon">Back</a>
+                    </div>
+                    <!-- Progres step start -->
+                    <ul class="progresShowingBar">
+                        <li class="active">
+                            <p class="stepNumber">1</p>
+                            <p class="stepPara">Personal</p>
+                        </li>
+                        <li class="active">
+                            <p class="stepNumber">2</p>
+                            <p class="stepPara">Document</p>
+                        </li>
+                        <li class="">
+                            <p class="stepNumber">3</p>
+                            <p class="stepPara">Photos</p>
+                        </li>
+                    </ul>
+                    <!-- Progres step End -->
+                    <h4 class="uploadFormHeading">Documents details</h4>
+
+                    <div class="uploadDocumentMainDiv">
+                        <div class="uploadDocumentInnerDiv">
+                            <input type="file" id="adharUpload" hidden>
+                            <label for="adharUpload" class="uploadBtn"><img src="../images/icons/upload-button.svg" alt="upload-btn"></label>
+                            <div class="uploadText">
+                                <p>Upload Adhar</p>
+                                <p>jpeg, png or pdf only</p>
+                            </div>
+                        </div>
+                        <label for="adhar">Adhar Number</label>
+                        <input type="text" placeholder="Adhar Number">
+                    </div>
+
+                    <div class="uploadDocumentMainDiv">
+                        <div class="uploadDocumentInnerDiv">
+                            <input type="file" id="panUpload" hidden>
+                            <label for="panUpload" class="uploadBtn"><img src="../images/icons/upload-button.svg" alt="upload-btn"></label>
+                            <div class="uploadText">
+                                <p>Upload PAN</p>
+                                <p>jpeg, png or pdf only</p>
+                            </div>
+                           
+                        </div>
+                        <label for="adhar">Pan Number</label>
+                        <input type="text" placeholder="PAN Number">
+                    </div>
+
+                    <div class="uploadDocumentMainDiv">
+                        <div class="uploadDocumentInnerDiv">
+                            <input type="file" id="dlUpload" hidden>
+                            <label for="dlUpload" class="uploadBtn"><img src="../images/icons/upload-button.svg" alt="upload-btn"></label>
+                            <div class="uploadText">
+                                <p>Upload Driving Licence</p>
+                                <p>jpeg, png or pdf only</p>
+                            </div>
+                        </div>
+                        <label for="adhar">Driving Licence Number</label>
+                        <input type="text" placeholder="DL Number">
+                    </div>
+                    <div class="uploadDocumentMainDiv">
+                        <div class="uploadDocumentInnerDiv">
+                            <input type="file" id="rcUpload" hidden>
+                            <label for="rcUpload" class="uploadBtn"><img src="../images/icons/upload-button.svg" alt="upload-btn"></label>
+                            <div class="uploadText">
+                                <p>Upload Car RC</p>
+                                <p>jpeg, png or pdf only</p>
+                            </div>
+                        </div>
+                        <label for="adhar">Car RC Number</label>
+                        <input type="text" placeholder="RC Number">
+                    </div>
+                    <a href="upload-photos.html" class="allAuthBtn">Next</a>
+                </section>
+                <!-- Auth middle end -->
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/custom.js"></script>
+</body>
+
+</html>

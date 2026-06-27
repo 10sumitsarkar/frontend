@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Passenger Details</title>
+
+    <style>
+        .deleteBtn:hover {
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0 position-relative">
+                <!-- nav area start -->
+                <section>
+                    <div class="allNavDiv">
+                        <div class="allNavMiddleDiv">
+                            <img src="../images/icons/arrow-back.svg" alt="Bell" class="navBackButton commonBackButton">
+                            <div class="navMiddlePart">
+                                <div>
+                                    <img src="../images/icons/nav-car.svg" alt="">
+                                    <p class="navpara18font">Delhi to Kolkata</p>
+                                    <p class="navpara12font">Wednesday 02 Oct, 2022 &nbsp;<img
+                                            src="../images/icons/nav-calender.svg" alt="nav-calender"></p>
+                                </div>
+                            </div>
+                            <img src="../images/icons/bell-icon.svg" alt="Bell" class="navBellIcon"
+                                data-bs-toggle="offcanvas" data-bs-target="#noticeOffcanvas"
+                                aria-controls="noticeOffcanvas">
+                        </div>
+                    </div>
+                </section>
+                <!-- nav area end -->
+
+
+                <!-- middle section start -->
+                <section class="middleSectionCommon mb-5">
+                    <div class="userTravelDetailsDiv">
+                        <div class="carTypeAndModelDiv">
+                            <p>Audi A1 1.4 TFSI</p>
+                            <p>Sedan <span>(Rental)</span></p>
+                        </div>
+                        <div class="destinationMainDiv">
+
+
+                            <div class="eachLocationMainDiv">
+                                <div class="locationIconDiv">
+                                    <img src="../images/icons/location-icon1.svg" class="locationDotIcon1" alt="location">
+                                    <img src="../images/icons/green-location.svg" alt="Location">
+                                </div>
+                                <div class="locationParaDiv">
+                                    <p>Delhi</p>
+                                    <p>Sarojani Market - Opp industrial bank, near metro station gate no. 2</p>
+                                </div>
+                            </div>
+                            <div class="eachLocationMainDiv">
+
+                                <div class="locationIconDiv">
+                                    <img src="../images/icons/location-icon2.svg" class="locationDotIcon2" alt="location">
+                                    <img src="../images/icons/red-location.svg" alt="Location">
+                                </div>
+                                <div class="locationParaDiv">
+                                    <p>Kolkata</p>
+                                    <p>Kolkata Gate - Opp SI Office, Near railway Station road , infront of icici bank
+                                    </p>
+                                    <p>Opp SI office, near railway station gate</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <p class="headingParaModal mt-4 mb-2">Contact Details</p>
+                    <p class="ticketSendEmail mb-2">Your ticket will be send to the below Email address and Phone</p>
+                    <div>
+                        <label for="phone-number" class="inputsLabels">Phone Number</label>
+                        <div class="authInputMainDiv">
+                            <input type="type" placeholder="Phone Number">
+                            <img src="../images/icons/call.svg" alt="Call" class="inputLeftImg">
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label for="phone-number" class="inputsLabels">Email Address</label>
+                        <div class="authInputMainDiv">
+                            <input type="type" placeholder="Email Address">
+                            <img src="../images/icons/mail.svg" alt="Call" class="inputLeftImg">
+                        </div>
+                    </div>
+
+
+                    <p class="headingParaModal mt-4 mb-2">Passengers Details</p>
+                    <div class="insertElement">
+                        <div class="passengerDetailsInputsDIv">
+                            <div class="passengerInputsHeading">
+                                Passenger 1</div>
+                            <div class="passengerAllInputs">
+                                <label for="phone-number" class="inputsLabels">Phone Number</label>
+                                <div class="authInputMainDiv">
+                                    <input type="type" placeholder="Phone Number">
+                                    <img src="../images/icons/user-name.svg" alt="Call" class="inputLeftImg">
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-7">
+                                        <label for="phone-number" class="inputsLabels mt-3">Gender</label>
+                                        <div class="genderRadioInputsDiv">
+                                            <label for="male1">
+                                                <input type="radio" name="gender1" id="male1" checked hidden>
+                                                <label for="male1">Male</label>
+                                            </label>
+                                            <label for="female1">
+                                                <input type="radio" name="gender1" id="female1" hidden>
+                                                <label for="female1">Female</label>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-5">
+                                        <label for="phone-number" class="inputsLabels mt-3">Age</label>
+                                        <div class="authInputMainDiv">
+                                            <input type="text" placeholder="Age" maxlength="2">
+                                            <img src="../images/icons/ages.svg" alt="Call" class="inputLeftImg">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" class="addMorePassengerBtn"><span>&#43;</span>&nbsp;Add More
+                        Passenger</a>
+
+                </section>
+
+                <!-- middle section end -->
+
+
+                <!-- Footer area start -->
+                <section class="paymentButtomDiv">
+
+                    <div class="modalBottomBtnDiv">
+                        <p class="text-white"><span class="total text-white">Total</span> <span
+                                class="totalValue text-white">₹394</span> <br>
+                            <span class="prePayOnline text-white">Prepay online</span>
+                        </p>
+                        <div class="buttomVerticleBorder"> </div>
+                        <a href="payment.html" class="processToPayBtn">Process To Payment</a>
+                    </div>
+                </section>
+                <!-- Footer area end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification offcanvas start -->
+    <div class="offcanvas offcanvas-end offcanvasMainDiv" tabindex="-1" id="noticeOffcanvas"
+        aria-labelledby="offcanvasRightLabel">
+        <div class="offcanvasCloseBtnDiv">
+            <img src="../images/icons/canvas-close-btn.svg" alt="close" data-bs-dismiss="offcanvas" aria-label="Close">
+        </div>
+        <div class="offcanvasHeading">
+            Notification
+        </div>
+        <div class="offcanvas-body offcanvasContentBody">
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot">Rental</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot" class="d-none">Shared</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot" class="d-none">Rental</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Notification offcanvas end -->
+    <script src="../js/custom.js"></script>
+    <script>
+        var i = 2;
+        function functions(e) {
+            e.parentElement.parentElement.remove();
+            var length = document.querySelectorAll('.insertElement .passengerDetailsInputsDIv').length;
+            alert(length)
+            if (length <= 3) {
+                addInputBtn.style.display = "inline-flex"
+            }
+            else {
+                addInputBtn.style.display = "none"
+            }
+        }
+       
+        var addInputBtn = document.querySelector('.addMorePassengerBtn');
+        addInputBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            var length = document.querySelectorAll('.insertElement .passengerDetailsInputsDIv').length;
+            var seatRemainin=1;
+            if (length <= seatRemainin-3 ) {
+                addInputBtn.style.display = "flex"
+            }
+            else {
+                addInputBtn.style.display = "none"
+            }
+            var passenerCount = i++;
+            document.querySelector(".insertElement").innerHTML +=
+                '<div class="passengerDetailsInputsDIv mt-4">' +
+                '<div class="passengerInputsHeading delete-Btn">Passenger ' + passenerCount + '' +
+                '<p class="inputDivDeleteBtn" onclick="functions(this)">' +
+                '<img src="../images/icons/canvas-close-btn.svg" alt="close">' +
+                '</p>' +
+                '</div>' +
+                '<div class="passengerAllInputs">' +
+                '<label for="phone-number" class="inputsLabels">Phone Number</label>' +
+                '<div class="authInputMainDiv">' +
+                '<input type="type" placeholder="Phone Number">' +
+                '<img src="../images/icons/user-name.svg" alt="Call" class="inputLeftImg">' +
+                '</div>' +
+                '<div class="row">' +
+                '<div class="col-7">' +
+                ' <label for="phone-number" class="inputsLabels mt-3">Gender</label>' +
+                '<div class="genderRadioInputsDiv">' +
+                '<label for="male ' + passenerCount + ' ">' +
+                '<input type="radio" name="gender' + passenerCount + '" id="male' + passenerCount + '" checked hidden>' +
+                '<label for="male' + passenerCount + '">Male</label>' +
+                '</label>' +
+                '<label for="female' + passenerCount + '">' +
+                '<input type="radio" name="gender' + passenerCount + '" id="female' + passenerCount + '" hidden>' +
+                '<label for="female' + passenerCount + '">Female</label>' +
+                ' </label>' +
+                '</div>' +
+                '</div>' +
+                '<div class="col-5">' +
+                '<label for="phone-number" class="inputsLabels mt-3">Age</label>' +
+                '<div class="authInputMainDiv">' +
+                '<input type="type" placeholder="Phone Number" maxlength="2">' +
+                '<img src="../images/icons/ages.svg" alt="Call" class="inputLeftImg">' +
+                '</div>' +
+                '</div>' +
+                '</div>' +
+                '</div>' +
+                '</div>';
+
+
+        })
+
+
+    </script>
+</body>
+
+</html>

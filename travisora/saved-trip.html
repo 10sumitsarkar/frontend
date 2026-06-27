@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travisora | Saved Trip</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.min.css" />
+  <link rel="stylesheet" href="css/responsive.min.css" />
+</head>
+
+<body>
+  <nav class="navbar bg-blue-nav">
+    <div class="container">
+      <a class="nav-link" href="index.html"><img src="images/travisora.svg" class="img-fluid" width="135"
+          alt="Travisora Logo" /></a>
+      <ul class="navbar-nav">
+        <li class="nav-item nav-dropdown-btn">
+          <button class="btn px-0">
+            <svg width="39" height="35" viewBox="0 0 39 35" fill="none">
+              <path
+                d="M37.3045 27.0195C37.3045 28.0151 36.513 28.8206 35.5387 28.8206H21.3233C20.855 28.8206 20.4058 28.6309 20.0747 28.2931C19.7435 27.9553 19.5575 27.4972 19.5575 27.0195C19.5575 26.5418 19.7435 26.0836 20.0747 25.7459C20.4058 25.4081 20.855 25.2183 21.3233 25.2183H35.5387C36.5148 25.2183 37.3045 26.0239 37.3045 27.0195ZM37.3045 17.8529C37.3045 18.8485 36.513 19.6541 35.5387 19.6541H3.57626C3.10793 19.6541 2.65878 19.4643 2.32763 19.1265C1.99647 18.7888 1.81042 18.3306 1.81042 17.8529C1.81042 17.3752 1.99647 16.9171 2.32763 16.5793C2.65878 16.2416 3.10793 16.0518 3.57626 16.0518H35.5387C36.5148 16.0518 37.3045 16.8591 37.3045 17.8529ZM35.5387 10.4876C36.007 10.4876 36.4562 10.2978 36.7873 9.96001C37.1185 9.62223 37.3045 9.1641 37.3045 8.6864C37.3045 8.20871 37.1185 7.75058 36.7873 7.4128C36.4562 7.07502 36.007 6.88525 35.5387 6.88525H14.2245C13.9926 6.88525 13.763 6.93184 13.5487 7.02236C13.3345 7.11287 13.1398 7.24555 12.9759 7.4128C12.8119 7.58005 12.6818 7.77861 12.5931 7.99713C12.5043 8.21566 12.4587 8.44987 12.4587 8.6864C12.4587 8.92293 12.5043 9.15715 12.5931 9.37567C12.6818 9.5942 12.8119 9.79276 12.9759 9.96001C13.1398 10.1273 13.3345 10.2599 13.5487 10.3504C13.763 10.441 13.9926 10.4876 14.2245 10.4876H35.5387Z"
+                fill="white" />
+            </svg>
+          </button>
+          <div class="dropdown-main-div">
+            <div class="inner-div">
+              <a href="saved-trip.html">
+                <svg class="saved-trip-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="25"
+                  viewBox="0 0 24 25" fill="none">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M8.25 9.48438C8.25 8.48981 8.64509 7.53599 9.34835 6.83272C10.0516 6.12946 11.0054 5.73438 12 5.73438C12.9946 5.73438 13.9484 6.12946 14.6517 6.83272C15.3549 7.53599 15.75 8.48981 15.75 9.48438C15.75 10.4789 15.3549 11.4328 14.6517 12.136C13.9484 12.8393 12.9946 13.2344 12 13.2344C11.0054 13.2344 10.0516 12.8393 9.34835 12.136C8.64509 11.4328 8.25 10.4789 8.25 9.48438ZM12 7.23438C11.4033 7.23438 10.831 7.47143 10.409 7.89338C9.98705 8.31534 9.75 8.88764 9.75 9.48438C9.75 10.0811 9.98705 10.6534 10.409 11.0754C10.831 11.4973 11.4033 11.7344 12 11.7344C12.5967 11.7344 13.169 11.4973 13.591 11.0754C14.0129 10.6534 14.25 10.0811 14.25 9.48438C14.25 8.88764 14.0129 8.31534 13.591 7.89338C13.169 7.47143 12.5967 7.23438 12 7.23438Z"
+                    fill="black" />
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M5.45586 8.61137C5.58789 7.00957 6.3175 5.516 7.4998 4.42725C8.6821 3.33851 10.2306 2.73421 11.8379 2.73438H12.1619C13.7691 2.73421 15.3176 3.33851 16.4999 4.42725C17.6822 5.516 18.4118 7.00957 18.5439 8.61137C18.6906 10.3917 18.1406 12.1595 17.0099 13.5424L13.4149 17.9384C13.2434 18.148 13.0275 18.3169 12.7828 18.4329C12.5381 18.5489 12.2707 18.6091 11.9999 18.6091C11.729 18.6091 11.4616 18.5489 11.2169 18.4329C10.9722 18.3169 10.7563 18.148 10.5849 17.9384L6.98986 13.5424C5.85932 12.1597 5.30939 10.3924 5.45586 8.61238V8.61137ZM11.8379 4.23438C10.6072 4.23423 9.42142 4.69691 8.51608 5.53056C7.61074 6.36421 7.05202 7.50784 6.95086 8.73438C6.83577 10.1276 7.26599 11.5111 8.15086 12.5934L11.7459 16.9894C11.8769 17.1494 12.1229 17.1494 12.2539 16.9894L15.8489 12.5934C16.7337 11.5111 17.1639 10.1276 17.0489 8.73438C16.9477 7.50784 16.389 6.36421 15.4836 5.53056C14.5783 4.69691 13.3926 4.23423 12.1619 4.23438H11.8379Z"
+                    fill="black" />
+                  <path
+                    d="M7.66995 16.8193C7.71983 16.7308 7.7512 16.6331 7.76216 16.532C7.77312 16.431 7.76343 16.3288 7.73369 16.2317C7.70396 16.1345 7.65478 16.0444 7.58916 15.9668C7.52354 15.8892 7.44283 15.8258 7.35194 15.7804C7.26106 15.7349 7.16189 15.7084 7.06045 15.7025C6.95901 15.6965 6.85742 15.7112 6.76184 15.7457C6.66627 15.7802 6.5787 15.8338 6.50446 15.9032C6.43022 15.9726 6.37085 16.0563 6.32995 16.1493L4.32995 20.1493C4.2729 20.2636 4.24598 20.3905 4.25174 20.5181C4.25749 20.6457 4.29574 20.7697 4.36284 20.8784C4.42994 20.9871 4.52369 21.0768 4.63518 21.1391C4.74668 21.2014 4.87224 21.2342 4.99995 21.2343H19C19.1277 21.2342 19.2532 21.2014 19.3647 21.1391C19.4762 21.0768 19.57 20.9871 19.6371 20.8784C19.7042 20.7697 19.7424 20.6457 19.7482 20.5181C19.7539 20.3905 19.727 20.2636 19.67 20.1493L17.67 16.1493C17.6291 16.0563 17.5697 15.9726 17.4954 15.9032C17.4212 15.8338 17.3336 15.7802 17.2381 15.7457C17.1425 15.7112 17.0409 15.6965 16.9395 15.7025C16.838 15.7084 16.7388 15.7349 16.648 15.7804C16.5571 15.8258 16.4764 15.8892 16.4107 15.9668C16.3451 16.0444 16.2959 16.1345 16.2662 16.2317C16.2365 16.3288 16.2268 16.431 16.2377 16.532C16.2487 16.6331 16.2801 16.7308 16.33 16.8193L17.787 19.7343H6.21295L7.66995 16.8193Z"
+                    fill="black" />
+                </svg>
+                Saved Trips
+              </a>
+              <a href="trip-profile.html">
+                <svg class="my-profile-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="25"
+                  viewBox="0 0 24 25" fill="none">
+                  <path
+                    d="M21 12.4923C21.003 14.2791 20.4715 16.0259 19.474 17.5083C18.6514 18.7353 17.5391 19.7406 16.2355 20.4355C14.9319 21.1303 13.4772 21.4933 12 21.4923C10.5228 21.4933 9.06808 21.1303 7.76451 20.4355C6.46093 19.7406 5.34865 18.7353 4.526 17.5083C3.74273 16.3407 3.2439 15.0059 3.06951 13.6107C2.89511 12.2156 3.05 10.7991 3.52175 9.47458C3.9935 8.15011 4.769 6.95459 5.78607 5.98385C6.80314 5.01312 8.0335 4.29417 9.37851 3.88464C10.7235 3.47511 12.1458 3.38639 13.5312 3.6256C14.9167 3.86481 16.2269 4.4253 17.3567 5.26212C18.4865 6.09894 19.4046 7.18882 20.0373 8.4444C20.67 9.69998 20.9997 11.0863 21 12.4923Z"
+                    stroke="#000000" stroke-width="1.5" />
+                  <path
+                    d="M13.2501 9.49219C13.2501 10.1822 12.6901 10.7422 12.0001 10.7422V12.2422C12.7294 12.2422 13.4289 11.9525 13.9446 11.4367C14.4603 10.921 14.7501 10.2215 14.7501 9.49219H13.2501ZM12.0001 10.7422C11.3101 10.7422 10.7501 10.1822 10.7501 9.49219H9.25008C9.25008 10.2215 9.53981 10.921 10.0555 11.4367C10.5713 11.9525 11.2707 12.2422 12.0001 12.2422V10.7422ZM10.7501 9.49219C10.7501 8.80219 11.3101 8.24219 12.0001 8.24219V6.74219C11.2707 6.74219 10.5713 7.03192 10.0555 7.54764C9.53981 8.06337 9.25008 8.76284 9.25008 9.49219H10.7501ZM12.0001 8.24219C12.6901 8.24219 13.2501 8.80219 13.2501 9.49219H14.7501C14.7501 8.76284 14.4603 8.06337 13.9446 7.54764C13.4289 7.03192 12.7294 6.74219 12.0001 6.74219V8.24219ZM5.16608 18.3482L4.44708 18.1342L4.33008 18.5262L4.59708 18.8362L5.16608 18.3482ZM18.8341 18.3482L19.4041 18.8372L19.6701 18.5272L19.5531 18.1342L18.8341 18.3482ZM9.00008 16.2422H15.0001V14.7422H9.00008V16.2422ZM9.00008 14.7422C7.97718 14.7422 6.98159 15.0724 6.16131 15.6835C5.34102 16.2946 4.73983 17.1541 4.44708 18.1342L5.88508 18.5622C6.08561 17.8918 6.49701 17.304 7.05818 16.8861C7.61936 16.4681 8.30037 16.2423 9.00008 16.2422V14.7422ZM12.0001 20.7422C10.8095 20.7436 9.63279 20.4866 8.55116 19.989C7.46954 19.4915 6.50874 18.7651 5.73508 17.8602L4.59708 18.8362C5.51154 19.9052 6.64692 20.7641 7.92497 21.352C9.20301 21.9398 10.5933 22.2435 12.0001 22.2422V20.7422ZM15.0001 16.2422C16.4701 16.2422 17.7151 17.2202 18.1151 18.5622L19.5531 18.1342C19.2603 17.1541 18.6591 16.2946 17.8388 15.6835C17.0186 15.0724 16.023 14.7422 15.0001 14.7422V16.2422ZM18.2651 17.8602C17.4914 18.7651 16.5306 19.4915 15.449 19.989C14.3674 20.4866 13.1907 20.7436 12.0001 20.7422V22.2422C13.4068 22.2435 14.7971 21.9398 16.0752 21.352C17.3532 20.7641 18.4896 19.9062 19.4041 18.8372L18.2651 17.8602Z"
+                    fill="#000000" />
+                </svg>
+                My Profile
+              </a>
+              <a href="javascript:void(0)">
+                <svg class="logout-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25"
+                  fill="none">
+                  <path
+                    d="M19 12.5002L15 8.50024M19 12.5002L15 16.5002M19 12.5002H9M14 21.5002C12.8181 21.5002 11.6478 21.2675 10.5558 20.8152C9.46392 20.3629 8.47177 19.6999 7.63604 18.8642C6.80031 18.0285 6.13738 17.0363 5.68508 15.9444C5.23279 14.8525 5 13.6821 5 12.5002C5 11.3183 5.23279 10.148 5.68508 9.05609C6.13738 7.96416 6.80031 6.97201 7.63604 6.13628C8.47177 5.30056 9.46392 4.63762 10.5558 4.18533C11.6478 3.73304 12.8181 3.50024 14 3.50024"
+                    stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Logout
+              </a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <section class="saved-trip-main-section">
+    <div class="container">
+      <h1>Saved Trips</h1>
+      <div class="row">
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+          <div class="each-trip-card">
+            <div class="img-div">
+              <img src="images/trip-img-1.png" alt="Trip">
+            </div>
+            <div class="contents">
+              <h2>5-Day trip to Noida</h2>
+              <p><span>Duration:</span> 5 days</p>
+              <p><span>Places:</span> Theos, Barbeque Nation, Cafe Coffee Day, Haldiram and many more</p>
+
+              <div class="buttons-div">
+                <a href="javascript:void(0)" class="view-btn">View Full Trip</a>
+                <button class="remove-btn" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                    <path
+                      d="M19.0192 10.8936H4.98126C4.36075 10.8936 3.76564 11.0784 3.32687 11.4075C2.8881 11.7367 2.6416 12.183 2.6416 12.6484C2.6416 13.1139 2.8881 13.5602 3.32687 13.8893C3.76564 14.2184 4.36075 14.4033 4.98126 14.4033H19.0192C19.6397 14.4033 20.2348 14.2184 20.6736 13.8893C21.1124 13.5602 21.3589 13.1139 21.3589 12.6484C21.3589 12.183 21.1124 11.7367 20.6736 11.4075C20.2348 11.0784 19.6397 10.8936 19.0192 10.8936Z"
+                      fill="black" />
+                  </svg>
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+          <div class="each-trip-card">
+            <div class="img-div">
+              <img src="images/trip-img-2.png" alt="Trip">
+            </div>
+            <div class="contents">
+              <h2>3-Day’s Bareilly Trip</h2>
+              <p><span>Duration:</span> 5 days</p>
+              <p><span>Places:</span> Theos, Barbeque Nation, Cafe Coffee Day, Haldiram and many more</p>
+
+              <div class="buttons-div">
+                <a href="javascript:void(0)" class="view-btn">View Full Trip</a>
+                <button class="remove-btn" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                    <path
+                      d="M19.0192 10.8936H4.98126C4.36075 10.8936 3.76564 11.0784 3.32687 11.4075C2.8881 11.7367 2.6416 12.183 2.6416 12.6484C2.6416 13.1139 2.8881 13.5602 3.32687 13.8893C3.76564 14.2184 4.36075 14.4033 4.98126 14.4033H19.0192C19.6397 14.4033 20.2348 14.2184 20.6736 13.8893C21.1124 13.5602 21.3589 13.1139 21.3589 12.6484C21.3589 12.183 21.1124 11.7367 20.6736 11.4075C20.2348 11.0784 19.6397 10.8936 19.0192 10.8936Z"
+                      fill="black" />
+                  </svg>
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+          <div class="each-trip-card">
+            <div class="img-div">
+              <img src="images/trip-img-3.png" alt="Trip">
+            </div>
+            <div class="contents">
+              <h2>Amazing city Ajmer</h2>
+              <p><span>Duration:</span> 5 days</p>
+              <p><span>Places:</span> Theos, Barbeque Nation, Cafe Coffee Day, Haldiram and many more</p>
+
+              <div class="buttons-div">
+                <a href="javascript:void(0)" class="view-btn">View Full Trip</a>
+                <button class="remove-btn" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                    <path
+                      d="M19.0192 10.8936H4.98126C4.36075 10.8936 3.76564 11.0784 3.32687 11.4075C2.8881 11.7367 2.6416 12.183 2.6416 12.6484C2.6416 13.1139 2.8881 13.5602 3.32687 13.8893C3.76564 14.2184 4.36075 14.4033 4.98126 14.4033H19.0192C19.6397 14.4033 20.2348 14.2184 20.6736 13.8893C21.1124 13.5602 21.3589 13.1139 21.3589 12.6484C21.3589 12.183 21.1124 11.7367 20.6736 11.4075C20.2348 11.0784 19.6397 10.8936 19.0192 10.8936Z"
+                      fill="black" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+          <div class="each-trip-card">
+            <div class="img-div">
+              <img src="images/trip-img-4.png" alt="Trip">
+            </div>
+            <div class="contents">
+              <h2>Enjoy the ice-city Shimla</h2>
+              <p><span>Duration:</span> 5 days</p>
+              <p><span>Places:</span> Theos, Barbeque Nation, Cafe Coffee Day, Haldiram and many more</p>
+
+              <div class="buttons-div">
+                <a href="javascript:void(0)" class="view-btn">View Full Trip</a>
+                <button class="remove-btn" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                    <path
+                      d="M19.0192 10.8936H4.98126C4.36075 10.8936 3.76564 11.0784 3.32687 11.4075C2.8881 11.7367 2.6416 12.183 2.6416 12.6484C2.6416 13.1139 2.8881 13.5602 3.32687 13.8893C3.76564 14.2184 4.36075 14.4033 4.98126 14.4033H19.0192C19.6397 14.4033 20.2348 14.2184 20.6736 13.8893C21.1124 13.5602 21.3589 13.1139 21.3589 12.6484C21.3589 12.183 21.1124 11.7367 20.6736 11.4075C20.2348 11.0784 19.6397 10.8936 19.0192 10.8936Z"
+                      fill="black" />
+                  </svg>
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="mt-auto">
+    <div class="container">
+      <ul class="nav justify-content-between text-white flex-column flex-md-row align-items-center">
+        <li class="nav-item">
+          <a href="javascript:void(0)" class="nav-link fs-13 text-white px-0">Terms & Conditions</a>
+        </li>
+        <li class="nav-item order-3-mob">
+          <label class="nav-link fs-13 text-white">&copy; 2023 Travisora. All Rights Reserved.</label>
+        </li>
+        <li class="nav-item">
+          <a href="javascript:void(0)" class="nav-link fs-13 text-white px-0">Privacy Policy</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+
+  <div id="pageNav" class="overlay">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between border-bottom-custom">
+        <a class="nav-link" href="javascript:void(0)"><img src="images/travisora.svg" class="img-fluid"
+            alt="Travisora Logo" /></a>
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      </div>
+      <div class="overlay-content pt-3">
+        <div class="mb-3">
+          <a href="#">About</a>
+        </div>
+        <div class="mb-3">
+          <a href="#">Services</a>
+        </div>
+        <div class="mb-3">
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal -->
+  <div class="modal fade delete-modal" id="deleteModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-0">
+        <div class="modal-body text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="50" height="51" viewBox="0 0 50 51" fill="none">
+            <g clip-path="url(#clip0_24_215)">
+              <path
+                d="M24.3982 0.57619C20.3502 0.566482 12.9818 4.46248 12.7482 7.92619C12.5146 11.3899 13.22 11.6034 13.5482 11.7929H17.3482C18.2165 9.83227 19.274 8.68615 22.0482 8.70952C24.8223 8.7329 27.8653 12.2031 26.5815 15.2762C25.2977 18.3493 24.1113 19.4196 22.5315 22.7429C20.9518 26.0661 20.424 31.0858 22.4982 35.2595L27.1815 35.3429C26.0223 29.385 32.1581 24.077 34.5982 20.4095C37.0381 16.7421 37.27 15.3442 37.2982 12.3095C37.2766 9.42977 36.2338 6.55198 33.9648 4.20952C31.6958 1.86706 28.4462 0.58594 24.3982 0.57619ZM24.6315 39.2262C21.4992 39.2262 18.9648 41.7606 18.9648 44.8929C18.9648 48.0252 21.4992 50.5762 24.6315 50.5762C27.7638 50.5762 30.2981 48.0251 30.2981 44.8929C30.2981 41.7606 27.7638 39.2262 24.6315 39.2262Z"
+                fill="black" />
+            </g>
+            <defs>
+              <clipPath id="clip0_24_215">
+                <rect width="50" height="50" fill="white" transform="translate(0 0.576172)" />
+              </clipPath>
+            </defs>
+          </svg>
+          <p>Are you sure you want to remove this <br class="d-none d-md-block"> trip from the list?</p>
+          <div class="modal-btns">
+            <a href="javascript:void(0)" class="cancel-btn" data-bs-dismiss="modal" aria-label="Close">Cancel</a>
+            <a href="javascript:void(0)" class="delete-btn">DELETE</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <!-- <script src="js/autocomplete.js"></script> -->
+  <script>
+    function openNav() {
+      document.getElementById("pageNav").style.width = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pageNav").style.width = "0%";
+    }
+  </script>
+</body>
+
+</html>

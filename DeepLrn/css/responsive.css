@@ -1,0 +1,295 @@
+@media screen and (min-width:1401px) {
+  .hero-heading {
+    font-size: 64px;
+  }
+  .hero-nav-main-sec {
+    min-height: 750px;
+  }
+}
+@media screen and (max-width:1004px) {
+  .journeyabsltImg {
+    position: absolute;
+    top: -5.5rem;
+    right: 1rem;
+  }
+}
+@media screen and (max-width:992px) {
+  .journeyabsltImg {
+    position: absolute;
+    top: -4.1rem;
+    right: 1rem;
+  }
+  .journeySection {
+    margin: 3rem 0;
+  }
+  .footer-logo-div {
+    display: flex;
+    justify-content: center;
+  }
+  .footer-middle-linkList {
+    display: unset
+  }
+  .footer-middle-linkList p {
+    margin: 0;
+    margin-top: 1.2rem;
+    text-align: center;
+  }
+  .footer-select-main-div {
+    margin-top: 2rem;
+  }
+  .hero-main-div {
+    margin-top: 2.5rem;
+    padding: 0 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .footer-middle-linkList {
+    margin-top: 1.5rem;
+  }
+  .HelpLftTitle {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width:944px) {
+  .benifitMain-div {
+    margin-top: 10rem;
+  }
+  .benifit-lrng-card1 {
+    top: -1rem;
+  }
+  .benifit-lrng-card2 {
+    top: -6rem;
+  }
+  .benifit-lrng-card3 {
+    bottom: -8rem;
+  }
+  .benifit-lrng-card4 {
+    bottom: 0rem;
+  }
+  .benifit-lrng-mainDiv {
+    padding: 3rem 0 12rem 0;
+  }
+}
+@media screen and (max-width:790px) {
+  .hero-right-design {
+    display: none;
+  }
+  .hero-right-design {
+    display: none;
+  }
+  .hero-left-design {
+    display: none;
+  }
+  .hero-nav-main-sec {
+    height: 100%;
+    padding-bottom: 4rem;
+  }
+  .benifit-lrng-mainDiv {
+    padding: 3rem 0 11.5rem 0;
+  }
+}
+@media screen and (max-width:767px) {
+  .HomePaddingDiv {
+    width: unset !important;
+  }
+  .our-vis-mainDiv {
+    margin-top: 1.5rem;
+  }
+  .journeyabsltImg {
+    display: none;
+  }
+  .gettingStartDiv {
+    display: unset;
+  }
+  .gettingStart-arrow {
+    margin-top: 0;
+    text-align: center;
+  }
+  .gettingStart-button-div {
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+  .gettingStart-button-div button {
+    width: 100%;
+  }
+  .gettingStart1 {
+    margin-top: 0;
+  }
+  .gettingStartHead {
+    font-size: 42px;
+  }
+  .gettingStart-main-div p {
+    font-size: 32px;
+  }
+  .gettingStart-main-div div {
+    width: 100%;
+  }
+  .gettingStart-main-div {
+    padding: 1rem 1.5rem;
+  }
+  .displayVisNone {
+    display: none;
+  }
+  .nav-menu-div {
+    width: 100%;
+    left: -100%;
+  }
+  .nav-menu-div2 {
+    left: 0;
+  }
+  .navLogoImg {
+    position: unset;
+    transform: unset;
+  }
+  .navBar-collapse-btn {
+    order: 2;
+  }
+  .lrng-leftDiv {
+    display: none;
+  }
+  #chat-circle {
+    position: fixed;
+    bottom: 48px;
+    right: 15px;
+    background: #5A5EB9;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    cursor: pointer;
+    box-shadow: 0px 3px 16px 0px rgba(0, 0, 0, 0.6), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+  }
+  .chaboxShowHide {
+    display: none;
+  }
+  .subTypediv {
+    margin-left: unset;
+    justify-content: center;
+  }
+  .lrng-bottomDiv {
+    position: fixed;
+    width: 100%;
+    height: 40px;
+    bottom: 0;
+  }
+  .lrng-bottomDiv2 {
+    height: 90%;
+    transition: all 1s;
+  }
+  .bottomUpldImgCont {
+    margin-top: 24px;
+    height: calc(100% + 64px);
+  }
+  .bottonDivScroll {
+    overflow-y: auto;
+    padding: 1rem 0;
+  }
+  .topicInputDivWidth {
+    width: 80%;
+  }
+  .headingTopcommon {
+    font-size: 32px;
+  }
+}
+@media screen and (max-width:610px) {
+  .benifitMain-div {
+    margin-top: 0rem;
+  }
+  .benifit-lrng-card1 {
+    position: relative;
+    width: 100%;
+    top: unset;
+    bottom: unset;
+    margin-top: 2.5rem;
+  }
+  .benifit-lrng-card2 {
+    position: relative;
+    top: -6rem;
+    width: 100%;
+    top: unset;
+    bottom: unset;
+    margin-top: 2.5rem;
+  }
+  .benifit-lrng-card3 {
+    position: relative;
+    bottom: -8rem;
+    width: 100%;
+    top: unset;
+    bottom: unset;
+    margin-top: 2.5rem;
+  }
+  .benifit-lrng-card4 {
+    position: relative;
+    bottom: 0rem;
+    width: 100%;
+    top: unset;
+    bottom: unset;
+    margin-top: 2.5rem;
+  }
+  .benifit-hedingDiv {
+    margin-bottom: 0 !important;
+  }
+  .benifitLrng-mdlImg {
+    margin-top: 2rem;
+  }
+  .benifit-lrng-mainDiv {
+    padding: 3rem 0 4rem 0;
+  }
+}
+@media screen and (max-width:448px) {
+  .navbar-area .nav-learn-btn {
+    border: 1px solid #202020;
+    text-decoration: none;
+    font-size: 16px;
+    color: #202020;
+    padding: 0.4rem 1rem;
+  }
+  .navLogoImg {
+    width: 150px;
+  }
+  .navBar-collapse-btn {
+    width: 30px;
+    height: 16px;
+  }
+  .fogotReset-main-div {
+    padding: 1rem 1rem;
+  }
+  .hero-heading {
+    font-size: 36px;
+  }
+  .bottomDivWorkTop {
+    width: 310px;
+  }
+  .bottomDivWorkTop div {
+    width: 114px;
+    border-bottom: 1px solid #5E55B2;
+    padding: 1rem;
+    text-align: center;
+  }
+  .offcanvas-navbar {
+    width:100%;
+  }
+  .carouselLftBtn span img{
+    width: 30px;
+  }
+  .carouselRhtBtn span img{
+    width: 30px;
+  }
+  .carouselLftBtn {
+    position: absolute;
+    left: -40px;
+   
+  }
+  .carouselRhtBtn {
+    position: absolute;
+    right: -40px;
+  }
+}
+@media screen and (max-width:382px) {
+  .info.reveal {
+    min-height: 158px;
+  }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travisora | Time to Travel</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="css/responsive.min.css" />
+  </head>
+  <body>
+    <main class="main d-flex flex-column">
+      <nav class="navbar">
+        <div class="container">
+          <a class="nav-link" href="index.html"
+            ><img
+              src="images/travisora.svg"
+              class="img-fluid"
+              width="135"
+              alt="Travisora Logo"
+          /></a>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <button onclick="openNav()" class="btn px-0">
+                <svg width="39" height="35" viewBox="0 0 39 35" fill="none">
+                  <path d="M37.3045 27.0195C37.3045 28.0151 36.513 28.8206 35.5387 28.8206H21.3233C20.855 28.8206 20.4058 28.6309 20.0747 28.2931C19.7435 27.9553 19.5575 27.4972 19.5575 27.0195C19.5575 26.5418 19.7435 26.0836 20.0747 25.7459C20.4058 25.4081 20.855 25.2183 21.3233 25.2183H35.5387C36.5148 25.2183 37.3045 26.0239 37.3045 27.0195ZM37.3045 17.8529C37.3045 18.8485 36.513 19.6541 35.5387 19.6541H3.57626C3.10793 19.6541 2.65878 19.4643 2.32763 19.1265C1.99647 18.7888 1.81042 18.3306 1.81042 17.8529C1.81042 17.3752 1.99647 16.9171 2.32763 16.5793C2.65878 16.2416 3.10793 16.0518 3.57626 16.0518H35.5387C36.5148 16.0518 37.3045 16.8591 37.3045 17.8529ZM35.5387 10.4876C36.007 10.4876 36.4562 10.2978 36.7873 9.96001C37.1185 9.62223 37.3045 9.1641 37.3045 8.6864C37.3045 8.20871 37.1185 7.75058 36.7873 7.4128C36.4562 7.07502 36.007 6.88525 35.5387 6.88525H14.2245C13.9926 6.88525 13.763 6.93184 13.5487 7.02236C13.3345 7.11287 13.1398 7.24555 12.9759 7.4128C12.8119 7.58005 12.6818 7.77861 12.5931 7.99713C12.5043 8.21566 12.4587 8.44987 12.4587 8.6864C12.4587 8.92293 12.5043 9.15715 12.5931 9.37567C12.6818 9.5942 12.8119 9.79276 12.9759 9.96001C13.1398 10.1273 13.3345 10.2599 13.5487 10.3504C13.763 10.441 13.9926 10.4876 14.2245 10.4876H35.5387Z" fill="white"/>
+                  </svg>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <section
+        class="middle-section d-flex justify-content-center align-items-center"
+      >
+        <div class="middle-div text-center text-white">
+          <h1 class="main-heading font-700">Time to Travel</h1>
+          <p class="main-para font-500">
+            Get every detail you need to know for your dream place
+          </p>
+          <form autocomplete="off" action="choose-trip-date.html">
+          <div class="input-div d-flex flex-column flex-md-row column-gap-2">
+            <div class="flex-1 autocomplete position-relative">
+              <input
+                  id="locationInput"
+                  type="text"
+                  class="form-control input-custom"
+                  placeholder="Where would you like to travel?"
+              />
+                  <i>
+                    <svg width="28" height="27" viewBox="0 0 28 27" fill="none">
+                    <path
+                        d="M13.8906 1.25C16.4765 1.25 18.9564 2.27723 20.7849 4.10571C22.6134 5.93419 23.6406 8.41414 23.6406 11C23.6406 15.12 20.7456 19.61 15.0306 24.518C14.7128 24.791 14.3077 24.9409 13.8888 24.9405C13.4698 24.9402 13.0649 24.7895 12.7476 24.516L12.3696 24.188C6.90763 19.408 4.14062 15.028 4.14062 11C4.14062 8.41414 5.16785 5.93419 6.99633 4.10571C8.82481 2.27723 11.3048 1.25 13.8906 1.25ZM13.8906 2.75C11.7026 2.75 9.60417 3.61919 8.05699 5.16637C6.50982 6.71354 5.64063 8.81196 5.64062 11C5.64063 14.502 8.18862 18.537 13.3546 23.057L13.7276 23.38C13.773 23.419 13.8308 23.4404 13.8906 23.4404C13.9504 23.4404 14.0083 23.419 14.0536 23.38C19.4696 18.728 22.1406 14.585 22.1406 11C22.1406 9.91659 21.9272 8.8438 21.5126 7.84286C21.098 6.84193 20.4903 5.93245 19.7243 5.16637C18.9582 4.40029 18.0487 3.7926 17.0478 3.37799C16.0468 2.96339 14.974 2.75 13.8906 2.75ZM13.8906 7.25C14.8852 7.25 15.839 7.64509 16.5423 8.34835C17.2455 9.05161 17.6406 10.0054 17.6406 11C17.6406 11.9946 17.2455 12.9484 16.5423 13.6517C15.839 14.3549 14.8852 14.75 13.8906 14.75C12.8961 14.75 11.9422 14.3549 11.239 13.6517C10.5357 12.9484 10.1406 11.9946 10.1406 11C10.1406 10.0054 10.5357 9.05161 11.239 8.34835C11.9422 7.64509 12.8961 7.25 13.8906 7.25ZM13.8906 8.75C13.2939 8.75 12.7216 8.98705 12.2996 9.40901C11.8777 9.83097 11.6406 10.4033 11.6406 11C11.6406 11.5967 11.8777 12.169 12.2996 12.591C12.7216 13.0129 13.2939 13.25 13.8906 13.25C14.4874 13.25 15.0597 13.0129 15.4816 12.591C15.9036 12.169 16.1406 11.5967 16.1406 11C16.1406 10.4033 15.9036 9.83097 15.4816 9.40901C15.0597 8.98705 14.4874 8.75 13.8906 8.75Z"
+                        fill="#999999"
+                    />
+                    </svg>
+                  </i>
+                  </div>
+                  <button class="btn blue-btn mt-3 mt-md-0">
+                  <span>Go</span>
+                  <svg class="pos-top" 
+                      width="23"
+                      height="21"
+                      viewBox="0 0 23 21"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                  >
+                      <path
+                      d="M21.2304 8.75301C22.9644 9.52314 22.9644 11.987 21.2304 12.7571L4.07205 20.3825C2.12734 21.2456 0.215168 19.1134 1.28902 17.2772L4.7709 11.3067C4.86854 11.1389 4.91985 10.9482 4.91957 10.7541C4.9193 10.5599 4.86746 10.3694 4.76935 10.2019L1.28747 4.23136C0.216717 2.39512 2.12734 0.261366 4.0705 1.12603L21.2304 8.75301Z"
+                      fill="white"
+                      />
+                  </svg>
+                </button>   
+              </div>
+          </div>
+        </form>
+      </section>
+
+      <footer class="mt-auto">
+        <div class="container">
+          <ul class="nav justify-content-between text-white flex-column flex-md-row align-items-center">
+            <li class="nav-item">
+              <a
+                href="javascript:void(0)"
+                class="nav-link fs-13 text-white px-0"
+                >Terms & Conditions</a
+              >
+            </li>
+            <li class="nav-item order-3-mob">
+              <label class="nav-link fs-13 text-white"
+                >&copy; 2023 Travisora. All Rights Reserved.</label
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="javascript:void(0)"
+                class="nav-link fs-13 text-white px-0"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </main>
+
+    <div id="pageNav" class="overlay">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between border-bottom-custom">
+                <a class="nav-link" href="javascript:void(0)"><img src="images/travisora.svg" class="img-fluid" alt="Travisora Logo"/></a>
+                <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            </div>
+            <div class="overlay-content pt-3">
+                <div class="mb-3">
+                  <a href="#">About</a>
+                </div>
+                <div class="mb-3">
+                  <a href="#">Services</a>
+                </div>
+                <div class="mb-3">
+                  <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/autocomplete.js"></script>
+      <script>
+        function openNav() {
+          document.getElementById("pageNav").style.width = "100%";
+        }
+  
+        function closeNav() {
+          document.getElementById("pageNav").style.width = "0%";
+        }
+      </script>
+  </body>
+</html>

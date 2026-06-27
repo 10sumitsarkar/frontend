@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/dark-green.css">
+  <link rel="stylesheet" href="css/light-blue.css">
+  <link rel="stylesheet" href="css/dark-blue.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <title>WealthLogix - Comparative Vehicles</title>
+</head>
+
+<body id="commonSwtchdarkOrLight">
+  <nav class="navbar navbar-expand-lg fixed-top top-navbar report-top-navbar">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/wlx-logo-green.png" class="img-fluid logo-green" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-blue.png" class="img-fluid logo-blue" alt="WealthLogix Logo" width="170">
+        <img src="images/wlx-logo-dark.png" class="img-fluid logo-dark" alt="WealthLogix Logo" width="170">
+      </a>
+      <div class="collapse navbar-collapse overWriteNavCollapse show" id="navbar">
+        <div class="dropdown theme-btn-dropdown ms-auto">
+          <button class="btn theme-btn dropdown-toggle no-after" role="button" id="newDropdownBtn2"
+            data-bs-toggle="dropdown" aria-label="false">Theme</span>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="newDropdownBtn2">
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-green">
+
+                <span>Light Mode Green</span>
+                <div class="round ms-2 light-mode-green">
+                  <input type="radio" name="modeRadio" id="light-green" />
+                  <label for="light-green"></label>
+                </div>
+
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="light-blue">
+
+                <span>Light Mode Blue</span>
+                <div class="round ms-2 light-mode-blue">
+                  <input type="radio" name="modeRadio" id="light-blue" />
+                  <label for="light-blue"></label>
+                </div>
+
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-green">
+
+                <span>Dark Mode Green</span>
+                <div class="round ms-2 dark-mode-green">
+                  <input type="radio" name="modeRadio" id="dark-green" />
+                  <label for="dark-green"></label>
+                </div>
+
+              </a></li>
+            <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center"
+                href="javascript:void(0)" data-mode="dark-blue">
+
+                <span>Dark Mode Blue</span>
+                <div class="round ms-2 dark-mode-blue">
+                  <input type="radio" name="modeRadio" id="dark-blue" />
+                  <label for="dark-blue"></label>
+                </div>
+
+              </a></li>
+          </ul>
+        </div>
+        <ul class="navbar-nav ms-auto my-2 my-lg-0">
+
+          <li class="nav-item dropdown top-user-dropdown ms-4">
+            <a class="nav-link dropdown-toggle no-after" href="#" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <span><img src="images/icons/user.svg" class="img-fluid" alt="User"></span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="main-section">
+    <div class="reviewProgressMainDiv py-5 HistoricalPositionStatic">
+      <ul class="mt-1 review-progress" id="reviewProgress">
+        <li class="done"><a href="create-new-scenario.html" class="nav-link p-0">Scenario Details</a></li>
+        <li class="done"><a href="illustration-data.html" class="nav-link p-0">Illustration Data</a></li>
+        <li class="active"><a href="comparative-vehicles.html" class="nav-link p-0">Comparative Vehicles</a></li>
+        <li class=""><a href="javascript:void(0)" class="nav-link p-0">Historical Simulations</a></li>
+      </ul>
+      <a href="index.html">
+        <img src="images/icons/cross.svg" alt="cross" class="ReviewCrossBtn">
+      </a>
+    </div>
+    <div class="container-fluid">
+      <div class="row justify-content-center form-row">
+        <div class="col-md-9">
+          <div class="main-form-div">
+            <div class="main-form-heading">
+              <div class="heading-container">
+                <h2 class="fs-34 bold-fw main-tab-heading me-2">New Scenario</h2>
+              </div>
+            </div>
+            <div class="form-wrapper side-grey-line">
+              <div class="form-wrapper-inner no-style newScenarioVehicleInner">
+                <h4 class="form-subheading fs-22 fw-bold">Comparative Vehicles</h4>
+                <div class="form-group less pt-3">
+                  <label for="existingComparativeVehiclePortfolio" class="fs-14 bold-fw">Use Existing Comparative
+                    Vehicle Portfolio</label>
+                  <div class="p-relative">
+                    <input type="text" id="existingComparativeVehiclePortfolio" placeholder="Select"
+                      class="form-control pe-5 autocomplete">
+                    <span class="chevron-span">
+                      <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                          fill="black" />
+                        <path
+                          d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                          fill="black" />
+                      </svg>
+
+                    </span>
+                  </div>
+                </div>
+
+                <div class="comparative-vehicle-tab-wrapper noVehicleTyupeSelectPadd mb-3"
+                  id="noVehicleTyupeSelectPadd">
+                  <ul class="nav nav-tabs comparative-vehicle-tabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                      <button class="nav-link active" id="vehicleType1-tab" data-bs-toggle="tab"
+                        data-bs-target="#vehicleType1Tab" type="button" role="tab" aria-controls="vehicleType1"
+                        aria-selected="false">
+                        <div class="form-check form-switch custom-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" id="vehicleType1" checked="true">
+                          <label class="form-check-label fs-12 semi-bold-fw mb-0" for="vehicleType1">Vehicle #1</label>
+                        </div>
+                      </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                      <button class="nav-link" id="vehicleType2-tab" data-bs-toggle="tab"
+                        data-bs-target="#vehicleType2Tab" type="button" role="tab" aria-controls="vehicleType2"
+                        aria-selected="false">
+                        <div class="form-check form-switch custom-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" id="vehicleType2"
+                            checked="false">
+                          <label class="form-check-label fs-12 semi-bold-fw mb-0" for="vehicleType2">Vehicle #2</label>
+                        </div>
+                      </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                      <button class="nav-link" id="vehicleType3-tab" data-bs-toggle="tab"
+                        data-bs-target="#vehicleType3Tab" type="button" role="tab" aria-controls="vehicleType3"
+                        aria-selected="false">
+                        <div class="form-check form-switch custom-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" id="vehicleType3"
+                            checked="false">
+                          <label class="form-check-label fs-12 semi-bold-fw mb-0" for="vehicleType3">Vehicle #3</label>
+                        </div>
+                      </button>
+                    </li>
+                  </ul>
+
+                  <div class="tab-content">
+                    <!-- -------------------
+                      Tab first end here 
+                    ------------------------>
+                    <div class="tab-pane show active" id="vehicleType1Tab" role="tabpanel"
+                      aria-labelledby="vehicleType1-tab">
+                      <!-- --- -->
+                      <div class="form-group less pt-3">
+                        <label for="comparativeVehicleType" class="fs-14 bold-fw">Vehicle Type 1</label>
+                        <div class="p-relative">
+                          <input type="text" id="comparativeVehicleType" placeholder="Select"
+                            class="form-control pe-5 autocomplete">
+                          <span class="chevron-span">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                fill="black" />
+                              <path
+                                d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                fill="black" />
+                            </svg>
+                          </span>
+                        </div>
+                      </div>
+                      <!-- --- -->
+
+                      <!-- vehicle type taxable area start here-->
+                      <div class="vehicleaTypeArea mt-4" id="taxableArea1">
+                        <div class="form-group">
+                          <label for="existingScenario" class="fs-14 bold-fw">Use Existing Comparative Vehicle</label>
+                          <div class="less">
+                            <div class="p-relative">
+                              <input type="text" id="historyIndex" placeholder="Select or Start Typing"
+                                class="form-control pe-5 autocomplete">
+                              <span class="chevron-span">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                  xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                    fill="black" />
+                                  <path
+                                    d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                    fill="black" />
+                                </svg>
+
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        <span class="or-text-span">or</span>
+                        <h4 class="form-subheading fs-14 fw-bold">Create From Scratch</h4>
+                        <div class="form-group pt-2 less">
+                          <label for="scenarioName" class="fs-12 medium-fw">Name</label>
+                          <input type="text" id="scenarioName" class="form-control">
+                        </div>
+                        <div class="form-group less">
+                          <div class="label-group d-flex justify-content-between align-items-center">
+                            <label for="scenarioDesc" class="fs-12 medium-fw">Description</label>
+                            <span class="fs-12 sem-bold-fw grey-clr-2">Optional</span>
+                          </div>
+                          <textarea name="" id="scenarioDesc" cols="30" rows="2" class="form-control"></textarea>
+                        </div>
+
+                        <div class="form-group-wrapper">
+                          <div class="form-group">
+                            <label for="clientAge" class="fs-12 medium-fw">Rate of Return</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="clientAge" value="12%" required class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                          <div class="form-group">
+                            <label for="illustratedAge" class="fs-12 medium-fw">Fees</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="illustratedAge" value="1.25%" required
+                                class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="pb-2">
+                          <div class="form-check form-switch custom-switch preAfeCapitalSwtch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="capitalGainTax1"
+                              onchange="capitalGainTax1()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="capitalGainTax1"
+                              id="capitalGainLabel1">Capital Gains Tax</label>
+                          </div>
+                          <div class="form-group-wrapper  capitalDisplayNone pt-2" id="capitalGainTaxInputs1">
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainRate taxDeferredCapitalGain" class="fs-12 semi-bold-fw">Capital Gains Tax Rate</label>
+                              <div class="percent-input-div">
+                                <input type="text" id="capitaGainRate" value="12%" class="form-control percent-input" required>
+                                <span class="percent-span">%</span>
+                              </div>
+                            </div>
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainPercent" class="fs-12 semi-bold-fw">% of Account as Capital Gains</label>
+                              <div class="percent-input-div">
+                                <input type="text" id="capitaGainPercent" value="1.25%" class="form-control percent-input" required>
+                                <span class="percent-span">%</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="form-check form-switch custom-switch mt-3">
+                            <input class="form-check-input" type="checkbox" role="switch" id="saveVehicleTempName1"
+                              onchange="saveVehicleRadio1()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="saveVehicleTempName1">Save this
+                              Vehicle as Template</label>
+                          </div>
+                        </div>
+                        <div class="form-group less saveVehicleTempNameInput" id="vehicleTempName1">
+                          <label for="vehicleTemplateName" class="fs-12 semi-bold-fw">Vehicle Template Name</label>
+                          <input type="text" id="vehicleTemplateName" class="form-control"
+                            value="MF 6.5% ret 1.5% fee no cap gains">
+                        </div>
+                      </div>
+                      <!-- vehicle type taxable area end here -->
+
+                    </div>
+                    <!-- -------------------
+                      Tab first end here 
+                    ------------------------>
+
+                    <!-- -------------------
+                      Tab second start here 
+                    ------------------------>
+                    <div class="tab-pane" id="vehicleType2Tab" role="tabpanel" aria-labelledby="vehicleType2-tab">
+
+                      <!-- --- -->
+                      <div class="form-group less pt-3">
+                        <label for="comparativeVehicleType2" class="fs-14 bold-fw">Vehicle Type 2</label>
+                        <div class="p-relative">
+                          <input type="text" id="comparativeVehicleType2" placeholder="Select"
+                            class="form-control pe-5 autocomplete">
+                          <span class="chevron-span">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                fill="black" />
+                              <path
+                                d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                fill="black" />
+                            </svg>
+                          </span>
+                        </div>
+                      </div>
+                      <!-- --- -->
+
+                      <!-- vehicle type taxable area start here-->
+                      <div class="vehicleaTypeArea" id="taxableArea2">
+                        <div class="form-group">
+                          <label for="existingScenario" class="fs-14 bold-fw">Use Existing Comparative Vehicle</label>
+                          <div class="less">
+                            <div class="p-relative">
+                              <input type="text" id="historyIndex2" placeholder="Select or Start Typing"
+                                class="form-control pe-5 autocomplete">
+                              <span class="chevron-span">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                  xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                    fill="black" />
+                                  <path
+                                    d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                    fill="black" />
+                                </svg>
+
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        <span class="or-text-span">or</span>
+                        <h4 class="form-subheading fs-14 fw-bold">Create From Scratch</h4>
+                        <div class="form-group pt-2 less">
+                          <label for="scenarioName" class="fs-12 medium-fw">Name</label>
+                          <input type="text" id="scenarioName" class="form-control">
+                        </div>
+                        <div class="form-group less">
+                          <div class="label-group d-flex justify-content-between align-items-center">
+                            <label for="scenarioDesc" class="fs-12 medium-fw">Description</label>
+                            <span class="fs-12 sem-bold-fw grey-clr-2">Optional</span>
+                          </div>
+                          <textarea name="" id="scenarioDesc" cols="30" rows="2" class="form-control"></textarea>
+                        </div>
+
+                        <div class="form-group-wrapper">
+                          <div class="form-group">
+                            <label for="clientAge" class="fs-12 medium-fw">Rate of Return</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="clientAge" value="12%" required class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                          <div class="form-group">
+                            <label for="illustratedAge" class="fs-12 medium-fw">Fees</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="illustratedAge" value="1.25%" required
+                                class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="pb-2">
+                          <div class="form-check form-switch custom-switch preAfeCapitalSwtch2">
+                            <input class="form-check-input" type="checkbox" role="switch" id="capitalGainTax2"
+                              onchange="capitalGainTax2()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="capitalGainTax2"
+                              id="capitalGainLabel2">Capital Gains Tax</label>
+                          </div>
+                          <div class="form-group-wrapper  capitalDisplayNone pt-2" id="capitalGainTaxInputs2">
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainRate" class="fs-12 semi-bold-fw">Capital Gains Tax Rate</label>
+                              <div class="percent-input-div">
+                                <input type="text" id="capitaGainRate" value="12%" class="form-control percent-input" required>
+                                <span class="percent-span">%</span>
+                              </div>
+                            </div>
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainPercent" class="fs-12 semi-bold-fw">% of Account as Capital
+                                Gains</label>
+                                <div class="percent-input-div">
+                                  <input type="text" id="capitaGainPercent" value="1.25%" class="form-control percent-input" required>
+                                  <span class="percent-span">%</span>
+                                </div>
+                            </div>
+                          </div>
+
+                          <div class="form-check form-switch custom-switch mt-3">
+                            <input class="form-check-input" type="checkbox" role="switch" id="saveVehicleTempName2"
+                              onchange="saveVehicleRadio2()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="saveVehicleTempName2">Save this Vehicle as Template</label>
+                          </div>
+                        </div>
+                        <div class="form-group less saveVehicleTempNameInput" id="vehicleTempName2">
+                          <label for="vehicleTemplateName" class="fs-12 semi-bold-fw">Vehicle Template Name</label>
+                          <input type="text" id="vehicleTemplateName" class="form-control"
+                            value="MF 6.5% ret 1.5% fee no cap gains">
+                        </div>
+                      </div>
+                      <!-- vehicle type taxable area end here -->
+
+                    </div>
+
+                    <!-- -------------------
+                      Tab second start here 
+                    ------------------------>
+
+                    <!-- -------------------
+                      Tab third start here 
+                    ------------------------>
+                    <div class="tab-pane" id="vehicleType3Tab" role="tabpanel" aria-labelledby="vehicleType3-tab">
+
+                      <div class="form-group less pt-3">
+                        <label for="comparativeVehicleType3" class="fs-14 bold-fw">Vehicle Type 3</label>
+                        <div class="p-relative">
+                          <input type="text" id="comparativeVehicleType3" placeholder="Select"
+                            class="form-control pe-5 autocomplete">
+                          <span class="chevron-span">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                fill="black" />
+                              <path
+                                d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                fill="black" />
+                            </svg>
+                          </span>
+                        </div>
+                      </div>
+                      <!-- --- -->
+
+                      <!-- vehicle type taxable area start here-->
+                      <div class="vehicleaTypeArea" id="taxableArea3">
+                        <div class="form-group">
+                          <label for="existingScenario" class="fs-14 bold-fw">Use Existing Comparative Vehicle</label>
+                          <div class="less">
+                            <div class="p-relative">
+                              <input type="text" id="historyIndex3" placeholder="Select or Start Typing"
+                                class="form-control pe-5 autocomplete">
+                              <span class="chevron-span">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                  xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                    fill="black" />
+                                  <path
+                                    d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                    fill="black" />
+                                </svg>
+
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        <span class="or-text-span">or</span>
+                        <h4 class="form-subheading fs-14 fw-bold">Create From Scratch</h4>
+                        <div class="form-group pt-2 less">
+                          <label for="scenarioName" class="fs-12 medium-fw">Name</label>
+
+                          <input type="text" id="scenarioName" class="form-control">
+                        </div>
+                        <div class="form-group less">
+                          <div class="label-group d-flex justify-content-between align-items-center">
+                            <label for="scenarioDesc" class="fs-12 medium-fw">Description</label>
+                            <span class="fs-12 sem-bold-fw grey-clr-2">Optional</span>
+                          </div>
+                          <textarea name="" id="scenarioDesc" cols="30" rows="2" class="form-control"></textarea>
+                        </div>
+
+                        <div class="form-group-wrapper">
+                          <div class="form-group">
+                            <label for="clientAge" class="fs-12 medium-fw">Rate of Return</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="clientAge" value="12%" required class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                          <div class="form-group">
+                            <label for="illustratedAge" class="fs-12 medium-fw">Fees</label>
+                            <div class="percent-input-div">
+                              <input type="text" id="illustratedAge" value="1.25%" required
+                                class="form-control percent-input">
+                              <span class="percent-span">%</span>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="pb-2">
+                          <div class="form-check form-switch custom-switch preAfeCapitalSwtch3">
+                            <input class="form-check-input" type="checkbox" role="switch" id="capitalGainTax3"
+                              onchange="capitalGainTax3()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="capitalGainTax3"
+                              id="capitalGainLabel3">Capital
+                              Gains Tax</label>
+                          </div>
+                          <div class="form-group-wrapper  capitalDisplayNone pt-2" id="capitalGainTaxInputs3">
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainRate" class="fs-12 semi-bold-fw">Capital Gains Tax Rate</label>
+                              <div class="percent-input-div">
+                                <input type="text" id="capitaGainRate" value="12%" class="form-control percent-input" required>
+                                <span class="percent-span">%</span>
+                              </div>
+                            </div>
+                            <div class="form-group pb-0 m-0">
+                              <label for="capitaGainPercent" class="fs-12 semi-bold-fw">% of Account as Capital
+                                Gains</label>
+                                <div class="percent-input-div">
+                                  <input type="text" id="capitaGainPercent" value="1.25%" class="form-control percent-input" required>
+                                  <span class="percent-span">%</span>
+                                </div>
+                            </div>
+                          </div>
+
+                          <div class="form-check form-switch custom-switch mt-3">
+                            <input class="form-check-input" type="checkbox" role="switch" id="saveVehicleTempName3"
+                              onchange="saveVehicleRadio3()">
+                            <label class="form-check-label fs-12 semi-bold-fw mb-0" for="saveVehicleTempName3">Save
+                              this Vehicle as Template</label>
+                          </div>
+                        </div>
+                        <div class="form-group less saveVehicleTempNameInput" id="vehicleTempName3">
+                          <label for="vehicleTemplateName" class="fs-12 semi-bold-fw">Vehicle Template Name</label>
+                          <input type="text" id="vehicleTemplateName" class="form-control"
+                            value="MF 6.5% ret 1.5% fee no cap gains">
+                        </div>
+                      </div>
+                      <!-- vehicle type taxable area end here -->
+
+                    </div>
+                    <!-- -------------------
+                      Tab third end here 
+                    ------------------------>
+                  </div>
+                </div>
+              </div>
+              <div class="row d-flex justify-content-center">
+                <div class="col-md-9">
+                  <div class="bottom-buttons-main-div">
+                    <div class="text-center mt-30">
+                      <a href="javascript:void(0)" class="btn AdtnlCmprtVhclBtn fs-14">Add Additional
+                        Comparative Vehicle</a>
+                    </div>
+                    <div
+                      class="form-check form-switch custom-switch  align-items-center justify-content-start mb-3 mt-30"
+                      id="saveComparativePortPolioDiv">
+                      <input class="form-check-input me-1" type="checkbox" role="switch" id="saveComparativePortPolio10"
+                        onchange="saveVehicleRadio10()">
+                      <label class="form-check-label fs-12 semi-bold-fw mb-0" for="saveComparativePortPolio10">Save as
+                        Comparative Vehicle Portfolio</label>
+                    </div>
+                    <div class="form-group less saveVehicleTempNameInput width-adjust" id="vehicleTempName10"
+                      style="display:none;">
+                      <label for="vehicleTemplateName10" class="fs-12 semi-bold-fw">Portfolio Name</label>
+                      <input type="text" id="vehicleTemplateName10" class="form-control width-adjust">
+                    </div>
+                    <div class="text-center mt-30 d-flex justify-content-start ">
+                      <div class="d-flex">
+                        <div>
+                          <a href="create-new-scenario.html" class="nav-link btn form-back-btn fs-14"
+                            disabled="true"><img src="images/icons/chevron-left-grey.svg" class="img-fluid"
+                              alt="Chevron" width="6"> Back</a>
+                        </div>
+                        <div>
+                          <a href="historical-simulations.html"
+                            class="nav-link btn form-next-btn fs-14 active comparative-next-btn"
+                            disabled="true">Next</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delete Report Modal -->
+  <div class="modal fade common-modal" id="deleteColumnModal" tabindex="-1" aria-labelledby="deleteColumnModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><img
+              src="images/icons/cross-grey.svg" class="img-fluid" alt="Close Modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <h5 class="modal-title fs-24 semi-bold-fw" id="deleteColumnModalLabel">Delete Column?</h5>
+          <p class="fs-14">This action cannot be undone. This will delete the column from the table below. You will need
+            to upload the file again to recover the column.</p>
+          <div class="d-inline-flex flex-column gap-13 pt-4 mt-2 pb-2">
+            <button type="button" class="btn yes-delete-btn">Yes, Delete</button>
+            <button type="button" class="btn modal-cancel-btn" data-bs-dismiss="modal">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script defer src="js/mode-switch.js"></script>
+  <script>
+    // Percentage Inputs
+    const percentInputs = document.querySelectorAll(".percent-input");
+
+    percentInputs.forEach(function (percentInput) {
+      percentInput.addEventListener("input", function (e) {
+        let parentDiv = e.target.closest(".percent-input-div");
+        let len = e.target.value.length;
+        if (len > 3) {
+          actualValue = e.target.value.slice(0, len - 1);
+          e.target.value = actualValue;
+          alert("Please enter valid percentage value.");
+          return false;
+        }
+        if (len == 0) {
+          e.target.value = "";
+          parentDiv.classList.remove("hide-percent");
+        } else {
+          e.target.value = `${e.target.value}%`;
+          let valuewithPercent = `${e.target.value.split("%").join("")}%`;
+          e.target.value = valuewithPercent;
+          parentDiv.classList.add("hide-percent");
+        }
+      });
+
+      percentInput.addEventListener("keydown", function (e) {
+        let parentDiv = e.target.closest(".percent-input-div");
+        if (e.keyCode == 8) {
+          let len = e.target.value.length;
+          valueAfterDelete = e.target.value.slice(0, len - 2);
+          let valuewithPercent = `${valueAfterDelete}%`;
+          e.target.value = valuewithPercent;
+
+          if (len <= 2) {
+            e.target.value = "";
+            parentDiv.classList.remove("hide-percent");
+          } else {
+            parentDiv.classList.add("hide-percent");
+          }
+        }
+      });
+    });
+
+    const comparativeVehiclePortfolios = [
+      "Portfolio 1",
+      "Portfolio 2",
+      "Portfolio 3",
+      "Portfolio 4",
+      "Portfolio 5",
+      "Portfolio 6",
+    ];
+
+    // Autocomplete dropdown for Clien List
+    function autocomplete(inp, arr) {
+      var currentFocus;
+      inp.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a, b, i, val = this.value;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete-list");
+        a.setAttribute("class", "autocomplete-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arr.length; i++) {
+          b = document.createElement("DIV");
+          b.innerHTML = arr[i];
+          b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+          b.addEventListener("click", function (e) {
+            inp.value = this.getElementsByTagName("input")[0].value;
+            closeAllLists();
+          });
+          a.appendChild(b);
+        }
+      });
+
+      inp.addEventListener("input", function (e) {
+        var a, b, i, val = this.value;
+        closeAllLists();
+        if (!val) { return false; }
+        currentFocus = -1;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete-list");
+        a.setAttribute("class", "autocomplete-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arr.length; i++) {
+          if (arr[i].substr(0, val.length).toUpperCase() == val.toUpperCase() || arr[i].toUpperCase().includes(val.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arr[i].substr(0, val.length);
+            b.innerHTML += arr[i].substr(val.length);
+            b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inp.value = this.getElementsByTagName("input")[0].value;
+              closeAllLists();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inp.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus > -1) {
+            if (x) x[currentFocus].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive(x);
+        if (currentFocus >= x.length) currentFocus = 0;
+        if (currentFocus < 0) currentFocus = (x.length - 1);
+        x[currentFocus].classList.add("autocomplete-active");
+      }
+
+      function removeActive(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete-active");
+        }
+      }
+
+      function closeAllLists(elmnt) {
+        var x = document.getElementsByClassName("autocomplete-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inp) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists(e.target);
+      });
+    }
+    autocomplete(document.getElementById("existingComparativeVehiclePortfolio"), comparativeVehiclePortfolios);
+  </script>
+
+  <script>
+
+    const VehicleType = [
+      "Taxable",
+      "Pre-Tax",
+      "Tax-Deferred",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete1(inps, arrs) {
+      var currentFocus;
+      inps.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a, b, i, val = this.value;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete1-list");
+        a.setAttribute("class", "autocomplete1-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrs.length; i++) {
+          b = document.createElement("DIV");
+          b.innerHTML = arrs[i];
+          b.innerHTML += "<input type='hidden' value='" + arrs[i] + "'>";
+          b.addEventListener("click", function (e) {
+            inps.value = this.getElementsByTagName("input")[0].value;
+            inps.value;
+
+            // show form div according to vehicle type
+            if (inps.value == 'Tax-Deferred') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea1').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs1').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel1').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax1').checked = true;
+              document.querySelector('.preAfeCapitalSwtch').style.pointerEvents = "none";
+            }
+            else if (inps.value == 'Taxable') {
+              document.getElementById('capitalGainTax1').checked = false;
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea1').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainLabel1').innerHTML = "Capital Gains Tax";
+              document.querySelector('.preAfeCapitalSwtch').style.pointerEvents = "unset";
+            }
+            else if (inps.value == 'Pre-Tax') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea1').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs1').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel1').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax1').checked = true;
+              document.querySelector('.preAfeCapitalSwtch').style.pointerEvents = "none";
+            }
+            else {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea1').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs1').classList.remove('capitalDisplayNone');
+              document.querySelector('.preAfeCapitalSwtch').style.pointerEvents = "unset";
+            }
+            // show form div according to vehicle type
+
+
+            closeAllLists();
+          });
+          a.appendChild(b);
+        }
+      });
+
+      inps.addEventListener("input", function (e) {
+        var a, b, i, val = this.value;
+        closeAllLists();
+        if (!val) { return false; }
+        currentFocus = -1;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete1-list");
+        a.setAttribute("class", "autocomplete1-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrs.length; i++) {
+          if (arrs[i].substr(0, val.length).toUpperCase() == val.toUpperCase() || arrs[i].toUpperCase().includes(val.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrs[i].substr(0, val.length);
+            b.innerHTML += arrs[i].substr(val.length);
+            b.innerHTML += "<input type='hidden' value='" + arrs[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inps.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inps.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete1-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus > -1) {
+            if (x) x[currentFocus].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive(x);
+        if (currentFocus >= x.length) currentFocus = 0;
+        if (currentFocus < 0) currentFocus = (x.length - 1);
+        x[currentFocus].classList.add("autocomplete-active");
+      }
+
+      function removeActive(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete-active");
+        }
+      }
+
+      function closeAllLists(elmnt) {
+        var x = document.getElementsByClassName("autocomplete1-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inps) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists(e.target);
+      });
+    }
+
+    autocomplete1(document.getElementById("comparativeVehicleType"), VehicleType);
+
+    function saveVehicleRadio1() {
+      var saveTemplateRadio = document.getElementById('saveVehicleTempName1')
+      if (saveTemplateRadio.checked) {
+        document.getElementById('vehicleTempName1').style.display = 'unset';
+      }
+      else {
+        document.getElementById('vehicleTempName1').style.display = 'none';
+      }
+    }
+    function capitalGainTax1() {
+      var capitalGainTax1 = document.getElementById('capitalGainTax1');
+      if (capitalGainTax1.checked) {
+        document.getElementById('capitalGainTaxInputs1').classList.remove('capitalDisplayNone');
+      }
+      else {
+        document.getElementById('capitalGainTaxInputs1').classList.add('capitalDisplayNone');
+      }
+    }
+  </script>
+
+  <script>
+    const VehicleType2 = [
+      "Taxable",
+      "Pre-Tax",
+      "Tax-Deferred",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete1(inps, arrsa) {
+      var currentFocus;
+      inps.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a, b, i, val = this.value;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete2-list");
+        a.setAttribute("class", "autocomplete2-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsa.length; i++) {
+          b = document.createElement("DIV");
+          b.innerHTML = arrsa[i];
+          b.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+          b.addEventListener("click", function (e) {
+            inps.value = this.getElementsByTagName("input")[0].value;
+            inps.value;
+
+            // show form div according to vehicle type
+            if (inps.value == 'Tax-Deferred') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea2').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs2').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel2').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax2').checked = true;
+              document.querySelector('.preAfeCapitalSwtch2').style.pointerEvents = "none";
+            }
+            else if (inps.value == 'Taxable') {
+              document.getElementById('capitalGainTax2').checked = false;
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea2').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainLabel2').innerHTML = "Capital Gains Tax";
+              document.querySelector('.preAfeCapitalSwtch2').style.pointerEvents = "unset";
+            }
+            else if (inps.value == 'Pre-Tax') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea2').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs2').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel2').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax2').checked = true;
+              document.querySelector('.preAfeCapitalSwtch2').style.pointerEvents = "none";
+
+            }
+            else {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea2').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs2').classList.remove('capitalDisplayNone');
+              document.querySelector('.preAfeCapitalSwtch2').style.pointerEvents = "unset";
+            }
+            // show form div according to vehicle type
+
+
+            closeAllLists();
+          });
+          a.appendChild(b);
+        }
+      });
+
+      inps.addEventListener("input", function (e) {
+        var a, b, i, val = this.value;
+        closeAllLists();
+        if (!val) { return false; }
+        currentFocus = -1;
+        a = document.createElement("DIV");
+        a.setAttribute("id", this.id + "autocomplete2-list");
+        a.setAttribute("class", "autocomplete2-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsa.length; i++) {
+          if (arrsa[i].substr(0, val.length).toUpperCase() == val.toUpperCase() || arrsa[i].toUpperCase().includes(val.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrsa[i].substr(0, val.length);
+            b.innerHTML += arrsa[i].substr(val.length);
+            b.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inps.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inps.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete2-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus > -1) {
+            if (x) x[currentFocus].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive(x);
+        if (currentFocus >= x.length) currentFocus = 0;
+        if (currentFocus < 0) currentFocus = (x.length - 1);
+        x[currentFocus].classList.add("autocomplete-active");
+      }
+
+      function removeActive(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete-active");
+        }
+      }
+
+      function closeAllLists(elmnt) {
+        var x = document.getElementsByClassName("autocomplete2-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inps) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists(e.target);
+      });
+    }
+
+    autocomplete1(document.getElementById("comparativeVehicleType2"), VehicleType2);
+
+    function saveVehicleRadio2() {
+      var saveTemplateRadio = document.getElementById('saveVehicleTempName2')
+      if (saveTemplateRadio.checked) {
+        document.getElementById('vehicleTempName2').style.display = 'unset';
+      }
+      else {
+        document.getElementById('vehicleTempName2').style.display = 'none';
+      }
+    }
+    function capitalGainTax2() {
+      var capitalGainTax2 = document.getElementById('capitalGainTax2');
+      if (capitalGainTax2.checked) {
+        document.getElementById('capitalGainTaxInputs2').classList.remove('capitalDisplayNone');
+      }
+      else {
+        document.getElementById('capitalGainTaxInputs2').classList.add('capitalDisplayNone');
+      }
+    }
+  </script>
+  <script>
+    const VehicleType3 = [
+      "Taxable",
+      "Pre-Tax",
+      "Tax-Deferred",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete3(inpsas, arrsas) {
+      var currentFocus3;
+      inpsas.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a3, b3, i3, val3 = this.value;
+        a3 = document.createElement("DIV");
+        a3.setAttribute("id", this.id + "autocomplete3-list");
+        a3.setAttribute("class", "autocomplete3-items");
+        this.parentNode.appendChild(a3);
+        for (i = 0; i < arrsas.length; i++) {
+          b3 = document.createElement("DIV");
+          b3.innerHTML = arrsas[i];
+          b3.innerHTML += "<input type='hidden' value='" + arrsas[i] + "'>";
+          b3.addEventListener("click", function (e) {
+            inpsas.value = this.getElementsByTagName("input")[0].value;
+            inpsas.value;
+
+            // show form div according to vehicle type
+            if (inpsas.value == 'Tax-Deferred') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea3').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs3').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel3').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax3').checked = true;
+              document.querySelector('.preAfeCapitalSwtch3').style.pointerEvents = "none";
+            }
+            else if (inpsas.value == 'Taxable') {
+              document.getElementById('capitalGainTax3').checked = false;
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea3').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainLabel3').innerHTML = "Capital Gains Tax";
+              document.querySelector('.preAfeCapitalSwtch3').style.pointerEvents = "unset";
+            }
+            else if (inpsas.value == 'Pre-Tax') {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea3').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs3').classList.add('capitalDisplayNone');
+              document.getElementById('capitalGainLabel3').innerHTML = "Pre Age 59 ½ Penalty";
+              document.getElementById('capitalGainTax3').checked = true;
+              document.querySelector('.preAfeCapitalSwtch3').style.pointerEvents = "none";
+
+            }
+            else {
+              document.getElementById('noVehicleTyupeSelectPadd').classList.remove('noVehicleTyupeSelectPadd');
+              document.getElementById('taxableArea3').classList.remove('vehicleaTypeArea');
+              document.getElementById('capitalGainTaxInputs3').classList.remove('capitalDisplayNone');
+              document.querySelector('.preAfeCapitalSwtch3').style.pointerEvents = "unset";
+            }
+            // show form div according to vehicle type
+
+            closeAllLists3();
+          });
+          a3.appendChild(b3);
+        }
+      });
+
+      inpsas.addEventListener("input", function (e) {
+        var a3, b3, i3, val3 = this.value;
+        closeAllLists3();
+        if (!val3) { return false; }
+        currentFocus3 = -1;
+        a3 = document.createElement("DIV");
+        a3.setAttribute("id", this.id + "autocomplete3-list");
+        a3.setAttribute("class", "autocomplete3-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsas.length; i++) {
+          if (arrsas[i].substr(0, val3.length).toUpperCase() == val3.toUpperCase() || arrsas[i].toUpperCase().includes(val3.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrsas[i].substr(0, val3.length);
+            b.innerHTML += arrsas[i].substr(val3.length);
+            b.innerHTML += "<input type='hidden' value='" + arrsas[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inpsas.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists3();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inpsas.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete3-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus3++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus3--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus3 > -1) {
+            if (x) x[currentFocus3].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive3(x);
+        if (currentFocus3 >= x.length) currentFocus3 = 0;
+        if (currentFocus3 < 0) currentFocus3 = (x.length - 1);
+        x[currentFocus3].classList.add("autocomplete3-active");
+      }
+
+      function removeActive3(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete3-active");
+        }
+      }
+
+      function closeAllLists3(elmnt) {
+        var x = document.getElementsByClassName("autocomplete3-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inpsas) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists3(e.target);
+      });
+    }
+
+    autocomplete3(document.getElementById("comparativeVehicleType3"), VehicleType3);
+
+    function saveVehicleRadio3() {
+      var saveTemplateRadio = document.getElementById('saveVehicleTempName3')
+      if (saveTemplateRadio.checked) {
+        document.getElementById('vehicleTempName3').style.display = 'unset';
+      }
+      else {
+        document.getElementById('vehicleTempName3').style.display = 'none';
+      }
+    }
+    function capitalGainTax3() {
+      var capitalGainTax3 = document.getElementById('capitalGainTax3');
+      if (capitalGainTax3.checked) {
+        document.getElementById('capitalGainTaxInputs3').classList.remove('capitalDisplayNone');
+      }
+      else {
+        document.getElementById('capitalGainTaxInputs3').classList.add('capitalDisplayNone');
+      }
+    }
+
+
+    // Use Existing Comparative Vehicle 1
+    const historyIndex = [
+      "Vehicle 1",
+      "Vehicle 2",
+      "Vehicle 3",
+      "Vehicle 4",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete4(inpsa, arrsa) {
+      var currentFocus2;
+      inpsa.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a2, b2, i2, val2 = this.value;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete4-list");
+        a2.setAttribute("class", "autocomplete4-items");
+        this.parentNode.appendChild(a2);
+        for (i = 0; i < arrsa.length; i++) {
+          b2 = document.createElement("DIV");
+          b2.innerHTML = arrsa[i];
+          b2.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+          b2.addEventListener("click", function (e) {
+            inpsa.value = this.getElementsByTagName("input")[0].value;
+            inpsa.value;
+            closeAllLists2();
+          });
+          a2.appendChild(b2);
+        }
+      });
+
+      inpsa.addEventListener("input", function (e) {
+        var a2, b2, i2, val2 = this.value;
+        closeAllLists2();
+        if (!val2) { return false; }
+        currentFocus2 = -1;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete4-list");
+        a2.setAttribute("class", "autocomplete4-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsa.length; i++) {
+          if (arrsa[i].substr(0, val2.length).toUpperCase() == val2.toUpperCase() || arrsa[i].toUpperCase().includes(val2.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrsa[i].substr(0, val2.length);
+            b.innerHTML += arrsa[i].substr(val2.length);
+            b.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inpsa.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists2();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inpsa.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete4-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus2++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus2--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus2 > -1) {
+            if (x) x[currentFocus2].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive2(x);
+        if (currentFocus2 >= x.length) currentFocus2 = 0;
+        if (currentFocus2 < 0) currentFocus2 = (x.length - 1);
+        x[currentFocus2].classList.add("autocomplete2-active");
+      }
+
+      function removeActive2(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete2-active");
+        }
+      }
+
+      function closeAllLists2(elmnt) {
+        var x = document.getElementsByClassName("autocomplete4-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inpsa) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists2(e.target);
+      });
+    }
+
+    autocomplete4(document.getElementById("historyIndex"), historyIndex);
+
+    // Use Existing Comparative Vehicle 2
+    const historyIndex2 = [
+      "Vehicle 1",
+      "Vehicle 2",
+      "Vehicle 3",
+      "Vehicle 4",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete5(inpsa, arrsa) {
+      var currentFocus2;
+      inpsa.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a2, b2, i2, val2 = this.value;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete5-list");
+        a2.setAttribute("class", "autocomplete5-items");
+        this.parentNode.appendChild(a2);
+        for (i = 0; i < arrsa.length; i++) {
+          b2 = document.createElement("DIV");
+          b2.innerHTML = arrsa[i];
+          b2.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+          b2.addEventListener("click", function (e) {
+            inpsa.value = this.getElementsByTagName("input")[0].value;
+            inpsa.value;
+            closeAllLists2();
+          });
+          a2.appendChild(b2);
+        }
+      });
+
+      inpsa.addEventListener("input", function (e) {
+        var a2, b2, i2, val2 = this.value;
+        closeAllLists2();
+        if (!val2) { return false; }
+        currentFocus2 = -1;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete5-list");
+        a2.setAttribute("class", "autocomplete5-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsa.length; i++) {
+          if (arrsa[i].substr(0, val2.length).toUpperCase() == val2.toUpperCase() || arrsa[i].toUpperCase().includes(val2.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrsa[i].substr(0, val2.length);
+            b.innerHTML += arrsa[i].substr(val2.length);
+            b.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inpsa.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists2();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inpsa.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete5-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus2++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus2--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus2 > -1) {
+            if (x) x[currentFocus2].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive2(x);
+        if (currentFocus2 >= x.length) currentFocus2 = 0;
+        if (currentFocus2 < 0) currentFocus2 = (x.length - 1);
+        x[currentFocus2].classList.add("autocomplete2-active");
+      }
+
+      function removeActive2(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete2-active");
+        }
+      }
+
+      function closeAllLists2(elmnt) {
+        var x = document.getElementsByClassName("autocomplete5-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inpsa) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists2(e.target);
+      });
+    }
+
+    autocomplete5(document.getElementById("historyIndex2"), historyIndex2);
+
+    // Use Existing Comparative Vehicle 3
+    const historyIndex3 = [
+      "Vehicle 1",
+      "Vehicle 2",
+      "Vehicle 3",
+      "Vehicle 4",
+    ];
+
+    // Autocomplete1 dropdown for Clien List
+    function autocomplete6(inpsa, arrsa) {
+      var currentFocus2;
+      inpsa.addEventListener("focus", function (e) {
+        console.log("focused");
+        var a2, b2, i2, val2 = this.value;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete6-list");
+        a2.setAttribute("class", "autocomplete6-items");
+        this.parentNode.appendChild(a2);
+        for (i = 0; i < arrsa.length; i++) {
+          b2 = document.createElement("DIV");
+          b2.innerHTML = arrsa[i];
+          b2.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+          b2.addEventListener("click", function (e) {
+            inpsa.value = this.getElementsByTagName("input")[0].value;
+            inpsa.value;
+            closeAllLists2();
+          });
+          a2.appendChild(b2);
+        }
+      });
+
+      inpsa.addEventListener("input", function (e) {
+        var a2, b2, i2, val2 = this.value;
+        closeAllLists2();
+        if (!val2) { return false; }
+        currentFocus2 = -1;
+        a2 = document.createElement("DIV");
+        a2.setAttribute("id", this.id + "autocomplete6-list");
+        a2.setAttribute("class", "autocomplete6-items");
+        this.parentNode.appendChild(a);
+        for (i = 0; i < arrsa.length; i++) {
+          if (arrsa[i].substr(0, val2.length).toUpperCase() == val2.toUpperCase() || arrsa[i].toUpperCase().includes(val2.toUpperCase())) {
+            b = document.createElement("DIV");
+            b.innerHTML = arrsa[i].substr(0, val2.length);
+            b.innerHTML += arrsa[i].substr(val2.length);
+            b.innerHTML += "<input type='hidden' value='" + arrsa[i] + "'>";
+            b.addEventListener("click", function (e) {
+              inpsa.value = this.getElementsByTagName("input")[0].value;
+
+              closeAllLists2();
+            });
+            a.appendChild(b);
+          }
+        }
+      });
+
+      /* Execute a function presses a key on the keyboard: */
+      inpsa.addEventListener("keydown", function (e) {
+        var x = document.getElementById(this.id + "autocomplete6-list");
+        if (x) x = x.getElementsByTagName("div");
+        if (e.keyCode == 40) {
+          currentFocus2++;
+          addActive(x);
+        } else if (e.keyCode == 38) {
+          currentFocus2--;
+          addActive(x);
+        } else if (e.keyCode == 13) {
+          e.preventDefault();
+          if (currentFocus2 > -1) {
+            if (x) x[currentFocus2].click();
+          }
+        }
+      });
+
+      function addActive(x) {
+        if (!x) return false;
+        removeActive2(x);
+        if (currentFocus2 >= x.length) currentFocus2 = 0;
+        if (currentFocus2 < 0) currentFocus2 = (x.length - 1);
+        x[currentFocus2].classList.add("autocomplete2-active");
+      }
+
+      function removeActive2(x) {
+        for (var i = 0; i < x.length; i++) {
+          x[i].classList.remove("autocomplete2-active");
+        }
+      }
+
+      function closeAllLists2(elmnt) {
+        var x = document.getElementsByClassName("autocomplete6-items");
+        for (var i = 0; i < x.length; i++) {
+          if (elmnt != x[i] && elmnt != inpsa) {
+            x[i].parentNode.removeChild(x[i]);
+          }
+        }
+      }
+      document.addEventListener("click", function (e) {
+        closeAllLists2(e.target);
+      });
+    }
+    autocomplete6(document.getElementById("historyIndex3"), historyIndex3);
+
+
+    // comparative vehicles switch buttons
+    let comparativeVehicleTabs = document.querySelectorAll(".comparative-vehicle-tabs .nav-link");
+      
+    let prevIndex = 0;
+    comparativeVehicleTabs.forEach(function (tab, index) {
+      tab.addEventListener('shown.bs.tab', function (event) {
+        // let checkbox = event.target.querySelector("input[type=checkbox]");
+        event.target.classList.remove("activeOnly");
+        // console.log(prevIndex, index, prevIndex - index)
+       if((prevIndex - index) == 2){
+          event.relatedTarget.classList.add("activeOnly");  
+          return;
+        }
+        if(prevIndex > index){
+          if(index == 0){
+            return;
+          }
+          event.relatedTarget.classList.add("activeOnly");  
+        }else{
+          if(prevIndex - index == -2){
+            event.relatedTarget.parentElement.nextElementSibling.querySelector(".nav-link").classList.add("activeOnly");
+          }
+          event.relatedTarget.classList.add("activeOnly");  
+        }
+        prevIndex = index;
+      });
+    });
+
+    let additionalBtn = document.querySelector(".AdtnlCmprtVhclBtn");
+
+    var allTabs = [...comparativeVehicleTabs];
+
+    additionalBtn.addEventListener('click', () => {
+      allTabs.forEach(function(tab, index){
+        if(tab.classList.contains('active')){
+          if(index == 0){
+          }
+          nextIndex = index + 1 + 1;
+          if(nextIndex > allTabs.length){
+            nextIndex = 1
+          }          
+        }   
+      });
+      var triggerFirstTabEl = document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(${nextIndex}) .nav-link`)
+      var tab = new bootstrap.Tab(triggerFirstTabEl);
+      tab.show();
+    });
+
+    let comparativeVehicleTabCheckboxes = document.querySelectorAll(".comparative-vehicle-tabs .nav-link input[type=checkbox]");
+
+    comparativeVehicleTabCheckboxes.forEach(function(checkbox, index){
+      checkbox.addEventListener("change", function(e){
+        let btn = e.target.closest(".nav-link");
+        if(e.target.checked == true){
+
+          let prevIndex = index;
+          if(index == 0){
+            prevIndex = 1
+          }
+          console.log(prevIndex, index, e.target.checked);
+          var triggerFirstTabEl = document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(${prevIndex}) .nav-link`);
+          var tab = new bootstrap.Tab(triggerFirstTabEl);
+          tab.show();
+          btn.classList.remove("activeOnly");
+          if(index == 1 && e.target.checked == true){
+            document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(3) .nav-link`).classList.remove("activeOnly");
+          }
+          if(index == 2 && e.target.checked == true){
+            document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(2) .nav-link`).classList.add("activeOnly");
+          }
+          if(document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(3) .nav-link`).classList.contains("active")){
+          document.querySelector(`.comparative-vehicle-tabs .nav-item:nth-child(2) .nav-link`).classList.add("activeOnly");
+          }
+        }
+      });
+    });
+
+    // for Example
+    let a = 0, i = 10, count = 0; 
+    counting(10)
+    function counting(i){
+      while (i > 0) { 
+        a += i; 
+        i /= 2;
+        count++;
+        console.log("a= ", Math.floor(a), "i=", Math.floor(i), count)
+      }  
+    }
+    
+  </script>
+</body>
+
+</html>

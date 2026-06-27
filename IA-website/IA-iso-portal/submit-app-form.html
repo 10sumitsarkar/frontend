@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <title>Application Details</title>
+</head>
+
+<body>
+  <!-- Nav Bar Start -->
+  <nav class="navbar navbar-expand-lg navbar-bg-clr">
+    <div class="container-fluid nav-container">
+      <a class="navbar-brand" href="#"><img src="images/imperial-logo.svg" alt="Logo" class="img-fluid"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"><img src="images/navbar-collapse-icon.svg" alt="logo"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="ms-auto navRightMainDrpdownDiv">
+          <div class="navRightUserDrpdown">
+            <div class="navUserImg">
+              <img src="images/user-img.svg" alt="user" class="img-fluid">
+            </div>
+            <p class="userNamePara">Daniel</p>
+            <img src="images/dropdown-arrow.svg" class="navDropdownArrowIcon" alt="Arrow">
+          </div>
+          <div class="navDropDownTopDiv">
+            <div class="navDropDownListMainDiv">
+              <a href="my-profile.html"><img src="images/dropdown-user.svg" alt="account"
+                  class="img-fluid me-2">Account</a>
+              <a href="iso-login.html"><img src="images/dropdown-logout.svg" alt="account" class="img-fluid me-2">Logout</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Nav Bar End -->
+  <!-- Middle Part Start -->
+  <section class="middlePartMainDiv">
+    <!-- left part start -->
+    <div class="leftPartMainDiv">
+      <a href="iso-my-application.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M1.1665 2.91667C1.1665 2.60725 1.28942 2.3105 1.50821 2.09171C1.72701 1.87292 2.02375 1.75 2.33317 1.75H11.6665C11.9759 1.75 12.2727 1.87292 12.4915 2.09171C12.7103 2.3105 12.8332 2.60725 12.8332 2.91667V9.33333C12.8332 9.64275 12.7103 9.9395 12.4915 10.1583C12.2727 10.3771 11.9759 10.5 11.6665 10.5H7.58317V11.6667H9.33317C9.48788 11.6667 9.63625 11.7281 9.74565 11.8375C9.85505 11.9469 9.9165 12.0953 9.9165 12.25C9.9165 12.4047 9.85505 12.5531 9.74565 12.6625C9.63625 12.7719 9.48788 12.8333 9.33317 12.8333H4.6665C4.51179 12.8333 4.36342 12.7719 4.25402 12.6625C4.14463 12.5531 4.08317 12.4047 4.08317 12.25C4.08317 12.0953 4.14463 11.9469 4.25402 11.8375C4.36342 11.7281 4.51179 11.6667 4.6665 11.6667H6.4165V10.5H2.33317C2.02375 10.5 1.72701 10.3771 1.50821 10.1583C1.28942 9.9395 1.1665 9.64275 1.1665 9.33333V2.91667ZM11.6665 9.33333V2.91667H2.33317V9.33333H11.6665Z"
+              fill="#555555" />
+          </svg>
+        </div>
+        My Application
+      </a>
+      <a href="submit-application.html" class="leftPartTabsDiv active">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M4.9593 2.09844C5.03171 1.89363 5.16586 1.71633 5.34326 1.59096C5.52066 1.46559 5.73258 1.39832 5.9498 1.39844H8.0498C8.26703 1.39832 8.47895 1.46559 8.65635 1.59096C8.83375 1.71633 8.9679 1.89363 9.0403 2.09844H10.1498C10.4283 2.09844 10.6954 2.20906 10.8923 2.40598C11.0892 2.60289 11.1998 2.86996 11.1998 3.14844V6.99844H8.3998C7.84285 6.99844 7.30871 7.21969 6.91488 7.61351C6.52105 8.00734 6.2998 8.54148 6.2998 9.09844V11.8984C6.2998 12.1434 6.3418 12.3793 6.4188 12.5984H3.8498C3.57133 12.5984 3.30426 12.4878 3.10734 12.2909C2.91043 12.094 2.7998 11.8269 2.7998 11.5484V3.14844C2.7998 2.86996 2.91043 2.60289 3.10734 2.40598C3.30426 2.20906 3.57133 2.09844 3.8498 2.09844H4.9593ZM5.9498 2.09844C5.85698 2.09844 5.76795 2.13531 5.70232 2.20095C5.63668 2.26659 5.5998 2.35561 5.5998 2.44844C5.5998 2.54126 5.63668 2.63029 5.70232 2.69592C5.76795 2.76156 5.85698 2.79844 5.9498 2.79844H8.0498C8.14263 2.79844 8.23165 2.76156 8.29729 2.69592C8.36293 2.63029 8.3998 2.54126 8.3998 2.44844C8.3998 2.35561 8.36293 2.26659 8.29729 2.20095C8.23165 2.13531 8.14263 2.09844 8.0498 2.09844H5.9498ZM8.3998 7.69844C8.0285 7.69844 7.67241 7.84594 7.40986 8.10849C7.1473 8.37104 6.9998 8.72713 6.9998 9.09844V11.8984C6.9998 12.2697 7.1473 12.6258 7.40986 12.8884C7.67241 13.1509 8.0285 13.2984 8.3998 13.2984H11.8998C12.2711 13.2984 12.6272 13.1509 12.8898 12.8884C13.1523 12.6258 13.2998 12.2697 13.2998 11.8984V9.09844C13.2998 8.72713 13.1523 8.37104 12.8898 8.10849C12.6272 7.84594 12.2711 7.69844 11.8998 7.69844H8.3998ZM8.3998 11.5484C8.3998 11.4556 8.43668 11.3666 8.50232 11.3009C8.56795 11.2353 8.65698 11.1984 8.7498 11.1984H11.5498C11.6426 11.1984 11.7317 11.2353 11.7973 11.3009C11.8629 11.3666 11.8998 11.4556 11.8998 11.5484C11.8998 11.6413 11.8629 11.7303 11.7973 11.7959C11.7317 11.8616 11.6426 11.8984 11.5498 11.8984H8.7498C8.65698 11.8984 8.56795 11.8616 8.50232 11.7959C8.43668 11.7303 8.3998 11.6413 8.3998 11.5484ZM8.3998 9.44844C8.3998 9.35561 8.43668 9.26659 8.50232 9.20095C8.56795 9.13531 8.65698 9.09844 8.7498 9.09844H11.5498C11.6426 9.09844 11.7317 9.13531 11.7973 9.20095C11.8629 9.26659 11.8998 9.35561 11.8998 9.44844C11.8998 9.54126 11.8629 9.63029 11.7973 9.69592C11.7317 9.76156 11.6426 9.79844 11.5498 9.79844H8.7498C8.65698 9.79844 8.56795 9.76156 8.50232 9.69592C8.43668 9.63029 8.3998 9.54126 8.3998 9.44844Z"
+              fill="#555555" />
+          </svg>
+
+        </div>
+        Submit Application
+      </a>
+      <a href="iso-my-profile.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M6.99984 7C8.84098 7 10.3332 5.4332 10.3332 3.5C10.3332 1.5668 8.84098 0 6.99984 0C5.15869 0 3.6665 1.5668 3.6665 3.5C3.6665 5.4332 5.15869 7 6.99984 7ZM9.33317 7.875H8.89827C8.32015 8.15391 7.67692 8.3125 6.99984 8.3125C6.32275 8.3125 5.68213 8.15391 5.1014 7.875H4.6665C2.73421 7.875 1.1665 9.52109 1.1665 11.55V12.6875C1.1665 13.4121 1.7264 14 2.4165 14H11.5832C12.2733 14 12.8332 13.4121 12.8332 12.6875V11.55C12.8332 9.52109 11.2655 7.875 9.33317 7.875Z"
+              fill="#555555" />
+          </svg>
+
+        </div>
+        My Profile
+      </a>
+      <a href="change-password.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_46_1426)">
+              <path
+                d="M10.2668 10.2693H9.33346V9.33594H10.2668V10.2693ZM7.4668 10.2693H8.40013V9.33594H7.4668V10.2693ZM12.1335 10.2693H11.2001V9.33594H12.1335V10.2693Z"
+                fill="#555555" />
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M2.8 5.6V3.26667C2.8 2.83768 2.88449 2.4129 3.04866 2.01657C3.21283 1.62024 3.45345 1.26012 3.75678 0.956785C4.06012 0.653447 4.42024 0.412826 4.81657 0.24866C5.2129 0.0844948 5.63768 0 6.06667 0C6.49565 0 6.92044 0.0844948 7.31677 0.24866C7.7131 0.412826 8.07321 0.653447 8.37655 0.956785C8.67989 1.26012 8.92051 1.62024 9.08467 2.01657C9.24884 2.4129 9.33333 2.83768 9.33333 3.26667V5.6H10.7333C11.1046 5.6 11.4607 5.7475 11.7233 6.01005C11.9858 6.2726 12.1333 6.6287 12.1333 7V7.51333C12.6608 7.62044 13.135 7.90661 13.4756 8.32335C13.8163 8.74008 14.0023 9.26177 14.0023 9.8C14.0023 10.3382 13.8163 10.8599 13.4756 11.2767C13.135 11.6934 12.6608 11.9796 12.1333 12.0867V12.6C12.1333 12.9713 11.9858 13.3274 11.7233 13.5899C11.4607 13.8525 11.1046 14 10.7333 14H1.4C1.0287 14 0.672601 13.8525 0.410051 13.5899C0.1475 13.3274 0 12.9713 0 12.6L0 7C0 6.6287 0.1475 6.2726 0.410051 6.01005C0.672601 5.7475 1.0287 5.6 1.4 5.6H2.8ZM3.73333 3.26667C3.73333 2.64783 3.97917 2.05434 4.41675 1.61675C4.85434 1.17917 5.44783 0.933333 6.06667 0.933333C6.68551 0.933333 7.279 1.17917 7.71658 1.61675C8.15417 2.05434 8.4 2.64783 8.4 3.26667V5.6H3.73333V3.26667ZM7.93333 8.4C7.56203 8.4 7.20593 8.5475 6.94338 8.81005C6.68083 9.0726 6.53333 9.4287 6.53333 9.8C6.53333 10.1713 6.68083 10.5274 6.94338 10.7899C7.20593 11.0525 7.56203 11.2 7.93333 11.2H11.6667C12.038 11.2 12.3941 11.0525 12.6566 10.7899C12.9192 10.5274 13.0667 10.1713 13.0667 9.8C13.0667 9.4287 12.9192 9.0726 12.6566 8.81005C12.3941 8.5475 12.038 8.4 11.6667 8.4H7.93333Z"
+                fill="#555555" />
+            </g>
+            <defs>
+              <clipPath id="clip0_46_1426">
+                <rect width="14" height="14" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+
+
+        </div>
+        Change Password
+      </a>
+      <a href="iso-login.html" class="leftPartTabsDiv">
+        <div>
+          <svg width="21" height="21" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_49_58)">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M2.21055 0C1.62428 0 1.06201 0.221249 0.647456 0.615076C0.232897 1.0089 0 1.54305 0 2.1V11.9C0 12.457 0.232897 12.9911 0.647456 13.3849C1.06201 13.7788 1.62428 14 2.21055 14H6.63165C7.21793 14 7.78019 13.7788 8.19475 13.3849C8.60931 12.9911 8.84221 12.457 8.84221 11.9V2.1C8.84221 1.54305 8.60931 1.0089 8.19475 0.615076C7.78019 0.221249 7.21793 0 6.63165 0H2.21055ZM9.79495 3.7051C9.93313 3.57387 10.1205 3.50015 10.3159 3.50015C10.5113 3.50015 10.6987 3.57387 10.8369 3.7051L13.7843 6.5051C13.9224 6.63637 14 6.81438 14 7C14 7.18561 13.9224 7.36363 13.7843 7.4949L10.8369 10.2949C10.6979 10.4224 10.5118 10.493 10.3186 10.4914C10.1254 10.4898 9.94055 10.4162 9.80393 10.2864C9.66731 10.1566 9.58982 9.98102 9.58814 9.79748C9.58646 9.61394 9.66073 9.43712 9.79495 9.3051L11.4846 7.7H5.15795C4.96253 7.7 4.77511 7.62625 4.63692 7.49497C4.49873 7.3637 4.4211 7.18565 4.4211 7C4.4211 6.81435 4.49873 6.6363 4.63692 6.50502C4.77511 6.37375 4.96253 6.3 5.15795 6.3H11.4846L9.79495 4.6949C9.65681 4.56363 9.57921 4.38561 9.57921 4.2C9.57921 4.01439 9.65681 3.83637 9.79495 3.7051Z"
+                fill="#555555" />
+            </g>
+            <defs>
+              <clipPath id="clip0_49_58">
+                <rect width="14" height="14" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+
+        </div>
+        Log out
+      </a>
+    </div>
+    <!-- left part End -->
+
+    <!-- Right part Start -->
+
+    <div class="RightPartMainDiv">
+      <div class="row mt-5">
+        <div class="col-lg-8 offset-lg-2">
+          <!-- Progres step start -->
+          <ul class="progresShowingBar">
+            <li class="completed">
+              <p class="stepNumber">1</p>
+              <p class="stepPara">Application</p>
+              <p class="needStatement d-none">(Bank Statement needed)</p>
+            </li>
+            <li class="completed">
+              <p class="stepNumber">2</p>
+              <p class="stepPara">Underwriting</p>
+            </li>
+            <li class="">
+              <p class="stepNumber">3</p>
+              <p class="stepPara">Approved</p>
+            </li>
+          </ul>
+          <!-- Progres step End -->
+
+          <!-- Details area start -->
+          <div class="detailsAreaMainArea appReceivMainDiv d-none">
+            <!-- ***after completation of step 1 start***-->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Your application has been received.</h6>
+                <p>Your documents are being verified. You will be notified here if any document needed.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 1 end***-->
+
+            <!-- ***after completation of step 1 with upload documents error start*** -->
+            <div class="appReceivInnerDiv">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/info-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Please upload latest bank statements & any additional documents.</h6>
+                <p>You are requested to follow the instructions & attach the necessary documents. </p>
+              </div>
+            </div>
+            <!-- ***after completation of step 1 with upload documents error end*** -->
+
+            <!-- ***after completation of step 2 start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Your documents have been successfully verified.</h6>
+                <p>We are processing your documents finally for the loan approval.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 2 end*** -->
+
+            <!-- ***after completation of step 3 if approved start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Congratulations! Your application has been approved.</h6>
+                <p>Please sign the contract by clicking the link below. Terms & Conditions applied.</p>
+                <a
+                  href="https://imperialadvance.com/sign-contract/1244121012145121">https://imperialadvance.com/sign-contract/1244121012145121</a>
+              </div>
+            </div>
+            <!-- ***after completation of step 3 if approved end*** -->
+
+            <!-- ***after completation of step 3 if Declined start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/info-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Sorry! Your application was not found eligible for the approval.</h6>
+                <p>Please try again in the future. Thanks for supporting & being with us.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 3 if Declined end*** -->
+
+            <!-- ***after completation of step 4 start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Thanks! We are now processing your funding. </h6>
+                <p>You will be directly notified here when funding will be done from our side.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 4 end*** -->
+
+            <!-- ***after completation of step 5 start*** -->
+            <div class="appReceivInnerDiv d-none">
+              <div>
+                <p class="tickCircleDiv">
+                  <img src="images/tick-sign-icon.svg" class="img-fluid" alt="tick">
+                </p>
+              </div>
+              <div class="appReceiveParaDiv">
+                <h6>Your loan amount has been successfully processed.</h6>
+                <p>Please check your account within 24-hours.</p>
+              </div>
+            </div>
+            <!-- ***after completation of step 5 end*** -->
+          </div>
+          <!--  -->
+
+          <div class="detailsAreaMainArea">
+
+            <div class="renewal-form-inner-div">
+              <!--  -->
+              <form action="submit-bank-statements.html">
+              <h3 class="submitAppMainHeading mt-0">Application Form</h3>              
+                <div class="renewalAllFileInputs">
+                  <label for="bankStatement1" class="renewalHeadLabel mt-0">Upload Application Form</label>
+                  <div class="FileSelectMainDiv">
+                    <p>Upload Application Form</p>
+                    <label for="bankStatement1">
+                      <input type="file" id="bankStatement1" hidden>Upload
+                    </label>
+                  </div>                  
+                </div>
+                <div class="d-flex justify-content-center"><button type="submit" class="submitButton">Continue</button></div>
+              </form>
+            </div>
+          </div>
+          <!-- Love Footer Bottom start -->
+          <div class="madeWithNewYorkCityDiv">
+            <p>Lightning Fast Business Funding<span><img src="images/thunder-icon.svg" alt="Love"></span></p>
+          </div>
+          <!-- Love Footer Bottom start -->
+
+          <!-- Details area end -->
+        </div>
+      </div>
+    </div>
+    <!-- Right part End -->
+  </section>
+  <!-- Middle Part End -->
+  <img src="images/bull2.png" alt="Background Image" class="mainBgImageForAll">
+
+  <script src="js/jquery.min.js"></script>
+  <script>
+    // sidebar close/open on small screen
+    $('.leftPartMainDiv').click(function () {
+      $('.leftPartMainDiv').toggleClass('leftOverRightMainDiv');
+    })
+     // file name showing
+     $(document).ready(function () {
+      $('.FileSelectMainDiv input[type="file"]').each(function (e) {
+        $(this).change(function (e) {
+          var fileName = e.target.files[0].name;
+          $(this).parent().parent().children('p').text(fileName);
+        });
+      })
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <title>Courses</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap-datepicker.min.css">
+         <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/dark-style.css">
+    </head>
+
+    <body>
+                <header class="header">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo" width="243" height="40">
+                    </a>
+                    <div class="d-flex align-items-center gap-4">
+                        <div class="user d-flex align-items-center gap-2">
+                            <label class="user-circle fw-semibold fs-20">JD</label>
+                            <div>
+                                <p class="label-user-name mb-0 fw-semibold lh-1">John Doe</p>
+                                <a href="javascript:void(0)" class="blue-text fs-14 lh-1">Logout</a>
+                            </div>
+                        </div>
+                        <button class="btn mode-button px-1" id="mode-button">
+                            <img src="images/icons/icon-dark-light-white.svg" width="32" height="32" alt="Light Mode" loading="lazy">
+                            <img src="images/icons/icon-dark-light.svg" width="32" height="32" alt="Dark Mode" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Left part start -->
+        <aside class="course-aside-area">
+            <!-- <button class="sidebar-collapse-btn"><img src="images/icons/collapse-btn.svg" width="24" height="24" alt="Collapse Button"></button> -->
+            <div class="course-aside-heading">
+                <img src="images/icons/html.svg" width="48" height="48" alt="HTML">
+                <div>
+                    <p class="course-title">HTML </p>
+                    <p class="course-units-topics-para"><span class="units"><img src="images/icons/units.svg" width="20" height="20" alt="Units">22 Units</span><span class="topics"><img src="images/icons/topics.svg" width="20" height="20" alt="Topics">152 Topic</span></p>
+                </div>
+            </div>
+
+            <div class="scroll-div pt-3">
+                <div class="sidebar-dropdown">
+                    <a class="side-link active" href="javascript:void(0)">
+                        1. Introduction to HTML
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="javascript:void(0)">Elements and Attributes 1</a></li>
+                        <li><a href="javascript:void(0)" class="active">HTML Syntax Best Practices 1</a></li>
+                        <li><a href="" class="mcq-btn">MCQ Test</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-dropdown">
+                    <a class="side-link" href="javascript:void(0)">
+                        2. Structuring Content
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="javascript:void(0)">Elements and Attributes 2</a></li>
+                        <li><a href="javascript:void(0)">HTML Syntax Best Practices 2</a></li>
+                        <li><a href="" class="mcq-btn">MCQ Test</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-dropdown">
+                    <a class="side-link" href="javascript:void(0)">
+                        3. Multimedia Elements
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="javascript:void(0)">Elements and Attributes 3</a></li>
+                        <li><a href="javascript:void(0)">HTML Syntax Best Practices 3</a></li>
+                        <li><a href="" class="mcq-btn">MCQ Test</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-dropdown">
+                    <a class="side-link" href="javascript:void(0)">
+                        4. Tables and Forms
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="javascript:void(0)">Elements and Attributes 4</a></li>
+                        <li><a href="javascript:void(0)">HTML Syntax Best Practices 4</a></li>
+                        <li><a href="" class="mcq-btn">MCQ Test</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </aside>
+        <!-- Left part end -->
+
+        <!-- Right part start -->
+        <div class="course-right-part">
+            <div class="course-content">
+                <h1 class="course-topic-heading">Elements and Attributes</h1>
+                <div class="summernotes-content">
+                    <p>An HTML element is defined by a start tag, some content, and an end tag.</p>
+
+    <h2>HTML Elements</h2>
+
+    <p>The HTML element is everything from the start tag to the end tag:</p>
+    <p><code>&lt;tagname&gt;</code>Content goes here...<code>&lt;/tagname&gt;</code></p>
+
+    <p>Examples of some HTML elements:</p>
+    <p><code>&lt;h1&gt;</code>My First Heading <code>&lt;/h1&gt;</code><br>
+    <code>&lt;p&gt;</code>My first paragraph.<code>&lt;/p&gt;</code></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Start tag</th>
+                <th>Element content</th>
+                <th>End tag</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;h1&gt;</td>
+                <td>My First Heading</td>
+                <td>&lt;/h1&gt;</td>
+            </tr>
+            <tr>
+                <td>&lt;p&gt;</td>
+                <td>My first paragraph.</td>
+                <td>&lt;/p&gt;</td>
+            </tr>
+            <tr>
+                <td>&lt;br&gt;</td>
+                <td>None</td>
+                <td>None</td>
+            </tr>
+        </tbody>
+    </table>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="buttons-div mt-5">
+                <div class="left-btns">
+                    <button class="prev-btn" id="previous" disabled>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="12" viewBox="0 0 26 12" fill="none">
+                            <g clip-path="url(#clip0_9507_1504)">
+                                <path d="M22.5003 6.02305C22.5003 6.25804 22.4213 6.48341 22.2806 6.64958C22.14 6.81574 21.9492 6.90909 21.7503 6.90909L10.8103 6.90909L12.7803 9.23643C12.9128 9.40439 12.9849 9.62655 12.9815 9.8561C12.9781 10.0856 12.8994 10.3047 12.7619 10.467C12.6245 10.6293 12.4391 10.7223 12.2448 10.7264C12.0505 10.7304 11.8625 10.6452 11.7203 10.4887L8.47032 6.64919C8.32987 6.48305 8.25098 6.25785 8.25098 6.02305C8.25098 5.78825 8.32987 5.56305 8.47032 5.39691L11.7203 1.5574C11.789 1.47035 11.8718 1.40052 11.9638 1.35209C12.0558 1.30367 12.1551 1.27763 12.2558 1.27553C12.3565 1.27343 12.4565 1.29531 12.5499 1.33988C12.6433 1.38444 12.7281 1.45077 12.7994 1.53491C12.8706 1.61904 12.9267 1.71927 12.9644 1.82959C13.0022 1.93992 13.0207 2.05809 13.0189 2.17706C13.0171 2.29603 12.9951 2.41336 12.9541 2.52205C12.9131 2.63073 12.854 2.72855 12.7803 2.80967L10.8103 5.13701L21.7503 5.13701C22.1643 5.13701 22.5003 5.53396 22.5003 6.02305Z" fill="white"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_9507_1504">
+                                    <rect width="12" height="25" fill="white" transform="matrix(4.37114e-08 1 1 -4.37114e-08 0.5 0)"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        Previous</button>
+                </div>
+                <div class="right-btns">
+                    <button class="next-btn px-4" id="save-next">Next
+                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="12" viewBox="0 0 25 12" fill="none">
+                            <g clip-path="url(#clip0_9507_1515)">
+                                <path d="M2.99968 6.02305C2.99968 6.25804 3.0787 6.48341 3.21935 6.64958C3.36001 6.81574 3.55077 6.90909 3.74968 6.90909L14.6897 6.90909L12.7197 9.23643C12.5872 9.40439 12.5151 9.62655 12.5185 9.8561C12.5219 10.0856 12.6006 10.3047 12.7381 10.467C12.8755 10.6293 13.0609 10.7223 13.2552 10.7264C13.4495 10.7304 13.6375 10.6452 13.7797 10.4887L17.0297 6.64919C17.1701 6.48305 17.249 6.25785 17.249 6.02305C17.249 5.78825 17.1701 5.56305 17.0297 5.39691L13.7797 1.5574C13.711 1.47035 13.6282 1.40052 13.5362 1.35209C13.4442 1.30367 13.3449 1.27763 13.2442 1.27553C13.1435 1.27343 13.0435 1.29531 12.9501 1.33988C12.8567 1.38444 12.7719 1.45077 12.7006 1.53491C12.6294 1.61904 12.5733 1.71927 12.5356 1.82959C12.4978 1.93992 12.4793 2.05809 12.4811 2.17706C12.4829 2.29603 12.5049 2.41336 12.5459 2.52205C12.5869 2.63073 12.646 2.72855 12.7197 2.80967L14.6897 5.13701L3.74968 5.13701C3.33568 5.13701 2.99968 5.53396 2.99968 6.02305Z" fill="white"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_9507_1515">
+                                    <rect width="12" height="25" fill="white" transform="translate(25) rotate(90)"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!-- Right part end -->
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/bootstrap-datepicker.min.js"></script>
+        <script src="js/mode.js"></script>
+
+        <script>
+            document.querySelectorAll('.sidebar-dropdown .side-link').forEach(link => {
+                link.addEventListener('click', function () {
+
+                    // Toggle the dropdown menu
+                    const dropdownMenu = this.nextElementSibling;
+                    dropdownMenu.classList.toggle('show');
+                    this.classList.toggle('show')
+                    // Hide other dropdowns
+                    document.querySelectorAll('.dropdown-menu').forEach(menu => {
+                        if (menu !== dropdownMenu) {
+                            menu.classList.remove('show');
+                            menu.previousElementSibling.classList.remove('show')
+                        }
+                    });
+                });
+            });
+
+            // Close the dropdown if clicking outside
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest('.sidebar-dropdown')) {
+                    document.querySelectorAll('.dropdown-menu').forEach(menu => menu.classList.remove('active'));
+                }
+            });
+
+        </script>
+
+    </body>
+</html>

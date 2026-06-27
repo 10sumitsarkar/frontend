@@ -1,0 +1,819 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+    font-family: "Rubik", sans-serif;
+}
+
+.quick-quote-tool-main-div {
+    max-width: 945px;
+    margin-inline: auto;
+}
+
+.quick-quote-tool-main-div .top-quote-text-div {
+    position: relative;
+    border-radius: 5px;
+    background: #f9f3e9;
+    padding: 20px 15px;
+    max-width: 835px;
+    margin-inline: auto;
+}
+.quick-quote-tool-main-div .top-quote-text-div p {
+    color: #202020;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+    max-width: 730px;
+    margin: 0 auto;
+}
+
+.quick-quote-tool-main-div .top-quote-text-div::before {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 805px;
+    width: 100%;
+    height: 10px;
+    background-color: #f8e7ca;
+    border-radius: 0 0 5px 5px;
+}
+.quick-quote-tool-main-div .quote-boxes-div {
+    position: relative;
+    border-radius: 10px;
+    border: 3px solid #ffb600;
+    padding: 20px;
+    margin-top: 135px;
+    display: flex;
+    gap: 10px;
+}
+
+.quick-quote-tool-main-div .quote-boxes-div::before {
+    content: "QUICK QUOTE";
+    position: absolute;
+    top: -70.8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px 10px 0px 0px;
+    background: #ffb600;
+    padding: 20px;
+    max-width: 335px;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.quick-quote-tool-main-div .quote-boxes-div .quote-left-part {
+    width: 195px;
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+    height: fit-content;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-left-part .quote-each-heading {
+    position: relative;
+    padding: 20px 15px;
+    background-color: #eee;
+    color: #ccc;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-left-part .quote-each-heading::before {
+    display: none;
+}
+
+.quick-quote-tool-main-div .quite-all-btn-div-left {
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.quick-quote-tool-main-div .quite-all-btn-div-left .each-btns {
+    width: 100%;
+}
+.quick-quote-tool-main-div .quite-all-btn-div-left .each-btns label {
+    display: block;
+    border-radius: 20px;
+    background-color: #f0f0f0;
+    padding: 12px;
+    color: #ccc;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 1;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-left-part.active {
+    border-color: #1c6899;
+    pointer-events: all;
+}
+
+.quick-quote-tool-main-div .quote-left-part .quite-all-btn-div-left .each-btns input:checked ~ label {
+    background-color: #1c6899;
+    color: #fff;
+}
+.quick-quote-tool-main-div .quote-left-part.active .quote-each-heading {
+    position: relative;
+    background-color: #1c6899;
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-left-part.active .quote-each-heading::before {
+    content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="22" viewBox="0 0 15 22" fill="none"><path d="M9.30839 12.6345L13.9186 12.6345L7.72882 20.8966L1.53903 12.6345L6.14926 12.6345L6.64926 12.6345L6.64926 12.1345L6.64926 7.57703L6.64926 0.519531L8.80839 0.519531L8.80839 7.57703L8.80839 12.1345L8.80839 12.6345L9.30839 12.6345Z" fill="%231C6899" stroke="%231C6899"/></svg>');
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translateX(-50%);
+    display: block;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-left-part.active .quite-all-btn-div-left .each-btns label {
+    background-color: #d2e2eb;
+    color: #272c30;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-left-part .quite-all-btn-div-left .each-btns label:hover {
+    background-color: rgb(195, 218, 232);
+}
+
+/* Middle part */
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-part {
+    flex: 1;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-first {
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+    border-radius: 10px 10px 0 0;
+}
+
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-first .quote-each-heading {
+    padding: 20px 15px;
+    background-color: #eee;
+    color: #ccc;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-first .quote-each-heading::before {
+    display: none;
+}
+
+.quick-quote-tool-main-div .quite-all-btn-div-middle {
+    padding: 12px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.quick-quote-tool-main-div .quite-all-btn-div-middle .each-btns {
+    max-width: 130px;
+    flex: 1;
+}
+.quick-quote-tool-main-div .quite-all-btn-div-middle .each-btns label {
+    display: block;
+    border-radius: 20px;
+    background-color: #f0f0f0;
+    padding: 12px;
+    color: #ccc;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 1;
+    white-space: nowrap;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-part .quote-middle-first.active {
+    border-color: #1c6899;
+    pointer-events: all;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-first
+    .quite-all-btn-div-middle
+    .each-btns
+    input:checked
+    ~ label {
+    background-color: #1c6899;
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-first.active .quote-each-heading {
+    position: relative;
+    background-color: #1c6899;
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-first.active .quote-each-heading::before {
+    content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="22" viewBox="0 0 15 22" fill="none"><path d="M9.30839 12.6345L13.9186 12.6345L7.72882 20.8966L1.53903 12.6345L6.14926 12.6345L6.64926 12.6345L6.64926 12.1345L6.64926 7.57703L6.64926 0.519531L8.80839 0.519531L8.80839 7.57703L8.80839 12.1345L8.80839 12.6345L9.30839 12.6345Z" fill="%231C6899" stroke="%231C6899"/></svg>');
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translateX(-50%);
+    display: block;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-first.active .quite-all-btn-div-middle .each-btns label {
+    background-color: #d2e2eb;
+    color: #272c30;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-first .quite-all-btn-div-middle .each-btns label:hover {
+    background-color: rgb(195, 218, 232);
+    transition: 0.25s all ease-in;
+}
+
+/* Second */
+
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-second {
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+    border-radius: 0 0 10px 10px;
+}
+
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-second .quote-each-heading {
+    padding: 20px 15px;
+    background-color: #eee;
+    color: #ccc;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-second .quote-each-heading::before {
+    display: none;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div {
+    padding-block: 15.3px;
+    border: 3px solid #ccc;
+    text-align: center;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div.active {
+    background-color: #f1f4ff;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div .four-box-para {
+    color: #d5d5d5;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div .four-box-para span {
+    color: #ccc;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .four-box-each-div {
+    border-color: #1c6899;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .four-box-para {
+    color: #757575;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .four-box-para span {
+    color: #1c6899;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-boxes-div .quote-middle-part .quote-middle-second.active {
+    border-color: #1c6899;
+    pointer-events: all;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-second
+    .quite-all-btn-div-middle
+    .each-btns
+    input:checked
+    ~ label {
+    background-color: #1c6899;
+    color: #fff;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .quote-each-heading {
+    position: relative;
+    background-color: #1c6899;
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .quote-each-heading::before {
+    content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="22" viewBox="0 0 15 22" fill="none"><path d="M9.30839 12.6345L13.9186 12.6345L7.72882 20.8966L1.53903 12.6345L6.14926 12.6345L6.64926 12.6345L6.64926 12.1345L6.64926 7.57703L6.64926 0.519531L8.80839 0.519531L8.80839 7.57703L8.80839 12.1345L8.80839 12.6345L9.30839 12.6345Z" fill="%231C6899" stroke="%231C6899"/></svg>');
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translateX(-50%);
+    display: block;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second.active .quite-all-btn-div-middle .each-btns label {
+    background-color: #d2e2eb;
+    color: #272c30;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-middle-part .quote-middle-second .quite-all-btn-div-middle .each-btns label:hover {
+    background-color: rgb(195, 218, 232);
+}
+/* Right Part */
+.quick-quote-tool-main-div .quote-right-part {
+    width: 225px;
+    user-select: none;
+    pointer-events: none;
+}
+.quick-quote-tool-main-div .quote-right-part.active {
+    pointer-events: all;
+}
+.quick-quote-tool-main-div .quote-right-part .quote-right-heading {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quick-quote-tool-main-div .quote-right-part .quote-right-heading svg {
+    display: block;
+    max-width: 100%;
+    z-index: -1;
+}
+.quick-quote-tool-main-div .quote-right-part .quote-right-heading p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    color: #ccc;
+    line-height: 1;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+    white-space: nowrap;
+}
+.quick-quote-tool-main-div .quote-right-part.active .quote-right-heading p {
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-right-part.active .quote-right-heading svg path {
+    fill: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+/* First Box */
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div {
+    position: relative;
+    width: 100%;
+    height: 132px;
+    border: 3px solid #ccc;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-inline: auto;
+    margin-top: 5px;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .section-button {
+    width: 100%;
+    height: 132px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .longer-terms {
+    position: absolute;
+    top: 0;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+    z-index: 5;
+}
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .longer-terms p {
+    position: relative;
+    top: -25px;
+    left: -40px;
+    transform: rotate(-32deg);
+    text-align: center;
+    color: #ccc;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .lower-apr {
+    position: absolute;
+    bottom: -5px;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .lower-apr p {
+    position: relative;
+    bottom: -16px;
+    left: 52px;
+    transform: rotate(-32deg);
+    text-align: center;
+    color: #ccc;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div {
+    border-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .seperator-line {
+    position: absolute;
+    left: -26px;
+    top: 66px;
+    transform: rotate(-31deg);
+    z-index: 999;
+    background-color: #ccc;
+    height: 2px;
+    width: calc(100% + 50px);
+    padding: 0;
+    margin: 0;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div .seperator-line {
+    background-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div .section-button p {
+    color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div input:checked + label {
+    background-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div input:checked + label p {
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+
+/* 2nd box */
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 {
+    position: relative;
+    width: 100%px;
+    height: 132px;
+    border: 3px solid #ccc;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-inline: auto;
+    margin-top: 5px;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .section-button {
+    width: 100%;
+    height: 132px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .longer-terms {
+    position: absolute;
+    top: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+    z-index: 5;
+}
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .longer-terms p {
+    position: relative;
+    top: -15px;
+    left: 42px;
+    transform: rotate(32deg);
+    text-align: center;
+    color: #ccc;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .lower-apr {
+    position: absolute;
+    bottom: -5px;
+    clip-path: polygon(0 0, 0 100%, 100% 100%);
+}
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .lower-apr p {
+    position: relative;
+    bottom: -15px;
+    left: -40px;
+    transform: rotate(32deg);
+    text-align: center;
+    color: #ccc;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 {
+    border-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .seperator-line {
+    position: absolute;
+    left: -20px;
+    top: 68px;
+    transform: rotate(31deg);
+    z-index: 999;
+    background-color: #ccc;
+    height: 2px;
+    width: calc(100% + 50px);
+    padding: 0;
+    margin: 0;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 .seperator-line {
+    background-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 .section-button p {
+    color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 input:checked + label {
+    background-color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 input:checked + label p {
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part .small-fixed-cost label {
+    display: block;
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    background: none;
+    width: 100%;
+    margin-inline: auto;
+    margin-top: 5px;
+    font-family: "Anton", sans-serif;
+    color: #ccc;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 400;
+    padding: 20px 15px;
+    cursor: pointer;
+    line-height: 1;
+}
+.quick-quote-tool-main-div .quote-right-part.active .small-fixed-cost input:checked ~ label {
+    background-color: #ffb600;
+    color: #fff;
+    transition: 0.25s all ease-in;
+}
+.quick-quote-tool-main-div .quote-right-part.active .small-fixed-cost label {
+    border-color: #ffb600;
+    color: #ffb600;
+    transition: 0.25s all ease-in;
+}
+
+.quick-quote-tool-main-div .quote-right-part .quick-quote-go-btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 0px 10px 10px 10px;
+    background: #30ad23;
+    width: 100%;
+    margin-inline: auto;
+    border: none;
+    padding: 14px 15px;
+    margin-top: 10px;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.quick-quote-tool-main-div .quote-right-part .quick-quote-go-btn.disable {
+    background: #f0f0f0;
+    color: #ccc;
+    transition: 0.5s all ease-in;
+}
+.quick-quote-tool-main-div .quote-right-part .quick-quote-go-btn.disable svg path {
+    stroke: #ccc;
+    transition: 0.5s all ease-in;
+}
+@media (min-width: 768px) and (max-width: 900px) {
+    .quick-quote-tool-main-div .quote-boxes-div .quote-left-part {
+        width: 150px;
+    }
+
+    .quick-quote-tool-main-div .quite-all-btn-div-middle .each-btns label {
+        white-space: wrap;
+    }
+}
+@media (max-width: 767px) {
+    .quick-quote-tool-main-div .quote-boxes-div {
+        display: block;
+    }
+    .quick-quote-tool-main-div .quote-boxes-div .quote-left-part {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .quick-quote-tool-main-div .quite-all-btn-div-left {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .quick-quote-tool-main-div .quite-all-btn-div-left .each-btns {
+        width: auto;
+    }
+    .quick-quote-tool-main-div .quote-right-part {
+        margin-top: 0.5rem;
+        margin-inline: auto;
+    }
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-left-part.active .quite-all-btn-div-left .each-btns label,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-first.active
+    .quite-all-btn-div-middle
+    .each-btns
+    label,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-second.active
+    .quite-all-btn-div-middle
+    .each-btns
+    label {
+    background-color: #3b3b3b;
+    color: #fff;
+}
+.dark-mode .quick-quote-tool-main-div .quote-left-part .quite-all-btn-div-left .each-btns input:checked ~ label,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-first
+    .quite-all-btn-div-middle
+    .each-btns
+    input:checked
+    ~ label,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-middle-part
+    .quote-middle-second
+    .quite-all-btn-div-middle
+    .each-btns
+    input:checked
+    ~ label,
+.dark-mode .quick-quote-tool-main-div .quote-middle-part .quote-middle-first.active .quote-each-heading,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-boxes-div
+    .quote-middle-part
+    .quote-middle-second.active
+    .quote-each-heading {
+    background-color: #1c6899;
+    color: #fff;
+}
+
+.dark-mode .quick-quote-tool-main-div .quite-all-btn-div-middle .each-btns label {
+    background-color: #2d2d2d;
+    color: #555;
+}
+.dark-mode .quick-quote-tool-main-div .quote-boxes-div .quote-middle-first .quote-each-heading,
+.dark-mode .quick-quote-tool-main-div .quote-boxes-div .quote-middle-second .quote-each-heading {
+    background-color: #2d2d2d;
+    color: #555;
+}
+.dark-mode .quick-quote-tool-main-div .quote-boxes-div .quote-middle-first,
+.dark-mode .quick-quote-tool-main-div .quote-boxes-div .quote-middle-second {
+    border-color: #2d2d2d;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div {
+    border-color: #2d2d2d;
+}
+.dark-mode .quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div .four-box-para,
+.dark-mode .quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div .four-box-para span {
+    color: #555;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-boxes-div .quote-middle-part .quote-middle-second.active .four-box-para,
+.dark-mode
+    .quick-quote-tool-main-div
+    .quote-boxes-div
+    .quote-middle-part
+    .quote-middle-second.active
+    .four-box-para
+    span,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .quote-right-heading p {
+    color: #fff;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-middle-part .quote-middle-second .four-box-each-div.active {
+    background-color: #011d2f;
+}
+
+.dark-mode .quote-right-heading svg path {
+    fill: #2d2d2d;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part .quote-right-heading p {
+    color: #555;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .small-fixed-cost label {
+    border-color: #2d2d2d;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .longer-terms p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .lower-apr p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .longer-terms p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .lower-apr p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .small-fixed-cost label {
+    color: #555;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div .seperator-line,
+.dark-mode .quick-quote-tool-main-div .quote-right-part .two-btn-boxes-div-2 .seperator-line {
+    background-color: #2d2d2d;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-right-part .quick-quote-go-btn.disable {
+    background-color: #2d2d2d;
+    color: #555;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part .quick-quote-go-btn.disable svg path {
+    stroke: #555;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 {
+    border-color: #ffb600;
+}
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div .seperator-line {
+    background-color: #ffb600;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div .longer-terms p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div .lower-apr p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 .longer-terms p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 .lower-apr p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .small-fixed-cost label {
+    color: #ffb600;
+}
+
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div input:checked + label p,
+.dark-mode .quick-quote-tool-main-div .quote-right-part.active .two-btn-boxes-div-2 input:checked + label p {
+    color: #fff;
+}
+.dark-mode .quick-quote-tool-main-div .top-quote-text-div {
+    background-color: #3c3c3c;
+}
+.dark-mode .quick-quote-tool-main-div .top-quote-text-div::before {
+    background-color: #8a8a8a;
+}
+.dark-mode .quick-quote-tool-main-div .top-quote-text-div p {
+    color: #fff;
+}

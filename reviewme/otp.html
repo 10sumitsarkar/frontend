@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,400&display=swap"
+    rel="stylesheet">
+  <title>OTP</title>
+</head>
+
+<body>
+
+  <section class="auth-main-section">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-6 auth-left-main-div">
+          <div class="circle-design"></div>
+          <div class="square-design"></div>
+          <div class="rectangle-design"></div>
+          <div class="rectangle-design2"></div>
+          <div class="auth-left-inner-div">
+            <p class="auth-welcome-para">Welcome back</p>
+            <p class="auth-welcome-para2">Lorem ipsum dolor sit amet, consectetur <br>
+              adipiscing elit, sed do eiusmod tempor incididunt <br> ut labore et
+              dolore magna aliqua.</p>
+            <a href="javascript:void(0)" onclick="history.back()"><img src="images/icons/back.svg" alt="Back">Back</a>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="auth-right-main-div">
+            <div class="row h-100">
+              <div class="col-sm-10 offset-sm-1 col-lg-8 offset-lg-2">
+                <div class="auth-right-inner-div">
+                  <div class="auth-after-inner-div">
+                    <a href="javascript:void(0)" onclick="history.back()" class="mobile-back-btn">
+                      <div><img src="images/icons/gradient-back.svg" alt="Back"><span>Back</span></div>
+                    </a>
+                    <img src="images/logo/logo.svg" alt="Logo" class="img-fluid auth-logo">
+                    <h1>Hello!</h1>
+                    <p class="auth-right-desc">Enter verification code</p>
+  
+                    <form action="javascript:void(0)">
+                      <!-- Error Showing Start-->
+                      <p class="error text-center d-none">Wrong OTP Entered</p>
+                      <!-- Error Showing End-->
+
+                      <div class="otp-input-div">
+                        <input type="text" placeholder="1" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(1)'>
+                        <input type="text" placeholder="2" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(2)'>
+                        <input type="text" placeholder="3" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(3)'>
+                        <input type="text" placeholder="4" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(4)'>
+                        <input type="text" placeholder="5" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(5)'>
+                        <input type="text" placeholder="6" maxlength=1 oninput='digitValidate(this)'
+                        onkeyup='tabChange(6)'>
+                      </div>
+                                           
+                      <a href="dashboard.html" type="submit" class="btn auth-btn">Submit</a>
+                      <p class="also-login-with mt-3 mb-1">Having trouble receiving code?
+                      </p>
+                      <a href="javascript:void(0)" class="resend-button" >Resend OTP</a>
+  
+                    </form>
+  
+                    <div class="auth-mobile-bottom-div">
+                      <p class="auth-welcome-para">Welcome back</p>
+                      <p class="auth-welcome-para2">Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                        dolore magna aliqua.</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/jquery.min.js"></script>
+
+  <script>
+                      // OTP field full validation
+                      let digitValidate = function (ele) {
+      ele.value = ele.value.replace(/[^0-9]/g, '');
+    }
+    let tabChange = function (val) {
+      let ele = document.querySelectorAll('input');
+      if (ele[val - 1].value != '') {
+        ele[val].focus()
+      }
+      else if (ele[val - 1].value == '') {
+        ele[val - 2].focus()
+      }
+    }
+  </script>
+</body>
+
+</html>

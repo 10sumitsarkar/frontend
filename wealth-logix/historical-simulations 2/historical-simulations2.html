@@ -1,0 +1,1927 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <title>WealthLogix</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/light-blue.css">
+    <link rel="stylesheet" href="assets/css/dark-green.css">
+    <link rel="stylesheet" href="assets/css/dark-blue.css">
+</head>
+
+<body class="light-green">
+    <div id="app" data-v-app="">
+        <div>
+            <div>
+                <nav class="navbar navbar-expand-lg fixed-top top-navbar report-top-navbar">
+                    <div class="container-fluid px-0">
+                        <a href="http://frontend.bizbybot.com/wealth-logix/historical-simulations/" class="navbar-brand green"><img src="assets/images/wlx-logo-green.png" class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+                        <a href="http://frontend.bizbybot.com/wealth-logix/historical-simulations/" class="navbar-brand blue"><img src="assets/images/wlx-logo-blue.png" class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+                        <a href="http://frontend.bizbybot.com/wealth-logix/historical-simulations/" class="navbar-brand dark"><img src="assets/images/wlx-logo-dark.png" class="img-fluid" alt="Wealthlogix Logo" width="170"></a>
+                        <div class="collapse navbar-collapse overWriteNavCollapse show" id="navbar">
+                            <div class="dropdown theme-btn-dropdown"><button
+                                    class="btn theme-btn dropdown-toggle no-after" role="button" id="newDropdownBtn1"
+                                    data-bs-toggle="dropdown" aria-label="false"
+                                    aria-expanded="false"><span>Theme</span></button>
+                                    <ul class="dropdown-menu theme-dropdown-responsive" aria-labelledby="newDropdownBtn2">
+                                        <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center" href="javascript:void(0)" data-mode="light-green">
+                                            <span>Light Mode Green</span>
+                                            <div class="round ms-2 light-mode-green">
+                                              <input type="radio" name="modeRadio" id="light-green">
+                                              <label for="light-green"></label>
+                                            </div>
+                                          </a></li>
+                                        <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center" href="javascript:void(0)" data-mode="light-blue">
+                                            <span>Light Mode Blue</span>
+                                            <div class="round ms-2 light-mode-blue">
+                                              <input type="radio" name="modeRadio" id="light-blue">
+                                              <label for="light-blue"></label>
+                                            </div>
+                                          </a></li>
+                                        <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center" href="javascript:void(0)" data-mode="dark-green">
+                                            <span>Dark Mode Green</span>
+                                            <div class="round ms-2 dark-mode-green">
+                                              <input type="radio" name="modeRadio" id="dark-green">
+                                              <label for="dark-green"></label>
+                                            </div>
+                                          </a></li>
+                                        <li><a class="dropdown-item semi-bold-fw d-flex justify-content-between align-items-center" href="javascript:void(0)" data-mode="dark-blue">
+                                            <span>Dark Mode Blue</span>
+                                            <div class="round ms-2 dark-mode-blue">
+                                              <input type="radio" name="modeRadio" id="dark-blue">
+                                              <label for="dark-blue"></label>
+                                            </div>
+                                          </a></li>
+                                      </ul>
+                            </div>
+                            <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                                <li class="nav-item dropdown top-user-dropdown ms-4"><a
+                                        class="nav-link dropdown-toggle no-after" href="#" id="navbarDropdown"
+                                        role="button" data-bs-toggle="dropdown" aria-expanded="false"><span><img
+                                                src="assets/images/icons/user.svg" class="img-fluid"
+                                                alt="User"></span></a>
+                                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                                        <li><a href="/profile-details" class="dropdown-item">Profile</a></li>
+                                        <li><a class="dropdown-item cursor-pointer">Logout</a></li>
+                                    </ul>
+                                </li>
+                            </ul><button id="menuBtn" class="btn menu-btn d-block d-md-none"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#b1b0b0"
+                                    class="menu-icon bi bi-list" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z">
+                                    </path>
+                                </svg><svg class="close-icon d-none bi bi-x-lg" xmlns="http://www.w3.org/2000/svg"
+                                    width="26" height="26" fill="#b1b0b0" viewBox="0 0 16 16">
+                                    <path
+                                        d="M1.293 1.293a1 1 0 0 1 1.414 0L8 6.586l5.293-5.293a1 1 0 1 1 1.414 1.414L9.414 8l5.293 5.293a1 1 0 0 1-1.414 1.414L8 9.414l-5.293 5.293a1 1 0 0 1-1.414-1.414L6.586 8 1.293 2.707a1 1 0 0 1 0-1.414z">
+                                    </path>
+                                </svg></button>
+                        </div>
+                    </div>
+                </nav>
+                <section class="main-section" id="main-section-element" style="scroll-padding-top: 100px;">
+                    <div class="reviewProgressMainDiv py-5">
+                        <ul class="mt-1 review-progress d-flex justify-content-center" id="reviewProgress">
+                            <li class="done"><a aria-current="page" href="index.html"
+                                    class="router-link-active router-link-exact-active nav-link p-0">Simulation
+                                    Details</a></li>
+                            <li class="active"><a href="historical-simulations2.html" class="nav-link p-0">Illustration
+                                    Data</a>
+                            </li>
+                            <li><a href="historical-simulations3.html" class="nav-link p-0">Parameters</a></li>
+                        </ul><a href="/" class=""><img src="assets/images/icons/cross.svg" alt="cross"
+                                class="ReviewCrossBtn"></a>
+                    </div>
+                    <div class="container-fluid">
+                        <div class="row justify-content-center form-row">
+                            <div class="col-md-9">
+                                <form class="main-form-div" autocomplete="off">
+                                    <div class="main-form-heading">
+                                        <div class="heading-container">
+                                            <h2 class="fs-34 bold-fw main-tab-heading me-2" id="stopLoaderBtn">
+                                                Historical Simulations </h2>
+                                        </div>
+                                    </div>
+                                    <div class="form-wrapper side-grey-line">
+                                        <div class="form-wrapper-inner">
+                                            <div class="form-group less" id="selectDropdownMainComponent"><label
+                                                    for="existingInsuranceProfiles" class="fs-14 bold-fw">Use Existing
+                                                    Insurance Profile</label>
+                                                <div class="p-relative"><input type="text"
+                                                        id="existingInsuranceProfiles"
+                                                        placeholder="Select or Start Typing"
+                                                        class="form-control pe-5 autocomplete customSelectDropdown"
+                                                        autocomplete="off"><span class="chevron-span py-2"><svg
+                                                            width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+                                                            <path
+                                                                d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                                                fill="black"></path>
+                                                            <path
+                                                                d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                                                fill="black"></path>
+                                                        </svg></span></div>
+                                            </div><span class="or-text-span">or</span>
+                                            <h4 class="form-subheading fs-14 fw-bold"> Create From Scratch </h4>
+                                            <div class="form-group pt-2 less"><label for="insuranceCompany"
+                                                    class="fs-12 medium-fw">Insurance Company</label><input type="text"
+                                                    id="insuranceCompany" class="form-control"></div>
+                                            <div class="row">
+                                                <div class="col-12">
+                                                    <div class="form-group less"><label for="insurancePolicyName"
+                                                            class="fs-12 medium-fw">Insurance Policy Name</label><input
+                                                            type="text" id="insurancePolicyName" class="form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="col-12">
+                                                    <div class="form-group less"><label for="insurancePolicyNickname"
+                                                            class="fs-12 medium-fw">Insurance Policy
+                                                            Nickname</label><input type="text"
+                                                            id="insurancePolicyNickname" class="form-control"></div>
+                                                </div>
+                                            </div>
+                                            <div class="pb-3">
+                                                <div class="form-check form-switch custom-switch createSenarioRadioBtn">
+                                                    <input class="form-check-input" type="checkbox" role="switch"
+                                                        id="scheduleTemplateCheckbox"><label
+                                                        class="form-check-label fs-12 semi-bold-fw mt-1"
+                                                        for="scheduleTemplateCheckbox">Save this Insurance Company
+                                                        Profile</label>
+                                                </div>
+                                                <div class="form-group mb-2 pt-2" id="templateNameDiv"
+                                                    style="display: none;"><label for="templateName"
+                                                        class="fs-12 medium-fw">Template Name</label><input type="text"
+                                                        id="templateName" class="form-control"></div>
+                                            </div>
+                                            <hr class="hr-separator mt-2 mb-3" size="1.25">
+                                            
+                                            <div class="form-group" id="selectDropdownMainComponent"><label
+                                                    for="existingIllustration" class="fs-14 bold-fw">Use Existing
+                                                    Illustration</label>
+                                                <div class="p-relative"><input type="text" id="existingIllustration"
+                                                        placeholder="Select or Start Typing"
+                                                        class="form-control pe-5 autocomplete customSelectDropdown"
+                                                        autocomplete="off"><span class="chevron-span py-2"><svg width="12"
+                                                            height="8" viewBox="0 0 12 8" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+                                                            <path
+                                                                d="M9.56303 1.06185L5.32039 5.30449C4.92986 5.69501 4.92986 6.32818 5.32039 6.7187C5.71091 7.10923 6.34408 7.10923 6.7346 6.7187L10.9772 2.47606C11.3678 2.08554 11.3678 1.45237 10.9772 1.06185C10.5867 0.671325 9.95355 0.671325 9.56303 1.06185Z"
+                                                                fill="black"></path>
+                                                            <path
+                                                                d="M6.7183 5.30448L2.47566 1.06184C2.08514 0.671319 1.45197 0.671319 1.06145 1.06184C0.670923 1.45237 0.670923 2.08553 1.06145 2.47606L5.30409 6.7187C5.69461 7.10922 6.32778 7.10922 6.7183 6.7187C7.10883 6.32817 7.10883 5.69501 6.7183 5.30448Z"
+                                                                fill="black"></path>
+                                                        </svg></span></div>
+                                            </div>
+                                            <ul class="nav nav-tabs tax-rate-tabs" role="tablist">
+                                                <li class="nav-item" role="presentation"><button class="nav-link"
+                                                        id="uploadFromFile-tab" data-bs-toggle="tab"
+                                                        data-bs-target="#uploadFromFile" type="button" role="tab"
+                                                        aria-controls="uploadFromFile" aria-selected="false"><svg
+                                                            class="uploadFromFile" width="9" height="10"
+                                                            viewBox="0 0 9 10" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+                                                            <rect x="0.25" y="8.74609" width="8.5" height="0.5"
+                                                                rx="0.25" stroke="black" stroke-width="0.5"></rect>
+                                                            <rect x="8.75" y="7.24609" width="2" height="0.5" rx="0.25"
+                                                                transform="rotate(90 8.75 7.24609)" stroke="black"
+                                                                stroke-width="0.5"></rect>
+                                                            <rect x="4.60156" y="1.15043" width="2.5" height="0.5"
+                                                                rx="0.25" transform="rotate(45 4.60156 1.15043)"
+                                                                stroke="black" stroke-width="0.5"></rect>
+                                                            <rect x="4.74801" y="1.50586" width="2.5" height="0.5"
+                                                                rx="0.25" transform="rotate(135 4.74801 1.50586)"
+                                                                stroke="black" stroke-width="0.5"></rect>
+                                                            <rect x="0.75" y="7.24609" width="2" height="0.5" rx="0.25"
+                                                                transform="rotate(90 0.75 7.24609)" stroke="black"
+                                                                stroke-width="0.5"></rect>
+                                                            <rect x="4.75" y="1.24609" width="5.5" height="0.5"
+                                                                rx="0.25" transform="rotate(90 4.75 1.24609)"
+                                                                stroke="black" stroke-width="0.5"></rect>
+                                                        </svg> &nbsp;Upload From File </button></li>
+                                                <li class="nav-item" role="presentation"><button class="nav-link active"
+                                                        id="copyPaste-tab" data-bs-toggle="tab"
+                                                        data-bs-target="#copyPaste" type="button" role="tab"
+                                                        aria-controls="copyPaste" aria-selected="true"><svg
+                                                            class="copyPaste" width="11" height="11" viewBox="0 0 11 11"
+                                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <rect width="7" height="7" rx="1" fill="black"></rect>
+                                                            <rect x="3" y="3" width="7" height="7" rx="1" fill="black"
+                                                                stroke="#EEE"></rect>
+                                                        </svg> &nbsp;Copy/Paste </button></li>
+                                            </ul>
+                                            <div class="tab-content pt-3 mt-1">
+                                                <div class="tab-pane fade" id="uploadFromFile" role="tabpanel"
+                                                    aria-labelledby="uploadFromFile-tab">
+                                                    <div class="pb-4"><label for="uploading"
+                                                            class="p-relative drag-drop-label d-block text-center p-relative overflow-hidden"><input
+                                                                type="file" accept=".pdf" id="uploading"
+                                                                name="uploading" hidden=""><span><img
+                                                                    src="assets/images/icons/table-drag.svg"
+                                                                    class="img-fluid" alt="Drag &amp; Drop"></span>
+                                                            <h6 class="semi-bold-fw drag-drop-heading mt-1 pt-1"> Drag
+                                                                &amp; Drop </h6>
+                                                            <p class="medium-fw fs-12 mb-0 uploadFileTxtPara"> Your
+                                                                files anywhere in this section </p><span
+                                                                class="fs-12 semi-bold-fw grey-clr-3 d-block">or</span><button
+                                                                type="button" class="btn choose-file-btn"> Choose File
+                                                            </button><span class="semi-bold-fw no-file-span d-block">No
+                                                                file chosen</span>
+                                                            <div class="pdf-spinner text-center d-none">
+                                                                <div>
+                                                                    <div class="d-flex justify-content-center">
+                                                                        <div class="spinner-border text-secondary"
+                                                                            role="status"></div>
+                                                                    </div><span class="small mt-3 d-inline-block">Please
+                                                                        wait while we are extracting your data from the
+                                                                        PDF file</span>
+                                                                </div>
+                                                            </div>
+                                                        </label>
+                                                        <p class="file-name fs-14 grey-clr-2 medium-fw text-center mt-1 mb-0"
+                                                            id="fileName"></p>
+                                                    </div>
+                                                </div>
+                                                <div class="tab-pane fade active show" id="copyPaste" role="tabpanel"
+                                                    aria-labelledby="copyPaste-tab">
+                                                    <div class="copy-paste-area">
+                                                        <h6 class="semi-bold-fw drag-drop-heading text-center">
+                                                            Copy/Paste from CSV </h6>
+                                                        <div class="form-group mb-0"><label for="pasteData"
+                                                                class="fs-12 semi-bold-fw">Paste Data
+                                                                Here</label><textarea name="" id="pasteData" cols="30"
+                                                                rows="5" class="form-control"></textarea></div>
+                                                    </div>
+                                                </div>
+                                            </div>                                           
+                                        </div>
+                                        <div class="illustration-data-table-div w-100">
+                                            <h4 class="fs-22 bold-fw mb-3 pb-4">Categorize, Review and Edit Data</h4>
+                                            <div class="illustration-data-wrapper illustrativeTablemainDiv">
+                                                <div class="floating-btns"><button type="button"
+                                                        class="btn add-table-column-btn">+ Add Column</button><button
+                                                        type="button" class="btn add-table-column-btn">- Delete
+                                                        Column</button><button type="button"
+                                                        class="btn add-table-column-btn reset-table-btn">Reset
+                                                        Table</button></div>
+                                                <div class="d-flex additional-textarea py-3 d-none">
+                                                    <div class="flex-1">
+                                                        <div class="tab-content mt-1">
+                                                            <div class="tab-pane fade" id="addFromFile" role="tabpanel"
+                                                                aria-labelledby="addFromFile-tab">
+                                                                <div class=""><label for="uploading2"
+                                                                        class="drag-drop-label d-block text-center p-relative overflow-hidden pb-3"><input
+                                                                            type="file" accept=".pdf" id="uploading2"
+                                                                            name="uploading2" hidden="">
+                                                                        <h6 class="semi-bold-fw drag-drop-heading"> Drag
+                                                                            &amp; Drop </h6>
+                                                                        <p
+                                                                            class="medium-fw fs-12 mb-0 uploadFileTxtPara">
+                                                                            Your files anywhere in this section </p>
+                                                                        <span
+                                                                            class="fs-12 semi-bold-fw grey-clr-3 d-block">or</span><button
+                                                                            type="button" class="btn choose-file-btn">
+                                                                            Choose File </button><span
+                                                                            class="semi-bold-fw no-file-span d-block">No
+                                                                            file chosen</span>
+                                                                        <div class="pdf-spinner text-center d-none">
+                                                                            <div>
+                                                                                <div
+                                                                                    class="d-flex justify-content-center">
+                                                                                    <div class="spinner-border text-secondary"
+                                                                                        role="status"></div>
+                                                                                </div><span
+                                                                                    class="small mt-3 d-inline-block">Please
+                                                                                    wait while we are extracting your
+                                                                                    data from the PDF file</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </label>
+                                                                    <p class="file-name fs-14 grey-clr-2 medium-fw text-center m-0 d-none"
+                                                                        id="fileName2"></p>
+                                                                </div>
+                                                            </div>
+                                                            <div class="tab-pane fade active show" id="addCopyPaste"
+                                                                role="tabpanel" aria-labelledby="addCopyPaste-tab">
+                                                                <div class="copy-paste-area mb-0 p-1">
+                                                                    <div class="form-group mb-0"><textarea name=""
+                                                                            id="add_new_csv_col" cols="30" rows="5"
+                                                                            class="form-control"
+                                                                            placeholder="Paste your data here"
+                                                                            style="height: 143.7px;"></textarea></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="ps-3 flex-shrink-0">
+                                                        <ul class="nav nav-tabs flex-nowrap tax-rate-tabs"
+                                                            role="tablist">
+                                                            <li class="nav-item" role="presentation"><button
+                                                                    class="nav-link py-12 uploadFromFile"
+                                                                    id="addFromFile-tab" data-bs-toggle="tab"
+                                                                    data-bs-target="#addFromFile" type="button"
+                                                                    role="tab" aria-controls="addFromFile"
+                                                                    aria-selected="false"><svg class="addFromFile"
+                                                                        width="9" height="10" viewBox="0 0 9 10"
+                                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                        <rect x="0.25" y="8.74609" width="8.5"
+                                                                            height="0.5" rx="0.25" stroke="black"
+                                                                            stroke-width="0.5"></rect>
+                                                                        <rect x="8.75" y="7.24609" width="2"
+                                                                            height="0.5" rx="0.25"
+                                                                            transform="rotate(90 8.75 7.24609)"
+                                                                            stroke="black" stroke-width="0.5"></rect>
+                                                                        <rect x="4.60156" y="1.15043" width="2.5"
+                                                                            height="0.5" rx="0.25"
+                                                                            transform="rotate(45 4.60156 1.15043)"
+                                                                            stroke="black" stroke-width="0.5"></rect>
+                                                                        <rect x="4.74801" y="1.50586" width="2.5"
+                                                                            height="0.5" rx="0.25"
+                                                                            transform="rotate(135 4.74801 1.50586)"
+                                                                            stroke="black" stroke-width="0.5"></rect>
+                                                                        <rect x="0.75" y="7.24609" width="2"
+                                                                            height="0.5" rx="0.25"
+                                                                            transform="rotate(90 0.75 7.24609)"
+                                                                            stroke="black" stroke-width="0.5"></rect>
+                                                                        <rect x="4.75" y="1.24609" width="5.5"
+                                                                            height="0.5" rx="0.25"
+                                                                            transform="rotate(90 4.75 1.24609)"
+                                                                            stroke="black" stroke-width="0.5"></rect>
+                                                                    </svg> &nbsp;By Uploading File </button></li>
+                                                            <li class="nav-item" role="presentation"><button
+                                                                    class="nav-link py-12 copyPaste active space-nowrap"
+                                                                    id="addCopyPaste-tab" data-bs-toggle="tab"
+                                                                    data-bs-target="#addCopyPaste" type="button"
+                                                                    role="tab" aria-controls="addCopyPaste"
+                                                                    aria-selected="true"><svg class="addCopyPaste"
+                                                                        width="11" height="11" viewBox="0 0 11 11"
+                                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                        <rect width="7" height="7" rx="1" fill="black">
+                                                                        </rect>
+                                                                        <rect x="3" y="3" width="7" height="7" rx="1"
+                                                                            fill="black" stroke="#EEE"></rect>
+                                                                    </svg> &nbsp;By Pasting Data </button></li>
+                                                        </ul>
+                                                        <div class="d-flex flex-column mt-2"><button type="button"
+                                                                class="nav-link btn add-data-btn fs-14 active px-3">+
+                                                                Submit</button><button type="button"
+                                                                class="nav-link btn cancel-add-data-btn fs-14 mt-2 px-4"
+                                                                id="cancelCsvBtn"><img
+                                                                    src="assets/images/icons/small-cross.svg"
+                                                                    class="img-fuid" alt="Delete" width="10"
+                                                                    height="10"> Cancel</button></div>
+                                                    </div>
+                                                </div>
+                                                <div class="div-wrapper px-3">
+                                                    <div class="div-wrapper-inner" style="width: 1401px;"></div>
+                                                </div>
+                                                <div class="table-responsive px-2">
+                                                    <table class="table illustration-data-table mb-0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput0"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput1"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput2"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput3"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput4"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput5"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput6"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div
+                                                                        class="d-flex flex-column align-items-center px-2">
+                                                                        <select name="" id="headerSelectInput7"
+                                                                            class="form-select select-option">
+                                                                            <option value="0">None</option>
+                                                                            <option disabled="" value="1">Age</option>
+                                                                            <option disabled="" value="2">Accumulation
+                                                                                Value</option>
+                                                                            <option disabled="" value="3">Distribution -
+                                                                                Loan</option>
+                                                                            <option disabled="" value="4">Death Benefit
+                                                                            </option>
+                                                                            <option value="5">Distribution - Withdrawal
+                                                                            </option>
+                                                                            <option value="6">Fees</option>
+                                                                            <option disabled="" value="7">Premium
+                                                                            </option>
+                                                                            <option disabled="" value="8">Surrender
+                                                                                Value</option>
+                                                                            <option disabled="" value="9">Year</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c0" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c0">Age</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c1" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c1">Year</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c2" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer"
+                                                                            for="c2">Premium</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c3" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c3">Distribution
+                                                                            - Loan</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c4" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c4">Fees</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c5" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c5">Accumulation
+                                                                            Value</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c6" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c6">Surrender
+                                                                            Value</label>
+                                                                    </div>
+                                                                </th>
+                                                                <th class="">
+                                                                    <div
+                                                                        class="d-flex justify-content-center align-items-center">
+                                                                        <input id="c7" type="checkbox"
+                                                                            class="header-check me-1"><label
+                                                                            class="cursor-pointer" for="c7">Death
+                                                                            Benefit</label>
+                                                                    </div>
+                                                                </th>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">56</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">1</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$13,954</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$60,285</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$19,850</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$826,822</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">57</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">2</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$14,195</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$124,588</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$85,456</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$891,125</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">58</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">3</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$14,477</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$193,151</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$155,322</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$959,688</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">59</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">4</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$14,798</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$266,234</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$229,694</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,032,771</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">60</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">5</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$14,981</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$344,303</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$309,042</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,110,840</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">61</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">6</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$15,171</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$427,701</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$393,712</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,194,238</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">62</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">7</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$70,000</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$15,371</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$516,796</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$484,057</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,283,333</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">63</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">8</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,996</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$546,121</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$518,840</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$766,537</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">64</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">9</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,887</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$577,636</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$555,813</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$766,537</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">65</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">10</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,333</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$611,957</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$595,591</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$746,587</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">66</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">11</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,338</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$648,702</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$637,794</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$778,442</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">67</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">12</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,383</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$688,002</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$682,552</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$818,723</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">68</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">13</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,433</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$730,033</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$730,033</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$861,439</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">69</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">14</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,477</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$774,994</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$774,994</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$906,743</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">70</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">15</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,524</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$819,817</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$750,637</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$881,808</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">71</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">16</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,190</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$872,980</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$731,160</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$862,107</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">72</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">17</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,249</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$929,444</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$711,353</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$832,181</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">73</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">18</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,269</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$989,459</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$691,284</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$800,124</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">74</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">19</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,238</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,053,306</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$671,042</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$765,840</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">75</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">20</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,147</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,121,293</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$650,735</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$729,225</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">76</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">21</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$981</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,193,762</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$630,496</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$690,184</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">77</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">22</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,141</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,270,663</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$610,054</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$673,587</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">78</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">23</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,324</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,352,257</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$589,437</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$657,050</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">79</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">24</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,535</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,438,815</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$568,673</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$640,614</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">80</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">25</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,795</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,530,604</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$547,775</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$624,305</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">81</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">26</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,155</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,627,856</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$526,706</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$608,099</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">82</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">27</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,568</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,730,867</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$505,479</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$592,022</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">83</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">28</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$3,100</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,839,881</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$484,044</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$576,038</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">84</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">29</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$3,758</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$1,955,154</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$462,344</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$560,102</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">85</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">30</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$4,576</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,076,920</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$440,289</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$544,135</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">86</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">31</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$5,637</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,205,343</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$417,700</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$527,967</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">87</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">32</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$6,860</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,340,681</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$394,476</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$511,510</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">88</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">33</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$8,364</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,483,084</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$370,389</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$494,543</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">89</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">34</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$10,302</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,632,554</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$345,044</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$476,672</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">90</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">35</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$12,676</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,789,091</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$318,025</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$457,480</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">91</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">36</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$15,601</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$2,952,571</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$288,772</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$436,401</div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="text-center">92</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">37</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$0</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$67,356</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$15,377</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$3,126,698</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$260,528</div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="text-center">$385,596</div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-relative mt-30"><a href="historical-simulations3.html" style="width: fit-content;"
+                                                class="nav-link btn form-next-btn fs-14 active">Next</a>
+                                            <div class="return-btn-div"></div>
+                                        </div>
+                                        <div class="d-flex justify-content-center gap-3 mt-3"><a
+                                            href="javascript:void(0)" onclick="history.back()"
+                                                class="nav-link btn form-back-btn mx-0 fs-14 flex-shrink-0"
+                                                disabled="true"><img src="assets/images/icons/chevron-left-grey.svg"
+                                                    class="img-fluid me-1" alt="Chevron" width="6"
+                                                    style="position: relative; top: 0px;">Back </a></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal fade common-modal" id="deleteColumnModal" tabindex="-1"
+                        aria-labelledby="deleteColumnModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header"><button type="button" class="btn-close"
+                                        data-bs-dismiss="modal" aria-label="Close"><img
+                                            src="assets/images/icons/cross-grey.svg" class="img-fluid"
+                                            alt="Close Modal"></button></div>
+                                <div class="modal-body text-center">
+                                    <h5 class="modal-title fs-24 semi-bold-fw" id="deleteColumnModalLabel">Delete
+                                        Selected Columns?</h5>
+                                    <p class="fs-14">This action cannot be undone. To re-add the columns, you will need
+                                        <br> to upload a PDF file or paste the CSV again.
+                                    </p>
+                                    <div class="d-inline-flex flex-column gap-13 pt-4 mt-2 pb-2"><button type="button"
+                                            class="btn yes-delete-btn" data-bs-dismiss="modal">Yes,
+                                            Delete</button><button type="button" class="btn modal-cancel-btn"
+                                            data-bs-dismiss="modal">Cancel</button></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal fade pdf-preview-canvas-modal" id="pdfPreviewCanvasModal" tabindex="-1"
+                        aria-labelledby="pdfPreviewCanvasModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-scrollable">
+                            <div class="modal-content"><button type="button" class="btn-close prev-modal-close-btn"
+                                    data-bs-dismiss="modal" aria-label="Close"><img
+                                        src="assets/images/icons/offcanvas-close.svg" class="img-fluid"
+                                        alt="close"></button>
+                                <div class="modal-body text-center my-4">
+                                    <p class="preview-modal-heading1">Select the pages from the PDF file to extract the
+                                        data</p>
+                                    <p class="preview-modal-heading2 mt-0">Just click the box to select the relevant
+                                        page</p>
+                                    <div class="container">
+                                        <div id="pdfPreview" class="row"></div>
+                                    </div>
+                                </div>
+                                <div class="preview-modal-bottom-div py-3">
+                                    <div class="d-flex justify-content-center"><a
+                                            class="nav-link btn form-next-btn active fs-14 d-block m-0 mr-1"
+                                            data-bs-dismiss="modal" aria-label="Close">Done</a><a
+                                            class="nav-link btn preview-cancel-btn fs-14 d-block m-0 ms-1"
+                                            data-bs-dismiss="modal" aria-label="Close">Cancel</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><input type="hidden" id="extractPageNumber">
+                </section>
+            </div>
+            <div class="loader-overlay d-none">
+                <div class="loader-spinner">
+                    <div class="loader-bounce1"></div>
+                    <div class="loader-bounce2"></div>
+                    <div class="loader-bounce3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/mode-switch.js"></script>
+
+    <script>
+   
+
+        const templateNameDiv = document.getElementById("templateNameDiv");
+        const scheduleTemplateCheckbox = document.getElementById("scheduleTemplateCheckbox");
+    
+        scheduleTemplateCheckbox.addEventListener("click", function (e) {
+          if (e.target.checked) {
+            templateNameDiv.style.display = "block";
+          } else {
+            templateNameDiv.style.display = "none";
+          }
+        });
+    
+        const clients = [
+          "Vehicle One",
+          "Vehicle Two",
+          "Vehicle Three",
+          "Vehicle Four",
+          "Vehicle Five",
+          "Vehicle Six",
+          "Vehicle Seven",
+          "Vehicle Eight",
+          "Vehicle Nine"
+        ];
+    
+        const existingIllustrationList = [
+          "Illustration One",
+          "Illustration Two",
+          "Illustration Three",
+          "Illustration Four",
+          "Illustration Five"
+        ];
+    
+        // Autocomplete dropdown for Clien List
+        function autocomplete(inp, arr) {
+          var currentFocus;
+          inp.addEventListener("focus", function (e) {
+            console.log("focused");
+            var a, b, i, val = this.value;
+            a = document.createElement("DIV");
+            a.setAttribute("id", this.id + "autocomplete-list");
+            a.setAttribute("class", "autocomplete-items");
+            this.parentNode.appendChild(a);
+            for (i = 0; i < arr.length; i++) {
+              b = document.createElement("DIV");
+              b.innerHTML = arr[i];
+              b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+              b.addEventListener("click", function (e) {
+                inp.value = this.getElementsByTagName("input")[0].value;
+                closeAllLists();
+              });
+              a.appendChild(b);
+            }
+          });
+    
+          inp.addEventListener("input", function (e) {
+            var a, b, i, val = this.value;
+            closeAllLists();
+            if (!val) { return false; }
+            currentFocus = -1;
+            a = document.createElement("DIV");
+            a.setAttribute("id", this.id + "autocomplete-list");
+            a.setAttribute("class", "autocomplete-items");
+            this.parentNode.appendChild(a);
+            for (i = 0; i < arr.length; i++) {
+              if (arr[i].substr(0, val.length).toUpperCase() == val.toUpperCase() || arr[i].toUpperCase().includes(val.toUpperCase())) {
+                b = document.createElement("DIV");
+                b.innerHTML = arr[i].substr(0, val.length);
+                b.innerHTML += arr[i].substr(val.length);
+                b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+                b.addEventListener("click", function (e) {
+                  inp.value = this.getElementsByTagName("input")[0].value;
+                  closeAllLists();
+                });
+                a.appendChild(b);
+              }
+            }
+          });
+    
+          /* Execute a function presses a key on the keyboard: */
+          inp.addEventListener("keydown", function (e) {
+            var x = document.getElementById(this.id + "autocomplete-list");
+            if (x) x = x.getElementsByTagName("div");
+            if (e.keyCode == 40) {
+              currentFocus++;
+              addActive(x);
+            } else if (e.keyCode == 38) {
+              currentFocus--;
+              addActive(x);
+            } else if (e.keyCode == 13) {
+              e.preventDefault();
+              if (currentFocus > -1) {
+                if (x) x[currentFocus].click();
+              }
+            }
+          });
+    
+          function addActive(x) {
+            if (!x) return false;
+            removeActive(x);
+            if (currentFocus >= x.length) currentFocus = 0;
+            if (currentFocus < 0) currentFocus = (x.length - 1);
+            x[currentFocus].classList.add("autocomplete-active");
+          }
+    
+          function removeActive(x) {
+            for (var i = 0; i < x.length; i++) {
+              x[i].classList.remove("autocomplete-active");
+            }
+          }
+    
+          function closeAllLists(elmnt) {
+            var x = inp.parentElement.getElementsByClassName("autocomplete-items");
+            for (var i = 0; i < x.length; i++) {
+              if (elmnt != x[i] && elmnt != inp) {
+                x[i].parentNode.removeChild(x[i]);
+              }
+            }
+          }
+          document.addEventListener("click", function (e) {
+            closeAllLists(e.target);
+          });
+        }
+    
+        autocomplete(document.getElementById("existingInsuranceProfiles"), clients);
+        autocomplete(document.getElementById("existingIllustration"), existingIllustrationList);
+    
+    
+        // Uploading file
+        let uploadingInput = document.getElementById("uploading");
+        let fileName = document.getElementById("fileName");
+    
+        uploadingInput.addEventListener("change", function (e) {
+          let file = e.target.files[0];
+          fileName.innerText = file.name;
+        });
+    
+    
+        // Percentage Inputs
+        const percentInputs = document.querySelectorAll(".percent-input");
+    
+        percentInputs.forEach(function (percentInput) {
+          percentInput.addEventListener("input", function (e) {
+            let parentDiv = e.target.closest(".percent-input-div");
+            let len = e.target.value.length;
+            if (len > 6) {
+              actualValue = e.target.value.slice(0, len - 1);
+              e.target.value = actualValue;
+              alert("Please enter valid percentage value.");
+              return false;
+            }
+            if (len == 0) {
+              e.target.value = "";
+              parentDiv.classList.remove("hide-percent");
+            } else {
+              e.target.value = `${e.target.value}%`;
+              let valuewithPercent = `${e.target.value.split("%").join("")}%`;
+              e.target.value = valuewithPercent;
+              let actualValue = e.target.value.slice(0, len - 1);
+              if(+actualValue > 99){
+                alert("Please enter valid percentage value.");
+                actualValue = e.target.value.slice(0, 2);
+                e.target.value = actualValue + "%";
+              }
+              parentDiv.classList.add("hide-percent");
+            }
+          });
+    
+          percentInput.addEventListener("keydown", function (e) {
+            let parentDiv = e.target.closest(".percent-input-div");
+            if (e.keyCode == 8) {
+              let len = e.target.value.length;
+              valueAfterDelete = e.target.value.slice(0, len - 2);
+              let valuewithPercent = `${valueAfterDelete}%`;
+              e.target.value = valuewithPercent;
+    
+              if (len <= 2) {
+                e.target.value = "";
+                parentDiv.classList.remove("hide-percent");
+              } else {
+                parentDiv.classList.add("hide-percent");
+              }
+            }
+          });
+        });
+    
+        // Add comma in price field
+        var inputKeys = document.querySelectorAll('input.dollarInputs');
+    
+    for(i=0; i<inputKeys.length; i++){
+        inputKeys[i].onkeyup = function(){
+                var currentValue = this.value.split(',').join('');
+                console.log('current:-' + currentValue);
+                this.value = currentValue;
+                var newVal = this.value.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+                // console.log('new:-' + newVal);
+                this.value = newVal;
+        }
+    }
+    
+      var wrapperInner = document.querySelector(".div-wrapper-inner");
+      
+      var illustrationTable = document.querySelector(".illustration-data-table");
+      console.log(illustrationTable.clientWidth);
+      wrapperInner.style.width = illustrationTable.clientWidth  + "px";
+    
+       $(function(){
+          $(".div-wrapper").scroll(function(){
+              $(".table-responsive").scrollLeft($(".div-wrapper").scrollLeft());
+          });
+          $(".table-responsive").scroll(function(){
+              $(".div-wrapper").scrollLeft($(".table-responsive").scrollLeft());
+          });
+        });
+    
+       var addColumnBtn = document.querySelector(".add-table-column-btn");
+       var cancelAddBtn = document.querySelector(".cancel-add-data-btn");
+       var additionalTextArea = document.querySelector(".additional-textarea");
+       addColumnBtn.addEventListener("click", () => {
+        additionalTextArea.classList.toggle("d-none");
+       });
+       cancelAddBtn.addEventListener("click", () => {
+        additionalTextArea.classList.toggle("d-none");
+       });
+       </script>
+ 
+</body>
+
+
+</html>

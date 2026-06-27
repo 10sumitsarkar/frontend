@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Payment</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row p-0">
+            <div class="col-md-6 offset-md-3 p-0 position-relative">
+                <!-- nav area start -->
+                <section>
+                    <div class="allNavDiv">
+                        <div class="allNavMiddleDiv">
+                            <img src="../images/icons/arrow-back.svg" alt="Bell" class="navBackButton commonBackButton">
+                            <div class="navMiddlePart">
+                                <div>
+                                    <img src="../images/icons/payment.svg" alt="payment">
+                                    <p class="navpara24font">Payment</p> 
+                                </div>
+                            </div>
+                            <img src="../images/icons/bell-icon.svg" alt="Bell" class="navBellIcon invisible"
+                                data-bs-toggle="offcanvas" data-bs-target="#noticeOffcanvas"
+                                aria-controls="noticeOffcanvas">
+                        </div>
+                    </div>
+                </section>
+                <!-- nav area end -->
+
+
+                <!-- middle section start -->
+                <section class="middleSectionCommon mb-5">
+                    <div class="userTravelDetailsDiv">
+                        <div class="carTypeAndModelDiv">
+                            <p>Audi A1 1.4 TFSI</p>
+                            <p>Sedan <span>(Rental)</span></p>
+                        </div>
+                        <div class="destinationMainDiv">
+
+
+                            <div class="eachLocationMainDiv">
+                                <div class="locationIconDiv">
+                                    <img src="../images/icons/location-icon1.svg" class="locationDotIcon1" alt="location">
+                                    <img src="../images/icons/green-location.svg" alt="Location">
+                                </div>
+                                <div class="locationParaDiv">
+                                    <p>Delhi</p>
+                                    <p>Sarojani Market - Opp industrial bank, near metro station gate no. 2</p>
+                                </div>
+                            </div>
+                            <div class="eachLocationMainDiv">
+
+                                <div class="locationIconDiv">
+                                    <img src="../images/icons/location-icon2.svg" class="locationDotIcon2" alt="location">
+                                    <img src="../images/icons/red-location.svg" alt="Location">
+                                </div>
+                                <div class="locationParaDiv">
+                                    <p>Kolkata</p>
+                                    <p>Kolkata Gate - Opp SI Office, Near railway Station road , infront of icici bank
+                                    </p>
+                                    <p>Opp SI office, near railway station gate</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="headingParaModal mt-4 mb-2">Passengers Details</p>
+                        <div class="passengerDetailsMainDiv">
+                            <div class="passengerNameAgeDiv pb-2">
+                                <p class="nameArea">Rohit Kumar</p>
+                                <p class="ageArea">Male, 23 years</p>
+                            </div>
+                            <div class="passengerNameAgeDiv pt-2">
+                                <p class="nameArea">Sourav joshi</p>
+                                <p class="ageArea">Male, 21 years</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 dOjMainDiv">
+                            <div>
+                                <p class="dOjheadingPara">Date of journey</p>
+                                <p class="dOjDatePara">Wednesday 05 Nov, 2022 (5 PM)</p>
+                            </div>
+                        </div>
+
+                        <p class="headingParaModal mt-4 mb-2">Fare Breakup</p>
+                        <div class="row mx-0">
+                            <div class="col px-0 mx-0">
+                                <div class="fareBreakUpDiv">
+                                    <div>
+                                        <p>Base Fare</p>
+                                        <p>₹ 1999</p>
+                                    </div>
+                                    <div>
+                                        <p>GST</p>
+                                        <p>₹ 234</p>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="totalPaybleDiv mt-4">
+                            <p>Total Payable</p>
+                            <p>₹ 2634</p>
+                        </div>
+                    </div>
+
+                    <div class="userTravelDetailsDiv paymentMethodsDiv mt-4">
+                        <p class="headingParaModal mb-2">Saved card</p>
+                        <label for="savedCard1" class="eachSaveCard">
+                            <label for="savedCard1">
+                                <input type="radio" id="savedCard1" hidden name="savedCards">
+                                <label for="savedCard1"></label>
+                            </label>
+                            <div class="savedCardDetails ms-2">
+                                <p>**** **** **** 4567</p>
+                                <p>22/26</p>
+                            </div>
+                        </label>
+                        <label for="savedCard2" class="eachSaveCard mt-2">
+                            <label for="savedCard2">
+                                <input type="radio" id="savedCard2" hidden name="savedCards">
+                                <label for="savedCard2"></label>
+                            </label>
+                            <div class="savedCardDetails ms-2">
+                                <p>**** **** **** 4567</p>
+                                <p>22/26</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="userTravelDetailsDiv paymentMethodsDiv mt-4">
+
+                        <input type="radio" id="creditCard" hidden name="savedCards">
+                        <label for="creditCard" class="eachPaymentOption">
+                            <div>
+                                <label for="creditCard" class="radioBtn"></label>
+                                <label for="creditCard" class="radioBtnRightPara ms-2 my-0">Credit card or debit
+                                    card</label>
+                            </div>
+                            <img src="../images/icons/credit-card.svg" alt="Credit Card" class="ms-auto">
+                        </label>
+                        <div class="paymentFormDiv">
+                            <div class="row">
+                                <div class="col-12 p-0">
+                                    <label for="cardNumber">Card number</label>
+                                    <input type="text" id="cardNumber" placeholder="Card number">
+                                </div>
+                                <div class="col-12 mt-3 p-0">
+                                    <label for="cardHolderName">Card Holder Name</label>
+                                    <input type="text" id="cardHolderName" placeholder="Card Holder Name">
+                                </div>
+                                <div class="col-6 mt-3 ps-0">
+                                    <label for="cardHolderName">Expiry Date</label>
+                                    <input type="text" placeholder="MM / YY">
+                                </div>
+                                <div class="col-6 mt-3 pr-0">
+                                    <label for="cardHolderName">CVV</label>
+                                    <input type="text" placeholder="***">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="userTravelDetailsDiv paymentMethodsDiv mt-4">
+
+                        <input type="radio" id="upi" hidden name="savedCards">
+                        <label for="upi" class="eachPaymentOption">
+                            <div>
+                                <label for="upi" class="radioBtn"></label>
+                                <label for="upi" class="radioBtnRightPara ms-2 my-0">UPI</label>
+                            </div>
+                            <img src="../images/icons/upi.svg" alt="Credit Card" class="ms-auto">
+                        </label>
+                        <div class="paymentFormDiv">
+                            <div class="row">
+                                <div class="col-12 p-0">
+                                    <label for="cardNumber">VPA Id</label>
+                                    <input type="text" id="cardNumber" placeholder="VPA Id">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="userTravelDetailsDiv paymentMethodsDiv mt-4">
+
+                        <input type="radio" id="netBanking" hidden name="savedCards">
+                        <label class="eachPaymentOption" for="netBanking">
+                            <div>
+                                <label for="netBanking" class="radioBtn"></label>
+                                <label for="netBanking" class="radioBtnRightPara ms-2 my-0">Net Banking</label>
+                            </div>
+                            <img src="../images/icons/net-banking.svg" alt="Credit Card" class="ms-auto">
+                        </label>
+                        <div class="paymentFormDiv">
+                            <div class="row">
+                                <div class="col-12 p-0">
+                                    <label for="cardNumber">Card number</label>
+                                    <input type="text" id="cardNumber" placeholder="Card number">
+                                </div>
+                                <div class="col-12 mt-3 p-0">
+                                    <label for="cardHolderName">Card Holder Name</label>
+                                    <input type="text" id="cardHolderName" placeholder="Card Holder Name">
+                                </div>
+                                <div class="col-6 mt-3 ps-0">
+                                    <label for="cardHolderName">Expiry Date</label>
+                                    <input type="text" placeholder="MM / YY">
+                                </div>
+                                <div class="col-6 mt-3 pr-0">
+                                    <label for="cardHolderName">CVV</label>
+                                    <input type="text" placeholder="***">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="userTravelDetailsDiv paymentMethodsDiv mt-4">
+
+                        <input type="radio" id="payByCash" hidden name="savedCards">
+                        <label for="payByCash" class="eachPaymentOption">
+                            <div>
+                                <label for="payByCash" class="radioBtn"></label>
+                                <label for="payByCash" class="radioBtnRightPara ms-2 my-0">Pay by Cash</label>
+                            </div>
+                            <img src="../images/icons/pay-by-cash.svg" alt="Cash" class="ms-auto">
+                        </label>                        
+                    </div>                    
+                </section>
+                <!-- middle section end -->
+
+
+                <!-- Footer area start -->
+                <section class="paymentButtomDiv">
+
+                    <div class="modalBottomBtnDiv">
+                        <p class="text-white"><span class="total text-white">Total</span> <span
+                                class="totalValue text-white">₹394</span> <br>
+                            <span class="prePayOnline text-white">Prepay online</span>
+                        </p>
+                        <div class="buttomVerticleBorder"> </div>
+                        <a href="trips.html">Continue</a>
+                    </div>
+                </section>
+                <!-- Footer area end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification offcanvas start -->
+    <div class="offcanvas offcanvas-end offcanvasMainDiv" tabindex="-1" id="noticeOffcanvas"
+        aria-labelledby="offcanvasRightLabel">
+        <div class="offcanvasCloseBtnDiv">
+            <img src="../images/icons/canvas-close-btn.svg" alt="close" data-bs-dismiss="offcanvas" aria-label="Close">
+        </div>
+        <div class="offcanvasHeading">
+            Notification
+        </div>
+        <div class="offcanvas-body offcanvasContentBody">
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot">Rental</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot" class="d-none">Shared</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+            <div class="offcanvarEachNitice">
+                <div class="ofcanvasNoticeLeftImg">
+                    <div>
+                        <img src="../images/icons/offcanvas-car.svg" alt="Car">
+                    </div>
+                </div>
+                <div class="ofcanvasNoticeRightPara">
+                    <p class="rightTopPara"><img src="../images/icons/dot.svg" alt="Dot" class="d-none">Rental</p>
+                    <p class="rightLastPara">Keep track of all your ideas for hoboride.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Notification offcanvas end -->
+
+    <script src="../js/custom.js"></script>
+</body>
+
+</html>

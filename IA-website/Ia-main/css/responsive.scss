@@ -1,0 +1,193 @@
+@import "mixin";
+@import "variables";
+
+@media (min-width: 1400px) {
+    .nav-main-section {
+        .navbar-links-ul {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+    }
+}
+
+@media (max-width: 1199.99px) {
+    .all-counts-main-section {
+        .each-counts-main-div {
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 991.99px) {
+    .hero-carousel {
+        .carousel-inner {
+            .carousel-item {
+                .para-1 {
+                    text-align: center;
+                }
+
+                .para-2 {
+                    text-align: center;
+                }
+
+                .para-3 {
+                    text-align: center;
+                }
+
+                .apply-btn {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 100%;
+                    max-width: 250px;
+                    height: 55px;
+                    background-color: #006799;
+                    stroke: #226498;
+                    border-radius: 50px;
+                    color: #fff;
+                    font-size: 18px;
+                    font-weight: 600;
+                    gap: 15px;
+                    margin: 25px auto;
+                }
+            }
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            //    display: none;
+        }
+    }
+
+    .loan-features-main-section {
+        .each-features {
+            border-bottom: none;
+        }
+    }
+
+    .finance-typecontent-main-section {
+        margin-block: 50px 0;
+        .finance-type-left-side {
+            width: 100%;
+            overflow-x: auto;
+            white-space: nowrap;
+            scroll-snap-type: x mandatory;
+
+            &::-webkit-scrollbar {
+                width: 0;
+            }
+            ul {
+                display: flex;
+
+                li {
+                    scroll-snap-align: center;
+                    div {
+                        padding: 12px 10px;
+                        border-radius: 5px;
+                        white-space: nowrap;
+                        &.active {
+                            color: #fff;
+                            background-color: #006799;
+                        }
+                    }
+                }
+            }
+        }
+        .finance-type-right-side {
+            margin-top: 1rem;
+            padding: 15px;
+        }
+    }
+}
+
+@media (max-width: 767.99px) {
+    .mt-75{
+        margin-top: 25px;
+    }
+    .save-time-money-main-section {
+        text-align: center;
+    }
+
+    .speak-to-loan-expert-main-section {
+        .left-part {
+            text-align: center;
+        }
+
+        .right-part {
+            h6.head {
+                text-align: center;
+            }
+        }
+    }
+
+    .footer-area {
+        text-align: center;
+
+        .footer-desc {
+            text-align: center;
+            margin-inline: auto;
+        }
+
+        .cerificate-main-div {
+            display: block;
+            margin-top: 1rem;
+
+            img {
+                max-width: 110px;
+                display: block;
+                margin-bottom: 20px;
+                margin-inline: auto;
+            }
+        }
+
+        .footer-contact-links li {
+            flex-direction: column;
+            gap: 5px;
+
+            img {
+                margin: 0;
+            }
+        }
+
+        .footer-social-media-section {
+            margin-inline: auto;
+        }
+
+        .disclaimer-link-tooltip {
+            position: absolute;
+            bottom: calc(100% + 5px);
+            right: unset;
+            width: 100%;
+        }
+    }
+
+    .business-line-credit-main-section {
+        text-align: center;
+    }
+
+    
+}
+
+@media (min-width: 576.99px) {
+    .container-common {
+        max-width: 90%;
+    }
+
+    .loan-features-main-sectio {
+        .each-features {
+            flex-direction: column;
+        }
+    }
+}
+
+@media (max-width: 576.99px) {
+    .loan-features-main-section {
+        .each-features {
+            flex-direction: column !important;
+            text-align: center;
+        }
+    }
+}

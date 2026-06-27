@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build the following</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+
+  <body>
+    <main class="position-relative">
+      <div class="onboard-screen-div">
+        <img src="../assets/new-images/images/lita-iphone.png" class="onboard-iphone" alt="Iphone">
+        <div class="onboad-content-div">
+          <div class="onboard-loader">
+            <i class="fa-circle-loading d-block mx-auto "></i>
+          </div>
+          <div class="main-content pt-0">
+            <h1 class="onboard-head">Follow Your Regions!</h1>
+            <p class="onboard-para">Begin by stayed tuned into to cities, regions, or countries of your choosing!</p>
+            <a class="onboard-edit-btn" href="javascript:void(0)">EDIT MY REGIONS</a>
+            <a class="onboard-thankx-btn" href="javascipt:void(0)">No thanks, I’m ready</a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/jquery.min.js"></script>
+
+    <script>
+      // Show loading div for some time start
+      setTimeout(function () {
+        $('.onboard-loader').each(function () {
+          $(this).css("visibility", "hidden");
+        })
+      }, 5000);
+      // Show loading div for some time end
+    </script>
+  </body>
+</html>

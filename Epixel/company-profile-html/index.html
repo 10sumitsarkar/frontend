@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="https://www.epixelsoft.com/images/favicon-icon.png" sizes="32x32">
+        <title>EPixelSoft Company Profile </title>
+        <meta name="description" content="EPixelSoft Company Profile">
+
+        <!--Links Start  -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+        <!-- Links End -->
+
+        <style>
+            /* Font start */
+            @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+            /* Font End */
+
+            :root {
+                /* Background Colors */
+                --bg-primary: #7300ff;
+                --bg-secondary: #478aff;
+                --bg-tertiary: #7375ff;
+                --bg-light: #d2affc;
+                --bg-extra-light: #d2d3ff;
+
+                /* Text Colors */
+                --text-primary: #7300ff;
+                --text-accent: #7bd1ff;
+                --text-dark: #212844;
+                --text-secondary: #333333;
+                --text-muted: #717276;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Poppins", sans-serif;
+                background: #fff;
+            }
+
+            .custom-container {
+                padding-inline: 60px;
+
+                @media (max-width: 991px) {
+                    padding-inline: 50px;
+                }
+
+                @media (max-width: 767px) {
+                    padding-inline: 35px;
+                }
+
+                @media (max-width: 575px) {
+                    padding-inline: 15px;
+                }
+            }
+
+            .sec-py {
+                padding-block: 50px;
+
+                @media (max-width: 575px) {
+                    padding-block: 35px;
+                }
+            }
+
+            .common-heading {
+                position: relative;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                color: #212121;
+                font-size: 32px;
+                font-weight: 700;
+                margin-bottom: 50px;
+
+                @media (max-width: 575px) {
+                    margin-bottom: 45px;
+                    font-size: 26px;
+                }
+
+                &::before {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    bottom: -10px;
+                    width: 75px;
+                    height: 5px;
+                    background-color: #18005f;
+                    border-radius: 50px;
+                }
+
+                @media (max-width: 767px) {
+                    & {
+                        justify-content: center;
+
+                        &::before {
+                            left: 50%;
+                            transform: translateX(-50%);
+                        }
+                    }
+                }
+
+                &.middle {
+                    justify-content: center;
+
+                    &::before {
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+                }
+            }
+
+            .sec-bg {
+                background-color: #f6f8ff;
+            }
+
+            /* Navbar Start */
+            .navbar {
+                position: sticky;
+                top: 0;
+                z-index: 999;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 15px;
+                flex-wrap: nowrap;
+                padding-block: 10px;
+                background-color: #ffffff;
+                border-bottom: 1px solid #ddd;
+
+                .nav-cta-btn {
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 5px;
+                    flex-wrap: nowrap;
+                    border-radius: 8px;
+                    background: #003296;
+                    padding: 14px 22px;
+                    color: #fff;
+                    font-size: 14px;
+                    font-weight: 500;
+                    white-space: nowrap;
+
+                    @media (max-width: 768px) {
+                        padding: 12px 20px;
+                    }
+
+                    &:hover {
+                        background: #001e5a;
+                    }
+                }
+            }
+
+            /* Navbar End */
+
+            /* Hero Start */
+            .hero-section {
+                position: relative;
+                width: 100%;
+                height: auto;
+
+                .hero-bg-img {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    z-index: -1;
+                }
+
+                .head {
+                    color: #fff;
+                    font-size: 60px;
+                    font-weight: 700;
+                    text-align: center;
+                    margin-bottom: 25px;
+
+                    span {
+                        color: #ffdc74;
+                    }
+                }
+
+                .para {
+                    color: #fff;
+                    text-align: center;
+                    font-size: 20px;
+                    font-weight: 300;
+                    max-width: 800px;
+                    margin-inline: auto;
+                    margin-bottom: 0;
+                }
+            }
+
+            /* Hero End */
+
+            /* About start */
+            .about-section {
+                .para {
+                    color: #333;
+                    font-size: 18px;
+                    font-weight: 400;
+                    margin: 0;
+
+                    span {
+                        font-weight: 500;
+                    }
+                }
+
+                .states-para {
+                    color: #333;
+                    font-size: 18px;
+                    font-weight: 600;
+                    margin: 0;
+                }
+
+                .stats {
+                    background-color: #eff2ff;
+                    border: 1px solid #adbbff;
+                    padding: 15px 3%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    border-radius: 10px;
+
+                    .para-1 {
+                        color: #3100ca;
+                        font-size: 20px;
+                        font-weight: 700;
+                        margin-bottom: 5px;
+                    }
+
+                    .para-2 {
+                        color: #000;
+                        font-size: 16px;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+
+                    @media (max-width: 576px) {
+                        & {
+                            flex-direction: column;
+                            justify-content: center;
+                            text-align: center;
+                            gap: 20px;
+
+                            div {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+
+            /* About end */
+
+            /* Our Clients Start */
+
+            .our-client {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                background-color: #edf5ff;
+                border: 1px solid #edf5ff;
+                padding: 20px 3%;
+
+                @media (max-width: 1200px) {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+
+                .head {
+                    font-size: 20px;
+                    font-weight: 700;
+                    color: #333;
+                    margin: 0;
+                    white-space: nowrap;
+                }
+
+                .all-icons {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    gap: 15px;
+                    width: 100%;
+
+                    @media (max-width: 1200px) {
+                        justify-content: center;
+                    }
+                }
+
+                div {}
+            }
+
+            /* Our Clients End */
+
+            /* Core Services start */
+            .core-services-section {
+                .each-keyfeatures {
+                    border-radius: 15px;
+                    background: transparent;
+                    padding: 25px 15px 35px 15px;
+                    height: 100%;
+
+                    &.key-bg-1 {
+                        background-color: #c3caff;
+                    }
+
+                    &.key-bg-2 {
+                        background-color: #cac8ff;
+                    }
+
+                    &.key-bg-3 {
+                        background-color: #c3d3ff;
+                    }
+
+                    .head {
+                        color: #000;
+                        text-align: center;
+                        font-size: 22px;
+                        font-weight: 600;
+                        margin-block: 15px 10px;
+                    }
+
+                    .para {
+                        color: #333;
+                        text-align: center;
+                        font-size: 16px;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+                }
+
+                .bottom-para {
+                    color: #333;
+                    text-align: center;
+                    font-size: 18px;
+                    font-weight: 400;
+                    margin-block: 20px 0;
+                    max-width: 1050px;
+                    margin-inline: auto;
+                    line-height: 1.6;
+                }
+            }
+
+            /* /Core Services end */
+
+            /* Industry Section */
+            .industry-section {
+                .each-industry {
+                    border-radius: 20px;
+                    padding: 25px 25px 35px 25px;
+                    border: 1px solid #ddd;
+                    height: 100%;
+                    text-align: center;
+
+                    @media (max-width: 576px) {
+                        padding: 25px 15px 35px 15px;
+                    }
+
+                    .img-div img {
+                        display: block;
+                        margin-inline: auto;
+                    }
+
+                    .head {
+                        color: #000;
+                        font-size: 22px;
+                        font-weight: 600;
+                        margin-block: 15px 10px;
+                    }
+
+                    .para {
+                        color: #333;
+                        font-size: 18px;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+                }
+            }
+
+            /* Industry Section */
+
+            /* All stats start */
+            .all-stats-section {
+                position: relative;
+                background: #291c71;
+                box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.06);
+
+                .bg-map {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    opacity: 0.3;
+                }
+
+                .stats-heading {
+                    text-align: center;
+                    color: #ffffff;
+                    font-size: 32px;
+                    font-weight: 700;
+                    margin-bottom: 35px;
+                }
+
+                .hero-stats {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    max-width: 1200px;
+                    margin-inline: auto;
+                    padding: 15px 0;
+                    border-top: 1px solid transparent;
+                    border-bottom: 1px solid transparent;
+                    margin-top: 35px;
+
+                    div {
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        flex-direction: column;
+                        gap: 5px;
+
+                        border-right: 1px solid rgba(255, 255, 255, 0.61);
+
+                        &:last-child {
+                            border-right: none;
+                        }
+
+                        .para-1 {
+                            color: #fff;
+                            text-align: center;
+                            font-size: 18px;
+                            font-weight: 400;
+                            margin: 0;
+                        }
+
+                        .para-2 {
+                            color: #ffffff;
+                            text-align: center;
+                            font-size: 32px;
+                            font-weight: 700;
+                            margin: 0;
+                        }
+                    }
+
+                    @media (max-width: 576px) {
+                        flex-wrap: wrap;
+                        row-gap: 15px;
+
+                        div {
+                            width: 50%;
+
+                            &:nth-child(2) {
+                                border-right: none;
+                            }
+
+                            .para-1 {
+                                font-size: 14px;
+                            }
+
+                            .para-2 {
+                                color: #ffffff;
+                                text-align: center;
+                                font-size: 20px;
+                                font-weight: 700;
+                                margin: 0;
+                            }
+                        }
+                    }
+                }
+
+                .stats-bottom-div {
+                    display: flex;
+                    justify-content: center;
+                    gap: 25px;
+                    margin-top: 25px;
+
+                    div {
+                        background-color: #634dd8;
+                        padding: 25px 15px;
+                        min-width: 300px;
+                        width: fit-content;
+                        border-radius: 10px;
+
+                        .office-para-1 {
+                            color: #fff;
+                            text-align: center;
+                            font-size: 20px;
+                            font-weight: 600;
+                            margin-bottom: 5px;
+                        }
+
+                        .office-para-2 {
+                            color: #fff;
+                            text-align: center;
+                            font-size: 16px;
+                            font-weight: 400;
+                            margin: 0;
+                        }
+
+                        @media (max-width: 767px) {
+                            min-width: unset;
+                            width: 100%;
+
+                            .office-para-1 {
+                                font-size: 16px;
+                            }
+
+                            .office-para-2 {
+                                color: #fff;
+                                text-align: center;
+                                font-size: 14px;
+                                font-weight: 400;
+                                margin: 0;
+                            }
+                        }
+                    }
+
+                    @media (max-width: 767px) {
+                        gap: 10px;
+                        min-width: unset;
+                    }
+
+                    @media (max-width: 576px) {
+                        flex-direction: column;
+                    }
+                }
+            }
+
+            /* All stats end */
+
+            /* Why epixel start */
+            .why-epixel-section {
+                .head-para {
+                    color: #000;
+                    font-size: 20px;
+                    font-weight: 400;
+                    margin-bottom: 25px;
+                }
+
+                .result-list {
+                    margin: 0;
+                    padding: 0;
+                    list-style: none;
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    gap: 25px;
+
+                    li {
+                        position: relative;
+                        display: flex;
+                        justify-content: center;
+                        gap: 5px;
+                        flex-direction: column;
+                        padding-left: 40px;
+
+                        &::before {
+                            content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="29" height="28" viewBox="0 0 29 28" fill="none"><path d="M27.0002 15.4743C26.0002 20.4743 22.2304 25.1816 16.9388 26.2341C11.6472 27.2867 6.27747 24.8253 3.62073 20.1295C0.963994 15.4339 1.61987 9.5634 5.24745 5.56976C8.87503 1.5761 15.0002 0.474343 20.0002 2.47434" stroke="%237300FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 13.4766L15 18.4766L27 5.47656" stroke="%237300FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+                            position: absolute;
+                            left: 0;
+                            top: 0;
+                        }
+
+                        h3 {
+                            color: #000000;
+                            font-size: 20px;
+                            font-weight: 600;
+                            margin: 0;
+                        }
+
+                        p {
+                            color: #000;
+                            font-size: 18px;
+                            font-weight: 400;
+                            margin: 0;
+                        }
+                    }
+                }
+
+                .why-eps-bottom {
+                    margin-top: 35px;
+
+                    p {
+                        color: #000;
+                        font-size: 20px;
+                        font-weight: 400;
+                        margin-bottom: 5px;
+                    }
+
+                    label {
+                        color: #555;
+                        font-size: 20px;
+                        font-weight: 600;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+
+            /* Why epixel end */
+
+            /* Technology start */
+            .techstack-section {
+                .each-tech {
+                    border-radius: 15px;
+                    border: 1px solid #ddd;
+                    background: #fafafa;
+                    padding: 30px 30px;
+                    height: 100%;
+                    border-left: 4px solid #00178d;
+
+                    @media (max-width: 576px) {
+                        padding: 30px 15px;
+                    }
+
+                    .head {
+                        color: #000;
+                        font-size: 24px;
+                        font-weight: 600;
+                        margin-block: 8px 5px;
+                        margin-bottom: 15px;
+                    }
+
+                    .para {
+                        color: #333;
+                        font-size: 18px;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+                }
+            }
+
+            /* Technology end */
+
+            /* Case Study Start */
+            .casestudy-section {
+                .portpolio-content {
+                    position: relative;
+                    height: 100%;
+                    padding-bottom: 35px;
+
+                    .portpolio-title {
+                        color: #000;
+                        font-size: 24px;
+                        font-weight: 700;
+                        margin-bottom: 10px;
+                    }
+
+                    .portpolio-para {
+                        color: #555;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 1.4;
+                        margin: 0;
+                    }
+
+                    .portpolio-description {
+                        color: #333;
+                        font-size: 18px;
+                        font-weight: 400;
+                        margin-block: 20px 0;
+                        line-height: 1.6;
+                    }
+
+                    .portpolio-list {
+                        padding: 0;
+                        margin: 0;
+                        margin-block: 25px;
+                        list-style: none;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+                        gap: 15px;
+
+                        li {
+                            display: flex;
+                            gap: 5px;
+                            color: var(--text-secondary);
+                            font-size: 18px;
+                            font-weight: 400;
+                            line-height: 1.4;
+                            margin: 0;
+
+                            .left-part {
+                                position: relative;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                top: 2.5px;
+                            }
+
+                            .right-part {
+                                display: flex;
+                                justify-content: center;
+                                flex-direction: column;
+                                gap: 5px;
+
+                                .para-1 {
+                                    color: var(--text-dark);
+                                    font-size: 20px;
+                                    font-weight: 600;
+                                    margin: 0;
+                                    line-height: 1.2;
+                                }
+
+                                .para-2 {
+                                    color: var(--text-secondary);
+                                    font-size: 18px;
+                                    font-weight: 400;
+                                    line-height: 1.3;
+                                    margin: 0;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .portpolio-tabs {
+                    display: flex;
+                    align-items: center;
+                    flex-wrap: nowrap;
+                    gap: 10px;
+                    overflow-x: auto;
+                    max-width: 100%;
+                    overflow-x: auto;
+
+                    scrollbar-width: none;
+                    -ms-overflow-style: none;
+                    border: 1px solid #e2e2e2;
+                    max-width: 900px;
+                    padding: 5px;
+                    border-radius: 100px;
+                    margin-inline: auto;
+
+                    /* Hide scrollbar for WebKit browsers (Chrome, Safari, Edge) */
+                    &::-webkit-scrollbar {
+                        display: none;
+                    }
+
+
+                    button {
+                        padding: 8px 20px;
+                        border: 2px solid transparent;
+                        background: none;
+                        border-radius: 50px;
+                        box-shadow: none;
+                        outline: none;
+                        width: 100%;
+                        font-size: 20px;
+                        font-weight: 600;
+                        color: #555;
+
+                        @media (max-width: 576px) {
+                            width: fit-content;
+                        }
+
+                        &:hover {
+                            border-color: #c1c1c1;
+                        }
+
+                        &.active {
+                            border-color: #17006c;
+                            color: #17006c;
+                        }
+
+
+
+                        @media (max-width: 576px) {
+                            img {
+                                width: auto;
+                                height: 25px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            /* Case Study End */
+
+            /* Selected Highlights start */
+            .cta-section {
+                background-color: #142d68;
+
+                .head {
+                    color: #afc8ff;
+                    text-align: center;
+                    font-size: 36px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                }
+
+                .para {
+                    color: #fff;
+                    text-align: center;
+                    font-size: 20px;
+                    font-weight: 300;
+                    margin: 0;
+                    max-width: 1090px;
+                    margin-inline: auto;
+                }
+
+                .cta-btn {
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 5px;
+                    flex-wrap: nowrap;
+                    border-radius: 50px;
+                    border: 2px solid #5967ff;
+                    background: #5967ff;
+                    width: fit-content;
+                    margin-inline: auto;
+                    padding: 12px 35px;
+                    color: #ffffff;
+                    font-size: 16px;
+                    font-weight: 600;
+                    white-space: nowrap;
+                    margin-top: 35px;
+
+                    @media (max-width: 768px) {
+                        padding: 10px 20px;
+                    }
+
+                    &:hover {
+                        background: transparent;
+                        border-color: #fff;
+                        color: #fff;
+
+                        svg path {
+                            stroke: #fff;
+                        }
+                    }
+                }
+            }
+
+            /* Selected Highlights end */
+
+            /* Footer start */
+            .footer-section {
+                text-align: center;
+                margin-top: 48px;
+            }
+
+            .footer-logo {
+                display: block;
+                margin: 0 auto 8px auto;
+                width: 85px;
+            }
+
+            .footer-text {
+                font-size: 14px;
+                color: #000000;
+
+                a {
+                    text-decoration: none;
+                    color: #004f8f;
+                }
+            }
+        </style>
+
+        <style>
+            @media screen and (max-width: 768px) {
+
+                /* Different Font Sizes Start*/
+                .fs-mob-10 {
+                    font-size: 0.625rem !important;
+                }
+
+                .fs-mob-12 {
+                    font-size: 0.75rem !important;
+                }
+
+                .fs-mob-14 {
+                    font-size: 0.875rem !important;
+                }
+
+                .fs-mob-16 {
+                    font-size: 1rem !important;
+                }
+
+                .fs-mob-18 {
+                    font-size: 1.125rem !important;
+                }
+
+                .fs-mob-20 {
+                    font-size: 1.25rem !important;
+                }
+
+                .fs-mob-22 {
+                    font-size: 1.375rem !important;
+                }
+
+                .fs-mob-24 {
+                    font-size: 1.5rem !important;
+                }
+
+                .fs-mob-26 {
+                    font-size: 1.625rem !important;
+                }
+
+                .fs-mob-28 {
+                    font-size: 1.75rem !important;
+                }
+
+                .fs-mob-30 {
+                    font-size: 1.875rem !important;
+                }
+
+                .fs-mob-32 {
+                    font-size: 2rem !important;
+                }
+
+                .fs-mob-34 {
+                    font-size: 2.125rem !important;
+                }
+
+                .fs-mob-36 {
+                    font-size: 2.25rem !important;
+                }
+
+                .fs-mob-38 {
+                    font-size: 2.375rem !important;
+                }
+
+                .fs-mob-40 {
+                    font-size: 2.5rem !important;
+                }
+
+                .fs-mob-42 {
+                    font-size: 2.625rem !important;
+                }
+
+                .fs-mob-44 {
+                    font-size: 2.75rem !important;
+                }
+
+                .fs-mob-46 {
+                    font-size: 2.875rem !important;
+                }
+
+                .fs-mob-48 {
+                    font-size: 3rem !important;
+                }
+
+                .fs-mob-50 {
+                    font-size: 3.125rem !important;
+                }
+
+                .fs-mob-52 {
+                    font-size: 3.25rem !important;
+                }
+
+                .fs-mob-54 {
+                    font-size: 3.375rem !important;
+                }
+
+                .fs-mob-56 {
+                    font-size: 3.5rem !important;
+                }
+
+                .fs-mob-58 {
+                    font-size: 3.625rem !important;
+                }
+
+                .fs-mob-60 {
+                    font-size: 3.75rem !important;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Nav start -->
+        <nav class="navbar">
+            <div class="container-fluid custom-container">
+                <a href="javascript:void(0)"><img src="profile-assets/logo.png" width="100" height="36" class="img-fluid" alt="Logo"></a>
+
+                <a href="https://calendly.com/epixelsoft/discovery-meeting" target="_blank" class="nav-cta-btn"><img src="profile-assets/icons/calender-icon.svg" alt="Calender"> <span class="d-none d-md-block">Book Free Discovery Session</span><span class="d-md-none">Book a Call</span></a>
+            </div>
+        </nav>
+        <!-- Nav end -->
+
+        <!-- Hero Start -->
+        <section class="hero-section py-4">
+            <img src="profile-assets/hero-img.png" width="100%" height="100%" class="img-fluid hero-bg-img" alt="Hero Img">
+            <div class="container-fluid custom-container py-5">
+                <h1 class="head fs-mob-36">Your Global Partner for <br class="d-none d-md-block"> <span>Custom Digital Solutions</span></h1>
+                <p class="para fs-mob-16">Delivering fast, cost-effective, and quality-first technology solutions worldwide.</p>
+
+            </div>
+        </section>
+        <!-- Hero End -->
+         
+        <!-- Our client start -->
+        <section>
+            <div class="our-client">
+                <p class="head">Our Clients :</p>
+                <div class="all-icons">
+                    <div>
+                        <img src="profile-assets/icons/wlx-logo.svg" alt="WLX Logo">
+                    </div>
+                    <div>
+                        <img src="profile-assets/icons/funderial-logo.svg" alt="Funderial Logo">
+                    </div>
+                    <div>
+                        <img src="profile-assets/icons/lita-logo.svg" alt="Lita Logo">
+                    </div>
+                    <div>
+                        <img src="profile-assets/icons/steel-plastic.svg" alt="Steel Plastic Logo">
+                    </div>
+                    <div>
+                        <img src="profile-assets/icons/oxfam-logo.svg" alt="Oxfam Logo">
+                    </div>
+                     <div>
+                        <img src="profile-assets/icons/sina-logo.png" alt="Sina Logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Our Client End -->
+
+        <!-- About start -->
+        <section class="about-section sec-py">
+            <div class="container-fluid custom-container">
+                <div class="row align-items-center">
+                    <div class="col-xl-6">
+                        <h2 class="common-heading mb-4">About EPixelSoft</h2>
+                        <p class="para text-center text-md-start fs-mob-16">Since 2014, we’ve delivered mission-critical platforms across healthcare, fintech, education, logistics, and SaaS, serving clients in 20+ countries.</p>
+                        <p class="para text-center text-md-start fs-mob-16 mt-3">Our model combines agile execution with deep domain expertise, enabling our partners to launch products faster, integrate emerging technologies like AI/ML, and operate reliably in even the most challenging environments.</p>
+                        <p class="states-para text-center text-md-start fs-mob-16 mt-3">Our vision is to democratize breakthrough digital platforms that transform every sector.</p>
+                        <div class="stats mt-3">
+                            <div>
+                                <p class="para-1">8 weeks</p>
+                                <p class="para-2">Avg. MVP turnaround</p>
+                            </div>
+                            <div>
+                                <p class="para-1">95%</p>
+                                <p class="para-2">Client retention</p>
+                            </div>
+                            <div>
+                                <p class="para-1">Clutch 2023</p>
+                                <p class="para-2">Top B2B Company</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 mt-5 mt-xl-0 d-none d-xl-block">
+                        <img src="profile-assets/about-img.png" width="600" height="200" class="img-fluid d-block mx-auto mx-xl-0 ms-xl-auto" alt="About Img">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About end -->
+
+        <!-- Core Services start -->
+        <section class="core-services-section sec-py sec-bg">
+            <div class="container-fluid custom-container">
+                <h2 class="common-heading middle">Core Services</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="each-keyfeatures key-bg-1">
+                            <img src="profile-assets/icons/service-1.svg" class="img-fluid d-block mx-auto" alt="Digital Product Engineering">
+                            <h3 class="head fs-mob-20">Digital Product Engineering</h3>
+                            <p class="para fs-mob-16">Custom web, mobile, and cloud development—from SaaS MVPs to enterprise platforms.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-keyfeatures key-bg-2">
+                            <img src="profile-assets/icons/service-2.svg" class="img-fluid d-block mx-auto" alt="AI & Automation Solutions">
+                            <h3 class="head fs-mob-20">AI & Automation Solutions</h3>
+                            <p class="para fs-mob-16">AI/ML integration, predictive analytics, and workflow automation.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-keyfeatures key-bg-3">
+                            <img src="profile-assets/icons/service-3.svg" class="img-fluid d-block mx-auto" alt="Scalable Talent">
+                            <h3 class="head fs-mob-20">Scalable Talent</h3>
+                            <p class="para fs-mob-16">Staff augmentation and global delivery teams tailored to your roadmap.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Key features end -->
+
+
+        <!-- Industry we serve start -->
+        <section class="industry-section sec-py">
+            <div class="container-fluid custom-container">
+                <h2 class="common-heading middle">Industries We Serve</h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/health.svg" alt="Health">
+                            </div>
+                            <h3 class="head fs-mob-20">HealthTech</h3>
+                            <p class="para fs-mob-16">Telehealth, AI diagnostics in low-connectivity and compliance-heavy environments.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/fintech.svg" alt="FinTech">
+                            </div>
+                            <h3 class="head fs-mob-20">FinTech</h3>
+                            <p class="para fs-mob-16">Digital lending, payments, secure transaction systems.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/edtech.svg" alt="EdTech">
+                            </div>
+                            <h3 class="head fs-mob-20">EdTech</h3>
+                            <p class="para fs-mob-16">E-learning platforms, virtual classrooms, LMS solutions, and digital learning tools.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/logistic.svg" alt="Logistics & Mobility">
+                            </div>
+                            <h3 class="head fs-mob-20">Logistics & Mobility</h3>
+                            <p class="para fs-mob-16">Fleet tracking, last-mile logistics, and geofencing.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/saas.svg" alt="SaaS & Hospitality">
+                            </div>
+                            <h3 class="head fs-mob-20">SaaS & Hospitality</h3>
+                            <p class="para fs-mob-16">API integrations, multi-tenant platforms, booking/CRM/PMS solutions.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="each-industry">
+                            <div class="img-div">
+                                <img src="profile-assets/icons/non-profit.svg" alt="Non Profit">
+                            </div>
+                            <h3 class="head fs-mob-20">Non‑Profit</h3>
+                            <p class="para fs-mob-16">Donor management, impact reporting, and grant portals for mission-driven organizations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Industry we serve end -->
+
+        <!-- All stats start-->
+        <section class="all-stats-section sec-py">
+            <img src="profile-assets/bg-map.png" class="img-fluid bg-map" alt="BG Map">
+            <div class="container-fluid custom-container position-relative z-1">
+                <h2 class="stats-heading fs-mob-26">Global Footprint</h2>
+                <div class="hero-stats">
+                    <div>
+                        <p class="para-1">Clients Served</p>
+                        <p class="para-2">500+</p>
+                    </div>
+                    <div>
+                        <p class="para-1">Countries</p>
+                        <p class="para-2">20+</p>
+                    </div>
+                    <div>
+                        <p class="para-1">Projects Delivered</p>
+                        <p class="para-2">200+</p>
+                    </div>
+                    <div>
+                        <p class="para-1">Industries Served</p>
+                        <p class="para-2">30+</p>
+                    </div>
+                </div>
+                <div class="stats-bottom-div">
+                    <div>
+
+                        <p class="office-para-1">Offices & Hubs</p>
+                        <p class="office-para-2">India, USA, Kenya, UAE</p>
+                    </div>
+
+                    <div>
+
+                        <p class="office-para-1">Regional Growth</p>
+                        <p class="office-para-2">~40% APAC client increase this year</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- All stats end-->
+
+
+        <!-- Why Epixel start -->
+        <section class="why-epixel-section sec-py sec-bg">
+            <div class="container-fluid custom-container">
+
+                <div class="row">
+                    <div class="col-lg-5 pe-0 pe-lg-5 d-none d-md-block">
+                        <img src="profile-assets/why-eps.png" class="img-fluid d-block mt-4 mt-lg-0 mx-auto why-eps-img" alt="Result">
+                    </div>
+                    <div class="col-lg-7">
+                        <h2 class="common-heading mb-4 text-center text-lg-left">Why Partners Choose EPixelSoft</h2>
+                        <p class="head-para text-center text-md-start fs-mob-18 mb-5">The impact of the digital reporting toolkit was immediate and measurable:</p>
+
+                        <ul class="result-list">
+                            <li>
+                                <h3 class="fs-mob-18">Business-First Approach</h3>
+                                <p class="fs-mob-16">We design technology that solves real operational challenges.</p>
+                            </li>
+                            <li>
+                                <h3 class="fs-mob-18">Reliability at Scale</h3>
+                                <p class="fs-mob-16">Maintained 90%+ uptime across the last 50 deployments.</p>
+                            </li>
+                            <li>
+                                <h3 class="fs-mob-18">End-to-End Capability</h3>
+                                <p class="fs-mob-16">From design and development to deployment and post-launch support.</p>
+                            </li>
+                            <li>
+                                <h3 class="fs-mob-18">Speed & Agility</h3>
+                                <p class="fs-mob-16">MVPs delivered in an average of 8 weeks with a flexible engagement model.</p>
+                            </li>
+                            <li>
+                                <h3 class="fs-mob-18">Global Compliance Expertise</h3>
+                                <p class="fs-mob-16">Local compliance experts across 4 continents.</p>
+                            </li>
+                        </ul>
+
+                        <div class="why-eps-bottom">
+                            <p class="fs-mob-18">"EPixelSoft’s agile delivery enabled us to launch in record time with zero downtime."</p>
+                            <label class="fs-mob-16">— CTO, HealthTech Startup</label>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- Why Epixel end -->
+
+
+        <!-- Selected Highlights start -->
+        <section class="techstack-section sec-py">
+            <div class="container-fluid custom-container">
+                <h2 class="common-heading middle">Selected Highlights</h2>
+                <div class="row justify-content-center">
+                    <div class="row justify-content-center">
+                        <div class="col-md-6 mb-4">
+                            <div class="each-tech">
+                                <h3 class="head fs-mob-20">Telehealth in Africa</h3>
+                                <p class="para fs-mob-16">Reduced consult start time from 3+ minutes to under 30 seconds; uptime exceeded 90% — County council in East Africa (Public Health).</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="each-tech">
+                                <h3 class="head fs-mob-20">Wealth Management SaaS</h3>
+                                <p class="para fs-mob-16">Automated complex financial simulations, cutting advisor manual processing by 80% — Wealth management firm in North America.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="each-tech">
+                                <h3 class="head fs-mob-20">EdTech Platform</h3>
+                                <p class="para fs-mob-16">Delivered an offline-first LMS for 200+ rural schools, ensuring continuity of learning — Government program in rural India.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="each-tech">
+                                <h3 class="head fs-mob-20">Fleet Automation</h3>
+                                <p class="para fs-mob-16">Enabled real-time tracking and geofencing for a fleet of 1,500+ vehicles, improving dispatch efficiency by 25% — Logistics provider in UAE.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Selected Highlights end -->
+
+        <!-- Cta start -->
+        <section class="cta-section sec-py">
+            <div class="container-fluid custom-container">
+                <h3 class="head fs-mob-30">Ready to Elevate Your Digital Strategy?</h3>
+                <p class="para fs-mob-18">Let's explore your goals in a free 15-minute discovery session or pilot assessment.</p>
+                <a href="https://calendly.com/epixelsoft/discovery-meeting" target="_blank" class="cta-btn"><svg xmlns="http://www.w3.org/2000/svg" width="33" height="32" viewBox="0 0 33 32" fill="none">
+                        <path d="M21.8333 2.66406V7.9974M11.1667 2.66406V7.9974M28.5 15.9974C28.5 10.9694 28.5 8.45473 26.9373 6.8934C25.3747 5.33206 22.8613 5.33073 17.8333 5.33073H15.1667C10.1387 5.33073 7.624 5.33073 6.06267 6.8934C4.50133 8.45606 4.5 10.9694 4.5 15.9974V18.6641C4.5 23.6921 4.5 26.2067 6.06267 27.7681C7.62533 29.3294 10.1387 29.3307 15.1667 29.3307M4.5 13.3307H28.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M24.8547 24.9321L23.1654 23.9974V21.6867M28.4987 23.9974C28.4987 25.4119 27.9368 26.7684 26.9366 27.7686C25.9364 28.7688 24.5799 29.3307 23.1654 29.3307C21.7509 29.3307 20.3943 28.7688 19.3941 27.7686C18.3939 26.7684 17.832 25.4119 17.832 23.9974C17.832 22.5829 18.3939 21.2264 19.3941 20.2262C20.3943 19.226 21.7509 18.6641 23.1654 18.6641C24.5799 18.6641 25.9364 19.226 26.9366 20.2262C27.9368 21.2264 28.4987 22.5829 28.4987 23.9974Z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Book Free Discovery Session
+                </a>
+
+            </div>
+
+        </section>
+        <!-- Cta end -->
+
+        <!-- Footer  start-->
+        <footer class="footer-section">
+            <img src="profile-assets/logo.png" alt="EPixelSoft Logo" class="footer-logo">
+            <p class="footer-text" style="margin-top: 8px;">Powered by EPixelSoft | <a href="https://www.epixelsoft.com" target="_blank">www.epixelsoft.com</a></p>
+        </footer>
+        <!-- Footer end -->
+
+
+        <!-- JS Links Start -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+        <!-- JS Links End -->
+    </body>
+</html>

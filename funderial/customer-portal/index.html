@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login</title>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+    </head>
+
+    <body>
+        <section class="auth-area">
+            <div class="container-fluid p-lg-0">
+                <div class="row p-lg-0">
+                    <div class="col-lg-6 p-lg-0 d-none d-lg-block position-relative">
+                        <div class="auth-left-overlay">
+                            <p class="head">Welcome Back</p>
+                            <p class="para">Great to see you- let’s move your business forward together</p>
+                        </div>
+                        <img src="assets/images/auth-left-img.png" class="img-fluid auth-left-img" alt="Login">
+                    </div>
+
+                    <div class="col-lg-6 p-lg-5 auth-right-scroll-col">
+                        <div class="auth-right">
+                            <img src="assets/images/logo.svg" width="210" height="50" class="img-fluid logo" alt="Logo">
+                            <div>
+                                <h1 class="auth-head fs-mob-30">Login</h1>
+                                <p class="auth-para fs-mob-16">Enter your mobile number</p>
+                            </div>
+                            <div class="form-area">
+                                <div class="each-input-div phone">
+                                    <input type="text" class="form-control" placeholder="Enter mobile number">
+                                    <p class="inp-error">Phone number does not exist</p>
+                                </div>
+                                <button type="submit" onclick="window.location.href = 'otp-verification.html';" class="auth-btn">Send OTP</button>
+                            </div>
+                            <label class="privacy-label">Data Privacy & Security Guaranteed</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

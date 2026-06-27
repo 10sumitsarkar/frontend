@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,400&display=swap"
+        rel="stylesheet">
+    <title>My Account</title>
+</head>
+
+<body>
+    <!-- Navbar Area Start -->
+    <nav class="navbar-main">
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="add-customer.html">
+                <div>
+                    <img src="../images/logo/logo-white.svg" alt="Logo">
+                </div>
+            </a>
+            <div class="nav-share-pro-div">
+                <div class="nav-pro-btn-div">
+                    <div class="user-icon-div"><img src="../images/icons/nav-user.svg" alt="User" class="img-fluid"></div>
+                    <div class="user-name-div">Daniel Eaker </div>
+
+                    <div class="nav-pro-dropdown">
+                        <div class="nav-pro-dropdown-top">
+                            <div class="nav-pro-dropdown-img-name">
+                                <div class="profile-img-div"><img src="../images/icons/user-large.png" alt="user"
+                                        class="img-fluid"></div>
+                                <div>
+                                    <p class="profile-name">Daniel Eaker</p>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="nav-pro-dropdown-list">
+                            <li><a href="my-account.html"><img src="../images/icons/profile-drop-user.svg" alt="User">My
+                                    Account</a></li>
+                           
+                            <li><a href="index.html"><img src="../images/icons/profile-drop-logout.svg" alt="Logout">Log
+                                    Out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Area Start -->
+    <section class="my-account-main-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 offset-lg-3">
+                    <div class="my-account-area-div">
+                        <div class="my-account-heading">
+                            My account
+                        </div>
+                        <div class="my-account-inner-div">
+                            <form action="javascript:void(0)">
+
+
+                                <div class="profile-img-div">
+                                    <div class="profile-img-innerdiv">
+                                        <img src="../images/pro-img.png" alt="User" id="proImage" class="img-fluid">
+                                        <input accept="image/*" type='file' id="imgInp" hidden />
+                                    </div>
+                                    <label for="imgInp">
+                                        <img src="../images/icons/pro-edit-icon.svg" alt="Edit Profile Image" class="img-fluid">
+                                    </label>
+                                </div>
+                                <h3>My information</h3>
+                                <div class="dashboard-middle-each-inputs">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" placeholder="Enter your business name"
+                                        value="Daniel Eaker" required>
+                                </div>
+                                <div class="dashboard-middle-each-inputs">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="text" id="phone" placeholder="Enter your Phone number"
+                                        value="+649124536577" required>
+                                    <!-- for showing error make condition with 'error-or-suggetion' class -->
+                                    <p class="error-or-suggetion">You can only change your phone once every 3 days</p>
+                                </div>
+                                <div class="dashboard-middle-each-inputs">
+                                    <label for="email">Email (Optional)</label>
+                                    <input type="text" id="email" placeholder="Enter your business email"
+                                        value="hotelblue@gmail.com" required>
+                                    <!-- for showing error make condition with 'error-or-suggetion' class -->
+                                    <p class="error-or-suggetion">You can only change your email once every 3 days</p>
+                                </div>                               
+                               
+                                <a href="javascript:void(0)" type="submit" class="save-details-btn">Save details</a>
+                            </form>
+
+                            <div class="my-acount-each-section">
+                                <h3>Business custom links & whatsapp</h3>
+                                <a href="custom-links.html" class="view-links-btn">View</a>
+                            </div>
+                            <div class="my-acount-each-section">
+                                <h3>Delete Account</h3>
+                                <a href="javascript:void(0)" class="account-delete-btn" data-bs-toggle="modal"
+                                    data-bs-target="#deleteLink">Delete account</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Div -->
+    <footer class="footer-main">© 2023 ReviewMe. All Rights Reserved.</footer>
+    <!-- Footer Div -->
+
+    <!-- Modal Area Start -->
+    <div class="modal fade link-delete-modal" id="deleteLink" tabindex="-1" aria-labelledby="deleteLinkLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <img src="../images/icons/modal-close-btn.svg" alt="Close" data-bs-dismiss="modal" aria-label="Close">
+                </div>
+                <div class="modal-body">
+                    <img src="../images/icons/modal-delete.svg" alt="Delete" class="img-fluid modal-delete-img">
+                    <p class="delete-warning-message">Are you sure you want to delete your account permanently? </p>
+                    <div class="yes-close-btn-div">
+                        <a href="javascript:void(0)" class="yes-btn">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10.25 2.75H2.75V13.25H13.25V9.75" stroke="#333333" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M5.75 7.75L8.25 10.25L14.25 3.75" stroke="#333333" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            Yes
+                        </a>
+                        <a href="javascript:void(0)" class="no-btn" data-bs-dismiss="modal" aria-label="Close">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.5 2.75H2.75V13.25H13.25V7.5" stroke="#006A92" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M13.173 2.66939L9.34155 6.90943C8.80589 7.50221 8.82887 8.41083 9.39382 8.97577L10.9835 10.5654C11.0991 10.6811 11.0991 10.8686 10.9835 10.9843C10.8679 11.0998 10.6806 11.0999 10.5649 10.9846L9.01016 9.43419C8.42413 8.84981 7.47554 8.85048 6.89034 9.43569L5.34614 10.9799C5.2285 11.0975 5.03776 11.0975 4.92012 10.9799C4.80248 10.8622 4.80248 10.6715 4.92012 10.5539L6.46331 9.01066C7.0491 8.42487 7.0491 7.47513 6.46332 6.88934L4.92012 5.34614C4.80248 5.2285 4.80248 5.03776 4.92012 4.92012C5.03776 4.80248 5.2285 4.80248 5.34614 4.92012L6.8709 6.44488C7.46738 7.04136 8.43824 7.02886 9.01917 6.41723L12.857 2.3766C12.9404 2.28876 13.0799 2.28696 13.1655 2.37263C13.2467 2.45376 13.25 2.58426 13.173 2.66939Z"
+                                    stroke="#006A92" />
+                            </svg>
+                            No
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Area End -->
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/jquery.min.js"></script>
+
+    <script>
+        // Change Image with Preview start
+        imgInp.onchange = evt => {
+  const [file] = imgInp.files
+  if (file) {
+    proImage.src = URL.createObjectURL(file)
+  }
+}
+        // Change Image with Preview end
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,299 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box !important;
+}
+* button:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+* a {
+    text-decoration: none;
+}
+:root {
+    --white-clr: #ffff;
+    --common-black-clr: #000000;
+}
+/*-- --------------------------
+       Splash page css
+------------------------------*/
+.splash_main_div {
+    background: url('../images/other-images/Splash.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.splash_main_div_inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.splash_para p {
+    font-family: 'Sarpanch', sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--white-clr);
+}
+.splash_para p span {
+    font-size: 48px;
+    font-weight: 700;
+}
+/*-- --------------------------
+       Splash page css
+------------------------------*/
+/*-- --------------------------
+      Login page css
+------------------------------*/
+.login_para {
+    font-size: 24px !important;
+    font-weight: 600;
+    color: var(--common-black-clr);
+}
+.login_full_input {
+    text-align: left;
+    margin-top: 5rem;
+}
+.login_input_field {
+    background: #F1F1F1;
+    border-radius: 22.5px;
+    padding: 0.5rem 1rem;
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.login_input_field:focus-within div svg path {
+    fill: #000000;
+}
+.login_input_field input {
+    padding: 0.3rem 0.5rem;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    background: #F1F1F1;
+    text-align: center;
+}
+.login_input_field input:focus {
+    border: none;
+    box-shadow: none;
+    outline: none;
+    background: #F1F1F1;
+}
+.login_input_field input::placeholder {
+    color: #A8A8A8;
+}
+.login_label {
+    font-size: 14px;
+    font-weight: 400;
+    color: #3F3D56;
+    margin: 0.5rem 0;
+}
+.login_btn .btn {
+    background: #F1F1F1;
+    border-radius: 22.5px;
+    margin-top: 2rem;
+    padding: 0.7rem 0.5rem;
+}
+.login_btn .btn:hover {
+    background: #4964D8;
+    color: var(--white-clr) !important;
+}
+/*-- --------------------------
+      Login page css
+------------------------------*/
+/*-- --------------------------
+      Login page with otp css
+------------------------------*/
+.otp_inputs input {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    border: none;
+    background: #F1F1F1;
+    border-radius: 10px;
+}
+.otp_inputs input:focus {
+    border: none;
+    outline: none;
+}
+/*-- --------------------------
+      Login page with otp css
+------------------------------*/
+/*-- --------------------------
+     Dashboard page css
+------------------------------*/
+.dashboard_top_div {
+    background: #4964D8;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+.dashboard_top_para p {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--white-clr);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.dashboard_name {
+    font-size: 18px;
+    font-weight: 400;
+    color: #3F3D56;
+}
+.dashboard_name span {
+    font-weight: 700;
+}
+.dashboard_card {
+    background: #FFFFFF;
+    border: 1px solid #3F3D56;
+    border-radius: 10px;
+    padding: 1rem 0;
+    margin-top: 1rem;
+}
+.dashboard_card:hover {
+    background: #FFFFFF;
+    border: 1px solid #4964D8;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.dashboard_card p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #3F3D56;
+    margin-top: 1rem;
+}
+/*-- --------------------------
+     Dashbvoard page css
+------------------------------*/
+/*-- --------------------------
+     New trip page css
+------------------------------*/
+.overflow-x-hidden {
+    overflow-x: hidden;
+}
+.back_btn {
+    position: absolute;
+    top: 70%;
+    cursor: pointer;
+}
+.new_trip_user_img {
+    width: 50px;
+    height: 50px;
+    width: 100%;
+}
+.new_trip_user_img div {
+    display: flex;
+    justify-content: center;
+}
+.new_trip_para p {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #3F3D56;
+}
+.newtrip_second_div {
+    margin: 2rem 0 0.7rem 0;
+    overflow-x: hidden;
+}
+.border-bottom {
+    border-bottom: 1px solid #E1E0F8;
+}
+.new-trip-timing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.new-trip-timing div span {
+    font-size: 16px;
+    font-weight: 400;
+    color: #3F3D56;
+    margin-top: 6rem;
+}
+.new_trip_btn .btn {
+    background: #F1F1F1;
+    border-radius: 22.5px;
+    margin-top: 1rem;
+    padding: 0.5rem 0.5rem;
+}
+.new_trip_btn .btn:hover {
+    background: #FFAF2A;
+    color: var(--white-clr) !important;
+}
+/*-- --------------------------
+     New trip page css
+------------------------------*/
+/*-- --------------------------
+     Submitted trip page css
+------------------------------*/
+.submitted_trip_card {
+    background: #FFFFFF;
+    border: 1px solid #3F3D56;
+    border-radius: 10px;
+    padding: 1.5rem 0;
+    margin: 0.5rem 0;
+}
+.sub_card_text p{
+margin: 0;
+padding: 0;
+}
+.sub_card_text1{
+    font-size: 18px;
+    font-weight: 400;
+    color: #3F3D56;
+}
+.sub_card_text2{
+    font-size: 20px;
+    font-weight: 600;
+    color: #3F3D56;
+    
+}
+.footer-bg {
+    background: #4964D8;
+    padding: 1rem 0;
+    height: 65px;
+    border-radius: 15px 15px 0 0;
+}
+.footer-txt {
+    color: var(--white-clr);
+    font-size: 12px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.clock-in-btn .btn{
+background: transparent;
+border: 1px solid #4964D8;
+}
+.clock-in-btn .btn{
+    background: transparent;
+    border: 1px solid #4964D8;
+    padding: 1rem 0;
+    border-radius: 22.5px;
+    color: #4964D8;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .clock-in-btn .btn:hover{
+border: 1px solid blue;
+    }
+    .modal-header{
+      border: none;
+    }
+/*-- --------------------------
+     Submitted trip page css
+------------------------------*/

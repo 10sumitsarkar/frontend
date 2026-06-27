@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/logo/favicon.png">
+    <link rel="stylesheet"
+        href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <title>Post Event</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-main navbar-expand-md nav-main-section2">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="images/logo/logo.png" alt="Logo" class="img-fluid"
+                    width="60" height="60"></a>
+            <div class="mob-bar-and-pro-img-div">
+                <button class="navbar-toggler mob-nav-bar-btn" type="button">
+                    <svg id="mobBars" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13 21V17H22V21H13ZM9 7V3H22L22 7L9 7ZM3 14V10L22 10V14L3 14Z" fill="#fff" />
+                    </svg>
+                </button>
+                <button class="btn mob-nav-pro navbar-toggler">
+                    <div class="nav-pro-img">
+                        <img src="images/user-image.png" alt="Profile Image">
+                    </div>
+                    <div class="nav-dropdown-main-div">
+                        <div class="nav-dropdown-inner-div">
+                            <ul>
+                                <li>
+                                    <p>Hi, Allen Pikazi!</p>
+                                </li>
+
+                                <li><a href="javascript:void(0)"><img src="images/icons/nav-jov-appiled.svg"
+                                            alt="Job Applied">Jobs
+                                        Applied
+                                    </a></li>
+
+                                <li><a href="javascript:void(0)"><img src="images/icons/change-password.svg"
+                                            alt="Change Password">Change Password
+                                    </a></li>
+
+                                <li><a href="javascript:void(0)"><img src="images/icons/edit-profile.svg"
+                                            alt="Change Password">Edit
+                                        Profile
+                                    </a></li>
+
+                                <li><a href="javascript:void(0)"><img src="images/icons/logout.svg"
+                                            alt="Change Password">Logout
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"> Jobs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html">Courses</a>
+                    </li>
+
+                    <li class="nav-item nav-pro-li">
+                        <div class="nav-pro-img">
+                            <img src="images/user-image.png" alt="Profile Image">
+                        </div>
+                        <div class="nav-user-name">
+                            Allen
+                            <img src="images/icons/nav-dropdown.svg" alt="Arrow" class="img-fluid">
+                        </div>
+
+                        <div class="nav-dropdown-main-div">
+                            <div class="nav-dropdown-inner-div">
+                                <ul>
+                                    <li>
+                                        <p>Hi, Allen Pikazi!</p>
+                                    </li>
+
+                                    <li><a href="user-profile.html"><img src="images/icons/nav-jov-appiled.svg"
+                                                alt="Job Applied">Jobs
+                                            Applied
+                                        </a></li>
+
+                                    <li><a href="posted-jobs.html"><img src="images/icons/nav-posted-jobs.svg"
+                                                alt="Job Applied">Jobs
+                                            Posted
+                                        </a></li>
+
+                                    <li><a href="change-password.html"><img src="images/icons/change-password.svg"
+                                                alt="Change Password">Change Password
+                                        </a></li>
+
+                                    <li><a href="my-profile.html"><img src="images/icons/edit-profile.svg"
+                                                alt="Change Password">Edit
+                                            Profile
+                                        </a></li>
+
+                                    <li><a href="events.html"><img src="images/icons/logout.svg"
+                                                alt="Change Password">Logout
+                                        </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- mobile menu start -->
+    <div class="mob-navbar" id="mobNavbar">
+        <div class="mob-navbar-top">
+            <a target="_blank" href="javascript:void(0)" class="navbar-brand p-0">
+                <img src="images/logo/logo.png" class="img-fluid" alt="Logo">
+            </a>
+            <img src="images/icons/nav-close.svg" alt="Close" id="closeNavbar">
+        </div>
+
+        <ul class="navbar-nav mob-navbar-ul">
+            <li class="nav-item"><a target="_blank" href="index.html" class="nav-link">Jobs</a></li>
+            <li class="nav-item"><a target="_blank" href="events.html" class="nav-link">Events</a></li>
+            <li class="nav-item"><a target="_blank" href="courses.html" class="nav-link">Courses</a></li>
+        </ul>
+    </div>
+    <!-- mobile menu end -->
+
+    <section class="job-post-main-section">
+        <div class="container">
+            <div class="posted-tabs-main-div">
+                <a href="post-job.html">
+                    <div>
+                        <img src="images/icons/post-job.svg" alt="Post Job">
+                        Post Job
+                    </div>
+                </a>
+                <a href="post-job.html">
+                    <div class="active">
+                        <img src="images/icons/post-event.svg" alt="Post Event">
+                        Post Event
+                    </div>
+                </a>
+                <a href="post-course.html">
+                    <div>
+                        <img src="images/icons/post-course.svg" alt="Post Course">
+                        Post Course
+                    </div>
+                </a>
+            </div>
+            <div class="row">
+                <div class="col-md-8">
+                    <p class="post-pages-heading">Event Type</p>
+                    <div class="mt-4 type-radio-div">
+                        <div class="each-radio-div">
+                            <input type="radio" id="online" name="type" hidden>
+                            <label for="online" class="radio-label"></label>
+                            <label for="online">Online</label>
+                        </div>
+                        <div class="each-radio-div">
+                            <input type="radio" id="inPerson" name="type" hidden>
+                            <label for="inPerson" class="radio-label"></label>
+                            <label for="inPerson">In Person</label>
+                        </div>
+                    </div>
+                    <p class="post-pages-heading">Event Information</p>
+                    <div class="row pe-lg-5 me-0 me-lg-5">
+                        <div class="col-md-12 mt-4">
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="text" id="jobTitle">
+                                <label for="jobTitle">Event Title</label>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12 mt-4">
+                            <label for="salary" class="formlabel">Event Description</label>
+                            <textarea class="editor1">
+                              </textarea>
+                        </div>
+
+                        <div class="col-md-12 mt-4">
+                            <label for="eventLinkUrl" class="formlabel">Event Link or URL</label>
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="text" id="eventLinkUrl" placeholder="www.example.com">
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <label for="startDate" class="formlabel">Start Date & Time</label>
+                            <div class="each-animatted-input-div mt-0">
+                                <label for="startDate" class="date-icon-label"><img
+                                        src="images/icons/date-picker-icon.svg" alt="Date"></label>
+                                <input type="text" name="datetimes" id="startDate" />
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <label for="endDate" class="formlabel">End Date & Time</label>
+                            <div class="each-animatted-input-div mt-0">
+                                <label for="endDate" class="date-icon-label"><img
+                                        src="images/icons/date-picker-icon.svg" alt="Date"></label>
+                                <input type="text" name="datetimes" id="endDate" />
+
+                            </div>
+                        </div>
+                        <p class="post-pages-heading">Location of Event</p>
+                        <div class="row pe-lg-5 me-0 me-lg-5">
+                            <div class="col-md-12 mt-4">
+                                <label for="eventLocation" class="formlabel">Event Location</label>
+                                <div class="each-animatted-input-div mt-0">
+                                    <input type="text" id="eventLocation" placeholder="Address">
+                                </div>
+                            </div>
+                            <div class="col-md-4 mt-4">
+                                <label for="ticketPrice" class="formlabel">&nbsp;</label>
+                                <div class="each-animatted-input-div mt-0">
+                                    <input type="text" id="city">
+                                    <label for="city">City</label>
+                                </div>
+                            </div>
+                            <div class="col-md-5 mt-4">
+                                <label for="country" class="formlabel">Select Country</label>
+                                <div class="select-menu options-main-div">
+                                    <div class="select-btn">
+                                        <input type="text" class="sBtn-text" id="country" value="" placeholder="Country" readonly>
+                                        <i><img src="images/icons/select-drop-arrow.svg" alt="Chevron"></i>
+                                    </div>
+                                    <ul class="options py-0">
+                                        <li class="select-search-inp-li"><input type="text" class="filter-input"></li>
+                                        <li class="option" value="Afghanistan">
+                                            <span class="option-text">Afghanistan</span>
+                                        </li>
+                                        <li class="option" value="Åland Islands">
+                                            <span class="option-text">Åland Islands</span>
+                                        </li>
+                                        <li class="option" value="Albania">
+                                            <span class="option-text">Albania</span>
+                                        </li>
+                                        <li class="option" value="Algeria">
+                                            <span class="option-text">Algeria</span>
+                                        </li>
+                                        <li class="option" value="American Samoa">
+                                            <span class="option-text">American Samoa</span>
+                                        </li>
+                                        <li class="option" value="Andorra">
+                                            <span class="option-text">Andorra</span>
+                                        </li>
+                                        <li class="option" value="Angola">
+                                            <span class="option-text">Angola</span>
+                                        </li>
+                                        <li class="option" value="Anguilla">
+                                            <span class="option-text">Anguilla</span>
+                                        </li>
+                                        <li class="option" value="Antarctica">
+                                            <span class="option-text">Antarctica</span>
+                                        </li>
+                                        <li class="option" value="Antigua and Barbuda">
+                                            <span class="option-text">Antigua and Barbuda</span>
+                                        </li>
+                                        <li class="option" value="Argentina">
+                                            <span class="option-text">Argentina</span>
+                                        </li>
+                                        <li class="option" value="Armenia">
+                                            <span class="option-text">Armenia</span>
+                                        </li>
+                                        <li class="option" value="Aruba">
+                                            <span class="option-text">Aruba</span>
+                                        </li>
+                                        <li class="option" value="Australia">
+                                            <span class="option-text">Australia</span>
+                                        </li>
+                                        <li class="option" value="Austria">
+                                            <span class="option-text">Austria</span>
+                                        </li>
+                                        <li class="option" value="Azerbaijan">
+                                            <span class="option-text">Azerbaijan</span>
+                                        </li>
+                                        <li class="option" value="Bahamas">
+                                            <span class="option-text">Bahamas</span>
+                                        </li>
+                                        <li class="option" value="Bahrain">
+                                            <span class="option-text">Bahrain</span>
+                                        </li>
+                                        <li class="option" value="Bangladesh">
+                                            <span class="option-text">Bangladesh</span>
+                                        </li>
+                                        <li class="option" value="Barbados">
+                                            <span class="option-text">Barbados</span>
+                                        </li>
+                                        <li class="option" value="Belarus">
+                                            <span class="option-text">Belarus</span>
+                                        </li>
+                                        <li class="option" value="Belgium">
+                                            <span class="option-text">Belgium</span>
+                                        </li>
+                                        <li class="option" value="Belize">
+                                            <span class="option-text">Belize</span>
+                                        </li>
+                                        <li class="option" value="Benin">
+                                            <span class="option-text">Benin</span>
+                                        </li>
+                                        <li class="option" value="Bermuda">
+                                            <span class="option-text">Bermuda</span>
+                                        </li>
+                                        <li class="option" value="Bhutan">
+                                            <span class="option-text">Bhutan</span>
+                                        </li>
+                                        <li class="option" value="Bolivia">
+                                            <span class="option-text">Bolivia</span>
+                                        </li>
+                                        <li class="option" value="Bosnia and Herzegovina">
+                                            <span class="option-text">Bosnia and Herzegovina</span>
+                                        </li>
+                                        <li class="option" value="Botswana">
+                                            <span class="option-text">Botswana</span>
+                                        </li>
+                                        <li class="option" value="Bouvet Island">
+                                            <span class="option-text">Bouvet Island</span>
+                                        </li>
+                                        <li class="option" value="Brazil">
+                                            <span class="option-text">Brazil</span>
+                                        </li>
+                                        <li class="option" value="British Indian Ocean Territory">
+                                            <span class="option-text">British Indian Ocean Territory</span>
+                                        </li>
+                                        <li class="option" value="Brunei Darussalam">
+                                            <span class="option-text">Brunei Darussalam</span>
+                                        </li>
+                                        <li class="option" value="Bulgaria">
+                                            <span class="option-text">Bulgaria</span>
+                                        </li>
+                                        <li class="option" value="Burkina Faso">
+                                            <span class="option-text">Burkina Faso</span>
+                                        </li>
+                                        <li class="option" value="Burundi">
+                                            <span class="option-text">Burundi</span>
+                                        </li>
+                                        <li class="option" value="Cambodia">
+                                            <span class="option-text">Cambodia</span>
+                                        </li>
+                                        <li class="option" value="Cameroon">
+                                            <span class="option-text">Cameroon</span>
+                                        </li>
+                                        <li class="option" value="Canada">
+                                            <span class="option-text">Canada</span>
+                                        </li>
+                                        <li class="option" value="Cape Verde">
+                                            <span class="option-text">Cape Verde</span>
+                                        </li>
+                                        <li class="option" value="Cayman Islands">
+                                            <span class="option-text">Cayman Islands</span>
+                                        </li>
+                                        <li class="option" value="Central African Republic">
+                                            <span class="option-text">Central African Republic</span>
+                                        </li>
+                                        <li class="option" value="Chad">
+                                            <span class="option-text">Chad</span>
+                                        </li>
+                                        <li class="option" value="Chile">
+                                            <span class="option-text">Chile</span>
+                                        </li>
+                                        <li class="option" value="China">
+                                            <span class="option-text">China</span>
+                                        </li>
+                                        <li class="option" value="Christmas Island">
+                                            <span class="option-text">Christmas Island</span>
+                                        </li>
+                                        <li class="option" value="Cocos (Keeling) Islands">
+                                            <span class="option-text">Cocos (Keeling) Islands</span>
+                                        </li>
+                                        <li class="option" value="Colombia">
+                                            <span class="option-text">Colombia</span>
+                                        </li>
+                                        <li class="option" value="Comoros">
+                                            <span class="option-text">Comoros</span>
+                                        </li>
+                                        <li class="option" value="Congo">
+                                            <span class="option-text">Congo</span>
+                                        </li>
+                                        <li class="option" value="Congo, The Democratic Republic of The">
+                                            <span class="option-text">Congo, The Democratic Republic of The</span>
+                                        </li>
+                                        <li class="option" value="Cook Islands">
+                                            <span class="option-text">Cook Islands</span>
+                                        </li>
+                                        <li class="option" value="Costa Rica">
+                                            <span class="option-text">Costa Rica</span>
+                                        </li>
+                                        <li class="option" value="Cote D'ivoire">
+                                            <span class="option-text">Cote D'ivoire</span>
+                                        </li>
+                                        <li class="option" value="Croatia">
+                                            <span class="option-text">Croatia</span>
+                                        </li>
+                                        <li class="option" value="Cuba">
+                                            <span class="option-text">Cuba</span>
+                                        </li>
+                                        <li class="option" value="Cyprus">
+                                            <span class="option-text">Cyprus</span>
+                                        </li>
+                                        <li class="option" value="Czech Republic">
+                                            <span class="option-text">Czech Republic</span>
+                                        </li>
+                                        <li class="option" value="Denmark">
+                                            <span class="option-text">Denmark</span>
+                                        </li>
+                                        <li class="option" value="Djibouti">
+                                            <span class="option-text">Djibouti</span>
+                                        </li>
+                                        <li class="option" value="Dominica">
+                                            <span class="option-text">Dominica</span>
+                                        </li>
+                                        <li class="option" value="Dominican Republic">
+                                            <span class="option-text">Dominican Republic</span>
+                                        </li>
+                                        <li class="option" value="Ecuador">
+                                            <span class="option-text">Ecuador</span>
+                                        </li>
+                                        <li class="option" value="Egypt">
+                                            <span class="option-text">Egypt</span>
+                                        </li>
+                                        <li class="option" value="El Salvador">
+                                            <span class="option-text">El Salvador</span>
+                                        </li>
+                                        <li class="option" value="Equatorial Guinea">
+                                            <span class="option-text">Equatorial Guinea</span>
+                                        </li>
+                                        <li class="option" value="Eritrea">
+                                            <span class="option-text">Eritrea</span>
+                                        </li>
+                                        <li class="option" value="Estonia">
+                                            <span class="option-text">Estonia</span>
+                                        </li>
+                                        <li class="option" value="Ethiopia">
+                                            <span class="option-text">Ethiopia</span>
+                                        </li>
+                                        <li class="option" value="Falkland Islands (Malvinas)">
+                                            <span class="option-text">Falkland Islands (Malvinas)</span>
+                                        </li>
+                                        <li class="option" value="Faroe Islands">
+                                            <span class="option-text">Faroe Islands</span>
+                                        </li>
+                                        <li class="option" value="Fiji">
+                                            <span class="option-text">Fiji</span>
+                                        </li>
+                                        <li class="option" value="Finland">
+                                            <span class="option-text">Finland</span>
+                                        </li>
+                                        <li class="option" value="France">
+                                            <span class="option-text">France</span>
+                                        </li>
+                                        <li class="option" value="French Guiana">
+                                            <span class="option-text">French Guiana</span>
+                                        </li>
+                                        <li class="option" value="French Polynesia">
+                                            <span class="option-text">French Polynesia</span>
+                                        </li>
+                                        <li class="option" value="French Southern Territories">
+                                            <span class="option-text">French Southern Territories</span>
+                                        </li>
+                                        <li class="option" value="Gabon">
+                                            <span class="option-text">Gabon</span>
+                                        </li>
+                                        <li class="option" value="Gambia">
+                                            <span class="option-text">Gambia</span>
+                                        </li>
+                                        <li class="option" value="Georgia">
+                                            <span class="option-text">Georgia</span>
+                                        </li>
+                                        <li class="option" value="Germany">
+                                            <span class="option-text">Germany</span>
+                                        </li>
+                                        <li class="option" value="Ghana">
+                                            <span class="option-text">Ghana</span>
+                                        </li>
+                                        <li class="option" value="Gibraltar">
+                                            <span class="option-text">Gibraltar</span>
+                                        </li>
+                                        <li class="option" value="Greece">
+                                            <span class="option-text">Greece</span>
+                                        </li>
+                                        <li class="option" value="Greenland">
+                                            <span class="option-text">Greenland</span>
+                                        </li>
+                                        <li class="option" value="Grenada">
+                                            <span class="option-text">Grenada</span>
+                                        </li>
+                                        <li class="option" value="Guadeloupe">
+                                            <span class="option-text">Guadeloupe</span>
+                                        </li>
+                                        <li class="option" value="Guam">
+                                            <span class="option-text">Guam</span>
+                                        </li>
+                                        <li class="option" value="Guatemala">
+                                            <span class="option-text">Guatemala</span>
+                                        </li>
+                                        <li class="option" value="Guernsey">
+                                            <span class="option-text">Guernsey</span>
+                                        </li>
+                                        <li class="option" value="Guinea">
+                                            <span class="option-text">Guinea</span>
+                                        </li>
+                                        <li class="option" value="Guinea-bissau">
+                                            <span class="option-text">Guinea-bissau</span>
+                                        </li>
+                                        <li class="option" value="Guyana">
+                                            <span class="option-text">Guyana</span>
+                                        </li>
+                                        <li class="option" value="Haiti">
+                                            <span class="option-text">Haiti</span>
+                                        </li>
+                                        <li class="option" value="Heard Island and Mcdonald Islands">
+                                            <span class="option-text">Heard Island and Mcdonald Islands</span>
+                                        </li>
+                                        <li class="option" value="Holy See (Vatican City State)">
+                                            <span class="option-text">Holy See (Vatican City State)</span>
+                                        </li>
+                                        <li class="option" value="Honduras">
+                                            <span class="option-text">Honduras</span>
+                                        </li>
+                                        <li class="option" value="Hong Kong">
+                                            <span class="option-text">Hong Kong</span>
+                                        </li>
+                                        <li class="option" value="Hungary">
+                                            <span class="option-text">Hungary</span>
+                                        </li>
+                                        <li class="option" value="Iceland">
+                                            <span class="option-text">Iceland</span>
+                                        </li>
+                                        <li class="option" value="India">
+                                            <span class="option-text">India</span>
+                                        </li>
+                                        <li class="option" value="Indonesia">
+                                            <span class="option-text">Indonesia</span>
+                                        </li>
+                                        <li class="option" value="Iran, Islamic Republic of">
+                                            <span class="option-text">Iran, Islamic Republic of</span>
+                                        </li>
+                                        <li class="option" value="Iraq">
+                                            <span class="option-text">Iraq</span>
+                                        </li>
+                                        <li class="option" value="Ireland">
+                                            <span class="option-text">Ireland</span>
+                                        </li>
+                                        <li class="option" value="Isle of Man">
+                                            <span class="option-text">Isle of Man</span>
+                                        </li>
+                                        <li class="option" value="Israel">
+                                            <span class="option-text">Israel</span>
+                                        </li>
+                                        <li class="option" value="Italy">
+                                            <span class="option-text">Italy</span>
+                                        </li>
+                                        <li class="option" value="Jamaica">
+                                            <span class="option-text">Jamaica</span>
+                                        </li>
+                                        <li class="option" value="Japan">
+                                            <span class="option-text">Japan</span>
+                                        </li>
+                                        <li class="option" value="Jersey">
+                                            <span class="option-text">Jersey</span>
+                                        </li>
+                                        <li class="option" value="Jordan">
+                                            <span class="option-text">Jordan</span>
+                                        </li>
+                                        <li class="option" value="Kazakhstan">
+                                            <span class="option-text">Kazakhstan</span>
+                                        </li>
+                                        <li class="option" value="Kenya">
+                                            <span class="option-text">Kenya</span>
+                                        </li>
+                                        <li class="option" value="Kiribati">
+                                            <span class="option-text">Kiribati</span>
+                                        </li>
+                                        <li class="option" value="Korea, Democratic People's Republic of">
+                                            <span class="option-text">Korea, Democratic People's Republic of</span>
+                                        </li>
+                                        <li class="option" value="Korea, Republic of">
+                                            <span class="option-text">Korea, Republic of</span>
+                                        </li>
+                                        <li class="option" value="Kuwait">
+                                            <span class="option-text">Kuwait</span>
+                                        </li>
+                                        <li class="option" value="Kyrgyzstan">
+                                            <span class="option-text">Kyrgyzstan</span>
+                                        </li>
+                                        <li class="option" value="Lao People's Democratic Republic">
+                                            <span class="option-text">Lao People's Democratic Republic</span>
+                                        </li>
+                                        <li class="option" value="Latvia">
+                                            <span class="option-text">Latvia</span>
+                                        </li>
+                                        <li class="option" value="Lebanon">
+                                            <span class="option-text">Lebanon</span>
+                                        </li>
+                                        <li class="option" value="Lesotho">
+                                            <span class="option-text">Lesotho</span>
+                                        </li>
+                                        <li class="option" value="Liberia">
+                                            <span class="option-text">Liberia</span>
+                                        </li>
+                                        <li class="option" value="Libyan Arab Jamahiriya">
+                                            <span class="option-text">Libyan Arab Jamahiriya</span>
+                                        </li>
+                                        <li class="option" value="Liechtenstein">
+                                            <span class="option-text">Liechtenstein</span>
+                                        </li>
+                                        <li class="option" value="Lithuania">
+                                            <span class="option-text">Lithuania</span>
+                                        </li>
+                                        <li class="option" value="Luxembourg">
+                                            <span class="option-text">Luxembourg</span>
+                                        </li>
+                                        <li class="option" value="Macao">
+                                            <span class="option-text">Macao</span>
+                                        </li>
+                                        <li class="option" value="Macedonia, The Former Yugoslav Republic of">
+                                            <span class="option-text">Macedonia, The Former Yugoslav Republic of</span>
+                                        </li>
+                                        <li class="option" value="Madagascar">
+                                            <span class="option-text">Madagascar</span>
+                                        </li>
+                                        <li class="option" value="Malawi">
+                                            <span class="option-text">Malawi</span>
+                                        </li>
+                                        <li class="option" value="Malaysia">
+                                            <span class="option-text">Malaysia</span>
+                                        </li>
+                                        <li class="option" value="Maldives">
+                                            <span class="option-text">Maldives</span>
+                                        </li>
+                                        <li class="option" value="Mali">
+                                            <span class="option-text">Mali</span>
+                                        </li>
+                                        <li class="option" value="Malta">
+                                            <span class="option-text">Malta</span>
+                                        </li>
+                                        <li class="option" value="Marshall Islands">
+                                            <span class="option-text">Marshall Islands</span>
+                                        </li>
+                                        <li class="option" value="Martinique">
+                                            <span class="option-text">Martinique</span>
+                                        </li>
+                                        <li class="option" value="Mauritania">
+                                            <span class="option-text">Mauritania</span>
+                                        </li>
+                                        <li class="option" value="Mauritius">
+                                            <span class="option-text">Mauritius</span>
+                                        </li>
+                                        <li class="option" value="Mayotte">
+                                            <span class="option-text">Mayotte</span>
+                                        </li>
+                                        <li class="option" value="Mexico">
+                                            <span class="option-text">Mexico</span>
+                                        </li>
+                                        <li class="option" value="Micronesia, Federated States of">
+                                            <span class="option-text">Micronesia, Federated States of</span>
+                                        </li>
+                                        <li class="option" value="Moldova, Republic of">
+                                            <span class="option-text">Moldova, Republic of</span>
+                                        </li>
+                                        <li class="option" value="Monaco">
+                                            <span class="option-text">Monaco</span>
+                                        </li>
+                                        <li class="option" value="Mongolia">
+                                            <span class="option-text">Mongolia</span>
+                                        </li>
+                                        <li class="option" value="Montenegro">
+                                            <span class="option-text">Montenegro</span>
+                                        </li>
+                                        <li class="option" value="Montserrat">
+                                            <span class="option-text">Montserrat</span>
+                                        </li>
+                                        <li class="option" value="Morocco">
+                                            <span class="option-text">Morocco</span>
+                                        </li>
+                                        <li class="option" value="Mozambique">
+                                            <span class="option-text">Mozambique</span>
+                                        </li>
+                                        <li class="option" value="Myanmar">
+                                            <span class="option-text">Myanmar</span>
+                                        </li>
+                                        <li class="option" value="Namibia">
+                                            <span class="option-text">Namibia</span>
+                                        </li>
+                                        <li class="option" value="Nauru">
+                                            <span class="option-text">Nauru</span>
+                                        </li>
+                                        <li class="option" value="Nepal">
+                                            <span class="option-text">Nepal</span>
+                                        </li>
+                                        <li class="option" value="Netherlands">
+                                            <span class="option-text">Netherlands</span>
+                                        </li>
+                                        <li class="option" value="Netherlands Antilles">
+                                            <span class="option-text">Netherlands Antilles</span>
+                                        </li>
+                                        <li class="option" value="New Caledonia">
+                                            <span class="option-text">New Caledonia</span>
+                                        </li>
+                                        <li class="option" value="New Zealand">
+                                            <span class="option-text">New Zealand</span>
+                                        </li>
+                                        <li class="option" value="Nicaragua">
+                                            <span class="option-text">Nicaragua</span>
+                                        </li>
+                                        <li class="option" value="Niger">
+                                            <span class="option-text">Niger</span>
+                                        </li>
+                                        <li class="option" value="Nigeria">
+                                            <span class="option-text">Nigeria</span>
+                                        </li>
+                                        <li class="option" value="Niue">
+                                            <span class="option-text">Niue</span>
+                                        </li>
+                                        <li class="option" value="Norfolk Island">
+                                            <span class="option-text">Norfolk Island</span>
+                                        </li>
+                                        <li class="option" value="Northern Mariana Islands">
+                                            <span class="option-text">Northern Mariana Islands</span>
+                                        </li>
+                                        <li class="option" value="Norway">
+                                            <span class="option-text">Norway</span>
+                                        </li>
+                                        <li class="option" value="Oman">
+                                            <span class="option-text">Oman</span>
+                                        </li>
+                                        <li class="option" value="Pakistan">
+                                            <span class="option-text">Pakistan</span>
+                                        </li>
+                                        <li class="option" value="Palau">
+                                            <span class="option-text">Palau</span>
+                                        </li>
+                                        <li class="option" value="Palestinian Territory, Occupied">
+                                            <span class="option-text">Palestinian Territory, Occupied</span>
+                                        </li>
+                                        <li class="option" value="Panama">
+                                            <span class="option-text">Panama</span>
+                                        </li>
+                                        <li class="option" value="Papua New Guinea">
+                                            <span class="option-text">Papua New Guinea</span>
+                                        </li>
+                                        <li class="option" value="Paraguay">
+                                            <span class="option-text">Paraguay</span>
+                                        </li>
+                                        <li class="option" value="Peru">
+                                            <span class="option-text">Peru</span>
+                                        </li>
+                                        <li class="option" value="Philippines">
+                                            <span class="option-text">Philippines</span>
+                                        </li>
+                                        <li class="option" value="Pitcairn">
+                                            <span class="option-text">Pitcairn</span>
+                                        </li>
+                                        <li class="option" value="Poland">
+                                            <span class="option-text">Poland</span>
+                                        </li>
+                                        <li class="option" value="Portugal">
+                                            <span class="option-text">Portugal</span>
+                                        </li>
+                                        <li class="option" value="Puerto Rico">
+                                            <span class="option-text">Puerto Rico</span>
+                                        </li>
+                                        <li class="option" value="Qatar">
+                                            <span class="option-text">Qatar</span>
+                                        </li>
+                                        <li class="option" value="Reunion">
+                                            <span class="option-text">Reunion</span>
+                                        </li>
+                                        <li class="option" value="Romania">
+                                            <span class="option-text">Romania</span>
+                                        </li>
+                                        <li class="option" value="Russian Federation">
+                                            <span class="option-text">Russian Federation</span>
+                                        </li>
+                                        <li class="option" value="Rwanda">
+                                            <span class="option-text">Rwanda</span>
+                                        </li>
+                                        <li class="option" value="Saint Helena">
+                                            <span class="option-text">Saint Helena</span>
+                                        </li>
+                                        <li class="option" value="Saint Kitts and Nevis">
+                                            <span class="option-text">Saint Kitts and Nevis</span>
+                                        </li>
+                                        <li class="option" value="Saint Lucia">
+                                            <span class="option-text">Saint Lucia</span>
+                                        </li>
+                                        <li class="option" value="Saint Pierre and Miquelon">
+                                            <span class="option-text">Saint Pierre and Miquelon</span>
+                                        </li>
+                                        <li class="option" value="Saint Vincent and The Grenadines">
+                                            <span class="option-text">Saint Vincent and The Grenadines</span>
+                                        </li>
+                                        <li class="option" value="Samoa">
+                                            <span class="option-text">Samoa</span>
+                                        </li>
+                                        <li class="option" value="San Marino">
+                                            <span class="option-text">San Marino</span>
+                                        </li>
+                                        <li class="option" value="Sao Tome and Principe">
+                                            <span class="option-text">Sao Tome and Principe</span>
+                                        </li>
+                                        <li class="option" value="Saudi Arabia">
+                                            <span class="option-text">Saudi Arabia</span>
+                                        </li>
+                                        <li class="option" value="Senegal">
+                                            <span class="option-text">Senegal</span>
+                                        </li>
+                                        <li class="option" value="Serbia">
+                                            <span class="option-text">Serbia</span>
+                                        </li>
+                                        <li class="option" value="Seychelles">
+                                            <span class="option-text">Seychelles</span>
+                                        </li>
+                                        <li class="option" value="Sierra Leone">
+                                            <span class="option-text">Sierra Leone</span>
+                                        </li>
+                                        <li class="option" value="Singapore">
+                                            <span class="option-text">Singapore</span>
+                                        </li>
+                                        <li class="option" value="Slovakia">
+                                            <span class="option-text">Slovakia</span>
+                                        </li>
+                                        <li class="option" value="Slovenia">
+                                            <span class="option-text">Slovenia</span>
+                                        </li>
+                                        <li class="option" value="Solomon Islands">
+                                            <span class="option-text">Solomon Islands</span>
+                                        </li>
+                                        <li class="option" value="Somalia">
+                                            <span class="option-text">Somalia</span>
+                                        </li>
+                                        <li class="option" value="South Africa">
+                                            <span class="option-text">South Africa</span>
+                                        </li>
+                                        <li class="option" value="South Georgia and The South Sandwich Islands">
+                                            <span class="option-text">South Georgia and The South Sandwich Islands</span>
+                                        </li>
+                                        <li class="option" value="Spain">
+                                            <span class="option-text">Spain</span>
+                                        </li>
+                                        <li class="option" value="Sri Lanka">
+                                            <span class="option-text">Sri Lanka</span>
+                                        </li>
+                                        <li class="option" value="Sudan">
+                                            <span class="option-text">Sudan</span>
+                                        </li>
+                                        <li class="option" value="Suriname">
+                                            <span class="option-text">Suriname</span>
+                                        </li>
+                                        <li class="option" value="Svalbard and Jan Mayen">
+                                            <span class="option-text">Svalbard and Jan Mayen</span>
+                                        </li>
+                                        <li class="option" value="Swaziland">
+                                            <span class="option-text">Swaziland</span>
+                                        </li>
+                                        <li class="option" value="Sweden">
+                                            <span class="option-text">Sweden</span>
+                                        </li>
+                                        <li class="option" value="Switzerland">
+                                            <span class="option-text">Switzerland</span>
+                                        </li>
+                                        <li class="option" value="Syrian Arab Republic">
+                                            <span class="option-text">Syrian Arab Republic</span>
+                                        </li>
+                                        <li class="option" value="Taiwan">
+                                            <span class="option-text">Taiwan</span>
+                                        </li>
+                                        <li class="option" value="Tajikistan">
+                                            <span class="option-text">Tajikistan</span>
+                                        </li>
+                                        <li class="option" value="Tanzania, United Republic of">
+                                            <span class="option-text">Tanzania, United Republic of</span>
+                                        </li>
+                                        <li class="option" value="Thailand">
+                                            <span class="option-text">Thailand</span>
+                                        </li>
+                                        <li class="option" value="Timor-leste">
+                                            <span class="option-text">Timor-leste</span>
+                                        </li>
+                                        <li class="option" value="Togo">
+                                            <span class="option-text">Togo</span>
+                                        </li>
+                                        <li class="option" value="Tokelau">
+                                            <span class="option-text">Tokelau</span>
+                                        </li>
+                                        <li class="option" value="Tonga">
+                                            <span class="option-text">Tonga</span>
+                                        </li>
+                                        <li class="option" value="Trinidad and Tobago">
+                                            <span class="option-text">Trinidad and Tobago</span>
+                                        </li>
+                                        <li class="option" value="Tunisia">
+                                            <span class="option-text">Tunisia</span>
+                                        </li>
+                                        <li class="option" value="Turkey">
+                                            <span class="option-text">Turkey</span>
+                                        </li>
+                                        <li class="option" value="Turkmenistan">
+                                            <span class="option-text">Turkmenistan</span>
+                                        </li>
+                                        <li class="option" value="Turks and Caicos Islands">
+                                            <span class="option-text">Turks and Caicos Islands</span>
+                                        </li>
+                                        <li class="option" value="Tuvalu">
+                                            <span class="option-text">Tuvalu</span>
+                                        </li>
+                                        <li class="option" value="Uganda">
+                                            <span class="option-text">Uganda</span>
+                                        </li>
+                                        <li class="option" value="Ukraine">
+                                            <span class="option-text">Ukraine</span>
+                                        </li>
+                                        <li class="option" value="United Arab Emirates">
+                                            <span class="option-text">United Arab Emirates</span>
+                                        </li>
+                                        <li class="option" value="United Kingdom">
+                                            <span class="option-text">United Kingdom</span>
+                                        </li>
+                                        <li class="option" value="United States">
+                                            <span class="option-text">United States</span>
+                                        </li>
+                                        <li class="option" value="United States Minor Outlying Islands">
+                                            <span class="option-text">United States Minor Outlying Islands</span>
+                                        </li>
+                                        <li class="option" value="Uruguay">
+                                            <span class="option-text">Uruguay</span>
+                                        </li>
+                                        <li class="option" value="Uzbekistan">
+                                            <span class="option-text">Uzbekistan</span>
+                                        </li>
+                                        <li class="option" value="Vanuatu">
+                                            <span class="option-text">Vanuatu</span>
+                                        </li>
+                                        <li class="option" value="Venezuela">
+                                            <span class="option-text">Venezuela</span>
+                                        </li>
+                                        <li class="option" value="Viet Nam">
+                                            <span class="option-text">Viet Nam</span>
+                                        </li>
+                                        <li class="option" value="Virgin Islands, British">
+                                            <span class="option-text">Virgin Islands, British</span>
+                                        </li>
+                                        <li class="option" value="Virgin Islands, U.S.">
+                                            <span class="option-text">Virgin Islands, U.S.</span>
+                                        </li>
+                                        <li class="option" value="Wallis and Futuna">
+                                            <span class="option-text">Wallis and Futuna</span>
+                                        </li>
+                                        <li class="option" value="Western Sahara">
+                                            <span class="option-text">Western Sahara</span>
+                                        </li>
+                                        <li class="option" value="Yemen">
+                                            <span class="option-text">Yemen</span>
+                                        </li>
+                                        <li class="option" value="Zambia">
+                                            <span class="option-text">Zambia</span>
+                                        </li>
+                                        <li class="option" value="Zimbabwe">
+                                            <span class="option-text">Zimbabwe</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>                        
+    
+                            <div class="col-md-3 mt-4">
+                                <label for="ticketPrice" class="formlabel">&nbsp;</label>
+                                <div class="each-animatted-input-div mt-0">
+                                    <input type="text" id="zip">
+                                    <label for="zip">Postcode</label>
+                                </div>
+                            </div>
+    
+    
+                        </div>
+
+                        
+
+                    </div>
+
+                    <p class="post-pages-heading">Event Price</p>
+                    <div class="row pe-lg-5 me-0 me-lg-5">
+
+                        <div class="col-6 col-md-3 mt-4">
+                            <label for="selectCurrency" class="formlabel">Select Currency</label>
+                            <div class="select-menu options-main-div">
+                                <div class="select-btn">
+                                    <input id="selectCurrency" type="text" class="sBtn-text" value=""
+                                        placeholder="Currency" readonly>
+                                    <i><img src="images/icons/select-drop-arrow.svg" alt="Chevron"></i>
+                                </div>
+                                <ul class="options py-0">
+                                    <li class="select-search-inp-li"><input type="text" class="filter-input"></li>
+                                    <li class="option" value="AFN"><span class="option-text">AFN</span></li>
+                                    <li class="option" value="ALL"><span class="option-text">ALL</span></li>
+                                    <li class="option" value="AED"><span class="option-text">AED</span></li>
+                                    <li class="option" value="AOA"><span class="option-text">AOA</span></li>
+                                    <li class="option" value="AMD"><span class="option-text">AMD</span></li>
+                                    <li class="option" value="AWG"><span class="option-text">AWG</span></li>
+                                    <li class="option" value="AZN"><span class="option-text">AZN</span></li>
+                                    <li class="option" value="ANG"><span class="option-text">ANG</span></li>
+                                    <li class="option" value="AUD"><span class="option-text">AUD</span></li>
+                                    <li class="option" value="ARS"><span class="option-text">ARS</span></li>
+                                    <li class="option" value="BSD"><span class="option-text">BSD</span></li>
+                                    <li class="option" value="BHD"><span class="option-text">BHD</span></li>
+                                    <li class="option" value="BDT"><span class="option-text">BDT</span></li>
+                                    <li class="option" value="BBD"><span class="option-text">BBD</span></li>
+                                    <li class="option" value="BYN"><span class="option-text">BYN</span></li>
+                                    <li class="option" value="BZD"><span class="option-text">BZD</span></li>
+                                    <li class="option" value="BMD"><span class="option-text">BMD</span></li>
+                                    <li class="option" value="BTN"><span class="option-text">BTN</span></li>
+                                    <li class="option" value="BOB"><span class="option-text">BOB</span></li>
+                                    <li class="option" value="BAM"><span class="option-text">BAM</span></li>
+                                    <li class="option" value="BWP"><span class="option-text">BWP</span></li>
+                                    <li class="option" value="BRL"><span class="option-text">BRL</span></li>
+                                    <li class="option" value="BND"><span class="option-text">BND</span></li>
+                                    <li class="option" value="BGN"><span class="option-text">BGN</span></li>
+                                    <li class="option" value="BIF"><span class="option-text">BIF</span></li>
+                                    <li class="option" value="CAD"><span class="option-text">CAD</span></li>
+                                    <li class="option" value="CDF"><span class="option-text">CDF</span></li>
+                                    <li class="option" value="CRC"><span class="option-text">CRC</span></li>
+                                    <li class="option" value="CVE"><span class="option-text">CVE</span></li>
+                                    <li class="option" value="CHF"><span class="option-text">CHF</span></li>
+                                    <li class="option" value="CLP"><span class="option-text">CLP</span></li>
+                                    <li class="option" value="CNY"><span class="option-text">CNY</span></li>
+                                    <li class="option" value="COP"><span class="option-text">COP</span></li>
+                                    <li class="option" value="CUP"><span class="option-text">CUP</span></li>
+                                    <li class="option" value="CWP"><span class="option-text">CWP</span></li>
+                                    <li class="option" value="CZK"><span class="option-text">CZK</span></li>
+                                    <li class="option" value="DJF"><span class="option-text">DJF</span></li>
+                                    <li class="option" value="DOP"><span class="option-text">DOP</span></li>
+                                    <li class="option" value="DKK"><span class="option-text">DKK</span></li>
+                                    <li class="option" value="DZD"><span class="option-text">DZD</span></li>
+                                    <li class="option" value="DKK"><span class="option-text">DKK</span></li>
+                                    <li class="option" value="EUR"><span class="option-text">EUR</span></li>
+                                    <li class="option" value="EGP"><span class="option-text">EGP</span></li>
+                                    <li class="option" value="ERN"><span class="option-text">ERN</span></li>
+                                    <li class="option" value="ETB"><span class="option-text">ETB</span></li>
+                                    <li class="option" value="FKP"><span class="option-text">FKP</span></li>
+                                    <li class="option" value="FJD"><span class="option-text">FJD</span></li>
+                                    <li class="option" value="GTQ"><span class="option-text">GTQ</span></li>
+                                    <li class="option" value="GBP"><span class="option-text">GBP</span></li>
+                                    <li class="option" value="GNF"><span class="option-text">GNF</span></li>
+                                    <li class="option" value="GMD"><span class="option-text">GMD</span></li>
+                                    <li class="option" value="GEL"><span class="option-text">GEL</span></li>
+                                    <li class="option" value="GHS"><span class="option-text">GHS</span></li>
+                                    <li class="option" value="GIP"><span class="option-text">GIP</span></li>
+                                    <li class="option" value="GYD"><span class="option-text">GYD</span></li>
+                                    <li class="option" value="HKD"><span class="option-text">HKD</span></li>
+                                    <li class="option" value="KHR"><span class="option-text">KHR</span></li>
+                                    <li class="option" value="KYD"><span class="option-text">KYD</span></li>
+                                    <li class="option" value="KMF"><span class="option-text">KMF</span></li>
+                                    <li class="option" value="HRK"><span class="option-text">HRK</span></li>
+                                    <li class="option" value="HTG"><span class="option-text">HTG</span></li>
+                                    <li class="option" value="HNL"><span class="option-text">HNL</span></li>
+                                    <li class="option" value="HUF"><span class="option-text">HUF</span></li>
+                                    <li class="option" value="ISK"><span class="option-text">ISK</span></li>
+                                    <li class="option" value="INR"><span class="option-text">INR</span></li>
+                                    <li class="option" value="IDR"><span class="option-text">IDR</span></li>
+                                    <li class="option" value="IRR"><span class="option-text">IRR</span></li>
+                                    <li class="option" value="IQD"><span class="option-text">IQD</span></li>
+                                    <li class="option" value="ILS"><span class="option-text">ILS</span></li>
+                                    <li class="option" value="JMD"><span class="option-text">JMD</span></li>
+                                    <li class="option" value="JPY"><span class="option-text">JPY</span></li>
+                                    <li class="option" value="JOD"><span class="option-text">JOD</span></li>
+                                    <li class="option" value="KZT"><span class="option-text">KZT</span></li>
+                                    <li class="option" value="KES"><span class="option-text">KES</span></li>
+                                    <li class="option" value="KPW"><span class="option-text">KPW</span></li>
+                                    <li class="option" value="KRW"><span class="option-text">KRW</span></li>
+                                    <li class="option" value="KWD"><span class="option-text">KWD</span></li>
+                                    <li class="option" value="KGS"><span class="option-text">KGS</span></li>
+                                    <li class="option" value="LAK"><span class="option-text">LAK</span></li>
+                                    <li class="option" value="LBP"><span class="option-text">LBP</span></li>
+                                    <li class="option" value="LKR"><span class="option-text">LKR</span></li>
+                                    <li class="option" value="LSL"><span class="option-text">LSL</span></li>
+                                    <li class="option" value="LRD"><span class="option-text">LRD</span></li>
+                                    <li class="option" value="LYD"><span class="option-text">LYD</span></li>
+                                    <li class="option" value="MKD"><span class="option-text">MKD</span></li>
+                                    <li class="option" value="MOP"><span class="option-text">MOP</span></li>
+                                    <li class="option" value="MGA"><span class="option-text">MGA</span></li>
+                                    <li class="option" value="MWK"><span class="option-text">MWK</span></li>
+                                    <li class="option" value="MYR"><span class="option-text">MYR</span></li>
+                                    <li class="option" value="MVR"><span class="option-text">MVR</span></li>
+                                    <li class="option" value="MRO"><span class="option-text">MRO</span></li>
+                                    <li class="option" value="MUR"><span class="option-text">MUR</span></li>
+                                    <li class="option" value="MDL"><span class="option-text">MDL</span></li>
+                                    <li class="option" value="MNT"><span class="option-text">MNT</span></li>
+                                    <li class="option" value="MAD"><span class="option-text">MAD</span></li>
+                                    <li class="option" value="MZN"><span class="option-text">MZN</span></li>
+                                    <li class="option" value="MMK"><span class="option-text">MMK</span></li>
+                                    <li class="option" value="MAD"><span class="option-text">MAD</span></li>
+                                    <li class="option" value="NAD"><span class="option-text">NAD</span></li>
+                                    <li class="option" value="NPR"><span class="option-text">NPR</span></li>
+                                    <li class="option" value="NZD"><span class="option-text">NZD</span></li>
+                                    <li class="option" value="NIO"><span class="option-text">NIO</span></li>
+                                    <li class="option" value="NGN"><span class="option-text">NGN</span></li>
+                                    <li class="option" value="NZD"><span class="option-text">NZD</span></li>
+                                    <li class="option" value="NOK"><span class="option-text">NOK</span></li>
+                                    <li class="option" value="NZD"><span class="option-text">NZD</span></li>
+                                    <li class="option" value="NZD"><span class="option-text">NZD</span></li>
+                                    <li class="option" value="NZD"><span class="option-text">NZD</span></li>
+                                    <li class="option" value="OMR"><span class="option-text">OMR</span></li>
+                                    <li class="option" value="PKR"><span class="option-text">PKR</span></li>
+                                    <li class="option" value="PAB"><span class="option-text">PAB</span></li>
+                                    <li class="option" value="PGK"><span class="option-text">PGK</span></li>
+                                    <li class="option" value="PYG"><span class="option-text">PYG</span></li>
+                                    <li class="option" value="PEN"><span class="option-text">PEN</span></li>
+                                    <li class="option" value="PHP"><span class="option-text">PHP</span></li>
+                                    <li class="option" value="PLN"><span class="option-text">PLN</span></li>
+                                    <li class="option" value="QAR"><span class="option-text">QAR</span></li>
+                                    <li class="option" value="RON"><span class="option-text">RON</span></li>
+                                    <li class="option" value="RUB"><span class="option-text">RUB</span></li>
+                                    <li class="option" value="RSD"><span class="option-text">RSD</span></li>
+                                    <li class="option" value="RWF"><span class="option-text">RWF</span></li>
+                                    <li class="option" value="SHP"><span class="option-text">SHP</span></li>
+                                    <li class="option" value="STD"><span class="option-text">STD</span></li>
+                                    <li class="option" value="SAR"><span class="option-text">SAR</span></li>
+                                    <li class="option" value="SCR"><span class="option-text">SCR</span></li>
+                                    <li class="option" value="SLL"><span class="option-text">SLL</span></li>
+                                    <li class="option" value="SGD"><span class="option-text">SGD</span></li>
+                                    <li class="option" value="SBD"><span class="option-text">SBD</span></li>
+                                    <li class="option" value="SOS"><span class="option-text">SOS</span></li>
+                                    <li class="option" value="SSP"><span class="option-text">SSP</span></li>
+                                    <li class="option" value="SDG"><span class="option-text">SDG</span></li>
+                                    <li class="option" value="SRD"><span class="option-text">SRD</span></li>
+                                    <li class="option" value="SZL"><span class="option-text">SZL</span></li>
+                                    <li class="option" value="SEK"><span class="option-text">SEK</span></li>
+                                    <li class="option" value="SYP"><span class="option-text">SYP</span></li>
+                                    <li class="option" value="TJS"><span class="option-text">TJS</span></li>
+                                    <li class="option" value="TZS"><span class="option-text">TZS</span></li>
+                                    <li class="option" value="THB"><span class="option-text">THB</span></li>
+                                    <li class="option" value="TOP"><span class="option-text">TOP</span></li>
+                                    <li class="option" value="TTD"><span class="option-text">TTD</span></li>
+                                    <li class="option" value="TND"><span class="option-text">TND</span></li>
+                                    <li class="option" value="TRY"><span class="option-text">TRY</span></li>
+                                    <li class="option" value="TMT"><span class="option-text">TMT</span></li>
+                                    <li class="option" value="TWD"><span class="option-text">TWD</span></li>
+                                    <li class="option" value="UGX"><span class="option-text">UGX</span></li>
+                                    <li class="option" value="UAH"><span class="option-text">UAH</span></li>
+                                    <li class="option" value="UYU"><span class="option-text">UYU</span></li>
+                                    <li class="option" value="USD"><span class="option-text">USD</span></li>
+                                    <li class="option" value="VUV"><span class="option-text">VUV</span></li>
+                                    <li class="option" value="VEF"><span class="option-text">VEF</span></li>
+                                    <li class="option" value="VND"><span class="option-text">VND</span></li>
+                                    <li class="option" value="WST"><span class="option-text">WST</span></li>
+                                    <li class="option" value="XAF"><span class="option-text">XAF</span></li>
+                                    <li class="option" value="XCD"><span class="option-text">XCD</span></li>
+                                    <li class="option" value="XPF"><span class="option-text">XPF</span></li>
+                                    <li class="option" value="XOF"><span class="option-text">XOF</span></li>
+                                    <li class="option" value="XPF"><span class="option-text">XPF</span></li>
+                                    <li class="option" value="YER"><span class="option-text">YER</span></li>
+                                    <li class="option" value="ZMW"><span class="option-text">ZMW</span></li>
+                                    <li class="option" value="ZWL"><span class="option-text">ZWL</span></li>
+                                    <li class="option" value="ZAR"><span class="option-text">ZAR</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3 mt-4">
+                            <label for="ticketPrice" class="formlabel">Price</label>
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="text" id="ticketPrice" placeholder="0.00">
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <p class="post-pages-heading">Organiser Information</p>
+                    <div class="row pe-lg-5 me-0 me-lg-5">
+                        <div class="col-md-6 mt-4">
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="text" id="name">
+                                <label for="name">Name</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="email" id="email">
+                                <label for="email">Email</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="phone" id="phone">
+                                <label for="phone">Phone No.</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <div class="each-animatted-input-div mt-0">
+                                <input type="url" id="websiteUrl">
+                                <label for="websiteUrl">Website</label>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p class="post-pages-heading">Upload event photo</p>
+                    <div class="pe-0 pe-lg-5 me-0 me-lg-5">
+
+                        <!-- Image upload and preview area start -->
+                        <div class="upload-resume-div">
+                            <p class="file-name">Click here to upload a photo</p>
+                            <label for="files">UPLOAD PHOTO</label>
+                        </div>
+                        <p class="suggetion">(*Allowed image extensions are jpg, jpeg, png)</p>
+                        <p class="select-primary-img-para">The checked photo will be set as a primary image for this
+                            event.</p>
+                        <input type="file" id="files" name="files[]" multiple
+                            placeholder="Click here to upload your resume" hidden>
+                        <div class="uploaded-all-images-div"></div>
+                        <!-- Image upload and preview area start -->
+
+                        <!-- Video upload and preview area start -->
+                        <div class="upload-resume-div">
+                            <p class="file-name">Click here to upload a video</p>
+                            <label for="videoFiles">UPLOAD VIDEO</label>
+                        </div>
+                        <p class="suggetion">(*Allowed video extensions are mp4, mov)</p>
+                        <input type="file" name="files[]" id="videoFiles" placeholder="Click here to upload a video"
+                            accept="video/*" multiple hidden>
+                        <div class="all-video-div"></div>
+                        <!-- Image upload and preview area end -->
+
+                        <button class="btn submit-application-btn">POST THE EVENT NOW</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="user-dashboard-footer">
+        <div class="container">
+            <p> Copyright © 2023 Legal Spiel</p>
+        </div>
+    </footer>
+
+    <!-- view full screen video modal start -->
+    <div class="modal fade video-modal-div" id="viewVideo" data-bs-backdrop="static" data-bs-keyboard="false"
+        tabindex="-1" aria-labelledby="viewVideoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <button type="button" class="btn modal-close" data-bs-dismiss="modal" aria-label="Close"><img
+                        src="images/icons/video-modal-close.svg" alt="close"></button>
+                <div class="modal-body p-0">
+                    <div class="video-area-div">
+                        <div class="video-wrapper">
+                            <div class="video-container" id="video-container">
+                                <video preload="metadata" id="modalsource" controls=""></video>
+                                <div class="play-button-wrapper">
+                                    <div title="Play video" class="play-gif" id="circle-play-b">
+                                        <!-- SVG Play Button -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+                                            <path d="M40 0a40 40 0 1040 40A40 40 0 0040 0zM26 61.56V18.44L64 40z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- view full screen video modal end -->
+
+    <script src='js/jquery.min.js'></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src='js/owl-carousel.min.js'></script>
+    <script src="https://cdn.tiny.cloud/1/ub4v8fbaaonm6p0dxdqraosmoteob1it7zjbn3quxwqsz5od/tinymce/6/tinymce.min.js"
+        referrerpolicy="origin"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+    <script src="js/custom.js"></script>
+</body>
+
+<script>
+    //Editor start
+    tinymce.init({
+        selector: '.editor1',
+        height: '135px',
+        plugins: 'table code advtable lists fullscreen',
+        menubar: false,
+        branding: false,
+        toolbar: 'fontsize | bold italic underline strikethrough | color | forecolor| alignleft aligncenter alignright |',
+        placeholder: 'Event Description',
+    });
+    // editor end
+
+    // Upload image start
+    $(document).ready(function () {
+        if (window.File && window.FileList && window.FileReader) {
+            function checkFirst() {
+                $('.uploaded-all-images-div .img-thumb-wrapper:first-child input').attr("checked", true)
+            }
+            $("#files").on("change", function (e) {
+                var files = e.target.files,
+                    filesLength = files.length;
+                for (var i = 0; i < filesLength; i++) {
+                    var f = files[i]
+                    var fileReader = new FileReader();
+                    fileReader.onload = (function (e) {
+                        var imgIdGenerated = $('.img-thumb-wrapper').length
+                        if (imgIdGenerated >= 0) {
+                            $('.select-primary-img-para').css('display', 'block')
+                        }
+                        else {
+                            $('.select-primary-img-para').css('display', 'none')
+                        }
+                        var file = e.target;
+                        $("<div class=\"img-thumb-wrapper\">" +
+                            "<img class=\"img-thumb\" src=\"" + e.target.result + "\" title=\"uploaded images\"/>" +
+                            "<div class=\"img-checkbox-div\"><input type='radio' name='imgCheckbox' id=\"img" + imgIdGenerated + "\" hidden /><label for=\"img" + imgIdGenerated + "\"></label></div>" +
+                            "<div class=\"remove\"><img src='images/icons/img-remove.svg'/></div>" +
+                            "</div>").appendTo(".uploaded-all-images-div");
+                        $(".remove").click(function () {
+                            $(this).parent(".img-thumb-wrapper").remove();
+                            var imgIdGenerated = $('.img-thumb-wrapper').length
+                            if (imgIdGenerated > 0) {
+                                $('.select-primary-img-para').css('display', 'block');
+                            }
+                            else {
+                                $('.select-primary-img-para').css('display', 'none')
+                            }
+                            if (imgIdGenerated >= 1) {
+                                checkFirst();
+                            }
+                        });
+                        checkFirst();
+                    });
+                    fileReader.readAsDataURL(f);
+                }
+                console.log(files);
+            });
+        }
+    });
+    // Upload Image End
+
+
+    // Upload video start
+    $(document).ready(function () {
+        if (window.File && window.FileList && window.FileReader) {
+            $("#videoFiles").on("change", function (e) {
+                var files = e.target.files,
+                    filesLength = files.length;
+                for (var i = 0; i < filesLength; i++) {
+                    var f = files[i]
+                    var fileReader = new FileReader();
+                    fileReader.onload = (function (e) {
+                        var idGenerated = document.querySelectorAll('.course-video-upload').length
+                        var file = e.target;
+                        $("<div class=\"course-video-upload d-block\" id=\"video" + idGenerated + "\" onclick='myPlayBtn(this.id)' >" +
+                            "<div class=\"deleteVideo\"><img src=\"images/icons/img-remove.svg\" alt=\"Remove\"></div>" +
+                            "<div class=\"video-wrapper\" data-bs-toggle=\"modal\" data-bs-target=\"#viewVideo\">" +
+                            "<div class=\"video-container\" >" +
+                            "<video preload=\"metadata\" >" +
+                            "<source src=\"" + e.target.result + "\">" +
+                            "</video>" +
+                            "<div class=\"play-button-wrapper\">" +
+                            "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"28\" >" +
+                            "<path d=\"M40 0a40 40 0 1040 40A40 40 0 0040 0zM26 61.56V18.44L64 40z\" fill=\"white\">" +
+                            "</path>" +
+                            "</div>" +
+                            "</div>" +
+                            "</div>" +
+                            "</div>" +
+                            "</div>"
+                        ).appendTo(".all-video-div");
+                        $(".deleteVideo").click(function () {
+                            $(this).parent(".course-video-upload").remove();
+                        });
+
+                    });
+                    fileReader.readAsDataURL(f);
+                }
+                console.log(files);
+            });
+        }
+    });
+    function myPlayBtn(id) {
+        var videoSource = document.getElementById(id).querySelector('video source').src;
+        document.getElementById('modalsource').src = videoSource;
+    }
+    // Upload video end
+
+    // modal video play config start
+    const video = document.getElementById("modalsource");
+    const circlePlayButton = document.getElementById("circle-play-b");
+
+    function togglePlay() {
+        if (video.paused || video.ended) {
+            video.play();
+        } else {
+            video.pause();
+        }
+    }
+
+    circlePlayButton.addEventListener("click", togglePlay);
+    video.addEventListener("playing", function () {
+        circlePlayButton.style.opacity = 0;
+    });
+    video.addEventListener("pause", function () {
+        circlePlayButton.style.opacity = 1;
+    });
+    // modal video play config end
+
+    // Date time input start
+    $(function () {
+        $('input[name="datetimes"]').daterangepicker({
+            timePicker: true,
+            singleDatePicker: true,
+            locale: {
+                format: 'M/DD/YYYY hh:mm A'
+            }
+        });
+    });
+    // Date time input end
+</script>
+
+
+</html>

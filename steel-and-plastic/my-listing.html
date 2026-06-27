@@ -1,0 +1,3026 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logos/favicon.png">
+    <!-- bootstrap 5 CDN and css -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery.min.js"></script>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font CDN -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>Steel And Plastic</title>
+</head>
+
+<body>
+    <!-- --------------------------------
+              Navbar area start
+    --------------------------------- -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/mobile-logo.png"
+                    class="mobile-logo d-block d-lg-none d-md-block" alt="logo" width="35px"> </a>
+            <a class="navbar-brand ms-0" href="index.html"> <img src="images/logos/white-logo.png"
+                    class="desktop-logo d-none d-lg-block" alt="logo"> </a>
+            <div class="d-block d-lg-none d-md-block" id="nav-mobile-extra-icon">
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9.39 18.78C4.21 18.78 0 14.57 0 9.39C0 4.21 4.21 0 9.39 0C14.57 0 18.78 4.21 18.78 9.39C18.78 14.57 14.57 18.78 9.39 18.78ZM9.39 3.13C5.94 3.13 3.13 5.94 3.13 9.39C3.13 12.84 5.94 15.65 9.39 15.65C12.84 15.65 15.65 12.84 15.65 9.39C15.65 5.94 12.84 3.13 9.39 3.13Z"
+                            fill="#03ABE3" />
+                        <path
+                            d="M22.43 23.9998C22.03 23.9998 21.63 23.8498 21.32 23.5398L13.81 16.0298C13.2 15.4198 13.2 14.4298 13.81 13.8198C14.42 13.2098 15.41 13.2098 16.02 13.8198L23.53 21.3298C24.14 21.9398 24.14 22.9298 23.53 23.5398C23.24 23.8498 22.84 23.9998 22.43 23.9998Z"
+                            fill="#03ABE3" />
+                    </svg>
+                </button>
+                <button>
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                        <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                        <path
+                            d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                            fill="white" />
+                    </svg>
+                </button>
+                <button data-bs-toggle="offcanvas" data-bs-target="#notificationoffcanvas">
+                    <svg width="26" height="30" viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" />
+                        <path
+                            d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                            fill="#03ABE3" stroke="#03ABE3" /></svg>
+                </button>
+            </div>
+            <button class="btn navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                <i class="fas fa-bars nav-collapse-button" data-bs-target="#offcanvasExample"></i>
+            </button>
+            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="selling-car.html"><button class="nav-btn">Sell a Car</button></a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <form action="#">
+                            <div class="nav-search-div dropdown"> <button class="fas fa-search"></button>
+                                <input type="search" class="form-control dropdown-toggle" id="dropdownMenuButton1"
+                                    data-bs-toggle="dropdown" aria-expanded="false" placeholder="Search"
+                                    autocomplete="off">
+
+                                <div class="dropdown-menu SearchDropDownList" aria-labelledby="dropdownMenuButton1">
+                                    <div class="row w-100">
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M3</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Metallic</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Red</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">Blue</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">135i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">335i</a>
+                                        </div>
+                                        <div class="col-4 my-2">
+                                            <a href="" class="d-flex justify-content-center">M5</a>
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button>
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="12" fill="#03ABE3" />
+                                    <rect width="16" height="15" transform="translate(4 4)" fill="#03ABE3" />
+                                    <path
+                                        d="M20 10.1026L14.248 9.63355L12 4.625L9.752 9.64112L4 10.1026L8.368 13.6813L7.056 19L12 16.178L16.944 19L15.64 13.6813L20 10.1026Z"
+                                        fill="white" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavnotificationModal">
+                                <svg width="28" height="30" viewBox="0 0 26 30" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M13 29C10.5873 29 8.62497 27.0377 8.62497 24.625C8.62497 24.142 9.01697 23.75 9.49997 23.75C9.98297 23.75 10.375 24.142 10.375 24.625C10.375 26.0729 11.5522 27.25 13 27.25C14.4479 27.25 15.625 26.0729 15.625 24.625C15.625 24.142 16.017 23.75 16.5 23.75C16.983 23.75 17.375 24.142 17.375 24.625C17.375 27.0377 15.4126 29 13 29V29Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M22.6249 25.5H3.37491C2.24911 25.5 1.33331 24.5842 1.33331 23.4584C1.33331 22.8609 1.59351 22.2952 2.04724 21.9066C3.82181 20.4074 4.83331 18.2283 4.83331 15.9194V12.6666C4.83331 8.16342 8.49673 4.5 12.9999 4.5C17.5033 4.5 21.1667 8.16342 21.1667 12.6666V15.9194C21.1667 18.2283 22.1782 20.4074 23.941 21.8985C24.4065 22.2952 24.6667 22.8609 24.6667 23.4584C24.6667 24.5842 23.7509 25.5 22.6249 25.5ZM12.9999 6.25C9.46146 6.25 6.58331 9.12814 6.58331 12.6666V15.9194C6.58331 18.7437 5.34558 21.4108 3.18842 23.2343C3.1474 23.2693 3.08331 23.3418 3.08331 23.4584C3.08331 23.6169 3.2164 23.75 3.37491 23.75H22.6249C22.7836 23.75 22.9167 23.6169 22.9167 23.4584C22.9167 23.3418 22.8524 23.2693 22.814 23.2367C20.6544 21.4108 19.4167 18.7437 19.4167 15.9194V12.6666C19.4167 9.12814 16.5386 6.25 12.9999 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                    <path
+                                        d="M13 6.25C12.517 6.25 12.125 5.858 12.125 5.375V1.875C12.125 1.392 12.517 1 13 1C13.483 1 13.875 1.392 13.875 1.875V5.375C13.875 5.858 13.483 6.25 13 6.25Z"
+                                        fill="#03ABE3" stroke="#03ABE3" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                    <li class="nav-item loged-in-nav-icon-last">
+                        <a href="javascript:void(0)">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#NavprofileModal">
+                                <svg width="50" height="50" viewBox="0 0 50 49" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M31.27 41.1806C40.1452 37.7043 44.5219 27.6914 41.0456 18.8161C37.5692 9.94091 27.5563 5.56422 18.6811 9.04054C9.80588 12.5169 5.42919 22.5298 8.90551 31.405C12.3818 40.2802 22.3947 44.6569 31.27 41.1806Z"
+                                        fill="#E9EAEB" />
+                                    <path
+                                        d="M44.2872 39.7125C43.9161 39.4277 43.8385 38.9099 44.106 38.5216C46.9451 34.4484 48.3863 29.6504 48.2655 24.628C47.9807 12.8054 38.5917 2.90727 26.795 2.01842C13.1516 0.991497 1.72606 11.7957 1.72606 25.2234C1.72606 30.0301 3.1672 34.6038 5.89415 38.513C6.16167 38.9013 6.09263 39.4191 5.71293 39.7038C5.3246 39.9973 4.76367 39.9196 4.48752 39.5226C1.56209 35.3373 0.0173959 30.4443 0.00013673 25.3097C-0.0430112 12.3222 10.1313 1.26764 23.0757 0.2925C37.7287 -0.812088 50 10.8033 50 25.2234C50 30.3925 48.4467 35.32 45.5126 39.5226C45.2365 39.9196 44.6755 39.9973 44.2872 39.7125Z"
+                                        fill="#07AAE2" />
+                                    <path
+                                        d="M24.9741 30.2892C26.9503 30.2892 30.5315 27.6485 31.0148 26.8373C31.498 26.0261 31.6879 25.2322 31.8777 24.2484C31.9209 24.0154 32.594 22.721 32.7407 22.5225C33.5519 21.4438 33.6037 18.2077 33.6037 18.2077L32.7407 17.3448C32.7407 17.3448 32.5336 14.6351 32.4128 13.3061C31.9123 9.4228 29.2457 6.98926 24.9741 6.98926C20.7111 6.98926 18.0359 9.4228 17.5354 13.3061C17.4146 14.6351 17.2074 17.3448 17.2074 17.3448L16.3445 18.2077C16.3445 18.2077 16.3963 21.4438 17.2074 22.5225C17.3541 22.721 18.0273 24.0154 18.0704 24.2484C18.2603 25.2322 18.4501 26.0261 18.9334 26.8373C19.4252 27.6399 22.9979 30.2892 24.9741 30.2892Z"
+                                        fill="white" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path
+                                        d="M24.9742 47.5479C31.0149 47.5479 36.5292 45.4509 40.5075 41.5072V38.0554C40.0242 36.3294 38.6435 35.4406 37.0556 34.6035L31.0149 32.0146C31.0149 32.0146 27.9082 34.6035 24.9742 34.6035C22.0401 34.6035 19.7964 32.0146 19.7964 32.0146L12.8928 34.6035C11.3049 35.4406 9.92418 36.3294 9.44092 38.0554V41.5072C13.4192 45.4423 18.9335 47.5479 24.9742 47.5479Z"
+                                        fill="#07AAE2" stroke="#2A5082" stroke-width="2" stroke-miterlimit="10" />
+                                    <path d="M19.7964 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                    <path d="M30.1519 32.015V27.7002" stroke="#2A5082" stroke-width="2"
+                                        stroke-miterlimit="10" />
+                                </svg>
+                            </button>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- mobile profile slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in">
+            <a href=""><img src="images/logos/blue-logo.png" alt="" width="202" height="50"></a>
+            <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                aria-label="Close"><img src="images/icons/slider-close-white.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas">
+            <div class="mobile-slider-body-div1">
+                <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                <p class="mobile-slider-body-div1-para">Parug Demircioğlu</p>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                <a href="javascript:void(0)">
+                    <p class="mobile-slider-body-div2-para">Sell a Car</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/message.png" width="48" height="48" alt="">
+                <a href="my-message.html">
+                    <p class="mobile-slider-body-div2-para">My Messages</p>
+                </a>
+            </div>
+            <div class="mobile-slider-body-div2">
+                <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                <a href="my-listing.html">
+                    <p class="mobile-slider-body-div2-para">My Listings</p>
+                </a>
+            </div>
+            <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime1">
+                                <div class="white-part"><span id="mobilecarouselhours1">00</span>:<span
+                                        id="mobilecarouselmins1">00</span>:<span id="mobilecarouselseconds1">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime2">
+                                <div class="white-part"><span id="mobilecarouselhours2">00</span>:<span
+                                        id="mobilecarouselmins2">00</span>:<span id="mobilecarouselseconds2">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                        <div class="profile-bid-and-time-parent-div">
+                            <div class="profile-bid-and-time-child-div mobile-profile-bid-carousel">
+                                <input type="hidden" value="mar 12,2022 07:31:30" id="mobilecarouseldateTime3">
+                                <div class="white-part"><span id="mobilecarouselhours3">00</span>:<span
+                                        id="mobilecarouselmins3">00</span>:<span id="mobilecarouselseconds3">00</span>
+                                </div>
+                                <div class="profile-blue-part">Bid $8,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div class="mobile-slider-body-div3">
+                <p class="mobile-slider-body-div3-para">1986 Porsche 911</p>
+            </div>
+            <div class="mobile-slider-body-div4">
+                <img src="images/icons/logout.png" width="48" height="48" alt="">
+                <a href="javascript:void(0)">
+                    <p class="mobile-slider-body-div4-para">Log Out</p>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- mobile profile slider end -->
+    <!-- desktop profile model start -->
+    <div class="modal fade" id="NavprofileModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog profile-model-innerdiv">
+            <div class="modal-content profile-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="profile-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body profiles-modal-divs">
+                    <div class="modal-body-div1">
+                        <img src="images/icons/users-logo.png" width="48" height="48" alt="">
+                        <p class="modal-body-div1-para">Parug Demircioğlu</p>
+                    </div>
+                    <div class="modal-body-div2">
+                        <img src="images/icons/sell-cars.png" width="48" height="48" alt="">
+                        <a href="sell-a-car.html">
+                            <p class="modal-body-div2-para">Sell a Car</p>
+                        </a>
+                    </div>
+                    <div class="modal-body-div3">
+                        <img src="images/icons/message.png" width="48" height="48" alt="">
+                        <a href="my-message.html">
+                            <p class="modal-body-div3-para">My Messages</p>
+                        </a>
+                    </div>
+                    <div class="modal-body-div4">
+                        <img src="images/icons/my-listing.png" width="48" height="48" alt="">
+                        <a href="my-listing.html">
+                            <p class="modal-body-div4-para">My Listings</p>
+                        </a>
+                    </div>
+                    <div id="carouselExampleControls" class="carousel slide" style="margin-top: 1rem;"
+                        data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime1">
+                                        <div class="white-part"><span id="carouselhours1">00</span>:<span
+                                                id="carouselmins1">00</span>:<span id="carouselseconds1">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime2">
+                                        <div class="white-part"><span id="carouselhours2">00</span>:<span
+                                                id="carouselmins2">00</span>:<span id="carouselseconds2">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item position-relative">
+                                <img src="images/cars/slider-car1.png" class="d-block w-100" alt="...">
+                                <div class="profile-bid-and-time-parent-div desktop-profile-bid-carousel">
+                                    <div class="profile-bid-and-time-child-div">
+                                        <input type="hidden" value="mar 12,2022 07:31:30" id="carouseldateTime3">
+                                        <div class="white-part"><span id="carouselhours3">00</span>:<span
+                                                id="carouselmins3">00</span>:<span id="carouselseconds3">00</span></div>
+                                        <div class="profile-blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="prev">
+                            <span aria-hidden="true"><img src="images/icons/carosil-left-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                            data-bs-slide="next">
+                            <span><img src="images/icons/carosil-right-arrow.png" alt=""></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    <div class="modal-body-div5">
+                        <p class="modal-body-div5-para">1986 Porsche 911</p>
+                    </div>
+                    <div class="modal-body-div6">
+                        <img src="images/icons/logout.png" width="48" height="48" alt="">
+                        <a href="javascript:void(0)">
+                            <p class="modal-body-div6-para">Log Out</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop Profile model end -->
+    <!-- mobile notification slider start -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="notificationoffcanvas"
+        aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+        <div class="offcanvas-header align-items-center logo-div-loged-in-notification">
+            <a href=""><img src="images/icons/notification-logo.png" alt="" width="202" height="35"></a>
+            <button type="button" class="btn nav-close-button" data-bs-dismiss="offcanvas" aria-label="Close"><img
+                    src="images/icons/slider-close-blue.svg" alt=""></button>
+        </div>
+        <div class="offcanvas-body loged-in-ofcanvas-notification">
+
+            <ul class="login-canvas-notifiation-list">
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                    <p>45 minutes ago</p>
+                </div>
+                <div class="notification-list-div">
+                    <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                    <p>45 minutes ago</p>
+                </div>
+            </ul>
+        </div>
+    </div>
+    <!-- mobile notification slider end -->
+    <!-- desktop notification modal start -->
+    <div class="modal fade" id="NavnotificationModal" tabindex="-1" aria-labelledby="profile-modal" aria-hidden="true">
+        <div class="modal-dialog notification-model-innerdiv">
+            <div class="modal-content notification-model-main-content-area">
+                <div class="modal-header border-0 d-flex justify-content-end position-relative">
+                    <div class="notification-small-square-design">
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="notification-modal-body-div1">
+                        <img src="images/icons/notification-logo-desktop.png" alt="" width="147" height="32">
+                        <a href="javascript:void(0)">
+                            <p class="notification-modal-body-div1-para">Mark as all read</p>
+                        </a>
+                    </div>
+                    <div class="all-notificationdiv">
+                        <ul class="desktop-login-modal-notifiation-list">
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2016 Mercedes-Benz Sprinter 3500</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Watch List: <span>2019 For mustang Coupe</span>now Live!</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                            <div class="desktop-notification-list-div">
+                                <li> Auction for the <span>2018 Toyota Tundra SR5 CrewMax 4x4</span> is ending soon</li>
+                                <p>45 minutes ago</p>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- desktop notification modal start -->
+    <!-- --------------------------------
+              Navbar area end
+    --------------------------------- -->
+    <!-- --------------------------------
+        Desktop middle area start
+    --------------------------------- -->
+    <section class="userProfileMainSection pt-3 pb-5 d-none d-lg-block d-md-block">
+        <div class="container">
+            <div class="row">
+                <!-- ***********left part start*********** -->
+                <div class="col-12 col-lg-3">
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            class="CommonBtnToHideMsg-ListingMenu"><button class="activated-colmn"
+                                btn-id="1">Profile</button></a>
+                    </div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)" id="UserprofileLeftPartMsgColapseBtn"
+                            class="expandindMsgBtnAncor"><button
+                                class="activated-colmn UserprofileLeftPartMsgColapseBtn"
+                                btn-id="2">Messages</button></a>
+                    </div>
+                    <div class="UserprofileLeftPartMsgBtnExpand" id="UserprofileLeftPartMsgColapseData">
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMsgAllBtns" msg-itemBtn="1">Only Bids</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMsgAllBtns" msg-itemBtn="2">Requests</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMsgAllBtns" msg-itemBtn="3">Comments</p>
+                        </div>
+
+                    </div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            id="UserprofileLeftPartMyListingColapseBtn" class="expandindMsgBtnAncor"><button
+                                class="active activated-colmn UserprofileLeftPartMsgColapseBtn" btn-id="3">My
+                                Listings</button></a>
+                    </div>
+                    <div class="UserprofileLeftPartMsgBtnExpand" id="UserprofileLeftPartMyListingColapseData">
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMyListingAllBtns" MyListing-itemBtn="1">Second Chance</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMyListingAllBtns" MyListing-itemBtn="2">Buy it Now</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center LeftMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="LeftMyListingAllBtns" MyListing-itemBtn="3">Ended Auctions</p>
+                        </div>
+
+                    </div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            class="CommonBtnToHideMsg-ListingMenu"><button class="activated-colmn" btn-id="4">My
+                                Watchlist</button></a></div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            class="CommonBtnToHideMsg-ListingMenu"><button class="activated-colmn" btn-id="5">My
+                                Favorites</button></a></div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            class="CommonBtnToHideMsg-ListingMenu"><button class="activated-colmn" btn-id="6">My
+                                Wins</button></a>
+                    </div>
+                    <div class="UserprofileLeftPart"><a href="javascript:void(0)"
+                            class="CommonBtnToHideMsg-ListingMenu"><button class="activated-colmn"
+                                btn-id="7">Settings</button></a>
+                    </div>
+                </div>
+                <!-- ***********left part end*********** -->
+                <!-- ***********Right part start*********** -->
+                <div class="col-12 col-lg-9">
+                    <!-- ṣetting menu area start -->
+                    <div id="UserProfileLeftMenus7" class="UserProfileRightPartCommon">
+                        <div class="userprofileSettingdiv1">
+                            <p>Settings</p>
+                        </div>
+                        <div class="userprofileSettingdiv2Common">
+                            <div class="row">
+                                <div class="col-6 userprofileSettinginner1divCommon">
+                                    <p>Account</p>
+                                    <p>Password</p>
+                                    <input type="password" value="123456789456789" readonly>
+                                </div>
+                                <div class="col-6 userprofileSettinginner2divCommon">
+                                    <a href="javascript:void(0)" data-bs-toggle="modal"
+                                    data-bs-target="#change-password-modal"
+                                    data-bs-dismiss="modal"><button>Change Password</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common mt-3">
+                            <div class="row">
+                                <div class="col-6 userprofileSettinginner3divCommon">
+                                    <p>Payment info</p>
+                                    <p>Payment info</p>
+                                </div>
+                                <div class="col-6 userprofileSettinginner4divCommon">
+                                    <a href="javascript:void(0)" data-bs-toggle="modal"
+                                        data-bs-target="#RegisterToBidModal"
+                                        data-bs-dismiss="modal"><button>Register</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common mt-3">
+                            <div class="row">
+                                <div class="userprofileSettinginner5divCommon">
+                                    <p class="uderProfileSettingHeadPara">S&P Email</p>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Send me the Steel & Plastic daily email</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox1" /><label
+                                                for="userprofileSettingCheckbox1">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Send me the Steel & Plastic daily email</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox2" /><label
+                                                for="userprofileSettingCheckbox2">Toggle</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common mt-3">
+                            <div class="row">
+                                <div class="userprofileSettinginner5divCommon">
+                                    <p class="uderProfileSettingHeadPara">General Notifications</p>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me when I’m mentioned in comments</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox3" /><label
+                                                for="userprofileSettingCheckbox3">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me when I’m mentioned in comments</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox4" /><label
+                                                for="userprofileSettingCheckbox4">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Play sound when bids are placed (desktop only)</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox5" /><label
+                                                for="userprofileSettingCheckbox5">Toggle</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common mt-3">
+                            <div class="row">
+                                <div class="userprofileSettinginner5divCommon">
+                                    <p class="uderProfileSettingHeadPara">Watch List Notifications</p>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me 2 hours before auction ends</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox6" /><label
+                                                for="userprofileSettingCheckbox6">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me when there’s new bids</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox7" /><label
+                                                for="userprofileSettingCheckbox7">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me when there’s new comments</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox8" /><label
+                                                for="userprofileSettingCheckbox8">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me when questions are answered</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox9" /><label
+                                                for="userprofileSettingCheckbox9">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Notify me with the auction’s results </p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox10" /><label
+                                                for="userprofileSettingCheckbox10">Toggle</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common mt-3">
+                            <div class="row">
+                                <div class="userprofileSettinginner5divCommon">
+                                    <p class="uderProfileSettingHeadPara">Seller Notifications</p>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Send new comments via email</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox11" /><label
+                                                for="userprofileSettingCheckbox11">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Send new bids via email</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox12" /><label
+                                                for="userprofileSettingCheckbox12">Toggle</label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <p>Send new bids via SMS</p>
+                                        </div>
+                                        <div class="userprofileSettingCheckboxDiv1">
+                                            <input type="checkbox" id="userprofileSettingCheckbox13" /><label
+                                                for="userprofileSettingCheckbox13">Toggle</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ṣetting menu area end -->
+                    <!-- main profile area start -->
+                    <div id="UserProfileLeftMenus1" class="UserProfileRightPartCommon">
+                        <div class="userprofileSettingdiv1">
+                            <p>Settings</p>
+                        </div>
+                        <div class="userprofileMainMenudiv1">
+                            <div class="row">
+                                <div class="col-2 userprofileSettinginner1divCommon">
+                                    <img src="images/icons/mainprifileUsers.png" alt="">
+                                </div>
+                                <div class="col-4 UserMainProfileinnerDiv1">
+                                    <p>John Doe</p>
+                                    <p>Joined May 2022</p>
+                                    <p>Pro User</p>
+                                </div>
+                                <div class="col-6  UserMainProfileinnerDiv2">
+                                    <a href="javascript:void(0)"><button>Edit Profile</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileMainMenudiv1">
+                            <div class="row">
+                                <div class="col-4">
+                                    <div class="d-flex justify-content-center align-items-center">
+                                        <div class="userprofileThreeDiv">
+                                            <div>
+                                                <p>23</p>
+                                                <p>Bids</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="d-flex justify-content-center align-items-center">
+                                        <div class="userprofileThreeDiv">
+                                            <div>
+                                                <p>12</p>
+                                                <p>Auctions Won</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="d-flex justify-content-center align-items-center">
+                                        <div class="userprofileThreeDiv">
+                                            <div>
+                                                <p>97</p>
+                                                <p>Likes</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row my-4">
+                                <div class="col-4">
+                                    <div class="d-flex justify-content-center align-items-center">
+                                        <div class="userprofileThreeDiv">
+                                            <div>
+                                                <p>4</p>
+                                                <p>Buy it Now Purchases</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="d-flex justify-content-center align-items-center">
+                                        <div class="userprofileThreeDiv">
+                                            <div>
+                                                <p>3</p>
+                                                <p>2nd Chance Offers</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- main profile area end -->
+                    <!-- Message area start -->
+                    <div id="UserProfileLeftMenus2" class="UserProfileRightPartCommon">
+                        <div class="userprofilemessageTopdiv2">
+                            <div class="d-flex justify-content-between">
+                                <div class="userprofileMssagediv1">
+                                    <p>Messages</p>
+                                </div>
+                                <div class="userprofileMssagediv2">
+                                    <select aria-label="Default select">
+                                        <option selected>Newest first</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="1"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="2"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="3"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="4"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="5"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="userprofileSettingdiv2Common my-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="user-msgLeftPara">
+                                            <p>Chat with Steel & Plastic</p>
+                                            <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                            <a href="javascript:void(0)" class="UserMsgDetailsBtn" id="6"> <img
+                                                    src="images/icons/msg-rightVector.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- All msg in Detail area start -->
+                    <div id="UserMsgDetails1" class="UserMsgDetails">
+                        <div class="userprofileMssagediv1">
+                            <p>Messages 1</p>
+                        </div>
+                        <div class="userprofileMssagediv2">
+
+                            <p> <img class="p-0 BackToAllMsg" src="images/icons/right-cmnt-arrow.svg" alt="">
+                                &nbsp; 2016 Porsche Cayman GT 4</p>
+                        </div>
+
+                        <div class="userprofileSettingdiv2Common my-3">
+                            <div class="row">
+                                <div class="col-1 m-0 ps-2">
+                                    <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                                </div>
+                                <div class="col-10">
+                                    <div class="Profile-Msg-Card">
+                                        <p>Parug <span>&nbsp; 14 Min ago</span></p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad </p>
+                                    </div>
+
+                                </div>
+                                <div class="col-1">
+                                    <img src="images/icons/three-dot.svg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common my-3">
+                            <div class="row">
+
+                                <div class="col-11">
+                                    <div class="Profile-Msg-Card">
+                                        <p style=" direction: rtl;">John Doe <span>&nbsp; 14 Min ago</span></p>
+                                        <p style=" direction: rtl;">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                            elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                                            enim ad </p>
+                                    </div>
+
+                                </div>
+                                <div class="col-1 d-flex p-0 m-0">
+                                    <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="UserProfileMsgdBorderDiv my-3">
+                            <div class="bottom-bordered-para"></div>
+                        </div>
+                        <div class="UserProfileMsgCmntDiv d-flex justify-content-between align-items-center my-3">
+                            <div><textarea name="" id="" placeholder="Leave a comment"></textarea></div>
+                            <div class="cmnt-Send-Arrow-Div"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                    <div id="UserMsgDetails2" class="UserMsgDetails">
+                        <div class="userprofileMssagediv2">
+                            <p>Messages 2</p>
+                        </div>
+                        <div class="userprofileMssagediv2">
+
+                            <p> <img class="p-0 BackToAllMsg" src="images/icons/right-cmnt-arrow.svg" alt="">
+                                &nbsp; 2016 Porsche Cayman GT 4</p>
+                        </div>
+
+                        <div class="userprofileSettingdiv2Common my-3">
+                            <div class="row">
+                                <div class="col-1 m-0 ps-2">
+                                    <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                                </div>
+                                <div class="col-10">
+                                    <div class="Profile-Msg-Card">
+                                        <p>Parug <span>&nbsp; 14 Min ago</span></p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad </p>
+                                    </div>
+
+                                </div>
+                                <div class="col-1">
+                                    <img src="images/icons/three-dot.svg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="userprofileSettingdiv2Common my-3">
+                            <div class="row">
+
+                                <div class="col-11">
+                                    <div class="Profile-Msg-Card">
+                                        <p style=" direction: rtl;">John Doe <span>&nbsp; 14 Min ago</span></p>
+                                        <p style=" direction: rtl;">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                            elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                                            enim ad </p>
+                                    </div>
+
+                                </div>
+                                <div class="col-1 d-flex p-0 m-0">
+                                    <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="UserProfileMsgdBorderDiv my-3">
+                            <div class="bottom-bordered-para"></div>
+                        </div>
+                        <div class="UserProfileMsgCmntDiv d-flex justify-content-between align-items-center my-3">
+                            <div><textarea name="" id="" placeholder="Leave a comment"></textarea></div>
+                            <div class="cmnt-Send-Arrow-Div"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                    <!-- msg Request Sub menu start -->
+                    <div id="RightMsgAllData2" class="userprofilemessageTopdiv2 RightMsgAllDatas">
+                        <div class="d-flex justify-content-center align-items-center">
+                            <div><img src="images/icons/forgotpassword.png" width="82" height="82" alt=""></div>
+                        </div>
+                        <div class="d-flex justify-content-center align-items-center my-4">
+                            <div class="userprofileMsgRequestParaDiv text-center">
+                                <p>You have not submitted any cars yet.Want to sell your car?</p>
+                            </div>
+                        </div>
+                        <div class="userprofileMsgRequestBtnDiv d-flex justify-content-center align-items-center my-4">
+                            <a href=""><button class="btn">Get Started</button></a>
+                        </div>
+                    </div>
+                    <!-- Message area end -->
+                    <!-- My Listing Area Start -->
+                    <div id="UserProfileLeftMenus3" class="UserProfileRightPartCommon displayBlockCls">
+                        <!-- second Chance -->
+                        <div class="mt-2 RightMyListingAllDatas" id="RightMyListingAllData1">
+                            <div class="MyListingHeading">
+                                <p>Second Chance</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/secondchanceCar.png" width="100%" class="img-fluid"
+                                                    alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Buy it Now -->
+                        <div class="mt-2 RightMyListingAllDatas" id="RightMyListingAllData2">
+                            <div>
+                                <p class="MyListingHeading">Buy it Now</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/secondchanceCar.png" width="100%" class="img-fluid"
+                                                    alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Ended Auctions -->
+                        <div class="mt-2 RightMyListingAllDatas" id="RightMyListingAllData3">
+                            <div>
+                                <p class="MyListingHeading">Ended Auctions</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/past-auction-Rside-car5.png" width="100%"
+                                                    class="img-fluid" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 col-md-4">
+                                    <div class="past-auction-right-cars-main-div mb-3">
+                                        <div class="past-auction-right-cars-inner-div">
+                                            <div class="past-auction-right-cars-image-div"><img
+                                                    src="images/cars/secondchanceCar.png" width="100%" class="img-fluid"
+                                                    alt="">
+                                            </div>
+                                        </div>
+                                        <p class="past-auction-right-cars-para1">1986 Porsche 911 Turbo</p>
+                                        <p class="past-auction-right-cars-para2">Owned by Hoovie's Garage, Recent
+                                            Maintenance,
+                                            Accident-Free Carfax Report</p>
+                                        <p class="past-auction-right-cars-para3">Colfax, NC 27235</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- My Listing Area End -->
+                    <!-- My Watch List Area Start -->
+                    <div id="UserProfileLeftMenus4" class="UserProfileRightPartCommon">``
+                        <div>
+                            <p class="MyListingHeading">My Watchlist</p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car14.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car17.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car19.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car20.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- My Watch List Area End -->
+                    <!-- My Favorites Area Start -->
+                    <div id="UserProfileLeftMenus5" class="UserProfileRightPartCommon">``
+                        <div>
+                            <p class="MyListingHeading">My Favorites</p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car14.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car17.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car19.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car20.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- My Favorites Area End -->
+                    <!-- My Wins Area Start -->
+                    <div id="UserProfileLeftMenus6" class="UserProfileRightPartCommon">``
+                        <div>
+                            <p class="MyListingHeading">My Wins</p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car14.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car17.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div>
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car19.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 col-md-4">
+                                <div class="position-relative">
+                                    <img src="images/cars/car20.png" class="img-fluid Grid-Card-Car-Image">
+                                    <div class="image-star-div">
+                                        <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path class="MywatchList-star-svg"
+                                                    d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                                    fill="white" /></svg></a>
+                                    </div>
+                                    <div class="bid-and-time-parent-div">
+                                        <div class="bid-and-time-child-div">
+                                            <div class="white-part"> 7:55:01</div>
+                                            <div class="blue-part">Bid $8,500</div>
+                                        </div>
+                                    </div>
+                                    <!-- <div id="card-redBlue-line-main-div">
+                                        <div id="card-redBlue-line"></div>
+                                    </div> -->
+                                </div>
+                                <div class="card-below-para-div">
+                                    <p class="card-para1">Ford Mustang GT</p>
+                                    <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free
+                                        Carfax
+                                    </p>
+                                    <p class="card-para3">Colfax, NC 27235</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- My Wins Area End -->
+                </div>
+                <!-- ***********Right part end*********** -->
+            </div>
+        </div>
+    </section>
+    <!-- ***********Right Part modal and ofcanvas start*********** -->
+        <!-- Change Password modal start -->
+        <div class="modal fade" id="change-password-modal" tabindex="-1" aria-hidden="true">
+            <div class="modal-centering-div">
+                <div class="modal-dialog password-model-innerdiv">
+                    <div class="modal-content password-content-area">
+                        <div class="modal-header border-0 d-flex justify-content-between">
+                            <img src="images/icons/change-password.svg" width="82" height="82" alt="">
+                            <button type="button" class="btn mb-5" data-bs-dismiss="modal">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path class="close-svg-model"
+                                        d="M14.1714 16L8 9.82857L1.82857 16L0 14.1714L6.17143 8L0 1.82857L1.82857 0L8 6.17143L14.1714 0L16 1.82857L9.82857 8L16 14.1714L14.1714 16Z"
+                                        fill="#03ABE3" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="passwordParadiv">
+                                <p>Change Password</p>
+                                <p class="pb-2 pwChangeLongPara">You may change your password simply by entering current and new passwords below. Please don’t disclose your password to anyone for security purposes.</p>
+                            </div>
+                            <div class="pwChangeFormDiv mt-0 pt-0">
+                                <form action="javascript:void(0)">
+                                    <label for="name">Current Password</label>
+                                    <input type="text" id="name" class="form-control">
+                                    <label for="postalCode">New Passworde</label>
+                                    <input type="text" id="postalCode" class="form-control">
+                                    <label for="CreditNum">Confirm New Password</label>
+                                    <input type="text" id="CreditNum" class="form-control">
+                                    
+                                    <div class="changePw-modal-button">
+                                        <button class="btn">Update</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--  Change Password modal end --> 
+    <!-- register to bid modal start -->
+    <div class="modal fade" id="RegisterToBidModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-center-main-div">
+            <div class="modal-dialog secondChance-model-innerdiv">
+                <div class="modal-content signIn-model-main-content-area">
+                    <div class="modal-header border-0 d-flex justify-content-between">
+                        <img src="images/icons/RegisterToBid.png" width="82" height="82" alt="">
+                        <button type="button" class="btn mb-5" data-bs-dismiss="modal">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path class="close-svg-model"
+                                    d="M14.1714 16L8 9.82857L1.82857 16L0 14.1714L6.17143 8L0 1.82857L1.82857 0L8 6.17143L14.1714 0L16 1.82857L9.82857 8L16 14.1714L14.1714 16Z"
+                                    fill="#03ABE3" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body signInModalMainBody">
+                        <div class="signInParadiv">
+                            <p>Register to Bid</p>
+                            <p class="pb-2 RegisterToBidLongPara">Winning bidders pay a 4.5% buyer's fee capped at $5000
+                                to Steel and Plastic on top of the winning bid amount. When you place bid, we put a hold
+                                on your credit card in the amount of the 4.5% buyer’s fee.</p>
+                            <p class="RegToBidCreditCardInfo">Credit Card Information</p>
+                        </div>
+                        <div class="signInFormDiv mt-0 pt-0">
+                            <form action="javascript:void(0)">
+                                <label for="name">Name on Card</label>
+                                <input type="text" id="name" class="form-control">
+                                <label for="postalCode">Zip or Postal Code</label>
+                                <input type="text" id="postalCode" class="form-control">
+                                <label for="CreditNum">Credit Card Number</label>
+                                <input type="text" id="CreditNum" class="form-control">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <label for="postalCode">Expiration</label>
+                                        <input type="text" id="postalCode" class="form-control">
+                                    </div>
+                                    <div class="col-6">
+                                        <label for="ConfirmPassword">CVC</label>
+                                        <input type="password" id="ConfirmPassword" class="form-control">
+                                    </div>
+                                </div>
+                                <p class="RegToBidContactInfo">Contact</p>
+                                <label for="CreditNum" class="CreditNum">Phone number <span>(in the event you win
+                                        auction)</span></label>
+                                <input type="text" id="CreditNum" class="form-control">
+                                <div class="signIn-modal-button">
+                                    <button class="btn" data-bs-toggle="modal" data-bs-target="#BiddingTermsModal"
+                                        data-bs-dismiss="modal">Register to Bid</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--  register to bid modal end -->
+    <!-- Bidding Terms modal start -->
+    <div class="modal fade" id="BiddingTermsModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-center-main-div">
+            <div class="modal-dialog secondChance-model-innerdiv">
+                <div class="modal-content signIn-model-main-content-area">
+                    <div class="modal-header border-0 d-flex justify-content-between">
+                        <img src="images/icons/Bidding_Terms.png" width="82" height="82" alt="">
+                        <button type="button" class="btn mb-5" data-bs-dismiss="modal">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path class="close-svg-model"
+                                    d="M14.1714 16L8 9.82857L1.82857 16L0 14.1714L6.17143 8L0 1.82857L1.82857 0L8 6.17143L14.1714 0L16 1.82857L9.82857 8L16 14.1714L14.1714 16Z"
+                                    fill="#03ABE3" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body signInModalMainBody">
+                        <div class="signInParadiv">
+                            <p>Bidding Terms</p>
+                            <p class="pb-0 RegisterToBidLongPara">When you bid on a car, you’re aggreing to buy it if
+                                you end up as the high bidder - so do your due diligence before placing a bid. Should
+                                you win, you will complete the vehicle transaction directly with the seller.
+
+                                Winning bidders pay a 4.5% buyer's fee capped at $5000 to Steel and Plastic on top of
+                                the winning bid amount. When you place bid, we put a hold on your credit card in the
+                                amount of the 4.5% buyer’s fee.
+                            </p>
+                        </div>
+                        <div class="biddingsTerm-modal-signInButton">
+                            <button class="btn" data-bs-toggle="modal" data-bs-target="#PlaceBidModal"
+                                data-bs-dismiss="modal">I Agree</button>
+                        </div>
+                        <div class="biddingsTerm-modal-CnclButton">
+                            <button class="btn" data-bs-toggle="modal" data-bs-target="#RegisterToBidModal"
+                                data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--  Bidding Terms modal end -->
+    <!-- Place Bid modal start -->
+    <div class="modal fade" id="PlaceBidModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-center-main-div">
+            <div class="modal-dialog secondChance-model-innerdiv">
+                <div class="modal-content signIn-model-main-content-area">
+                    <div class="modal-header border-0 d-flex justify-content-between">
+                        <img src="images/icons/placeBid.png" width="82" height="82" alt="">
+                        <button type="button" class="btn mb-5" data-bs-dismiss="modal">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path class="close-svg-model"
+                                    d="M14.1714 16L8 9.82857L1.82857 16L0 14.1714L6.17143 8L0 1.82857L1.82857 0L8 6.17143L14.1714 0L16 1.82857L9.82857 8L16 14.1714L14.1714 16Z"
+                                    fill="#03ABE3" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body signInModalMainBody">
+                        <div class="signInParadiv">
+                            <p>Place Bid</p>
+                            <div class="PlaceBidPrice my-3"><button>Bid $46,500 or more</button></div>
+                            <p class="pb-0 RegisterToBidLongPara">Minimum bid increment is $100. All bids in USD.</p>
+                        </div>
+                        <div class="biddingsTerm-modal-signInButton">
+                            <button class="btn" data-bs-toggle="modal" data-bs-target="#LastBiddingNow"
+                                data-bs-dismiss="modal">Bid Now</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--  Place Bid modal end -->
+    <!-- Last Biding Now modal start -->
+    <div class="modal fade" id="LastBiddingNow" tabindex="-1" aria-hidden="true">
+        <div class="modal-center-main-div">
+            <div class="modal-dialog secondChance-model-innerdiv">
+                <div class="modal-content signIn-model-main-content-area">
+                    <div class="modal-header border-0 d-flex justify-content-between">
+                        <img src="images/icons/Bidding_Terms.png" width="82" height="82" alt="">
+                        <button type="button" class="btn mb-5" data-bs-dismiss="modal">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path class="close-svg-model"
+                                    d="M14.1714 16L8 9.82857L1.82857 16L0 14.1714L6.17143 8L0 1.82857L1.82857 0L8 6.17143L14.1714 0L16 1.82857L9.82857 8L16 14.1714L14.1714 16Z"
+                                    fill="#03ABE3" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body signInModalMainBody">
+                        <div class="signInParadiv">
+                            <p>1986 Porsche 911 Turbo</p>
+                            <p class="pb-0 Last-bidding-topic">5 Days &nbsp; &nbsp; &nbsp;<span>Current Bid
+                                    $46,700</span> </p>
+                        </div>
+                        <div class="bottom-bordered-para"></div>
+                        <div class="LastBidInneraDiv mt-3 d-flex justify-content-between">
+                            <div>
+                                Your Bid
+                            </div>
+                            <div>
+                                $46,700 USD
+                            </div>
+                        </div>
+                        <div class="LastBidInneraDiv mt-3 d-flex justify-content-between">
+                            <div>
+                                Your Bid
+                            </div>
+                            <div>
+                                $46,700 USD
+                            </div>
+                        </div>
+                        <div class="bottom-bordered-para pt-3"></div>
+                        <div class="LastBidInneraDivLongPara pt-3">
+                            <p class="pb-0"><span class="LastBidInneraDivLongspan1">Bidding will instantly reach
+                                    $46.700.</span> The winning bidder pays Steel & Plastic a 4.5% buyer’s fee on top of
+                                the winning bid (minimum $225, maximum $5,000). <br><br>
+
+                                We will place a hold on your credit card for the buyer’s fee. If you win, your card will
+                                be charged the fee at the end of the auction, and you will pay the seller directly for
+                                the vehicle. If you don’t win, your hold will be released at auction end.<br><br>
+
+                                <span class="LastBidInneraDivLongspan1"> Bids are binding and cannot be
+                                    retracted.</span> You are responsible for completing all due diligence prior to
+                                bidding. By placing this bid, you agree to the <span
+                                    class="LastBidInneraDivLongspan2">Steel & Plastic Terms of Use.</span>
+                            </p>
+                        </div>
+                        <div class="biddingsTerm-modal-signInButton">
+                            <button class="btn" data-bs-toggle="modal" data-bs-target="#PlaceBidModal"
+                                data-bs-dismiss="modal">Bid Now</button>
+                        </div>
+                        <div class="biddingsTerm-modal-CnclButton">
+                            <button class="btn" data-bs-toggle="modal" data-bs-target="#RegisterToBidModal"
+                                data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--  Last Biding Now modal end -->
+    <!-- ***********Right Part modal and ofcanvas end*********** -->
+    <!-- --------------------------------
+            Desktop middle area end
+    --------------------------------- -->
+    <!-- --------------------------------
+         Mobile Middle Part here 
+--------------------------------- -->
+    <section class="MobileuserProfileMainSection d-block d-lg-none d-md-none">
+        <!-- ************Top sliding Menu part start************ -->
+        <div>
+            <div class="d-flex justify-content-between position-absolute my-3" id="TopProfileMenuScroller">
+                <div class="UserprofileTopPart"><a href="javascript:void(0)"><button
+                            class="d-flex justify-content-center align-items-center commonCLsForTopSection"
+                            MobTop-itemBtn="1">Profile</button></a>
+                </div>
+                <div class="MsgMainDivPart">
+                    <div class="UserprofileTopPart"><a href="javascript:void(0)" class="msg-Listing-Ancor"><button
+                                class="ps-2 MobMsgTopBtn commonCLsForTopSection"
+                                MobTop-itemBtn="2">Messages</button></a>
+                    </div>
+                    <div class="UserprofileTopPartMsgBtnExpand" id="UserprofileTopPartMsgBtnExpand">
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopMsgAllBtns" MobMsgId="1">Only Bids</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopMsgAllBtns" MobMsgId="2">Requests</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopMsgAllBtns" MobMsgId="3">Comments</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="ListingMainDivPart">
+                    <div class="UserprofileTopPart"><a href="javascript:void(0)" class="msg-Listing-Ancor"><button
+                                class="active ps-2 MobListingTopBtn commonCLsForTopSection" MobTop-itemBtn="3">My
+                                Listings</button></a>
+                    </div>
+                    <div class="UserprofileTopPartMsgBtnExpand" id="UserprofileTopPartListingBtnExpand">
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopListAllBtns" MobListId="1">Buy it Now</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopListAllBtns" MobListId="2">Second Chance</p>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-center TopMsg-List-LinesCommonDiv">
+                                <div></div>
+                            </div>
+                            <p class="MobTopListAllBtns" MobListId="3">Ended Auctions</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="UserprofileTopPart"><a href="javascript:void(0)"><button
+                            class="d-flex justify-content-center align-items-center commonCLsForTopSection"
+                            MobTop-itemBtn="4">My
+                            Watchlist</button></a></div>
+                <div class="UserprofileTopPart"><a href="javascript:void(0)"><button
+                            class="d-flex justify-content-center align-items-center commonCLsForTopSection"
+                            MobTop-itemBtn="5">My
+                            Favorites</button></a></div>
+
+                <div class="UserprofileTopPart"><a href="javascript:void(0)"><button
+                            class="d-flex justify-content-center align-items-center commonCLsForTopSection"
+                            MobTop-itemBtn="7">Settings</button></a>
+                </div>
+
+            </div>
+
+        </div>
+        <!-- ************Top sliding Menu part end************ -->
+        <div class="MobileUserProfileMsgdBorderDiv forMarginMobile">
+            <div class="bottomMsg-bordered"></div>
+        </div>
+        <!-- ************Bootom part start************ -->
+        <!-- Mobile Setting start -->
+        <div class="MobUserProfileDataCol py-2" id="MobUserProfileData7">
+            <div class="mob-setting-MainHeading px-3">
+                <p>Settings</p>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">Account</div>
+                    <div class="mob-setting-acnt py-2">
+                        <div>Password</div>
+                        <div><input type="password" value="12356789023" readonly></div>
+                    </div>
+                    <div class="py-2 d-flex justify-content-center mob-setting-acnt-button"><button class="btn">Change
+                            Password</button></div>
+                </div>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">Payment info</div>
+                    <div class="py-2 d-flex justify-content-center mob-setting-pmynt-button"><button class="btn"
+                            data-bs-toggle="offcanvas" data-bs-target="#RegisterToBidcancav"
+                            aria-controls="RegisterToBidcancav">Register</button></div>
+                </div>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">S&P Email</div>
+                    <div class="d-flex justify-content-between ">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Send me the Steel & Plastic daily email</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox1" /><label
+                                for="mobileuserprofileSettingCheckbox1">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Send me the Steel & Plastic daily email</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox2" /><label
+                                for="mobileuserprofileSettingCheckbox2">Toggle</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">General Notifications</div>
+                    <div class="d-flex justify-content-between ">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me when I’m mentioned in comments</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox3" /><label
+                                for="mobileuserprofileSettingCheckbox3">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me when someone replies to me in comments</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox4" /><label
+                                for="mobileuserprofileSettingCheckbox4">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Play sound when bids are placed (desktop only)</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox5" /><label
+                                for="mobileuserprofileSettingCheckbox5">Toggle</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">Watch List Notifications</div>
+                    <div class="d-flex justify-content-between ">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me 2 hours before auction ends</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox6" /><label
+                                for="mobileuserprofileSettingCheckbox6">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me when there’s new bids</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox7" /><label
+                                for="mobileuserprofileSettingCheckbox7">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me when there’s new comments</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox8" /><label
+                                for="mobileuserprofileSettingCheckbox8">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me when questions are answered</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox9" /><label
+                                for="mobileuserprofileSettingCheckbox9">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Notify me with the auction’s results </p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox10" /><label
+                                for="mobileuserprofileSettingCheckbox10">Toggle</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-2">
+                <div class="mob-white-bg-div px-2">
+                    <div class="mob-setting-SubHeading py-2">Seller Notifications</div>
+                    <div class="d-flex justify-content-between ">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Send new comments via email</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox11" /><label
+                                for="mobileuserprofileSettingCheckbox11">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Send new bids via email</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox12" /><label
+                                for="mobileuserprofileSettingCheckbox12">Toggle</label>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <div class="mobile-checkbox-paraDiv">
+                            <p>Send new bids via SMS</p>
+                        </div>
+                        <div class="mobileUserprofileSettingCheckboxDiv">
+                            <input type="checkbox" id="mobileuserprofileSettingCheckbox13" /><label
+                                for="mobileuserprofileSettingCheckbox13">Toggle</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Setting end -->
+        <!-- Mobile profile start -->
+        <div class="MobUserProfileDataCol py-2" id="MobUserProfileData1">
+            <div class="container">
+                <div class="d-flex justify-content-center"><img src="images/icons/user-logo.svg" alt=""></div>
+                <div class="d-flex justify-content-center">
+                    <div class="MobUserProfileParaDiv">
+                        <p>John Doe</p>
+                        <p>Joined May 2022</p>
+                        <p>Pro User</p>
+                    </div>
+                </div>
+
+                <div class="row my-3">
+                    <div class="col-4">
+                        <div class="MobProfileMenuCards">
+                            <div class="d-flex justify-content-center">
+                                <div class="MobProfileMenuCardsParaDiv">
+                                    <p class="align-items-center d-flex">23</p>
+                                    <p>Bids</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="MobProfileMenuCards">
+                            <div class="d-flex justify-content-center">
+                                <div class="MobProfileMenuCardsParaDiv">
+                                    <p>12</p>
+                                    <p>Auctions Won</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="MobProfileMenuCards">
+                            <div class="d-flex justify-content-center">
+                                <div class="MobProfileMenuCardsParaDiv">
+                                    <p>97</p>
+                                    <p>Likes</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="MobProfileMenuCards">
+                            <div class="d-flex justify-content-center">
+                                <div class="MobProfileMenuCardsParaDiv">
+                                    <p>4</p>
+                                    <p>Buy it Now Purchases</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="MobProfileMenuCards">
+                            <div class="d-flex justify-content-center">
+                                <div class="MobProfileMenuCardsParaDiv">
+                                    <p>3</p>
+                                    <p>2nd Chance Offers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProfieMenuEditProBtn py-3"><button class="btn">Edit Profile</button></div>
+            </div>
+        </div>
+        <!-- Mobile profile end -->
+        <!-- Mobile Message start -->
+        <div class="MobUserProfileDataCol py-2" id="MobUserProfileData2">
+            <div class="container">
+                <div class="d-flex justify-content-between">
+                    <div class="userprofileMssagediv1">
+                        <p>Messages</p>
+                    </div>
+                    <div class="userprofileMssagediv2">
+                        <select aria-label="Default select">
+                            <option selected>Newest first</option>
+                            <option selected>Newest first</option>
+                            <option selected>Newest first</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="MobileUserProMsgcards my-3">
+                    <div class="row">
+                        <div class="col-11">
+                            <div class="MobileUsermsgLeftPara">
+                                <p>Chat with Steel & Plastic</p>
+                                <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                            </div>
+
+                        </div>
+                        <div class="col-1">
+                            <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                <a href="javascript:void(0)" class="MobUserMsgDetailsBtn" MobMsgDetail="1"> <img
+                                        src="images/icons/msg-rightVector.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileUserProMsgcards my-3">
+                    <div class="row">
+                        <div class="col-11">
+                            <div class="MobileUsermsgLeftPara">
+                                <p>Chat with Steel & Plastic</p>
+                                <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                            </div>
+
+                        </div>
+                        <div class="col-1">
+                            <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                <a href="javascript:void(0)" class="MobUserMsgDetailsBtn" MobMsgDetail="2"> <img
+                                        src="images/icons/msg-rightVector.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileUserProMsgcards my-3">
+                    <div class="row">
+                        <div class="col-11">
+                            <div class="MobileUsermsgLeftPara">
+                                <p>Chat with Steel & Plastic</p>
+                                <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                            </div>
+
+                        </div>
+                        <div class="col-1">
+                            <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                <a href="javascript:void(0)" class="MobUserMsgDetailsBtn" MobMsgDetail="3"> <img
+                                        src="images/icons/msg-rightVector.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileUserProMsgcards my-3">
+                    <div class="row">
+                        <div class="col-11">
+                            <div class="MobileUsermsgLeftPara">
+                                <p>Chat with Steel & Plastic</p>
+                                <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                            </div>
+
+                        </div>
+                        <div class="col-1">
+                            <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                <a href="javascript:void(0)" class="MobUserMsgDetailsBtn" MobMsgDetail="4"> <img
+                                        src="images/icons/msg-rightVector.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="MobileUserProMsgcards my-3">
+                    <div class="row">
+                        <div class="col-11">
+                            <div class="MobileUsermsgLeftPara">
+                                <p>Chat with Steel & Plastic</p>
+                                <p>2016 Porsche Cayman GT4, 4 mins ago</p>
+                            </div>
+
+                        </div>
+                        <div class="col-1">
+                            <div class="d-flex align-items-center justify-content-end user-msg-common-div">
+                                <a href="javascript:void(0)" class="MobUserMsgDetailsBtn" MobMsgDetail="5"> <img
+                                        src="images/icons/msg-rightVector.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Message end -->
+        <!-- Mobile Detail Message start -->
+        <div class="py-2">
+            <div class="container">
+                <div id="MobUserMsgDetails1" class="MobUserMsgDetails">
+                    <div class="userprofileMssagediv2">
+
+                        <p> <img class="p-0 BackToAllMsg" src="images/icons/right-cmnt-arrow.svg" alt="">
+                            &nbsp; 2016 Porsche Cayman GT 4</p>
+                    </div>
+
+                    <div class="MobileUserProMsgcards mb-3">
+                        <div class="row">
+                            <div class="col-2 m-0 ps-2">
+                                <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                            </div>
+                            <div class="col-10">
+                                <div class="MobileProfile-Msg-Card">
+                                    <div class="d-flex justify-content-between">
+
+                                        <div>
+                                            <p>Parug <span>&nbsp; 14 Min ago</span></p>
+                                        </div>
+                                        <div><img src="images/icons/three-dot.svg" alt=""></div>
+                                    </div>
+
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="MobileUserProMsgcards">
+                        <div class="row">
+
+                            <div class="col-10">
+                                <div class="MobileProfile-Msg-Card">
+                                    <p>John Doe <span>&nbsp; 14 Min ago</span></p>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                        elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                                        enim ad </p>
+                                </div>
+
+                            </div>
+                            <div class="col-2 d-flex p-0 m-0">
+                                <img src="images/icons/user-logo.svg" width="48" height="48" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="MobileUserProfileMsgdBorderDiv">
+                        <div class="bottomMsg-bordered"></div>
+                    </div>
+                    <div class="MobUserProfileMsgCmntDiv d-flex justify-content-between align-items-center">
+                        <div><textarea name="" id="" placeholder="Leave a comment"></textarea></div>
+                        <div class="cmnt-Send-Arrow-Div"><i class="fas fa-arrow-right"></i></div>
+                    </div>
+                    <div class="MobileUserProfileMsgdBorderDiv">
+                        <div class="bottomMsg-bordered"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Detail Message end -->
+        <!-- msg Request Sub menu start -->
+        <div id="MobUserMsgReqst2" class="MobUserReqstCls py-2">
+            <div class="d-flex justify-content-center align-items-center">
+                <div><img src="images/icons/forgotpassword.png" width="82" height="82" alt=""></div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center my-4">
+                <div class="userprofileMsgRequestParaDiv text-center">
+                    <p>You have not submitted any cars yet.Want to sell your car?</p>
+                </div>
+            </div>
+            <div class="userprofileMsgRequestBtnDiv d-flex justify-content-center align-items-center my-4">
+                <a href=""><button class="btn">Get Started</button></a>
+            </div>
+        </div>
+        <!-- msg Request Sub menu end -->
+        <!-- My Listing Area Start -->
+        <div class="container">
+            <div class="MobUserProfileDataCol displayBlockCol" id="MobUserProfileData3">
+                <!-- Buy it now -->
+                <div id="ListSubMenuItemId1" class="CommonListSubMenuCls">
+                    <div>
+                        <p class="MyListingHeading">Buy it Now</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Second chance -->
+                <div id="ListSubMenuItemId2" class="CommonListSubMenuCls">
+                    <div>
+                        <p class="MyListingHeading">Second Chance</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="MobListSecondChanceCard-blue-part">Second Chance</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="MobListSecondChanceCard-blue-part">Second Chance</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="MobListSecondChanceCard-blue-part">Second Chance</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ended Auctions -->
+                <div id="ListSubMenuItemId3" class="CommonListSubMenuCls">
+                    <div>
+                        <p class="MyListingHeading">Ended Auctions</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="past-result-blue-part">Sold for <span>$8,500</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="past-result-blue-part">Sold for <span>$8,500</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car18.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="past-result-bid-and-time-parent-div">
+                                    <div class="past-result-bid-and-time-child-div">
+                                        <div class="past-result-blue-part">Sold for <span>$8,500</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- My Listing Area End -->
+        <!-- My Watchlist Area Start -->
+        <div class="container">
+            <div class="MobUserProfileDataCol" id="MobUserProfileData4">
+                <div id="ListSubMenuItemId1" class="CommonListSubMenuCls">
+                    <div>
+                        <p class="MyListingHeading">My Watchlist</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 col-md-4">
+                            <div class="position-relative">
+                                <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                                <div class="bid-and-time-parent-div">
+                                    <div class="bid-and-time-child-div">
+                                        <div class="white-part"> 7:55:01</div>
+                                        <div class="blue-part">Bid $8,500</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-below-para-div">
+                                <p class="card-para1">Ford Mustang GT</p>
+                                <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                                </p>
+                                <p class="card-para3">Colfax, NC 27235</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- My Watchlist Area End -->
+        <!-- My Favorites Area Start -->
+        <div class="container">
+            <div class="MobUserProfileDataCol" id="MobUserProfileData5">
+                <div>
+                    <p class="MyListingHeading">My Favorites</p>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-lg-4 col-md-4">
+                        <div class="position-relative">
+                            <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                            <div class="image-star-div">
+                                <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path class="MywatchList-star-svg"
+                                            d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                            fill="white" /></svg></a>
+                            </div>
+                            <div class="bid-and-time-parent-div">
+                                <div class="bid-and-time-child-div">
+                                    <div class="white-part"> 7:55:01</div>
+                                    <div class="blue-part">Bid $8,500</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-below-para-div">
+                            <p class="card-para1">Ford Mustang GT</p>
+                            <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                            </p>
+                            <p class="card-para3">Colfax, NC 27235</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 col-md-4">
+                        <div class="position-relative">
+                            <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                            <div class="image-star-div">
+                                <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path class="MywatchList-star-svg"
+                                            d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                            fill="white" /></svg></a>
+                            </div>
+                            <div class="bid-and-time-parent-div">
+                                <div class="bid-and-time-child-div">
+                                    <div class="white-part"> 7:55:01</div>
+                                    <div class="blue-part">Bid $8,500</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-below-para-div">
+                            <p class="card-para1">Ford Mustang GT</p>
+                            <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                            </p>
+                            <p class="card-para3">Colfax, NC 27235</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 col-md-4">
+                        <div class="position-relative">
+                            <img src="images/cars/car1.png" class="img-fluid Grid-Card-Car-Image">
+                            <div class="image-star-div">
+                                <a href="javascript:void(0)"><svg width="20" height="20" viewBox="0 0 19 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path class="MywatchList-star-svg"
+                                            d="M18.8174 6.90192L12.0651 6.31455L9.42609 0.0429688L6.78714 6.32402L0.03479 6.90192L5.16244 11.383L3.62227 18.043L9.42609 14.5093L15.2299 18.043L13.6991 11.383L18.8174 6.90192Z"
+                                            fill="white" /></svg></a>
+                            </div>
+                            <div class="bid-and-time-parent-div">
+                                <div class="bid-and-time-child-div">
+                                    <div class="white-part"> 7:55:01</div>
+                                    <div class="blue-part">Bid $8,500</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-below-para-div">
+                            <p class="card-para1">Ford Mustang GT</p>
+                            <p class="card-para2">Owned by Hoovie's Garage, Recent Maintenance, Accident-Free Carfax
+                            </p>
+                            <p class="card-para3">Colfax, NC 27235</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- My Favorites Area End -->
+        <!-- ********slider area start******** -->
+       
+        <!-- Register to bid slider start -->
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="RegisterToBidcancav"
+            aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+            <div class="offcanvas-header align-items-center loged-in-ofcanvas-notification">
+                <a href=""><img src="images/logos/mobile-logo.png" alt="" width="50" height="50"></a>
+                <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                    aria-label="Close"><img src="images/icons/slider-close-blue.svg" alt=""></button>
+            </div>
+            <div class="offcanvas-body loged-in-ofcanvas-notification">
+                <div class="askSeller-mobile-topDiv text-center">
+                    <div class="d-flex justify-content-center"><img src="images/icons/RegisterToBid.png" width="83"
+                            height="83" alt=""></div>
+                    <p class="py-3">Register to Bid</p>
+                </div>
+                <div class="RgtrdToBid">
+                    <p class="pb-2 RegisterToBidLongPara">Winning bidders pay a 4.5% buyer's fee capped at $5000
+                        to Steel and Plastic on top of the winning bid amount. When you place bid, we put a hold
+                        on your credit card in the amount of the 4.5% buyer’s fee.</p>
+                    <p class="RegToBidCreditCardInfo">Credit Card Information</p>
+                </div>
+                <div class="signInFormDiv mt-0 pt-0">
+                    <form action="javascript:void(0)">
+                        <label for="name">Name on Card</label>
+                        <input type="text" id="name" class="form-control">
+                        <label for="postalCode">Zip or Postal Code</label>
+                        <input type="text" id="postalCode" class="form-control">
+                        <label for="CreditNum">Credit Card Number</label>
+                        <input type="text" id="CreditNum" class="form-control">
+                        <div class="row">
+                            <div class="col-6">
+                                <label for="postalCode">Expiration</label>
+                                <input type="text" id="postalCode" class="form-control">
+                            </div>
+                            <div class="col-6">
+                                <label for="ConfirmPassword">CVC</label>
+                                <input type="password" id="ConfirmPassword" class="form-control">
+                            </div>
+                        </div>
+                        <p class="RegToBidContactInfo">Contact</p>
+                        <label for="CreditNum" class="CreditNum">Phone number <span>(in the event you win
+                                auction)</span></label>
+                        <input type="text" id="CreditNum" class="form-control">
+                        <div class="signIn-modal-button">
+                            <button class="btn" data-bs-toggle="offcanvas" data-bs-target="#BidingTermscancav"
+                                aria-controls="BidingTermscancav">Register to Bid</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Register to bid slider end -->
+        <!-- Biding Terms slider start -->
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="BidingTermscancav"
+            aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+            <div class="offcanvas-header align-items-center loged-in-ofcanvas-notification">
+                <a href=""><img src="images/logos/mobile-logo.png" alt="" width="50" height="50"></a>
+                <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                    aria-label="Close"><img src="images/icons/slider-close-blue.svg" alt=""></button>
+            </div>
+            <div class="offcanvas-body loged-in-ofcanvas-notification">
+                <div class="askSeller-mobile-topDiv text-center">
+                    <div class="d-flex justify-content-center"><img src="images/icons/Bidding_Terms.png" width="83"
+                            height="83" alt=""></div>
+                    <p class="py-3">Bidding Terms</p>
+                </div>
+                <div class="RgtrdToBid">
+                    <p class="pb-0 RegisterToBidLongPara">When you bid on a car, you’re aggreing to buy it if
+                        you end up as the high bidder - so do your due diligence before placing a bid. Should
+                        you win, you will complete the vehicle transaction directly with the seller.<br><br>
+                        Winning bidders pay a 4.5% buyer's fee capped at $5000 to Steel and Plastic on top of
+                        the winning bid amount. When you place bid, we put a hold on your credit card in the
+                        amount of the 4.5% buyer’s fee.
+                    </p>
+                </div>
+                <div class="biddingsTerm-modal-signInButton">
+                    <button class="btn" data-bs-toggle="offcanvas" data-bs-target="#PlaceBidcancav"
+                        aria-controls="PlaceBidcancav">I
+                        Agree</button>
+                </div>
+                <div class="biddingsTerm-modal-CnclButton">
+                    <button class="btn">Cancel</button>
+                </div>
+            </div>
+        </div>
+        <!-- Biding Terms slider end -->
+        <!-- Place Bid slider start -->
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="PlaceBidcancav"
+            aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+            <div class="offcanvas-header align-items-center loged-in-ofcanvas-notification">
+                <a href=""><img src="images/logos/mobile-logo.png" alt="" width="50" height="50"></a>
+                <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                    aria-label="Close"><img src="images/icons/slider-close-blue.svg" alt=""></button>
+            </div>
+            <div class="offcanvas-body loged-in-ofcanvas-notification">
+                <div class="askSeller-mobile-topDiv text-center">
+                    <div class="d-flex justify-content-center"><img src="images/icons/placeBid.png" width="83"
+                            height="83" alt=""></div>
+                    <p class="py-3">Place Bid</p>
+                </div>
+                <div class="RgtrdToBid">
+                    <div class="MobilePlaceBidPrice my-3"><button>Bid $46,500 or more</button></div>
+                    <p class="pb-0 MobileRegisterToBidLongPara">*Minimum bid increment is $100. All bids in USD.</p>
+                </div>
+                <div class="biddingsTerm-modal-signInButton">
+                    <button class="btn" data-bs-toggle="offcanvas" data-bs-target="#LastBiddingNowcancav"
+                        aria-controls="LastBiddingNowcancav">Bid Now</button>
+                </div>
+            </div>
+        </div>
+        <!-- place Bid slider end -->
+        <!-- Last biding Now slider start -->
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-" id="LastBiddingNowcancav"
+            aria-labelledby="offcanvasExampleLabel" style="width: 100%;">
+            <div class="offcanvas-header align-items-center loged-in-ofcanvas-notification">
+                <a href=""><img src="images/logos/mobile-logo.png" alt="" width="50" height="50"></a>
+                <button type="button" class="btn nav-close-button-loged-in" data-bs-dismiss="offcanvas"
+                    aria-label="Close"><img src="images/icons/slider-close-blue.svg" alt=""></button>
+            </div>
+            <div class="offcanvas-body loged-in-ofcanvas-notification">
+                <div class="askSeller-mobile-topDiv text-center">
+                    <div class="d-flex justify-content-center"><img src="images/icons/placeBid.png" width="83"
+                            height="83" alt=""></div>
+                </div>
+
+                <div class="LastBidNowParaDiv my-2">
+                    <p>1986 Porsche 911 Turbo</p>
+                    <p class="pb-0 Last-bidding-topic">5 Days &nbsp; &nbsp; &nbsp;<span>Current Bid
+                            $46,700</span> </p>
+                </div>
+                <div class="bottom-bordered-para"></div>
+                <div class="LastBidInneraDiv d-flex justify-content-between my-2">
+                    <div>
+                        Your Bid
+                    </div>
+                    <div>
+                        $46,700 USD
+                    </div>
+                </div>
+                <div class="LastBidInneraDiv d-flex justify-content-between my-2">
+                    <div>
+                        Your Bid
+                    </div>
+                    <div>
+                        $46,700 USD
+                    </div>
+                </div>
+                <div class="bottom-bordered-para"></div>
+                <div class="LastBidInneraDivLongPara my-2">
+                    <p class="pb-0"><span class="LastBidInneraDivLongspan1">Bidding will instantly reach
+                            $46.700.</span> The winning bidder pays Steel & Plastic a 4.5% buyer’s fee on top of
+                        the winning bid (minimum $225, maximum $5,000). <br><br>
+
+                        We will place a hold on your credit card for the buyer’s fee. If you win, your card will
+                        be charged the fee at the end of the auction, and you will pay the seller directly for
+                        the vehicle. If you don’t win, your hold will be released at auction end.<br><br>
+
+                        <span class="LastBidInneraDivLongspan1"> Bids are binding and cannot be
+                            retracted.</span> You are responsible for completing all due diligence prior to
+                        bidding. By placing this bid, you agree to the <span class="LastBidInneraDivLongspan2">Steel &
+                            Plastic Terms of Use.</span>
+                    </p>
+                </div>
+                <div class="biddingsTerm-modal-signInButton">
+                    <button class="btn">Bid $46,700</button>
+                </div>
+                <div class="biddingsTerm-modal-CnclButton">
+                    <button class="btn">Cancel</button>
+                </div>
+            </div>
+        </div>
+        <!-- Last biding Now  slider end -->
+
+        <div class="overlaydiv">
+        </div>
+        <div id="overlayHide"></div>
+
+    </section>
+    <!-- ************Bootom part end************ -->
+    <!-- --------------------------------
+     Mobile Middle Part end 
+--------------------------------- -->
+
+    <!-- --------------------------------
+              Footer area start
+    --------------------------------- -->
+    <footer class="footer-area">
+        <div class="container footer-container">
+            <div class="row">
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>ABOUT US</P>
+                        <a href="javascript:void(0)">
+                            <li>Buying a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Selling a car</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Finalizing the Sale</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>FAQs</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2 col-md-2">
+                    <ul class="footer-list">
+                        <P>HELPFUL LINKS</P>
+                        <a href="javascript:void(0)">
+                            <li>Support</li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Shop S&P Merch</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-2 col-md-2">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <P>HOW IT WORK</P>
+                        <a href="javascript:void(0)">
+                            <li>Submit Your Car </li>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <li>Photograpy Guide</li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-6 col-md-6 ">
+                    <ul class="footer-list mt-3 mt-lg-0 mt-md-0">
+                        <div
+                            class="footer-social-icon-main-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <div class="footer-social-icon-div">
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-youtube"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-twitter"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-facebook-f"></i></div>
+                                </a>
+                                <a href="javascript:void(0)">
+                                    <div class="footer-social-icon"><i class="fab fa-instagram"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="copyright-text-div justify-content-start justify-content-lg-end justify-content-md-end">
+                            <li>Copyright 2022 Steel and Plastic LLC Terms of Use Privacy Policy</li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- --------------------------------
+              Footer area end
+    --------------------------------- -->
+
+    <!-- --------------------------------
+            js code start here 
+    --------------------------------- -->
+    <script src="js/script.js"></script>
+    <!-- --------------------------------
+            js code start here
+    --------------------------------- -->
+</body>
+
+</html>

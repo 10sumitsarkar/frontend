@@ -1,0 +1,230 @@
+@media (max-width: 991px) and (min-width: 768px) {
+    .individual-course-row {
+      flex-direction: column;
+      .left-part {
+        position: static;
+        max-width: 100%;
+        width: 100%;
+      }
+      .individual-course-detail-box {
+        display: flex;
+        width: 100%;
+  
+        .top-image-div {
+          max-width: 200px;
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding-block: 20px;
+  
+          .certification {
+            bottom: 10px;
+          }
+        }
+        .card-content-area .course-desc-para {
+          padding-right: 20px;
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 991px) {
+    .individual-course-row {
+      flex-direction: column;
+      .left-part {
+        position: static;
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+  }
+  @media (max-width: 767px) {
+    .common-container {
+      padding-inline: 1.5rem;
+    }
+    .card-carousel-main-section .owl-carousel .owl-nav {
+      display: none;
+    }
+    .carousel-view-all-btn {
+      margin-right: 0;
+    }
+    .mobile-footer-area {
+      display: flex;
+    }
+  
+    .each-quizzes-card {
+      & {
+          .card-attemp-now-btn {
+              height: 42px!important;
+              opacity: 1;
+          }
+      }
+    }
+  }
+  
+  @media (min-width: 567px) {
+    .quizzes-main-tab {
+      top: 62px;
+    }
+  }
+  @media (max-width: 567px) {
+    /* Different Font Sizes */
+    .fs-mob-10 {
+      font-size: 0.625rem !important;
+    }
+    .fs-mob-12 {
+      font-size: 0.75rem !important;
+    }
+    .fs-mob-14 {
+      font-size: 0.875rem !important;
+    }
+    .fs-mob-16 {
+      font-size: 1rem !important;
+    }
+    .fs-mob-18 {
+      font-size: 1.125rem !important;
+    }
+    .fs-mob-20 {
+      font-size: 1.25rem !important;
+    }
+    .fs-mob-22 {
+      font-size: 1.375rem !important;
+    }
+    .fs-mob-24 {
+      font-size: 1.5rem !important;
+    }
+    .fs-mob-26 {
+      font-size: 1.625rem !important;
+    }
+    .fs-mob-28 {
+      font-size: 1.75rem !important;
+    }
+    .fs-mob-30 {
+      font-size: 1.875rem !important;
+    }
+    .fs-mob-32 {
+      font-size: 2rem !important;
+    }
+    .fs-mob-34 {
+      font-size: 2.125rem !important;
+    }
+    .fs-mob-36 {
+      font-size: 2.25rem !important;
+    }
+    .fs-mob-38 {
+      font-size: 2.375rem !important;
+    }
+    .fs-mob-40 {
+      font-size: 2.5rem !important;
+    }
+    .fs-mob-42 {
+      font-size: 2.625rem !important;
+    }
+    .fs-mob-44 {
+      font-size: 2.75rem !important;
+    }
+    .fs-mob-46 {
+      font-size: 2.875rem !important;
+    }
+    .fs-mob-48 {
+      font-size: 3rem !important;
+    }
+    .fs-mob-50 {
+      font-size: 3.125rem !important;
+    }
+    .fs-mob-52 {
+      font-size: 3.25rem !important;
+    }
+    .fs-mob-54 {
+      font-size: 3.375rem !important;
+    }
+    .fs-mob-56 {
+      font-size: 3.5rem !important;
+    }
+    .fs-mob-58 {
+      font-size: 3.625rem !important;
+    }
+    .fs-mob-60 {
+      font-size: 3.75rem !important;
+    }
+    /*  */
+    .common-container {
+      padding-inline: 1rem;
+    }
+    .navbar-brand {
+      img {
+        width: 168px;
+        height: 51px;
+      }
+    }
+    .dashboard-area {
+      padding-block: 35px 100px;
+    }
+  
+    .warning-modal .modal-body {
+      padding-inline: 10px;
+    }
+    .dashboard-area {
+      .header-div {
+        &.sticky {
+          top: 20px;
+        }
+        .filter-search-div {
+          max-width: 100%;
+          width: 100%;
+        }
+      }
+    }
+    .dashboard-right-part {
+      .header-div {
+        &.sticky {
+          top: 20px;
+        }
+        .search-filter-div{
+          width: 100%;
+        }
+        .filter-search-div {
+          max-width: 100%;
+          width: 100%;
+        }
+      }
+    }
+    .each-quizzes-card {
+      min-height: 200px;
+    }
+  
+    :root {
+      --filter-width: 100%;
+    }
+    .offcanvasMainDiv {
+      width: 100% !important;
+  
+      .offcanvasCloseBtnDiv {
+        top: 11px;
+        right: 10px;
+        background: transparent;
+  
+        svg {
+          width: 42px;
+          height: 42px;
+          rect {
+            fill: transparent;
+          }
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 357px) {
+    .navbar-brand {
+      margin-right: 5px;
+    }
+    .nav-all-links {
+      gap: 2px;
+    }
+    .header nav .user-circle {
+      width: 1.8rem;
+      height: 1.8rem;
+    }
+  }

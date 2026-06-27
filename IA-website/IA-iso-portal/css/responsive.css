@@ -1,0 +1,129 @@
+@media (max-width:1345px) {
+    .yourRepresemtativeMainDiv {
+        padding-right: 10px;
+    }
+    .yourRepresemtativeMainDiv .yourRepresentaviHead p {
+        padding: 10px;
+    }
+    .yourRepresemtativeDetails {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .yourRepresemtativeDetails p {
+        padding: 0;
+    }
+    .yourRepresemtativeDetails p:first-child {
+        padding-left: 1rem;
+    }
+}
+@media (max-width:1072px) {
+    .yourRepresemtativeDetails {
+        display: block;
+        margin-left: 1rem;
+    }
+    .yourRepresemtativeDetails p {
+        padding: 0 !important;
+        margin-top: 0.3rem;
+    }
+    .yourRepresemtativeMainDiv .yourRepresentaviHead {
+        width: auto;
+    }
+    .yourRepresemtativeMainDiv .yourRepresentaviHead p {
+        padding: 20px 20px;
+    }
+}
+@media (max-width:632px) {
+    .auth-form-main-div {
+        width: 100%;
+    }
+    .changePasswordAreaMainArea {
+        padding: 25px 15px;
+    }
+    .RightPartMainDiv {
+        padding: 25px;
+    }
+}
+@media (max-width:510px) {
+    .auth-form-main-div {
+        padding: 50px 20px;
+    }
+    .auth-input-div {
+        width: 100%;
+    }
+    .auth-otp-main-div input {
+        width: 100%;
+    }
+    .myProfleAreaMainArea {
+        padding: 25px;
+    }
+}
+@media (max-width:992px) {
+    .topCardMainDiv {
+        flex-wrap: wrap;
+    }
+    .eachCardDiv {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    /* table */
+    .myApplicationTable tr td:first-child {
+        text-align: left !important;
+    }
+    .myApplicationTable tr td:nth-last-child(2) {
+        text-align: left !important;
+    }
+    /* sidebar  */
+    .leftPartMainDiv {
+        width: 250px;
+        height: calc(100vh - 68px);
+        position: fixed;
+        left: -235px;
+        top: 72px;
+        border-right: 15px solid#CED4DA;
+        padding: 25px 0;
+        margin: 0;
+        background: white;
+        z-index: 9999;
+        transition: all 0.3s;
+    }
+    .RightPartMainDiv {
+        margin-left: 15px;
+    }
+    .leftPartMainDiv::before {
+        content: '\276F';
+        color: #fff;
+        background-color: #202020;
+        border: 2px solid #fff;
+        position: absolute;
+        right: -1.8rem;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        transition: all 0.3s;
+    }
+    .leftPartMainDiv.leftOverRightMainDiv {
+        left: 0;
+        transition: all 0.3s;
+        border-right: 1px solid#CED4DA;
+    }
+    .leftPartMainDiv.leftOverRightMainDiv::before {
+        transform: rotate(180deg);
+        transition: all 0.3s;
+        right: -1rem;
+    }
+}
+@media (min-width:992px) and (max-width:1342px) {
+    .change-pw-inputs {
+        width: 100%;
+    }
+    .changePasswordAreaMainArea {
+        padding: 25px;
+    }
+}
